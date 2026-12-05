@@ -308,3 +308,43 @@ Hay además una disputa política: van de Beek et al. dicen que el Gobierno neer
 4. El resultado depende mucho del ciclo: positivo en el auge de 2005-2008, negativo en la crisis de 2008-2015 según lo que se atribuye a la OCDE. Conviene medir varios años y no uno solo.
 5. Tres decisiones de imputación mueven el nivel tanto como el grupo de origen: los bienes públicos (coste medio frente a marginal), la educación de los hijos (asignada a los padres o a ellos mismos) y la segunda generación.
 6. En pensiones, la inmigración sostenida reduce el gasto sobre PIB (Ageing Report 2024: unos 2,6 puntos de diferencia en 2050 entre migración −33 % y +33 %). Pero no resuelve el envejecimiento por sí sola (Banco de España, IA 2023) y traslada parte del problema a cuando esos cotizantes se jubilen (Conde-Ruiz et al.; Jiménez-Ridruejo et al.). Ese efecto «población joven hoy» y el de las pensiones futuras deben presentarse por separado.
+
+## Referencias añadidas a posteriori (05-12-2026, desde docs/bibliografia_autoridad.md)
+
+Leídas en la sesión del 05-12-2026 (al menos el resumen; la URL leída va en cada ficha). No cambian ninguna cifra ni clasificación de M1. El estado lo escribe solo src/m1/verificar_referencias.py.
+
+### Blau, F. D. y Mackie, C., eds.; National Academies of Sciences, Engineering, and Medicine (2017). The Economic and Fiscal Consequences of Immigration
+- DOI: 10.17226/23550 · Revista: National Academies Press (informe de consenso)
+- Leído: resumen (https://www.nationalacademies.org/read/23550/chapter/2)
+- Autoridad y nivel: A-E1 (consenso) y E3 (contabilidad fiscal de EE. UU.).
+- Relevancia para M1: el reparto de los bienes públicos (coste medio frente a marginal) y la asignación de los hijos son las elecciones que más mueven el saldo fiscal de la primera generación; en proyección a 75 años un inmigrante y un nativo parecidos tienen un impacto similar. Efecto salarial pequeño a largo plazo, concentrado en inmigrantes anteriores y nativos sin secundaria.
+- Estado: NO VERIFICADA (discrepa: primer autor (Panel on the Economic and Fiscal Consequences of Immigration))
+
+### Oficina Nacional de Prospectiva y Estrategia, Grupo Técnico de Trabajo en Migraciones (2026). España ante el reto migratorio: dos futuros posibles
+- DOI: sin DOI · Revista: documento técnico (borrador de marzo de 2026), futuros.gob.es
+- Leído: resumen y documento consultado (https://futuros.gob.es/sites/default/files/2026-03/España_ante_el_reto_migratorio_dos_futuros_posibles.pdf)
+- Autoridad y nivel: A-E4 (escenarios).
+- Relevancia para M1: escenario con un 30 % menos de entradas que el base (menos población en 2075, más gasto en pensiones sobre PIB, menor PIB). Es un escenario, no un efecto: comparable con la regla mecánica del anexo J, no con la contabilidad estática.
+- Estado: NO VERIFICADA (sin DOI)
+
+### Elias, F., Monras, J. y Vázquez-Grenno, J. (2025). Understanding the effects of granting work permits to undocumented immigrants
+- DOI: 10.1086/730122 · Revista: Journal of Labor Economics 43(3), 763-802
+- Leído: resumen (https://www.ub.edu/school-economics/news/understanding-the-effects-of-granting-work-permits-to-undocumented-immigrants/)
+- Autoridad y nivel: B-E2 (España, regularización de 2005).
+- Relevancia para M1: la regularización elevó la recaudación por cotizaciones por trabajador regularizado, sin efecto llamada detectable, con subida de salarios de nativos poco cualificados en el sector formal y menos empleo informal. Ancla de que la renta informal no cotiza hasta que se formaliza (escenarios de renta informal no gravada).
+- Estado: VERIFICADA (Crossref)
+
+### Meyer, B. D., Mok, W. K. C. y Sullivan, J. X. (2015). Household surveys in crisis
+- DOI: 10.1257/jep.29.4.199 · Revista: Journal of Economic Perspectives 29(4), 199-226 (documento de trabajo previo: NBER w21399, DOI 10.3386/w21399)
+- Leído: resumen (https://www.nber.org/papers/w21399)
+- Autoridad y nivel: B-E3.
+- Relevancia para M1: las encuestas de hogares infradeclaran cada vez más las prestaciones públicas (recepción y cuantía). Ancla la dirección de los escenarios de prestaciones infradeclaradas; datos de EE. UU., sin desglose por origen.
+- Estado: VERIFICADA (Crossref)
+
+### Hurst, E., Li, G. y Pugsley, B. (2014). Are household surveys like tax forms? Evidence from income underreporting of the self-employed
+- DOI: 10.1162/REST_a_00363 · Revista: Review of Economics and Statistics 96(1), 19-33
+- Leído: resumen (https://econpapers.repec.org/RePEc:tpr:restat:v:96:y:2014:i:1:p:19-33)
+- Autoridad y nivel: B-E3.
+- Relevancia para M1: los autónomos infradeclaran en las encuestas en torno a un cuarto de su renta; orden de magnitud para la rejilla de infradeclaración, sin ser una estimación por origen.
+- Estado: VERIFICADA (Crossref)
+

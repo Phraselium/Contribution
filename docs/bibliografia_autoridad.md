@@ -2,10 +2,11 @@
 
 Este fichero ordena las referencias de docs/literatura/ y añade **12 publicaciones nuevas** de organismos y de la literatura
 académica. No sustituye a las fichas: el estado de cada referencia (VERIFICADA o NO VERIFICADA) lo da solo el verificador
-(`src/m1/verificar_referencias.py`). Las nuevas están **pendientes de verificar**: en esta sesión no había acceso de red a Crossref
-(el proxy lo bloquea), así que no se han incorporado todavía a docs/literatura/ (allí una ficha con DOI sin caché rompe
-`make check`). Tarea abierta: copiarlas a docs/literatura/ y ejecutar `python3 src/m1/verificar_referencias.py --red` en un entorno
-con red. De todas se ha leído al menos el resumen; la URL leída va en cada ficha. Ninguna cambia una cifra ni una clasificación.
+(`src/m1/verificar_referencias.py`). **Actualización del 05-12-2026:** las nuevas están ya como fichas en docs/literatura/fiscal.md
+(5) y docs/literatura/trabajo.md (8), y se ha ejecutado `python src/m1/verificar_referencias.py --red`; el estado que da el
+verificador figura al final de cada entrada («Estado del verificador»). Son 13, no 12 como se decía antes (6 de organismos, 4 de
+revistas y 3 de servicios de estudios): la cuenta anterior estaba mal. De todas se ha leído al menos el resumen; la URL leída va
+en cada ficha. Ninguna cambia una cifra ni una clasificación.
 
 ## Cómo se ordena
 
@@ -28,7 +29,7 @@ La autoridad no sustituye al nivel: un informe oficial de escenarios (A-E4) no i
 país no se traslada sin más a España. M1 usa la misma regla en las dos direcciones: una fuente de nivel alto con un resultado
 desfavorable pesa lo mismo que una de igual nivel con uno favorable.
 
-## 1. Publicaciones nuevas (pendientes de verificar)
+## 1. Publicaciones nuevas (verificadas el 05-12-2026)
 
 ### A · Organismos
 
@@ -40,6 +41,7 @@ con el 17,6 % de la población, lo mismo que en M1 mueve el signo del resto del 
 lectura: con los hijos a cargo la primera generación es la más negativa, y la segunda generación es la más favorable por adulto;
 (iii) en proyección a 75 años un inmigrante y un nativo parecidos tienen un impacto similar. Sobre salarios: efecto pequeño a más
 de 10 años, concentrado en inmigrantes anteriores y nativos sin estudios secundarios.
+*Estado del verificador:* NO VERIFICADA (discrepa: primer autor (Panel on the Economic and Fiscal Consequences of Immigration)). Crossref registra como autor al panel, no a los editores; el DOI, el título y el año cuadran.
 
 **Consejo Económico y Social (2025). Informe sobre la realidad migratoria en España: prioridades para las políticas públicas.**
 Presentado el 12-11-2025. A-E3/E5. Sin DOI. Leído: nota de presentación
@@ -47,6 +49,7 @@ Presentado el 12-11-2025. A-E3/E5. Sin DOI. Leído: nota de presentación
 llegados en este siglo se han incorporado a la población activa; tres de cada cuatro empleos creados desde 2019 son de migrantes;
 un millón más de afiliados extranjeros que en 2018. Cita a la OCDE para un saldo fiscal favorable del 0,54 % del PIB en 2014-2018
 (es Damas de Matos 2021, ya en fiscal.md). No hace contabilidad fiscal propia.
+*Estado del verificador:* NO VERIFICADA (sin DOI).
 
 **Oficina Nacional de Prospectiva y Estrategia, Grupo Técnico de Trabajo en Migraciones (2026). España ante el reto migratorio:
 dos futuros posibles** (primer documento técnico, borrador de marzo de 2026). A-E4. Sin DOI. Leído: documento
@@ -54,6 +57,7 @@ dos futuros posibles** (primer documento técnico, borrador de marzo de 2026). A
 30 % menos de entradas frente al base: población de unos 40 millones en 2075 frente a 55; gasto en pensiones 1,2 puntos de PIB
 mayor (máximo de 1,4 hacia 2050-2060); PIB un 22 % menor en 2075. Es un escenario, no un efecto: comparable con la regla mecánica
 del anexo J (que tampoco es estimable como efecto), no con la contabilidad estática.
+*Estado del verificador:* NO VERIFICADA (sin DOI).
 
 **FMI (2025). Spain: 2025 Article IV Consultation. Press Release; and Staff Report.** IMF Country Report n.º 25/121. A-E3/E4.
 Sin DOI. Leído: nota de prensa n.º 25/183 y resumen
@@ -61,17 +65,20 @@ Sin DOI. Leído: nota de prensa n.º 25/183 y resumen
 https://ideas.repec.org/p/imf/imfscr/2025-121.html). Atribuye parte del crecimiento al aumento de la población activa con flujos
 migratorios muy por encima de los de antes de la pandemia, y señala como riesgo su desaceleración junto al envejecimiento. No
 relaciona la inmigración con las cuentas públicas ni con la vivienda; el crecimiento de la renta per cápita ha sido modesto.
+*Estado del verificador:* NO VERIFICADA (sin DOI).
 
 **OCDE (2025). International Migration Outlook 2025** (49.ª edición). DOI 10.1787/ae26c893-en. A-E3. Leído: resumen
 (https://www.oecd.org/en/publications/2025/11/international-migration-outlook-2025_355ae9fd.html). Flujos y resultados en el mercado
 de trabajo; capítulos especiales sobre el papel de las empresas en la integración y sobre la migración de profesionales sanitarios.
 Esta edición no trae capítulo fiscal: la referencia fiscal de la OCDE sigue siendo la edición de 2021 (Damas de Matos).
+*Estado del verificador:* VERIFICADA (Crossref).
 
 **Comisión Europea, DG EMPL (2025). Employment and Social Developments in Europe 2025: Unlocking the potential of people.**
 15-09-2025. A-E3. Sin DOI en la página. Leído: página de presentación
 (https://employment-social-affairs.ec.europa.eu/employment-and-social-developments-europe-2025-unlocking-potential-people-promoting-higher_en).
 Las mujeres, los mayores y los migrantes son más del 80 % (unos 41 millones) de los 51 millones de residentes de 20 a 64 años
 fuera de la población activa en la UE. No trata la dimensión fiscal.
+*Estado del verificador:* NO VERIFICADA (sin DOI).
 
 ### B · Revistas con revisión
 
@@ -82,23 +89,27 @@ regularización aumentó la recaudación por cotizaciones en al menos 4.000 € 
 detectable; subieron los salarios de los nativos poco cualificados en el sector formal y bajó el empleo informal. Para M1 es el
 ancla empírica más directa de que la renta informal no genera cotizaciones (escenarios 4 y 5, «renta informal no gravada») y de que
 el paso a la formalidad sí las genera: apoya tratar la renta informal y la renta gravada como escenarios distintos.
+*Estado del verificador:* VERIFICADA (Crossref).
 
 **Meyer, B. D., Mok, W. K. C. y Sullivan, J. X. (2015). Household surveys in crisis.** Journal of Economic Perspectives 29(4),
 199-226. DOI del documento de trabajo 10.3386/w21399 (el del artículo se comprobará en Crossref). B-E3. Leído: resumen
 (https://www.nber.org/papers/w21399). Las encuestas de hogares infradeclaran cada vez más las prestaciones públicas, tanto el hecho
 de recibirlas como su cuantía. Ancla la dirección de los escenarios 6 y 7 (prestaciones infradeclaradas) en evidencia publicada,
 aunque para EE. UU. y sin desglose por origen.
+*Estado del verificador:* VERIFICADA (Crossref), con el DOI del artículo 10.1257/jep.29.4.199.
 
 **Hurst, E., Li, G. y Pugsley, B. (2014). Are household surveys like tax forms? Evidence from income underreporting of the
 self-employed.** Review of Economics and Statistics 96(1), 19-33. DOI 10.1162/REST_a_00363. B-E3. Leído: resumen
 (https://econpapers.repec.org/RePEc:tpr:restat:v:96:y:2014:i:1:p:19-33). Los autónomos infradeclaran en las encuestas en torno a un
 25 % de su renta. Da un orden de magnitud para la rejilla d = 10-20 % de los escenarios 2 a 5 (que se aplica a todo un grupo, no
 solo a los autónomos), sin ser una estimación por origen.
+*Estado del verificador:* VERIFICADA (Crossref).
 
 **Longhi, S., Nijkamp, P. y Poot, J. (2005). A meta-analytic assessment of the effect of immigration on wages.** Journal of
 Economic Surveys 19(3), 451-477. DOI 10.1111/j.0950-0804.2005.00255.x. B-E1. Leído: resumen
 (https://econpapers.repec.org/RePEc:bla:jecsur:v:19:y:2005:i:3:p:451-477). Metaanálisis de 18 estudios y 348 estimaciones: los
 efectos varían por país y por método. Complementa a Dustmann, Schönberg y Stuhler (2016) y a Edo (2019) en trabajo.md.
+*Estado del verificador:* VERIFICADA (Crossref).
 
 ### D · Servicios de estudios
 
@@ -106,17 +117,20 @@ efectos varían por país y por método. Complementa a Dustmann, Schönberg y St
 comunidades autónomas.** Fedea, Apuntes 2025/14. D-E3. Leído: documento (https://documentos.fedea.net/pubs/ap/2025/ap2025-14.pdf).
 Los nacidos fuera suman 1,35 de los 1,89 millones de empleos creados (71,4 %); su población activa sube 1,3 millones y la de los
 nativos baja unos 99.000; el paro baja sobre todo entre los nativos. Contraste externo (EPA) de las cifras de empleo de F3.
+*Estado del verificador:* NO VERIFICADA (sin DOI).
 
 **Finotelli, C. y Rinken, S. (2025). La realidad migratoria española y su gestión: hechos y percepciones.** Fedea, Estudios sobre
 la Economía Española 2025/05. D-E5. Leído: documento (https://documentos.fedea.net/pubs/eee/2025/eee2025-05.pdf). Revisión no
 sistemática: de los 5,2 millones de activos añadidos entre 2002 y 2024, en torno al 75 % tiene nacionalidad doble o extranjera; no
 cuantifica el saldo fiscal y separa hechos de percepciones.
+*Estado del verificador:* NO VERIFICADA (sin DOI).
 
 **Cardoso, M. y García, J. R. (2026). España: la contribución de la inmigración al crecimiento económico.** BBVA Research,
 30-06-2026. D-E3. Leído: resumen (https://www.bbvaresearch.com/publicaciones/espana-la-contribucion-de-la-inmigracion-al-crecimiento-economico/).
 Con productividad por hora igual a la de los nativos, la inmigración explicaría casi el 40 % del aumento del PIB per cápita desde
 2022; con la brecha de productividad estimada (unos 20 % menos por hora), en torno al 25 %. Es un resultado desfavorable y otro
 favorable en la misma cifra, y complementa a Cuadrado y Regil (2025, Banco de España).
+*Estado del verificador:* NO VERIFICADA (sin DOI).
 
 ## 2. Referencias ya incorporadas, por autoridad y nivel
 

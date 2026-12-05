@@ -27,3 +27,12 @@ data/fuentes.lock
 /data/processed/epa_*.csv.gz
 /data/processed/ees.csv.gz
 /data/processed/epf_hogares.csv.gz
+/data/raw/eurostat/migr_pop3ctb.csv_20261205.gz
+/data/raw/eurostat/migr_pop1ctz.csv_20261205.gz
+/data/raw/eurostat/migr_imm3ctb.csv_20261205.gz
+/data/raw/eurostat/migr_emi4ctb.csv_20261205.gz
+/data/raw/eurostat/lfsa_pgacws.csv_20261205.gz
+/data/raw/eurostat/lfst_r_lfsd2pwc.csv_20261205.gz
+/data/raw/eurostat/lfst_r_lfe2emprc.csv_20261205.gz
+/data/raw/eurostat/lfst_r_lfp2actrc.csv_20261205.gz
+/data/raw/eurostat/lfst_r_lfsd2pwn.csv_20261205.gz

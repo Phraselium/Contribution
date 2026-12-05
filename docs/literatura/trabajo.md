@@ -314,3 +314,64 @@ Reproducibles con datos públicos (candidatos a réplica en fase 5): Gálvez-Ini
 4. Diferencias entre el corto y el largo plazo: con el instrumento convencional, la estabilidad de los asentamientos puede mezclar ajustes; España tiene cambios marcados de composición por origen entre olas, lo que permite aplicar la instrumentación múltiple de Jaeger, Ruist y Stuhler (2018). Hay que esperar efectos de corto plazo más negativos que los de largo plazo y que el signo dependa del periodo (Gálvez-Iniesta 2025: positivo en 2005–2013, ligeramente negativo en 2014–2024).
 5. Inferencia: con unas 50 provincias y pocos orígenes de gran peso, los intervalos AKM/BHJ serán bastante más anchos que los convencionales (Adão, Kolesár y Morales 2019); lo más probable es que muchos resultados queden en SUGESTIVO y no en IDENTIFICADO.
 6. Asimilación: brechas salariales brutas grandes, explicadas en buena parte por composición y segregación ocupacional (Simón, Sanromá y Ramos 2008), con convergencia parcial en los primeros años (≈ 15 pp en 5–6 años, Izquierdo, Lacuesta y Vegas 2009) y fuerte «downgrading» inicial (Simón, Ramos y Sanromá 2014); la réplica longitudinal es NO ESTIMABLE sin la MCVL y habrá que usar cohortes sintéticas con EPA/EES.
+
+## Referencias añadidas a posteriori (05-12-2026, desde docs/bibliografia_autoridad.md)
+
+Leídas en la sesión del 05-12-2026 (al menos el resumen; la URL leída va en cada ficha). No cambian ninguna cifra ni clasificación de M1. El estado lo escribe solo src/m1/verificar_referencias.py.
+
+### Longhi, S., Nijkamp, P. y Poot, J. (2005). A meta-analytic assessment of the effect of immigration on wages
+- DOI: 10.1111/j.0950-0804.2005.00255.x · Revista: Journal of Economic Surveys 19(3), 451-477
+- Leído: resumen (https://econpapers.repec.org/RePEc:bla:jecsur:v:19:y:2005:i:3:p:451-477)
+- Autoridad y nivel: B-E1 (metaanálisis).
+- Relevancia para M1: 18 estudios y 348 estimaciones; los efectos salariales varían por país y método. Complementa a Dustmann, Schönberg y Stuhler (2016) y a Edo (2019).
+- Estado: VERIFICADA (Crossref)
+
+### OECD (OCDE) (2025). International Migration Outlook 2025
+- DOI: 10.1787/ae26c893-en · Revista: International Migration Outlook (OCDE, 49.ª edición)
+- Leído: resumen (https://www.oecd.org/en/publications/2025/11/international-migration-outlook-2025_355ae9fd.html)
+- Autoridad y nivel: A-E3.
+- Relevancia para M1: flujos y resultados en el mercado de trabajo; sin capítulo fiscal (la referencia fiscal de la OCDE sigue siendo la edición de 2021).
+- Estado: VERIFICADA (Crossref)
+
+### Consejo Económico y Social (2025). Informe sobre la realidad migratoria en España: prioridades para las políticas públicas
+- DOI: sin DOI · Revista: informe del CES (presentado el 12-11-2025)
+- Leído: resumen (nota de presentación: https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/paginas/2025/121125-informe-ces.aspx)
+- Autoridad y nivel: A-E3/E5.
+- Relevancia para M1: incorporación a la población activa de los llegados en este siglo y peso de los migrantes en el empleo creado desde 2019; cita a la OCDE (Damas de Matos 2021) para el saldo fiscal; no hace contabilidad fiscal propia.
+- Estado: NO VERIFICADA (sin DOI)
+
+### Fondo Monetario Internacional (2025). Spain: 2025 Article IV Consultation. Press Release; and Staff Report
+- DOI: sin DOI · Revista: IMF Country Report n.º 25/121
+- Leído: resumen (nota de prensa n.º 25/183, https://www.imf.org/en/news/articles/2025/06/05/pr25183-spain-imf-executive-board-concludes-2025-article-iv-consultation-with-spain; resumen en https://ideas.repec.org/p/imf/imfscr/2025-121.html)
+- Autoridad y nivel: A-E3/E4.
+- Relevancia para M1: atribuye parte del crecimiento al aumento de la población activa por flujos migratorios y señala como riesgo su desaceleración junto al envejecimiento; no trata las cuentas públicas por origen.
+- Estado: NO VERIFICADA (sin DOI)
+
+### Comisión Europea, DG EMPL (2025). Employment and Social Developments in Europe 2025: Unlocking the potential of people
+- DOI: sin DOI · Revista: informe anual ESDE (15-09-2025)
+- Leído: resumen (página de presentación: https://employment-social-affairs.ec.europa.eu/employment-and-social-developments-europe-2025-unlocking-potential-people-promoting-higher_en)
+- Autoridad y nivel: A-E3.
+- Relevancia para M1: mujeres, mayores y migrantes son la mayor parte de los residentes de 20 a 64 años fuera de la población activa en la UE; sin dimensión fiscal.
+- Estado: NO VERIFICADA (sin DOI)
+
+### García Díaz, M. Á. y Pinto Hernández, F. (2025). Evolución de la ocupación y población activa en España 2019-2024. Detalle por comunidades autónomas
+- DOI: sin DOI · Revista: Fedea, Apuntes 2025/14
+- Leído: resumen y documento consultado (https://documentos.fedea.net/pubs/ap/2025/ap2025-14.pdf)
+- Autoridad y nivel: D-E3.
+- Relevancia para M1: contraste externo (EPA) de las cifras de empleo de F3: los nacidos fuera suman la mayor parte del empleo creado en 2019-2024.
+- Estado: NO VERIFICADA (sin DOI)
+
+### Finotelli, C. y Rinken, S. (2025). La realidad migratoria española y su gestión: hechos y percepciones
+- DOI: sin DOI · Revista: Fedea, Estudios sobre la Economía Española 2025/05
+- Leído: resumen y documento consultado (https://documentos.fedea.net/pubs/eee/2025/eee2025-05.pdf)
+- Autoridad y nivel: D-E5 (revisión no sistemática).
+- Relevancia para M1: peso de la nacionalidad doble o extranjera en los activos añadidos desde 2002; no cuantifica el saldo fiscal.
+- Estado: NO VERIFICADA (sin DOI)
+
+### Cardoso, M. y García, J. R. (2026). España: la contribución de la inmigración al crecimiento económico
+- DOI: sin DOI · Revista: BBVA Research (30-06-2026)
+- Leído: resumen (https://www.bbvaresearch.com/publicaciones/espana-la-contribucion-de-la-inmigracion-al-crecimiento-economico/)
+- Autoridad y nivel: D-E3.
+- Relevancia para M1: la contribución al PIB per cápita desde 2022 depende de la brecha de productividad supuesta (mayor con productividad igual a la nativa, menor con la brecha estimada); complementa a Cuadrado y Regil (2025).
+- Estado: NO VERIFICADA (sin DOI)
+

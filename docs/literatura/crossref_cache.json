@@ -233,6 +233,15 @@
   "revista": "Tax Policy and the Economy",
   "consulta": "2026-10-19"
  },
+ "10.1086/730122": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Understanding the Effects of Granting Work Permits to Undocumented Immigrants",
+  "primer_autor": "Elias",
+  "anio": 2025,
+  "revista": "Journal of Labor Economics",
+  "consulta": "2026-12-05"
+ },
  "10.1093/oxrep/grn025": {
   "existe": true,
   "registro": "Crossref",
@@ -323,6 +332,15 @@
   "revista": "The Economic Journal",
   "consulta": "2026-10-19"
  },
+ "10.1111/j.0950-0804.2005.00255.x": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "A Meta-Analytic Assessment of the Effect of Immigration on Wages",
+  "primer_autor": "Longhi",
+  "anio": 2005,
+  "revista": "Journal of Economic Surveys",
+  "consulta": "2026-12-05"
+ },
  "10.1111/j.1467-8543.2007.00614.x": {
   "existe": true,
   "registro": "Crossref",
@@ -386,6 +404,15 @@
   "revista": "Review of Economics and Statistics",
   "consulta": "2026-10-19"
  },
+ "10.1162/REST_a_00363": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Are Household Surveys Like Tax Forms? Evidence from Income Underreporting of the Self-Employed",
+  "primer_autor": "Hurst",
+  "anio": 2014,
+  "revista": "The Review of Economics and Statistics",
+  "consulta": "2026-12-05"
+ },
  "10.1257/aer.20181047": {
   "existe": true,
   "registro": "Crossref",
@@ -413,6 +440,15 @@
   "revista": "American Economic Journal: Applied Economics",
   "consulta": "2026-10-19"
  },
+ "10.1257/jep.29.4.199": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Household Surveys in Crisis",
+  "primer_autor": "Meyer",
+  "anio": 2015,
+  "revista": "Journal of Economic Perspectives",
+  "consulta": "2026-12-05"
+ },
  "10.1257/jep.30.4.31": {
   "existe": true,
   "registro": "Crossref",
@@ -431,6 +467,15 @@
   "revista": "American Economic Journal: Economic Policy",
   "consulta": "2026-10-19"
  },
+ "10.17226/23550": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "The Economic and Fiscal Consequences of Immigration",
+  "primer_autor": "Panel on the Economic and Fiscal Consequences of Immigration",
+  "anio": 2017,
+  "revista": "",
+  "consulta": "2026-12-05"
+ },
  "10.1787/29f23e9d-en": {
   "existe": true,
   "registro": "Crossref",
@@ -439,6 +484,15 @@
   "anio": 2021,
   "revista": "International Migration Outlook",
   "consulta": "2026-10-19"
+ },
+ "10.1787/ae26c893-en": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "International Migration Outlook 2025",
+  "primer_autor": "OECD",
+  "anio": 2025,
+  "revista": "International Migration Outlook",
+  "consulta": "2026-12-05"
  },
  "10.24241/AnuarioCIDOBInmi.2017.206": {
   "existe": true,

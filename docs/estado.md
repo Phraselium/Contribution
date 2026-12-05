@@ -80,3 +80,27 @@ microdatos: lo nuevo sale de output/f4/infradeclaracion_rejilla.csv (src/m1/f4_x
 1. El autor crea y sube la etiqueta prereg-m1 desde su ordenador (docs/tareas_autor.md).
 2. En un entorno con los crudos y con red: `python3 src/m1/verificar_referencias.py --red` tras pasar las fichas nuevas a
    docs/literatura/, `make check` (12 de 12) y `make publicacion` y `make web` para publicar el texto nuevo.
+
+## Reproducción completa en el ordenador del autor (05-12-2026, a posteriori)
+Detalle en docs/reproduccion_limpia.md (cuarta ejecución) y lista de cifras en docs/reproduccion_20261205_cifras_cambiadas.csv.
+- Windows 11, Python 3.13.16, venv con requirements.lock, clon nuevo sin conversión de fin de línea; puerta prereg-m1 abierta con la
+  etiqueta remota (c247555), sin M1_ETIQUETAS_REMOTAS. Arreglos de portabilidad (rutas con «/», fcntl opcional, guardas) sin
+  efecto en ningún cálculo.
+- Descarga: 12 crudos con sha256 distinto del registrado (10 de Eurostat y las tablas t56947 y t56948 del INE), más una falsa
+  discrepancia del descargador (EPF 2025 confundida con la ECV 2025). Registro no sustituido; ediciones nuevas con fecha en el nombre.
+  Ediciones mensuales y la EPA del 3T 2026, que no son reproducción, apartadas fuera del repositorio.
+- Fases 0-7 con las ediciones nuevas: la fase 6 falla porque cinco cifras de la ECP pasan de 1-1-2025 a 1-1-2026. De 1.067 cifras,
+  1.052 idénticas; 5 cambian de año, 9 de valor (población de Eurostat, P5 y un EMD de P1) y 1 de descripción. Ningún veredicto
+  cambia. No se ha corregido nada a mano y no se han versionado las salidas regeneradas.
+- Referencias: 13 (no 12) pasadas a fichas en docs/literatura/ y verificadas con red: 5 VERIFICADA (Crossref), 1 NO VERIFICADA por
+  discrepancia de primer autor (NASEM: Crossref registra al panel) y 7 NO VERIFICADA (sin DOI). Total del verificador: 63 V,
+  5 NV por discrepancia, 24 NV sin DOI.
+- `make check`: 11 de 12. Con las ediciones nuevas en su ruta falla «fuentes y checksums» (12 sha256); sin ellas falla «pytest»
+  (6 tests de cuadre que leen gov_10a_exp.csv.gz). publicar.py no se ha ejecutado: publicacion/ sigue siendo la de 4b728ef.
+
+## Siguiente (05-12-2026, tras la reproducción)
+1. El autor decide entre adoptar las ediciones de Eurostat y del INE del 05-12-2026 como crudos registrados (y entonces regenerar,
+   citar la ECP a 1-1-2026 en f6 y en el documento, `make check` y publicar) o mantener las cifras de e51fbda sin publicar el
+   texto nuevo.
+2. Arreglar en el descargador la comparación por nombre sin familia (falsa discrepancia de la EPF 2025) y hacer que f6 y el
+   documento no dependan del último año disponible de la ECP.

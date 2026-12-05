@@ -178,7 +178,7 @@ def publicacion() -> list[str]:
     esperado = dict(reversed(x.split("  ", 1)) for x in man.read_text(encoding="utf-8").splitlines() if x.strip())
     e = []
     for p in ficheros:
-        rel = str(p.relative_to(base))
+        rel = p.relative_to(base).as_posix()
         if rel not in esperado:
             e.append(f"publicacion/{rel} no está en el manifiesto (¿escrito a mano?)")
         elif sha256(p) != esperado[rel]:

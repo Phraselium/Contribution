@@ -56,7 +56,7 @@ def _ignorar(rel: str) -> None:
 
 
 def registrar(ruta: Path, familia: str, url: str, licencia: str, edicion: str, descripcion: str, fecha: str | None = None) -> dict:
-    rel = str(ruta.relative_to(RAIZ))
+    rel = ruta.relative_to(RAIZ).as_posix()   # «/» también en Windows (portabilidad, 05-12-2026)
     size = ruta.stat().st_size
     fila = dict(ruta=rel, familia=familia, url=url, licencia=licencia, edicion=edicion,
                 fecha_descarga=fecha or dt.date.today().isoformat(), sha256=sha256(ruta), bytes=size,
@@ -64,9 +64,12 @@ def registrar(ruta: Path, familia: str, url: str, licencia: str, edicion: str, d
                 descripcion=descripcion)
     if size > VERSIONAR_MAX and "/grandes/" not in rel:
         _ignorar(rel)
-    import fcntl
     with open(CATALOGO.with_suffix(".lock"), "w") as lk:   # varias descargas a la vez no pisan el catálogo
-        fcntl.flock(lk, fcntl.LOCK_EX)
+        try:
+            import fcntl
+            fcntl.flock(lk, fcntl.LOCK_EX)
+        except ImportError:   # Windows: sin fcntl; las descargas de la reproducción corren en serie
+            pass
         filas = [f for f in _catalogo() if f["ruta"] != rel] + [fila]
         _guardar_catalogo(filas)
     return fila
@@ -115,7 +118,7 @@ def descargar(url: str, familia: str, nombre: str, licencia: str, edicion: str, 
     if destino.exists():
         if sha256(destino) == sha256(tmp):
             tmp.unlink()
-            if str(destino.relative_to(RAIZ)) not in {f["ruta"] for f in _catalogo()}:
+            if destino.relative_to(RAIZ).as_posix() not in {f["ruta"] for f in _catalogo()}:
                 registrar(destino, familia, url, licencia, edicion, descripcion)
             return destino
         destino = destino.with_name(f"{destino.stem}_{dt.date.today():%Y%m%d}{destino.suffix}")
@@ -149,8 +152,8 @@ def comprobar() -> list[str]:
             if not f.get(c):
                 errores.append(f"{rel}: falta {c}")
     for p in RAW.rglob("*"):
-        if p.is_file() and not p.name.startswith(".") and str(p.relative_to(RAIZ)) not in cat:
-            errores.append(f"crudo sin registrar en data/fuentes.csv: {p.relative_to(RAIZ)}")
+        if p.is_file() and not p.name.startswith(".") and p.relative_to(RAIZ).as_posix() not in cat:
+            errores.append(f"crudo sin registrar en data/fuentes.csv: {p.relative_to(RAIZ).as_posix()}")
     return errores
 
 

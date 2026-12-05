@@ -54,3 +54,60 @@ No hubo que corregir el pipeline por ninguna cifra.
   coincide con su sha256.
 - **Registro de ejecuciones completas:** docs/registro_secuencia_completa.log (lo escribe la guarda; las tres primeras líneas se
   anotaron a posteriori).
+
+## Cuarta ejecución: reproducción completa en Windows con los crudos descargados de nuevo (05-12-2026, a posteriori)
+
+**Entorno.** Ordenador del autor (Windows 11, sin WSL ni Docker), Python 3.13.16 instalado con winget, venv nuevo con
+`requirements.lock`. Clon nuevo de la rama en `C:\Users\Usuario\m1_lf` con `core.autocrlf=false` (con la conversión de fin de línea
+de Git para Windows, 6 crudos versionados de texto no coincidían con su sha256). Sin `make`: se ejecutaron los comandos del Makefile
+con python. Sin la variable `M1_ETIQUETAS_REMOTAS`: la puerta se abrió con la etiqueta remota prereg-m1 → c247555.
+
+**Adaptaciones al sistema operativo** (ninguna toca un cálculo):
+- En el repositorio, rutas con «/» en Windows: `src/m1/fuentes.py` (registro y comprobación de crudos; `fcntl` opcional),
+  `src/m1/publicar.py` (manifiesto), `src/m1/check.py` (puerta de la publicación) y `.claude/hooks/guardas_m1.py` (las guardas
+  (h) e (i) no reconocían rutas con «\»; dos tests fallaban).
+- Fuera del repositorio, en `venv/Lib/site-packages/sitecustomize.py`: fin de línea «\n» en las escrituras en modo texto y en
+  pandas (como en Linux), y verificación TLS con el verificador de Windows (paquete `truststore`, solo en ese venv): el INE y los
+  ministerios no envían el certificado intermedio y Python lo rechazaba. No se relajó ninguna verificación.
+- Diferencias numéricas de plataforma: en los ficheros cuyos crudos coinciden, los valores difieren como mucho en 10⁻⁴ en términos
+  relativos (casi todos por debajo de 10⁻¹⁰); ninguna cifra de cifras_clave.csv cambia por ello.
+
+**Descarga (`fase.py 2 --red`, por bloques).** 155 crudos descargables registrados al acabar. Discrepancias de sha256 frente al
+registro (anotadas en data/descargas_avisos.log; el descargador guardó cada edición nueva con `_20261205` en el nombre y no tocó el
+registro del fichero original):
+- Eurostat (10): migr_pop3ctb, migr_pop1ctz, migr_imm3ctb, migr_emi4ctb, lfsa_pgacws, lfst_r_lfsd2pwc, lfst_r_lfe2emprc,
+  lfst_r_lfp2actrc, lfst_r_lfsd2pwn y gov_10a_exp (Eurostat no conserva ediciones anteriores).
+- INE (2): t56947 y t56948 (Estadística Continua de Población; ya incluyen el 1-1-2026).
+- EPF datos_2025.zip: **falsa discrepancia** del descargador, que compara por nombre de fichero sin la familia y lo confundió con
+  ecv/grandes/datos_2025.zip. El pipeline no usa la EPF de 2025.
+- No se obtuvieron: ar2024_ficha_espana.pdf y ar2024_ip279_informe.pdf (la Comisión devuelve HTML) y epf/grandes/epf_2016.zip
+  (registrado, pero el script ya no lo descarga). El pipeline no usa ninguno.
+- El bloque `edu` falló por TLS antes del cambio de verificador; sus crudos versionados ya estaban. Los bloques administrativos
+  descargaron ediciones mensuales nuevas (SEPE 2026-10 y 2026-11, IMV 2026-10, pensionistas 2026-11, SISLE junio de 2026) y la
+  descarga de microdatos, la EPA del 3T 2026 (que `f2_epa.py` habría incorporado): son datos nuevos, no reproducción, y se
+  apartaron fuera del repositorio (`C:\Users\Usuario\m1_ediciones_nuevas_20261205`) sin borrarlos y sin dejarlos en el registro.
+
+**Fases 0-7** con las ediciones nuevas copiadas en las rutas originales (38 minutos hasta la fase 6). Las fases 0-5 y 7 terminan;
+la **fase 6 falla**: f6_afirmaciones.py cita cinco cifras de población de la ECP a 1-1-2025 que ya no existen, porque con la edición
+nueva f3_poblacion.py toma el último año (1-1-2026) y los identificadores cambian de año. Es una fragilidad del pipeline ante una
+revisión de datos; no se ha corregido a mano.
+
+**Comparación de output/cifras_clave.csv** (1.067 cifras antes y después; lista completa en
+docs/reproduccion_20261205_cifras_cambiadas.csv): 1.052 idénticas en valor, intervalo y descripción; 5 desaparecen y 5 aparecen
+con el año siguiente; 9 cambian de valor y 1 solo de descripción. Todas se explican por las revisiones de Eurostat y del INE:
+- ECP (año nuevo): F3_POB_65MAS_España 23,5 (2025) → 24,0 (2026); F3_POB_65MAS_nacidos fuera 9,2 → 9,5;
+  F3_POB_EDADMEDIA_España 45,3 → 45,6; F3_POB_EDADMEDIA_nacidos fuera 41,2 → 41,3; F3_POB_FUERA_ECP 19,3 → 20,3.
+- Eurostat migr_pop3ctb: F3_POB_FUERA_ES_RANKING_2025 12 → 13 (32 países con dato en lugar de 31); F3_POB_FUERA_UE27_2025 14,4 → 14,6.
+- P5 (Eurostat regional): F5V_AR_P5 −0,3252 [−1,2894; 0,2914] → −0,3246 [−1,2955; 0,2855]; F5V_FMOP_P5 18,6 → 18,5;
+  F5V_SINCCAA_P5 extremo superior −0,097 → −0,095; F5_P5_HET continentales −0,163 → −0,164, mediterráneos −0,501 → −0,500,
+  nórdicos −0,904 → −0,893; centro y este, p del wild bootstrap 0,94 → 0,93 (β igual).
+- P1: F5V_EMD_AKM0_P1_E2 3,496 → 3,497 (la ECP 15-64 entra en P1).
+Ningún veredicto ni clasificación cambia (balance de la fase 6: 1/5/0 desfavorables y 1/4/1 favorables, igual que en el repositorio).
+
+**Estado final.** Las salidas regeneradas con las ediciones nuevas no se han versionado: output/ y data/processed siguen siendo las
+de e51fbda, calculadas con los crudos registrados; las ediciones nuevas siguen en disco con su nombre fechado y su sha256 en el
+registro. `make check` no puede pasar 12 de 12 en este ordenador: con las ediciones nuevas en las rutas originales falla la puerta
+de fuentes (12 sha256 distintos); sin ellas fallan 6 tests de cuadre fiscal que leen gov_10a_exp.csv.gz. Por eso publicar.py no se
+ha ejecutado. Decisión pendiente del autor: (a) adoptar las ediciones del 05-12-2026 como nuevos crudos registrados (actualizar
+el registro de esos 12 ficheros con la fecha y el motivo, citar en f6 y en el documento las cifras de la ECP a 1-1-2026, regenerar y
+publicar; cambian las 15 cifras de arriba) o (b) mantener las cifras de e51fbda, que ya no se pueden reproducir desde la red.

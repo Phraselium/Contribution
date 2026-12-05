@@ -181,8 +181,9 @@ def evaluar(datos: dict, raiz: Path) -> str | None:
         m = _politica(raiz).motivo_bloqueo(ent.get("url", ""))
         return f"(g) descarga bloqueada: {m}" if m else None
     if herr in ("Write", "Edit", "NotebookEdit", "MultiEdit"):
-        ruta = ent.get("file_path") or ent.get("notebook_path") or ""
-        rel = ruta[len(str(raiz)) + 1:] if ruta.startswith(str(raiz) + "/") else re.sub(r"^\./", "", ruta)
+        ruta = (ent.get("file_path") or ent.get("notebook_path") or "").replace("\\", "/")   # Windows: «\» → «/» (05-12-2026)
+        base = raiz.as_posix()
+        rel = ruta[len(base) + 1:] if ruta.startswith(base + "/") else re.sub(r"^\./", "", ruta)
         if rel.startswith("data/raw/") and (raiz / rel).exists():
             return "(h) los datos crudos no se editan ni se sobrescriben (data/raw solo admite ficheros nuevos)"
         if rel.startswith("publicacion/"):
