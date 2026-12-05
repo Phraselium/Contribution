@@ -9,7 +9,8 @@
 6. Lenguaje causal: ninguna frase causal en output/ ni publicacion/ fuera de líneas que citan un resultado IDENTIFICADO.
 7. Supresión: en todo CSV de output/ con n_muestral, las celdas con n < 50 tienen el valor vacío.
 8. Fase 5: todo resultado de output/f5 declara el commit de prereg-m1 y la puerta está abierta.
-9. publicacion/: coincide con su MANIFIESTO.sha256 (generada, no editada a mano) y sin «[FALTA CIFRA».
+9. publicacion/: coincide con su MANIFIESTO.sha256 (generada, no editada a mano) y sin «[FALTA CIFRA». Además (a posteriori),
+   publicar.py no genera nada si falla cualquiera de las demás puertas (puertas_previas).
 10. Neutralidad: sin nombres de partidos en los entregables.
 11. Entorno (a posteriori): todo módulo de terceros importado por src/, tests/ o la guarda, y los motores que pandas carga sin import
     explícito (read_excel → openpyxl y xlrd; to_excel con xlsxwriter; pyreadstat), figuran en requirements.txt con versión exacta
@@ -243,6 +244,18 @@ def entorno() -> list[str]:
     return e
 
 
+def pasos_previos() -> list:
+    """Puertas que deben pasar antes de generar la publicación (todas menos la 9, que comprueba la propia publicación)."""
+    return [("ruff", ruff), ("pytest", pytest_), ("fuentes y checksums", fuentes_), ("referencias", referencias),
+            ("cifras_clave", cifras_), ("lenguaje causal", lenguaje), ("neutralidad", neutralidad),
+            ("supresión de celdas", supresion), ("puerta de la fase 5", fase5), ("entorno y dependencias", entorno)]
+
+
+def puertas_previas() -> list[str]:
+    """A posteriori: publicar.py no regenera la publicación si falla alguna puerta. Devuelve los nombres de las que fallan."""
+    return [n for n, f in pasos_previos() if not paso(n, f())]
+
+
 def main() -> int:
     if LOCK.exists():
         try:
@@ -254,10 +267,8 @@ def main() -> int:
     LOCK.write_text(f"{os.getpid()}\n")
     try:
         antes = _git_status()
-        pasos = [("ruff", ruff), ("pytest", pytest_), ("fuentes y checksums", fuentes_), ("referencias", referencias),
-                 ("cifras_clave", cifras_), ("lenguaje causal", lenguaje), ("neutralidad", neutralidad),
-                 ("supresión de celdas", supresion), ("puerta de la fase 5", fase5), ("publicacion generada", publicacion),
-                 ("entorno y dependencias", entorno)]
+        pasos = pasos_previos()
+        pasos.insert(-1, ("publicacion generada", publicacion))
         ok = all([paso(n, f()) for n, f in pasos])
         ok = paso("git sin cambios tras el check", [] if _git_status() == antes else ["make check modificó el repositorio"]) and ok
         print("make check:", "LIMPIO" if ok else "CON FALLOS")

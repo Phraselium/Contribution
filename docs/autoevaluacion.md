@@ -69,3 +69,14 @@ Registradas a posteriori (23-10-2026). Son incidencias del proceso de trabajo, n
    tarea no cambian); el documento y la web se regeneraron con `make publicacion` y `make web`, que no dependen de la puerta.
 4. **Fechas erróneas.** Los documentos de la congelación se fecharon «21-10-2026», pero todo se hizo el 20-10-2026 (commits dcdcd84 a
    b3c0d10, entre las 09:56 y las 10:57 UTC). Corregido el 23-10-2026 con una nota en cada sitio.
+5. **Identidad de los commits (registrada el 05-12-2026).** Todos los commits de la rama hasta 4b728ef los escribió el asistente
+   (Claude Code), pero llevan como autor y como committer la identidad del autor del estudio, porque era la configurada en el
+   repositorio del contenedor. Un revisor externo no podía distinguir en el historial qué escribió el asistente. Desde el 05-12-2026
+   los commits de las sesiones llevan una identidad propia («Claude Code <noreply@anthropic.com>») y el trailer «Co-Authored-By»;
+   el README lo explica. El historial anterior no se reescribe (reescribirlo exigiría un push forzado, prohibido por la guarda (e)).
+6. **La publicación ya no puede regenerarse con puertas fallidas (05-12-2026).** Hasta 4b728ef, `make publicacion` y `make web`
+   regeneraban publicacion/ aunque fallara alguna puerta (en la incidencia 3 se regeneraron con la puerta de la fase 5 cerrada).
+   Ahora publicar.py ejecuta antes todas las puertas de `make check` salvo la de la propia publicación y no escribe nada si alguna
+   falla (tests/test_publicar_puertas.py). Consecuencia en esta sesión: con la etiqueta todavía sin crear y sin los crudos grandes
+   en el contenedor, publicacion/ **no se ha regenerado** y sigue siendo la de 4b728ef; el texto nuevo está en
+   docs/documento/documento.md y se publicará cuando pasen las puertas.

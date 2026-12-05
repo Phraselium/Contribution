@@ -2,7 +2,8 @@
 {{id}} (o {{id:inf}}, {{id:sup}}) por su valor de output/cifras_clave.csv, copia figuras, tablas_m1.xlsx y las fichas de
 afirmaciones, y escribe publicacion/MANIFIESTO.sha256 (make check comprueba que nada se edite a mano). Los bloques {{TABLA_AFIRMACIONES}} y
 {{TEXTO_BALANCE}} se generan desde output/f6/afirmaciones.csv para que el documento no pueda separarse de las fichas. Con --web
-genera además publicacion/web/index.html. Sin red. Falla si queda algún «[FALTA CIFRA».
+genera además publicacion/web/index.html. Sin red. Falla si queda algún «[FALTA CIFRA». A posteriori: no genera nada si falla alguna
+puerta de make check (check.puertas_previas: todas menos la de la propia publicación); no hay forma de saltarse esta comprobación.
 """
 from __future__ import annotations
 
@@ -13,6 +14,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import check  # noqa: E402
 import cifras as cmod  # noqa: E402
 from comun import DOCS, OUT, RAIZ, sha256  # noqa: E402
 from f6_afirmaciones import render  # noqa: E402
@@ -94,6 +96,10 @@ def bloques(texto: str) -> str:
 
 def main() -> int:
     web = "--web" in sys.argv
+    fallan = check.puertas_previas()
+    if fallan:
+        print("publicar: no se regenera la publicación porque fallan puertas de make check: " + ", ".join(fallan))
+        return 1
     c = cmod.consolidar()
     texto = render(bloques((DOCS / "documento" / "documento.md").read_text(encoding="utf-8")), c)
     faltan = re.findall(r"\[FALTA CIFRA: [^\]]+\]", texto)

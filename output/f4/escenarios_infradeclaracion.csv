@@ -1,0 +1,9 @@
+n,escenario,d,nombre,direccion_teorica,direccion_observada,desplazamiento_dif_fuera,desplazamiento_dif_nat_rdm
+1,base,0.0,Base: sin infradeclaración diferencial ni remesas,referencia,referencia,0.0,0.0
+2,gravada,0.1,"Renta gravada infradeclarada en la ECV, 10 %",a favor,a favor,1050.1297353094203,979.2809733720617
+3,gravada,0.2,"Renta gravada infradeclarada en la ECV, 20 %",a favor,a favor,2315.341297241238,2159.013752290214
+4,informal,0.1,"Renta informal no gravada, 10 % (solo cambia el consumo)",a favor,a favor,250.6668435669701,238.47635603557114
+5,informal,0.2,"Renta informal no gravada, 20 % (solo cambia el consumo)",a favor,a favor,554.196323607013,527.2421318009106
+6,prestaciones,0.1,"Prestaciones infradeclaradas en la ECV, 10 %",en contra,en contra,-156.25263367849243,-148.6062561471365
+7,prestaciones,0.2,"Prestaciones infradeclaradas en la ECV, 20 %",en contra,en contra,-343.1782448733675,-326.28855889156875
+8,remesas,0.0,IVA con remesas al exterior (cota desfavorable),en contra,en contra,-255.623161995293,-294.1911714066605

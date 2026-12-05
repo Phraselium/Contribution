@@ -1,0 +1,23 @@
+medida,grupo,bloque,hijos,min,max,esc_positivos,esc_negativos,esc_contienen_cero
+dif_fuera,nacidos fuera,diferencia,hijo,1469.9063238824142,7132.545444810579,8,0,0
+dif_fuera,nacidos fuera,diferencia,padres,-926.2796458150548,4101.918326193339,2,0,6
+dif_nat,Resto UE,diferencia,hijo,3842.6835307157367,10629.598268039665,8,0,0
+dif_nat,Resto UE,diferencia,padres,1418.6102666526522,6758.078558079247,8,0,0
+dif_nat,Resto del mundo,diferencia,hijo,826.9041622169073,6503.460236424915,8,0,0
+dif_nat,Resto del mundo,diferencia,padres,-1483.478685362517,3562.4524102991622,1,0,7
+dif_nat_est,Resto UE,diferencia,hijo,-205.88665462328936,5348.945733920087,5,0,3
+dif_nat_est,Resto UE,diferencia,padres,-243.0164844830717,5021.590710380236,5,0,3
+dif_nat_est,Resto del mundo,diferencia,hijo,-2168.3710331369275,3343.5223382216777,0,0,8
+dif_nat_est,Resto del mundo,diferencia,padres,-2267.03821746006,3049.5757053088687,0,0,8
+neta_fuera,nacidos fuera,nivel,hijo,145.29800468581618,5242.525402298261,8,0,0
+neta_fuera,nacidos fuera,nivel,padres,-1769.3043553115226,2573.0363105779165,0,0,8
+neta_pc,Resto UE,nivel,hijo,2455.1532243069405,8784.333647076948,8,0,0
+neta_pc,Resto UE,nivel,padres,444.0294460286102,5379.659712311694,8,0,0
+neta_pc,Resto del mundo,nivel,hijo,-497.7041569796906,4593.490744292605,3,0,5
+neta_pc,Resto del mundo,nivel,padres,-2326.5033948589844,2016.62855622517,0,0,8
+neta_pc,España,nivel,hijo,-2372.244267244651,-1101.555259450586,0,8,0
+neta_pc,España,nivel,padres,-1981.0224644479904,-624.626777165417,0,8,0
+neta_pc_est,Resto UE,nivel,hijo,-1570.8819171619857,3342.445728264925,1,0,7
+neta_pc_est,Resto UE,nivel,padres,-1205.8490913884102,3532.613066803229,1,0,7
+neta_pc_est,Resto del mundo,nivel,hijo,-3462.754194953773,1340.9648111145657,0,4,4
+neta_pc_est,Resto del mundo,nivel,padres,-3110.062926956528,1480.7496990312395,0,4,4

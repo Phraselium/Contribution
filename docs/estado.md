@@ -57,3 +57,26 @@ Encargo de 12 puntos sin bucles de autocrítica; todo rotulado «a posteriori» 
 La etiqueta local prereg-m1 la creó el asistente el 19-10-2026 a las 15:19:09 UTC, con la identidad git del contenedor (que es la del
 autor); los apartados anteriores que hablan de «la etiqueta local» y de «subirla» se refieren a ella. Se borró el 23-10-2026 por orden
 del autor: ya no existe ninguna etiqueta prereg-m1, ni local ni remota. El autor debe crearla desde cero (docs/tareas_autor.md).
+
+## Neutralidad del resumen fiscal y bibliografía (05-12-2026, a posteriori)
+Sesión en la nube, sin red hacia INE, Eurostat ni Crossref y sin los crudos grandes (no versionados). Nada se ha recalculado con
+microdatos: lo nuevo sale de output/f4/infradeclaracion_rejilla.csv (src/m1/f4_x_escenarios.py, fase 4 tras f4_infradeclaracion).
+- Resumen ejecutivo, parte fiscal, reescrito: sin porcentajes de combinaciones; recuento de escenarios; brutas y a igual edad y sexo
+  con el mismo peso para el resto de la UE y el resto del mundo; asignación de los hijos explicada como elección de definición, con
+  los resultados con las dos asignaciones; niveles separados de diferencias.
+- Corrección: la «contribución a igual edad y sexo» del resto del mundo (nunca positiva) es un nivel con el déficit, no una
+  diferencia con los nativos; la diferencia a igual edad y sexo contiene el cero en los 8 escenarios. En la contabilidad estática
+  ninguna diferencia con los nativos tiene signo negativo determinado.
+- Sección 4: lista de los 8 escenarios (4 a favor, 3 en contra, 1 base; asimétricos también en tamaño), definiciones de cada fila,
+  tabla 1 d en dos bloques (diferencias y niveles) y tabla por asignación de los hijos.
+- publicar.py ya no genera nada si falla alguna puerta (tests/test_publicar_puertas.py). Por eso **publicacion/ no se ha
+  regenerado** y sigue siendo la de 4b728ef: el texto nuevo está en docs/documento/documento.md.
+- Commits con identidad «Claude Code» y nota en README.md; incidencias 5 y 6 en docs/autoevaluacion.md.
+- docs/bibliografia_autoridad.md: referencias por autoridad y nivel; 12 nuevas, pendientes de Crossref.
+- `make check` aquí: fallan la puerta de la fase 5 (no hay etiqueta) y 6 tests de cuadre que leen crudos grandes ausentes en este
+  contenedor (FileNotFoundError); el resto pasa.
+
+## Siguiente (05-12-2026)
+1. El autor crea y sube la etiqueta prereg-m1 desde su ordenador (docs/tareas_autor.md).
+2. En un entorno con los crudos y con red: `python3 src/m1/verificar_referencias.py --red` tras pasar las fichas nuevas a
+   docs/literatura/, `make check` (12 de 12) y `make publicacion` y `make web` para publicar el texto nuevo.

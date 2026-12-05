@@ -1,0 +1,163 @@
+# Bibliografía de M1 ordenada por autoridad y por nivel de evidencia (a posteriori, 05-12-2026)
+
+Este fichero ordena las referencias de docs/literatura/ y añade **12 publicaciones nuevas** de organismos y de la literatura
+académica. No sustituye a las fichas: el estado de cada referencia (VERIFICADA o NO VERIFICADA) lo da solo el verificador
+(`src/m1/verificar_referencias.py`). Las nuevas están **pendientes de verificar**: en esta sesión no había acceso de red a Crossref
+(el proxy lo bloquea), así que no se han incorporado todavía a docs/literatura/ (allí una ficha con DOI sin caché rompe
+`make check`). Tarea abierta: copiarlas a docs/literatura/ y ejecutar `python3 src/m1/verificar_referencias.py --red` en un entorno
+con red. De todas se ha leído al menos el resumen; la URL leída va en cada ficha. Ninguna cambia una cifra ni una clasificación.
+
+## Cómo se ordena
+
+**Autoridad (quién publica)**
+- **A. Organismos oficiales e internacionales** con mandato estadístico, de supervisión o consultivo: INE, Eurostat, Banco de
+  España, AIReF, Comisión Europea, OCDE, FMI, academias nacionales (NASEM), CES, ONPE.
+- **B. Revistas académicas con revisión por pares.**
+- **C. Documentos de trabajo** (NBER, IZA, series de bancos centrales, universidades) sin revisión externa publicada.
+- **D. Servicios de estudios y centros de análisis** (Fedea, Funcas, BBVA Research, CaixaBank Research, Real Instituto Elcano,
+  EsadeEcPol). La prensa solo sirve para localizar originales y no figura.
+
+**Nivel de evidencia (qué tipo de resultado da)**
+- **E1.** Síntesis: metaanálisis o informes de consenso que revisan muchos estudios.
+- **E2.** Identificación causal (experimento natural, variables instrumentales con primera etapa fuerte, diferencias en diferencias creíbles).
+- **E3.** Contabilidad o descripción con datos oficiales (contabilidad fiscal, descomposiciones).
+- **E4.** Escenarios y proyecciones condicionadas a supuestos.
+- **E5.** Opinión, percepción o revisión no sistemática.
+
+La autoridad no sustituye al nivel: un informe oficial de escenarios (A-E4) no identifica efectos, y un artículo B-E2 sobre otro
+país no se traslada sin más a España. M1 usa la misma regla en las dos direcciones: una fuente de nivel alto con un resultado
+desfavorable pesa lo mismo que una de igual nivel con uno favorable.
+
+## 1. Publicaciones nuevas (pendientes de verificar)
+
+### A · Organismos
+
+**NASEM (2017). Blau, F. D. y Mackie, C. (eds.). The Economic and Fiscal Consequences of Immigration.** National Academies Press.
+DOI 10.17226/23550. A-E1 (consenso) y E3 (contabilidad fiscal de EE. UU.). Leído: resumen
+(https://www.nationalacademies.org/read/23550/chapter/2). Relevante para M1 en tres puntos: (i) el reparto de los bienes públicos
+domina el resultado: la primera generación explica el 22 % del déficit con reparto a coste medio y menos del 4 % a coste marginal,
+con el 17,6 % de la población, lo mismo que en M1 mueve el signo del resto del mundo; (ii) la asignación de los hijos cambia la
+lectura: con los hijos a cargo la primera generación es la más negativa, y la segunda generación es la más favorable por adulto;
+(iii) en proyección a 75 años un inmigrante y un nativo parecidos tienen un impacto similar. Sobre salarios: efecto pequeño a más
+de 10 años, concentrado en inmigrantes anteriores y nativos sin estudios secundarios.
+
+**Consejo Económico y Social (2025). Informe sobre la realidad migratoria en España: prioridades para las políticas públicas.**
+Presentado el 12-11-2025. A-E3/E5. Sin DOI. Leído: nota de presentación
+(https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/paginas/2025/121125-informe-ces.aspx). Ocho de cada diez
+llegados en este siglo se han incorporado a la población activa; tres de cada cuatro empleos creados desde 2019 son de migrantes;
+un millón más de afiliados extranjeros que en 2018. Cita a la OCDE para un saldo fiscal favorable del 0,54 % del PIB en 2014-2018
+(es Damas de Matos 2021, ya en fiscal.md). No hace contabilidad fiscal propia.
+
+**Oficina Nacional de Prospectiva y Estrategia, Grupo Técnico de Trabajo en Migraciones (2026). España ante el reto migratorio:
+dos futuros posibles** (primer documento técnico, borrador de marzo de 2026). A-E4. Sin DOI. Leído: documento
+(https://futuros.gob.es/sites/default/files/2026-03/España_ante_el_reto_migratorio_dos_futuros_posibles.pdf). Escenario con un
+30 % menos de entradas frente al base: población de unos 40 millones en 2075 frente a 55; gasto en pensiones 1,2 puntos de PIB
+mayor (máximo de 1,4 hacia 2050-2060); PIB un 22 % menor en 2075. Es un escenario, no un efecto: comparable con la regla mecánica
+del anexo J (que tampoco es estimable como efecto), no con la contabilidad estática.
+
+**FMI (2025). Spain: 2025 Article IV Consultation. Press Release; and Staff Report.** IMF Country Report n.º 25/121. A-E3/E4.
+Sin DOI. Leído: nota de prensa n.º 25/183 y resumen
+(https://www.imf.org/en/news/articles/2025/06/05/pr25183-spain-imf-executive-board-concludes-2025-article-iv-consultation-with-spain;
+https://ideas.repec.org/p/imf/imfscr/2025-121.html). Atribuye parte del crecimiento al aumento de la población activa con flujos
+migratorios muy por encima de los de antes de la pandemia, y señala como riesgo su desaceleración junto al envejecimiento. No
+relaciona la inmigración con las cuentas públicas ni con la vivienda; el crecimiento de la renta per cápita ha sido modesto.
+
+**OCDE (2025). International Migration Outlook 2025** (49.ª edición). DOI 10.1787/ae26c893-en. A-E3. Leído: resumen
+(https://www.oecd.org/en/publications/2025/11/international-migration-outlook-2025_355ae9fd.html). Flujos y resultados en el mercado
+de trabajo; capítulos especiales sobre el papel de las empresas en la integración y sobre la migración de profesionales sanitarios.
+Esta edición no trae capítulo fiscal: la referencia fiscal de la OCDE sigue siendo la edición de 2021 (Damas de Matos).
+
+**Comisión Europea, DG EMPL (2025). Employment and Social Developments in Europe 2025: Unlocking the potential of people.**
+15-09-2025. A-E3. Sin DOI en la página. Leído: página de presentación
+(https://employment-social-affairs.ec.europa.eu/employment-and-social-developments-europe-2025-unlocking-potential-people-promoting-higher_en).
+Las mujeres, los mayores y los migrantes son más del 80 % (unos 41 millones) de los 51 millones de residentes de 20 a 64 años
+fuera de la población activa en la UE. No trata la dimensión fiscal.
+
+### B · Revistas con revisión
+
+**Elias, F., Monras, J. y Vázquez-Grenno, J. (2025). Understanding the effects of granting work permits to undocumented
+immigrants.** Journal of Labor Economics 43(3), 763-802. DOI 10.1086/730122. B-E2 (España, regularización de 2005). Leído: resumen
+(https://www.ub.edu/school-economics/news/understanding-the-effects-of-granting-work-permits-to-undocumented-immigrants/). La
+regularización aumentó la recaudación por cotizaciones en al menos 4.000 € por trabajador regularizado y año, sin efecto llamada
+detectable; subieron los salarios de los nativos poco cualificados en el sector formal y bajó el empleo informal. Para M1 es el
+ancla empírica más directa de que la renta informal no genera cotizaciones (escenarios 4 y 5, «renta informal no gravada») y de que
+el paso a la formalidad sí las genera: apoya tratar la renta informal y la renta gravada como escenarios distintos.
+
+**Meyer, B. D., Mok, W. K. C. y Sullivan, J. X. (2015). Household surveys in crisis.** Journal of Economic Perspectives 29(4),
+199-226. DOI del documento de trabajo 10.3386/w21399 (el del artículo se comprobará en Crossref). B-E3. Leído: resumen
+(https://www.nber.org/papers/w21399). Las encuestas de hogares infradeclaran cada vez más las prestaciones públicas, tanto el hecho
+de recibirlas como su cuantía. Ancla la dirección de los escenarios 6 y 7 (prestaciones infradeclaradas) en evidencia publicada,
+aunque para EE. UU. y sin desglose por origen.
+
+**Hurst, E., Li, G. y Pugsley, B. (2014). Are household surveys like tax forms? Evidence from income underreporting of the
+self-employed.** Review of Economics and Statistics 96(1), 19-33. DOI 10.1162/REST_a_00363. B-E3. Leído: resumen
+(https://econpapers.repec.org/RePEc:tpr:restat:v:96:y:2014:i:1:p:19-33). Los autónomos infradeclaran en las encuestas en torno a un
+25 % de su renta. Da un orden de magnitud para la rejilla d = 10-20 % de los escenarios 2 a 5 (que se aplica a todo un grupo, no
+solo a los autónomos), sin ser una estimación por origen.
+
+**Longhi, S., Nijkamp, P. y Poot, J. (2005). A meta-analytic assessment of the effect of immigration on wages.** Journal of
+Economic Surveys 19(3), 451-477. DOI 10.1111/j.0950-0804.2005.00255.x. B-E1. Leído: resumen
+(https://econpapers.repec.org/RePEc:bla:jecsur:v:19:y:2005:i:3:p:451-477). Metaanálisis de 18 estudios y 348 estimaciones: los
+efectos varían por país y por método. Complementa a Dustmann, Schönberg y Stuhler (2016) y a Edo (2019) en trabajo.md.
+
+### D · Servicios de estudios
+
+**García Díaz, M. Á. y Pinto Hernández, F. (2025). Evolución de la ocupación y población activa en España 2019-2024. Detalle por
+comunidades autónomas.** Fedea, Apuntes 2025/14. D-E3. Leído: documento (https://documentos.fedea.net/pubs/ap/2025/ap2025-14.pdf).
+Los nacidos fuera suman 1,35 de los 1,89 millones de empleos creados (71,4 %); su población activa sube 1,3 millones y la de los
+nativos baja unos 99.000; el paro baja sobre todo entre los nativos. Contraste externo (EPA) de las cifras de empleo de F3.
+
+**Finotelli, C. y Rinken, S. (2025). La realidad migratoria española y su gestión: hechos y percepciones.** Fedea, Estudios sobre
+la Economía Española 2025/05. D-E5. Leído: documento (https://documentos.fedea.net/pubs/eee/2025/eee2025-05.pdf). Revisión no
+sistemática: de los 5,2 millones de activos añadidos entre 2002 y 2024, en torno al 75 % tiene nacionalidad doble o extranjera; no
+cuantifica el saldo fiscal y separa hechos de percepciones.
+
+**Cardoso, M. y García, J. R. (2026). España: la contribución de la inmigración al crecimiento económico.** BBVA Research,
+30-06-2026. D-E3. Leído: resumen (https://www.bbvaresearch.com/publicaciones/espana-la-contribucion-de-la-inmigracion-al-crecimiento-economico/).
+Con productividad por hora igual a la de los nativos, la inmigración explicaría casi el 40 % del aumento del PIB per cápita desde
+2022; con la brecha de productividad estimada (unos 20 % menos por hora), en torno al 25 %. Es un resultado desfavorable y otro
+favorable en la misma cifra, y complementa a Cuadrado y Regil (2025, Banco de España).
+
+## 2. Referencias ya incorporadas, por autoridad y nivel
+
+Estado según el verificador en docs/literatura/ (V = VERIFICADA; NV = NO VERIFICADA). Solo las principales para cada pregunta.
+
+| Autoridad · nivel | Referencia | Pregunta de M1 | Estado |
+|---|---|---|---|
+| A · E3/E4 | Banco de España (2026), Informe Anual 2025 | crecimiento, empleo | V |
+| A · E3 | Cuadrado y Regil (2025), Boletín Económico del Banco de España | PIB per cápita | V |
+| A · E3 | Cuadrado, Gómez y Sastre (2024), Banco de España | flujos | V |
+| A · E4 | AIReF, opiniones de sostenibilidad 2023 y 2025 | pensiones, deuda | NV (sin DOI) |
+| A · E4 | Comisión Europea y CPE (2024), Ageing Report | pensiones | NV |
+| A · E3 | OCDE, Damas de Matos (2021), IMO cap. 4 | saldo fiscal | NV (discrepa el título) |
+| A · E3 | Christl y otros (2021, 2022), JRC de la Comisión Europea | saldo fiscal UE | NV / V |
+| A · E3 | Ministerio de Finanzas de Dinamarca (2019) | saldo fiscal por origen | NV (sin DOI) |
+| B · E1 | Dustmann, Schönberg y Stuhler (2016); Edo (2019) | empleo y salarios | V |
+| B · E1 | Larkin y otros (2019), metaanálisis | vivienda | V |
+| B · E2 | Card (2001); Borjas (2003); Ottaviano y Peri (2012); Dustmann, Frattini y Preston (2013); Foged y Peri (2016) | empleo y salarios | V |
+| B · E2 | Carrasco, Jimeno y Ortega (2008); González y Ortega (2011, 2013) | España: empleo, vivienda | V |
+| B · E2 | Saiz (2003, 2007); Sá (2015); Degen y Fischer (2017); Accetturo y otros (2014) | vivienda | V |
+| B · E2 | Giuntella, Nicodemo y Vargas-Silva (2018); Farré, Ortega y Tanaka (2018); Zinovyeva y otros (2014) | servicios | V |
+| B · E3 | Fiorio, Frattini, Riganti y Christl (2023); Dustmann y Frattini (2014) | saldo fiscal | V |
+| B · E3/E4 | Storesletten (2000, 2003); Auerbach y Oreopoulos (1999, 2000); Rowthorn (2008) | ciclo vital | V |
+| B · E3 | Izquierdo, Lacuesta y Vegas (2009); Amuedo-Dorantes y De la Rica (2007) | asimilación | V |
+| B · método | Adão, Kolesár y Morales (2019); Borusyak, Hull y Jaravel (2022); Goldsmith-Pinkham, Sorkin y Swift (2020); Jaeger, Ruist y Stuhler (2018) | inferencia shift-share | V |
+| C · E3 | Boffi, Suari-Andreu y van Vliet (2024) | saldo fiscal UE | NV (sin DOI) |
+| C · E4 | van de Beek y otros (2023, 2024) | saldo fiscal de por vida, Países Bajos | NV (sin DOI) |
+| D · E5 | Fernández-Huertas Moraga (2021); Gálvez-Iniesta (2025); Carrasco (2026) | revisión España | NV (sin DOI) |
+
+## 3. Qué cambia en la lectura de M1 (sin cambiar cifras)
+
+- **A favor del diseño de M1:** NASEM (A-E1) confirma con datos de EE. UU. que el reparto de los bienes públicos y la asignación de
+  los hijos son las dos elecciones que más mueven el saldo, que es lo que encuentra M1; por eso M1 publica intervalos y no un
+  signo.
+- **Infradeclaración, en las dos direcciones:** Hurst, Li y Pugsley (B) dan un orden de magnitud para la renta no declarada; Meyer,
+  Mok y Sullivan (B) para las prestaciones no declaradas; Elias, Monras y Vázquez-Grenno (B-E2, España) muestran que la renta
+  informal no cotiza hasta que se formaliza. Ninguna estima la infradeclaración por origen en la ECV: la rejilla sigue siendo un
+  supuesto explícito.
+- **Pensiones:** el escenario de la ONPE (A-E4) va en el mismo sentido que el Ageing Report y que la regla mecánica del anexo J; es
+  un escenario, no un efecto, como en M1.
+- **Crecimiento:** BBVA Research (D) y Cuadrado y Regil (A) coinciden en que la contribución al PIB per cápita depende de la brecha
+  de productividad; M1 no estima productividad.
+- **Lo que no cambia:** ninguna fuente nueva da una contabilidad fiscal de España por país de nacimiento con datos posteriores a
+  2018. La de la OCDE (2021) sigue siendo el único contraste externo directo, y está NO VERIFICADA por discrepancia de título.
