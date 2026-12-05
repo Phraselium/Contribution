@@ -5,40 +5,40 @@
  "datos": "Eurostat: cens_21cob_r3, migr_imm3ctb, lfst_r_lfe2emprc, lfst_r_lfsd2pwc",
  "N": 198,
  "metodo": "MC2E shift-share leave-one-country-out con efectos de país; wild cluster bootstrap de la forma reducida por país (Webb); AKM0 en la variante con shocks comunes",
- "estimacion": -0.3251785742889751,
+ "estimacion": -0.3246264136774252,
  "ic95": [
-  -0.9679992877780071,
-  0.3176421392000569
+  -0.9675245528323687,
+  0.31827172547751836
  ],
- "p_ajustado": 0.3824,
+ "p_ajustado": 0.3832,
  "diagnosticos": {
   "principal": {
-   "b": -0.3251785742889751,
-   "ee_cluster_pais": 0.3279697517801184,
-   "F_efectivo": 18.57116353316886,
-   "forma_reducida": -6.120366663450395,
-   "p_wcb_forma_reducida": 0.3824,
+   "b": -0.3246264136774252,
+   "ee_cluster_pais": 0.32800925467088954,
+   "F_efectivo": 18.47348381753614,
+   "forma_reducida": -6.126782945905614,
+   "p_wcb_forma_reducida": 0.3832,
    "G": 24,
    "n": 198
   },
   "shocks_comunes": {
-   "b": -0.20868965133090941,
-   "ee_cluster_pais": 0.2541282571308945,
-   "F_efectivo": 90.12774711781641,
-   "forma_reducida": -4.717155073942986,
-   "p_wcb_forma_reducida": 0.4382,
+   "b": -0.2082126914329975,
+   "ee_cluster_pais": 0.2539965693385313,
+   "F_efectivo": 90.88265620939792,
+   "forma_reducida": -4.717034928195148,
+   "p_wcb_forma_reducida": 0.4395,
    "G": 24,
    "n": 198,
-   "F_shock": 1.7576607017746357,
-   "se_bhj": 0.36969463526484875,
-   "akm0_p": 0.4434625167747388,
+   "F_shock": 1.7979470667010053,
+   "se_bhj": 0.36888843564953727,
+   "akm0_p": 0.4399921838493098,
    "akm0_conjunto": [
     [
      -Infinity,
-     -1.0072300635030071
+     -1.0271450185749558
     ],
     [
-     -0.3195980419103881,
+     -0.31519033777134897,
      Infinity
     ]
    ],
@@ -48,39 +48,39 @@
    "akm0_convexo": false
   },
   "sin_ucrania": {
-   "b": -0.32173543944451255,
-   "ee_cluster_pais": 0.3293146168491027,
-   "F_efectivo": 17.276409470758235,
-   "forma_reducida": -6.314771673697562,
-   "p_wcb_forma_reducida": 0.4217,
+   "b": -0.3209458481566379,
+   "ee_cluster_pais": 0.3294567173610221,
+   "F_efectivo": 17.198227173165904,
+   "forma_reducida": -6.310495742709079,
+   "p_wcb_forma_reducida": 0.4234,
    "G": 24,
    "n": 198
   },
   "heterogeneidad": {
    "mediterráneos": {
-    "b": -0.5007927542355128,
-    "ee_cluster_pais": 0.36226537225455396,
-    "F_efectivo": 7.365525027456007,
-    "forma_reducida": -16.516880313986317,
-    "p_wcb_forma_reducida": 0.3081,
+    "b": -0.5003316843554805,
+    "ee_cluster_pais": 0.3615478364526958,
+    "F_efectivo": 7.394122286165305,
+    "forma_reducida": -16.53467007056346,
+    "p_wcb_forma_reducida": 0.3053,
     "G": 5,
     "n": 57
    },
    "continentales": {
-    "b": -0.16266231554764135,
-    "ee_cluster_pais": 0.6216567212844466,
-    "F_efectivo": 39.5793890226313,
-    "forma_reducida": -2.28074111640236,
-    "p_wcb_forma_reducida": 0.8045,
+    "b": -0.1640517652682257,
+    "ee_cluster_pais": 0.6206905834999413,
+    "F_efectivo": 39.03834318135236,
+    "forma_reducida": -2.3055919361807233,
+    "p_wcb_forma_reducida": 0.8048,
     "G": 6,
     "n": 93
    },
    "nórdicos": {
-    "b": -0.9044755669522058,
-    "ee_cluster_pais": 0.520634367973001,
-    "F_efectivo": 28.151953930711453,
-    "forma_reducida": -18.810735911793262,
-    "p_wcb_forma_reducida": 0.3282,
+    "b": -0.8925864246267328,
+    "ee_cluster_pais": 0.535450721439555,
+    "F_efectivo": 23.0297236829382,
+    "forma_reducida": -18.79845226116027,
+    "p_wcb_forma_reducida": 0.3325,
     "G": 3,
     "n": 17
    },
@@ -88,11 +88,11 @@
     "no_estimable": "1 país(es) y 3 regiones: no hay variación suficiente con efectos de país"
    },
    "centro y este": {
-    "b": 0.02712639464884356,
-    "ee_cluster_pais": 0.4037848615959118,
-    "F_efectivo": 6.160088311353416,
-    "forma_reducida": 0.37068461027254207,
-    "p_wcb_forma_reducida": 0.9361,
+    "b": 0.027471069684536414,
+    "ee_cluster_pais": 0.40256294488054467,
+    "F_efectivo": 6.092719957782136,
+    "forma_reducida": 0.37940450274054127,
+    "p_wcb_forma_reducida": 0.934,
     "G": 9,
     "n": 28
    }

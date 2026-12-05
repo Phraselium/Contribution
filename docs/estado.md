@@ -104,3 +104,17 @@ Detalle en docs/reproduccion_limpia.md (cuarta ejecución) y lista de cifras en 
    texto nuevo.
 2. Arreglar en el descargador la comparación por nombre sin familia (falsa discrepancia de la EPF 2025) y hacer que f6 y el
    documento no dependan del último año disponible de la ECP.
+
+## Adopción de las ediciones del 05-12-2026 (a posteriori: datos revisados por la fuente)
+Decisión del autor (05-12-2026): adoptar las ediciones descargadas ese día y publicar (D16 en docs/decisiones.md; anexo K del
+documento). Resuelve los dos puntos del «Siguiente» anterior.
+- Registro: los 12 crudos revisados (10 de Eurostat; t56947 y t56948 del INE) y la EPF datos_2025.zip quedan registrados con el
+  sha256, el tamaño y la fecha del 05-12-2026 y el motivo «revisión de la fuente; adoptada por decisión del autor»; la descripción
+  de cada fila conserva el sha256, el tamaño y la fecha de la edición anterior, y las copias con «_20261205» siguen registradas.
+- Descargador: la comprobación de ediciones compara por URL o por ruta completa (familia incluida), no por nombre; test en
+  tests/test_fuentes.py. Desaparece la falsa discrepancia EPF 2025 / ECV 2025.
+- f6 y el documento citan la ECP a 1-1-2026 con sus ids (`F3_POB_FUERA_ECP_2026`, `F3_POB_65MAS_*_2026`), sin cifras tecleadas.
+- Fases 0-7 regeneradas (todas terminan). Cifras cambiadas frente a e51fbda: exactamente las 15 de
+  docs/reproduccion_20261205_cifras_cambiadas.csv (5 de año en la ECP, 9 de valor, 1 de descripción); ningún veredicto cambia.
+- Siguen fuera del repositorio y sin registrar los datos nuevos que no son revisión (EPA del 3T 2026; ediciones mensuales de SEPE,
+  IMV, pensionistas y SISLE).

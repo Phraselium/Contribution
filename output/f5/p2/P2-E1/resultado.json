@@ -5,21 +5,21 @@
  "datos": "padrón 1998-2022 (INE), ECP, EPA microdatos, afiliación TGSS",
  "N": 150,
  "metodo": "MC2E shift-share (Card), AKM0 agrupado por origen",
- "estimacion": 0.1390115117156955,
+ "estimacion": 0.13901151544308105,
  "ic95": [
   [
    -Infinity,
    Infinity
   ]
  ],
- "p_ajustado": 0.7522011768092607,
+ "p_ajustado": 0.7522011918032296,
  "diagnosticos": {
-  "b": 0.1390115117156955,
-  "se_cluster_prov": 0.4561032366439987,
-  "F_efectivo": 17.89101537193269,
-  "F_shock": 13.48550799922243,
-  "se_bhj": 0.4484688355704888,
-  "akm0_p": 0.7522011768092607,
+  "b": 0.13901151544308105,
+  "se_cluster_prov": 0.4561032365370402,
+  "F_efectivo": 17.891015706348924,
+  "F_shock": 13.485510277470198,
+  "se_bhj": 0.44846881573969183,
+  "akm0_p": 0.7522011918032296,
   "akm0_inf": -Infinity,
   "akm0_sup": Infinity,
   "akm0_acotado": false,
@@ -32,11 +32,11 @@
   ],
   "orig_efectivos": 356.8948008845452,
   "n": 150,
-  "forma_reducida": 0.04138563422613206,
+  "forma_reducida": 0.04138563307393965,
   "p_wcb_ccaa": 0.7501,
-  "t": 0.36611740158364525,
+  "t": 0.36611739386263653,
   "G": 17,
-  "apalancamiento_max": 0.42199915860553083,
+  "apalancamiento_max": 0.42199915214996636,
   "ccaa_max": "05",
   "pretendencia": {
    "coef_zA": 0.14219582935067276,
@@ -48,92 +48,92 @@
   "rotemberg_top": [
    {
     "origen_periodo": "Rumanía|A",
-    "alfa": 0.306005665999534,
-    "beta_o": 0.634684858684164,
+    "alfa": 0.30600564402934194,
+    "beta_o": 0.634684815575853,
     "origen": "Rumanía"
    },
    {
     "origen_periodo": "Venezuela|C",
-    "alfa": 0.18817377776028116,
-    "beta_o": -1.5182234803342338,
+    "alfa": 0.1881737538280633,
+    "beta_o": -1.5182234816572646,
     "origen": "Venezuela"
    },
    {
     "origen_periodo": "Marruecos|A",
-    "alfa": 0.1522546819137596,
-    "beta_o": 0.1441822203246168,
+    "alfa": 0.15225467188493003,
+    "beta_o": 0.14418220246531,
     "origen": "Marruecos"
    },
    {
     "origen_periodo": "Marruecos|C",
-    "alfa": 0.1494025372563799,
-    "beta_o": 0.637628015597258,
+    "alfa": 0.14940251836380805,
+    "beta_o": 0.6376280158581641,
     "origen": "Marruecos"
    },
    {
     "origen_periodo": "Reino Unido|A",
-    "alfa": -0.13415997457409237,
-    "beta_o": 0.10974096893417944,
+    "alfa": -0.13415992821035705,
+    "beta_o": 0.10974102625346073,
     "origen": "Reino Unido"
    },
    {
     "origen_periodo": "Rumanía|B",
-    "alfa": 0.06297161280482332,
-    "beta_o": -0.46979190471015053,
+    "alfa": 0.0629716052492127,
+    "beta_o": -0.4697919045045247,
     "origen": "Rumanía"
    },
    {
     "origen_periodo": "Portugal|A",
-    "alfa": -0.05877601474269669,
-    "beta_o": -0.11007493393737172,
+    "alfa": -0.05877600848427075,
+    "beta_o": -0.11007493491639195,
     "origen": "Portugal"
    },
    {
     "origen_periodo": "Perú|C",
-    "alfa": 0.04112496526085317,
-    "beta_o": -2.750090381807526,
+    "alfa": 0.04112495945235025,
+    "beta_o": -2.7500904209989296,
     "origen": "Perú"
    },
    {
     "origen_periodo": "Ecuador|B",
-    "alfa": 0.04047243692549767,
-    "beta_o": -0.9532910006124072,
+    "alfa": 0.040472432429536666,
+    "beta_o": -0.9532909902341823,
     "origen": "Ecuador"
    },
    {
     "origen_periodo": "Bolivia|A",
-    "alfa": 0.03678336096034418,
-    "beta_o": 2.824791895317072,
+    "alfa": 0.036783360027296,
+    "beta_o": 2.8247915940038593,
     "origen": "Bolivia"
    },
    {
     "origen_periodo": "Reino Unido|B",
-    "alfa": -0.030181911721104737,
-    "beta_o": 0.7546443216522115,
+    "alfa": -0.030181908492156916,
+    "beta_o": 0.7546443200226111,
     "origen": "Reino Unido"
    },
    {
     "origen_periodo": "Bolivia|B",
-    "alfa": 0.0275737864521715,
-    "beta_o": -0.93072372632288,
+    "alfa": 0.027573783367159106,
+    "beta_o": -0.9307237177546007,
     "origen": "Bolivia"
    },
    {
     "origen_periodo": "Bulgaria|A",
-    "alfa": 0.02690977129690145,
-    "beta_o": 1.0318406791077837,
+    "alfa": 0.026909770549210923,
+    "beta_o": 1.031840561804796,
     "origen": "Bulgaria"
    },
    {
     "origen_periodo": "Pakistán|C",
-    "alfa": 0.02515774628741209,
-    "beta_o": 0.12730164253014103,
+    "alfa": 0.025157743275806665,
+    "beta_o": 0.12730164067773228,
     "origen": "Pakistán"
    },
    {
     "origen_periodo": "Venezuela|A",
-    "alfa": -0.02186810658193347,
-    "beta_o": 0.2963530591090681,
+    "alfa": -0.02186810336090812,
+    "beta_o": 0.29635306899468505,
     "origen": "Venezuela"
    }
   ],
@@ -143,12 +143,12 @@
    "Marruecos"
   ],
   "sin_top3": {
-   "b": 0.23385753699500472,
-   "se_cluster_prov": 1.3310782012781563,
-   "F_efectivo": 2.689865735071744,
-   "F_shock": 0.9203910177902254,
-   "se_bhj": 1.3642660096507762,
-   "akm0_p": 0.7978849747068861,
+   "b": 0.23385756089396742,
+   "se_cluster_prov": 1.331078290665838,
+   "F_efectivo": 2.689865859383623,
+   "F_shock": 0.9203909318471343,
+   "se_bhj": 1.3642660717714432,
+   "akm0_p": 0.7978849659390859,
    "akm0_inf": -Infinity,
    "akm0_sup": Infinity,
    "akm0_acotado": false,
@@ -161,57 +161,57 @@
    ],
    "orig_efectivos": 347.8969752672788,
    "n": 150,
-   "forma_reducida": 0.05154728036845434
+   "forma_reducida": 0.05154728312521508
   },
   "exclusion_signo": "True",
   "exclusion_solapa": true,
   "nacionalidad": {
-   "b": 0.11091676572723251,
-   "se_cluster_prov": 0.11389678479708641,
-   "F_efectivo": 22.27068182961164,
-   "F_shock": 18.355409752571045,
-   "se_bhj": 0.13586818473832796,
-   "akm0_p": 0.4235321797977031,
-   "akm0_inf": -0.3320135129429507,
-   "akm0_sup": 0.37042500215420504,
+   "b": 0.11091676486802722,
+   "se_cluster_prov": 0.11389678427876822,
+   "F_efectivo": 22.27068119187542,
+   "F_shock": 18.355409606241434,
+   "se_bhj": 0.13586818420559887,
+   "akm0_p": 0.4235321824026058,
+   "akm0_inf": -0.33201351362918463,
+   "akm0_sup": 0.3704249987137618,
    "akm0_acotado": true,
    "akm0_convexo": true,
    "akm0_conjunto": [
     [
-     -0.3320135129429507,
-     0.37042500215420504
+     -0.33201351362918463,
+     0.3704249987137618
     ]
    ],
    "orig_efectivos": 359.9168020025732,
    "n": 150,
-   "forma_reducida": 0.07036151337745442
+   "forma_reducida": 0.07036151648749224
   },
   "nacionalidad_signo": "True",
   "nacionalidad_solapa": true,
   "permutacion": {
-   "t_principal": 0.3099691677323834,
+   "t_principal": 0.30996918975023796,
    "p_permutacion": 0.552,
    "p_recentrado": 0.586,
-   "mediana_t": 0.02736089257610666,
+   "mediana_t": 0.02736105754828953,
    "cuantiles_t": [
-    -0.8723059240254626,
-    1.5325868417467101
+    -0.8723058508475382,
+    1.5325869213271672
    ],
    "fuera_95_central": false
   },
-  "F_shock_sin_top3": 0.9203910177902254,
-  "F_shock_nacionalidad": 18.355409752571045
+  "F_shock_sin_top3": 0.9203909318471343,
+  "F_shock_nacionalidad": 18.355409606241434
  },
  "notas": "pre-registro interno sin sello externo",
  "prereg": "prereg-m1 c247555",
  "dinamico": {
-  "corto": -0.8886605333306649,
-  "ee_corto": 0.5268705979905095,
-  "largo": -0.21599869213114697,
-  "ee_largo": 0.40456827271638324,
+  "corto": -0.8886605485668578,
+  "ee_corto": 0.5268705977186356,
+  "largo": -0.2159987054479796,
+  "ee_largo": 0.4045682691946499,
   "F_SW": [
-   12.222575665262301,
-   24.388846205254964
+   12.222576082891907,
+   24.38884464670032
   ],
   "separable": false,
   "inferencia": "errores agrupados por provincia (convencional; no válida como inferencia del shift-share, solo descriptiva)"

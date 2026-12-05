@@ -5,30 +5,30 @@
  "datos": "EES 2010, 2014, 2018 y 2022; EPA microdatos (INE)",
  "N": 45,
  "metodo": "MCO en primeras diferencias con efectos de celda y de ola, ponderado; errores agrupados por celda; wild cluster bootstrap restringido (Webb)",
- "estimacion": -0.10029466311961231,
+ "estimacion": -0.10029466311959655,
  "ic95": [
-  -0.5619855853959878,
-  0.36139625915676316
+  -0.5619855853959471,
+  0.36139625915675405
  ],
  "p_ajustado": 0.6051,
  "diagnosticos": {
   "principal": {
-   "b": -0.10029466311961231,
-   "se_cluster": 0.23555659299815077,
+   "b": -0.10029466311959655,
+   "se_cluster": 0.23555659299813808,
    "p_wcb": 0.6051,
    "G": 15,
    "n": 45
   },
   "nacionalidad": {
-   "b": -0.06034622172124031,
-   "se_cluster": 0.2526856141471752,
+   "b": -0.06034622172128273,
+   "se_cluster": 0.2526856141471778,
    "p_wcb": 0.7746,
    "G": 15,
    "n": 45
   },
   "niveles": {
-   "b": -0.023751743644566226,
-   "se_cluster": 0.23184810652736776,
+   "b": -0.023751743644292223,
+   "se_cluster": 0.23184810652727714,
    "p_wcb": 0.9106,
    "G": 15,
    "n": 60

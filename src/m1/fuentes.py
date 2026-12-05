@@ -75,6 +75,13 @@ def registrar(ruta: Path, familia: str, url: str, licencia: str, edicion: str, d
     return fila
 
 
+def sha_registrados(url: str, familia: str, nombre: str) -> set[str]:
+    """sha256 registrados para la misma URL o para la misma ruta (familia/nombre o familia/grandes/nombre). Antes se comparaba
+    solo el nombre del fichero y datos_2025.zip de la EPF se confundía con el de la ECV (falsa discrepancia, 05-12-2026)."""
+    rutas = {(RAW / familia / nombre).relative_to(RAIZ).as_posix(), (RAW / familia / "grandes" / nombre).relative_to(RAIZ).as_posix()}
+    return {f["sha256"] for f in _catalogo() if f["url"] == url or f["ruta"] in rutas}
+
+
 def descargar(url: str, familia: str, nombre: str, licencia: str, edicion: str, descripcion: str,
               reintentos: int = 4, timeout: int = 300, no_versionar: bool = False) -> Path:
     """no_versionar=True deja el fichero en grandes/ (ignorado, con checksum) aunque pese menos de 50 MB: para series
@@ -101,7 +108,7 @@ def descargar(url: str, familia: str, nombre: str, licencia: str, edicion: str, 
     # aviso de reproducibilidad (a posteriori): si la URL o la ruta ya tienen un sha256 registrado y lo descargado no coincide, se
     # avisa, se anota en data/descargas_avisos.log y no se sustituye el registro (la nueva edición se guarda con la fecha en el nombre)
     sha_nuevo = sha256(tmp)
-    registrados = {f["sha256"] for f in _catalogo() if f["url"] == url or f["ruta"].endswith("/" + nombre)}
+    registrados = sha_registrados(url, familia, nombre)
     distinto = bool(registrados) and sha_nuevo not in registrados
     if distinto:
         aviso = (f"AVISO: {url} descargado con sha256 {sha_nuevo[:16]}… distinto del registrado ({', '.join(x[:16] for x in registrados)}…); "

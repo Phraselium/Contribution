@@ -76,8 +76,8 @@ FICHAS = [
                      "{{F6_ENSE_RAZON_CONSULTAS_35_54}}, hospital {{F6_ENSE_RAZON_HOSP_35_54}}, urgencias {{F6_ENSE_RAZON_URG_35_54}}, fármacos "
                      "{{F6_ENSE_RAZON_FAR_35_54}}. 55-74: consultas {{F6_ENSE_RAZON_CONSULTAS_55_74}}, hospital {{F6_ENSE_RAZON_HOSP_55_74}} (pocas observaciones), "
                      "urgencias {{F6_ENSE_RAZON_URG_55_74}}, fármacos {{F6_ENSE_RAZON_FAR_55_74}}. Su estructura por edad es más joven: el {{F3_POB_65MAS_nacidos"
-                     " fuera_2025}} % tiene 65 o más años "
-                     "frente al {{F3_POB_65MAS_España_2025}} % de los nacidos en España, lo que reduce el uso por persona del grupo, pero no el uso agregado, "
+                     " fuera_2026}} % tiene 65 o más años "
+                     "frente al {{F3_POB_65MAS_España_2026}} % de los nacidos en España, lo que reduce el uso por persona del grupo, pero no el uso agregado, "
                      "que crece con el tamaño de la población.",
      "causal": "P3 (listas de espera) NO ESTIMABLE con datos públicos procesables (SISLE solo en PDF por CCAA) y la congestión local no se observa. "
                "Giuntella, Nicodemo y Vargas-Silva (2018) no encuentran más espera en el NHS inglés.",

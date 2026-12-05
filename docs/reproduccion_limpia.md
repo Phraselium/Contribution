@@ -111,3 +111,11 @@ de fuentes (12 sha256 distintos); sin ellas fallan 6 tests de cuadre fiscal que 
 ha ejecutado. Decisión pendiente del autor: (a) adoptar las ediciones del 05-12-2026 como nuevos crudos registrados (actualizar
 el registro de esos 12 ficheros con la fecha y el motivo, citar en f6 y en el documento las cifras de la ECP a 1-1-2026, regenerar y
 publicar; cambian las 15 cifras de arriba) o (b) mantener las cifras de e51fbda, que ya no se pueden reproducir desde la red.
+
+**A posteriori: datos revisados por la fuente (adopción, 05-12-2026).** El autor eligió la opción (a) (D16). Los 12 ficheros
+revisados y la EPF datos_2025.zip pasan a ser los crudos registrados con su sha256 del 05-12-2026 y el motivo «revisión de la
+fuente; adoptada por decisión del autor»; la descripción de cada fila de data/fuentes.csv conserva el sha256, el tamaño y la fecha
+de la edición anterior. El descargador compara ahora por URL o por ruta completa (test en tests/test_fuentes.py). f6 y el documento
+citan los ids de la ECP a 1-1-2026. Con ello se regeneraron las fases 0-7 (todas terminan) y la comparación con e51fbda da
+exactamente las mismas 15 cifras cambiadas listadas arriba, sin ninguna otra diferencia. Las salidas regeneradas, publicacion/ y la
+versión web se versionan con esta adopción; a partir de aquí, la referencia de reproducción son estos crudos registrados.
