@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "ine": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/es-ine/mcp@36cba9cd601a14de1853b8f3fa6a58d87f646609",
+        "ine-mcp"
+      ],
+      "env": {}
+    }
+  }
+}
