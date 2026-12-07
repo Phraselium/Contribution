@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import io
 import re
+import unicodedata
 import sys
 import zipfile
 from pathlib import Path
@@ -42,6 +43,11 @@ from comun import RAW, UMBRAL_CELDA, Cifras  # noqa: E402
 A = RAW / "a4"
 QUINQ = [15, 20, 25, 30, 35, 40, 45]
 MNP = "MNP (INE, tablas 77169 y 58930) y ECP (INE, tabla 56937)"
+
+
+def slug(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^A-Za-z0-9]+", "_", s.upper()).strip("_")
 
 
 def num(s: pd.Series) -> pd.Series:
@@ -85,7 +91,8 @@ def icf_espana_extranjero(muj: pd.DataFrame) -> pd.DataFrame:
 
 
 GRUPOS_ECP = {"Europa sin España": ["Extranjero", "-África", "-América del Norte", "-Centro América y Caribe", "-Sudamérica", "-Asia",
-                                    "-Oceanía"],   # por diferencia: la ECP no trae UE27_2020 antes de 2021 "Marruecos": ["Marruecos"],
+                                    "-Oceanía"],   # por diferencia: la ECP no trae UE27_2020 antes de 2021
+              "Marruecos": ["Marruecos"],
               "Resto de África": ["África", "-Marruecos"], "América salvo EE. UU.": ["América del Norte", "Centro América y Caribe",
                                                                                    "Sudamérica", "-Estados Unidos de América", "-Canadá"],
               "Asia": ["Asia"]}
@@ -196,7 +203,7 @@ def main() -> int:
                        f"Nacimientos con el otro progenitor nacido en España, madres nacidas {'en España' if g == 'España' else 'fuera'}, {a} "
                        f"({C.A4})", "C1", "MNP (INE, tabla 77169)", str(a), "España", "nacidas en España" if g == "España" else "nacidas fuera")
     for _, r in gr[gr.anio == gr.anio.max()].iterrows():
-        cf.add(f"A4_B9_ICF_GRUPO_{re.sub(r'[^A-Za-z]', '', r.grupo.upper())}", round(r.icf, 2), "hijos por mujer",
+        cf.add(f"A4_B9_ICF_GRUPO_{slug(r.grupo)}", round(r.icf, 2), "hijos por mujer",
                f"Indicador coyuntural de fecundidad aproximado de las madres nacidas en {r.grupo}, {r.anio} (estandarización indirecta con "
                f"las tasas por edad de las nacidas fuera) ({C.A4})", "C4", MNP, str(r.anio), "España", r.grupo)
     d = epa(2025)
@@ -236,7 +243,7 @@ def main() -> int:
     h = pd.DataFrame(h)
     h.to_csv(C.O / "hogares_epa.csv", index=False, float_format="%.3f")
     for _, r in h.iterrows():
-        gk = re.sub(r"[^A-Za-z0-9]+", "_", r.grupo.upper()).strip("_")
+        gk = slug(r.grupo)
         cf.add(f"A4_B9_TAM_HOGAR_{gk}", round(r.tam_hogar, 2), "personas", f"Tamaño medio del hogar en que viven las personas nacidas en "
                f"{r.grupo} (EPA 2025, todas las edades) ({C.A4})", "C1", "EPA 2025 (INE, microdatos)", "2025", "España", r.grupo)
         if pd.notna(r.pct_pareja_mixta):
