@@ -206,6 +206,15 @@
   "revista": "Regional Science and Urban Economics",
   "consulta": "2026-10-19"
  },
+ "10.1016/j.techfore.2016.08.019": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "The future of employment: How susceptible are jobs to computerisation?",
+  "primer_autor": "Frey",
+  "anio": 2017,
+  "revista": "Technological Forecasting and Social Change",
+  "consulta": "2026-12-07"
+ },
  "10.1086/209979": {
   "existe": true,
   "registro": "Crossref",
@@ -224,6 +233,15 @@
   "revista": "Journal of Political Economy",
   "consulta": "2026-10-19"
  },
+ "10.1086/339611": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Coming out of the Shadows: Learning about Legal Status and Wages from the Legalized Population",
+  "primer_autor": "Kossoudji",
+  "anio": 2002,
+  "revista": "Journal of Labor Economics",
+  "consulta": "2026-12-07"
+ },
  "10.1086/654705": {
   "existe": true,
   "registro": "Crossref",
@@ -233,6 +251,15 @@
   "revista": "Tax Policy and the Economy",
   "consulta": "2026-10-19"
  },
+ "10.1086/705716": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Robots and Jobs: Evidence from US Labor Markets",
+  "primer_autor": "Acemoglu",
+  "anio": 2020,
+  "revista": "Journal of Political Economy",
+  "consulta": "2026-12-07"
+ },
  "10.1086/730122": {
   "existe": true,
   "registro": "Crossref",
@@ -241,6 +268,24 @@
   "anio": 2025,
   "revista": "Journal of Labor Economics",
   "consulta": "2026-12-05"
+ },
+ "10.1093/ej/ueab009": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Robots and Firms",
+  "primer_autor": "Koch",
+  "anio": 2021,
+  "revista": "The Economic Journal",
+  "consulta": "2026-12-07"
+ },
+ "10.1093/jeea/jvab012": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "The Adjustment of Labor Markets to Robots",
+  "primer_autor": "Dauth",
+  "anio": 2021,
+  "revista": "Journal of the European Economic Association",
+  "consulta": "2026-12-07"
  },
  "10.1093/oxrep/grn025": {
   "existe": true,
@@ -386,6 +431,15 @@
   "revista": "Journal of Regional Science",
   "consulta": "2026-10-19"
  },
+ "10.1126/science.adj0998": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "GPTs are GPTs: Labor market impact potential of LLMs",
+  "primer_autor": "Eloundou",
+  "anio": 2024,
+  "revista": "Science",
+  "consulta": "2026-12-07"
+ },
  "10.1162/003355303322552810": {
   "existe": true,
   "registro": "Crossref",
@@ -412,6 +466,24 @@
   "anio": 2014,
   "revista": "The Review of Economics and Statistics",
   "consulta": "2026-12-05"
+ },
+ "10.1162/rest_a_00754": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Robots at Work",
+  "primer_autor": "Graetz",
+  "anio": 2018,
+  "revista": "The Review of Economics and Statistics",
+  "consulta": "2026-12-07"
+ },
+ "10.1177/0019793917743246": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Employment of Undocumented Immigrants and the Prospect of Legal Status: Evidence from an Amnesty Program\n                    <sup> </sup>",
+  "primer_autor": "Devillanova",
+  "anio": 2017,
+  "revista": "ILR Review",
+  "consulta": "2026-12-07"
  },
  "10.1257/aer.20181047": {
   "existe": true,
@@ -485,6 +557,24 @@
   "revista": "International Migration Outlook",
   "consulta": "2026-10-19"
  },
+ "10.1787/2e2f4eea-en": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Automation, skills use and training",
+  "primer_autor": "",
+  "anio": 2018,
+  "revista": "OECD Social, Employment and Migration Working Papers",
+  "consulta": "2026-12-07"
+ },
+ "10.1787/5jlz9h56dvq7-en": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "The Risk of Automation for Jobs in OECD Countries",
+  "primer_autor": "",
+  "anio": 2016,
+  "revista": "OECD Social, Employment and Migration Working Papers",
+  "consulta": "2026-12-07"
+ },
  "10.1787/ae26c893-en": {
   "existe": true,
   "registro": "Crossref",
@@ -493,6 +583,15 @@
   "anio": 2025,
   "revista": "International Migration Outlook",
   "consulta": "2026-12-05"
+ },
+ "10.2139/ssrn.3482150": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "The Impact of Artificial Intelligence on the Labor Market",
+  "primer_autor": "Webb",
+  "anio": 2019,
+  "revista": "SSRN Electronic Journal",
+  "consulta": "2026-12-07"
  },
  "10.24241/AnuarioCIDOBInmi.2017.206": {
   "existe": true,
@@ -553,6 +652,15 @@
   "revista": "Ciudad y Territorio Estudios Territoriales",
   "consulta": "2026-10-19"
  },
+ "10.3982/ecta19815": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Tasks, Automation, and the Rise in U.S. Wage Inequality",
+  "primer_autor": "Acemoglu",
+  "anio": 2022,
+  "revista": "Econometrica",
+  "consulta": "2026-12-07"
+ },
  "10.53479/37372": {
   "existe": true,
   "registro": "Crossref",
@@ -579,6 +687,24 @@
   "anio": 2026,
   "revista": "Informe Anual",
   "consulta": "2026-10-19"
+ },
+ "10.54394/fhem8239": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Generative AI and jobs",
+  "primer_autor": "Gmyrek",
+  "anio": 2023,
+  "revista": "",
+  "consulta": "2026-12-07"
+ },
+ "10.54394/hetp0387": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Generative AI and jobs",
+  "primer_autor": "Gmyrek",
+  "anio": 2025,
+  "revista": "",
+  "consulta": "2026-12-07"
  },
  "10.5944/reppp.2.2014.12030": {
   "existe": true,

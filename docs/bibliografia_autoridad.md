@@ -175,3 +175,34 @@ Estado según el verificador en docs/literatura/ (V = VERIFICADA; NV = NO VERIFI
   de productividad; M1 no estima productividad.
 - **Lo que no cambia:** ninguna fuente nueva da una contabilidad fiscal de España por país de nacimiento con datos posteriores a
   2018. La de la OCDE (2021) sigue siendo el único contraste externo directo, y está NO VERIFICADA por discrepancia de título.
+
+## 4. Ampliación A2 (a posteriori, 07-12-2026): automatización, regularización y políticas
+
+Fichas en docs/literatura/a2_automatizacion_politicas.md (18; verificador ejecutado con `--red` el 07-12-2026: 15 VERIFICADA y
+3 NO VERIFICADA sin DOI). Las fichas de Peri y Sparber (2009), Amuedo-Dorantes y De la Rica (2011), Foged y Peri (2016),
+Cuadrado y Regil (2025) y Cardoso y García (2026, BBVA Research), que usa el bloque 6, ya estaban en docs/literatura/trabajo.md.
+
+| Autoridad · nivel | Referencia | Uso en A2 | Estado |
+|---|---|---|---|
+| A · E4 | Gmyrek, Berg y Bescond (2023); Gmyrek et al. (2025), OIT | índice de exposición a la IA generativa (se usa el de 2025) | V |
+| A · norma | Real Decreto 1155/2024 (BOE-A-2024-24099), arts. 75, 126 y 127 | descripción del arraigo y del catálogo de difícil cobertura | NV (sin DOI) |
+| A · E5 | Comisión Europea (2022), COM(2022) 657 | orientación de la política de migración laboral de la UE | NV (sin DOI) |
+| A · E3 | Autoridad Laboral Europea (2025), informe EURES de escaseces y excedentes 2024 | escasez declarada por ocupación | NV (sin DOI) |
+| B · E2 | Acemoglu y Restrepo (2020, 2022); Graetz y Michaels (2018); Dauth y otros (2021); Koch, Manuylov y Smolka (2021) | efectos de los robots en otros estudios (contexto) | V |
+| B · E2 | Elias, Monras y Vázquez-Grenno (2025); Devillanova, Fasani y Frattini (2018); Kossoudji y Cobb-Clark (2002) | efectos de la regularización | V |
+| B · E4 | Frey y Osborne (2017); Eloundou y otros (2024) | índices de riesgo y de exposición | V |
+| C · E4 | Arntz, Gregory y Zierahn (2016); Nedelkoska y Quintini (2018); Webb (2019) | riesgo por tareas (advertencia), índices | V |
+
+**Políticas, por autoridad y nivel de evidencia de lo que se sabe de su efecto** (A2 no estima el efecto de ninguna):
+
+| Política | Quién la fija | Evidencia sobre su efecto | Nivel |
+|---|---|---|---|
+| Regularización extraordinaria (España 2005) | Gobierno (A) | Elias, Monras y Vázquez-Grenno (2025): más cotizaciones por regularizado, sin efecto llamada medible | B-E2, España |
+| Regularización por fecha de llegada (Italia 2002) y amnistía IRCA (EE. UU. 1986) | Gobiernos (A) | Devillanova et al. (2018): más empleo; Kossoudji y Cobb-Clark (2002): +6 % salarial | B-E2, otros países |
+| Arraigo del RD 1155/2024 (en vigor desde el 20-05-2025) | Gobierno (A, norma) | Ninguna evaluación publicada leída; con datos públicos es NO ESTIMABLE (sin situación administrativa en los microdatos) | — |
+| Catálogo de ocupaciones de difícil cobertura (art. 75) | SEPE (A) | Mide escasez declarada, no la respuesta de la oferta; sin evaluación leída | A-E3 descriptivo |
+| Migración laboral legal de la UE (COM(2022) 657) | Comisión Europea (A) | Orientación política, sin evaluación de impacto leída | A-E5 |
+
+Misma regla en las dos direcciones: los resultados favorables de las regularizaciones (cotizaciones, empleo) son de procesos
+concretos y no se trasladan sin más al arraigo de 2025; tampoco hay evidencia leída de efectos desfavorables que A2 pueda citar con
+el mismo nivel, y se dice.
