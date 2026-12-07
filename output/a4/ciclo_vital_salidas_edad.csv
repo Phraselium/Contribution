@@ -1,0 +1,271 @@
+grupo,edad_llegada,retorno,descuento,bienes,va_total,va_hasta_64,va_65_mas
+Resto UE,0,ninguno,0.02,medio,-189098.54,-16760.67,-172337.87
+Resto UE,0,ninguno,0.02,marginal,-64048.81,87584.82,-151633.63
+Resto UE,0,ninguno,0.03,medio,-133249.84,-51658.63,-81591.21
+Resto UE,0,ninguno,0.03,marginal,-42948.70,28776.28,-71724.98
+Resto UE,0,ninguno,0.04,medio,-110481.93,-71359.89,-39122.03
+Resto UE,0,ninguno,0.04,marginal,-41662.10,-7302.00,-34360.10
+Resto UE,0,decreciente_mitad,0.02,medio,-84202.47,-46844.08,-37358.40
+Resto UE,0,decreciente_mitad,0.02,marginal,-46020.52,-12052.02,-33968.50
+Resto UE,0,decreciente_mitad,0.03,medio,-69891.87,-52159.52,-17732.34
+Resto UE,0,decreciente_mitad,0.03,marginal,-39348.38,-23240.28,-16108.11
+Resto UE,0,decreciente_mitad,0.04,medio,-62942.87,-54419.29,-8523.58
+Resto UE,0,decreciente_mitad,0.04,marginal,-37425.47,-29689.91,-7735.55
+Resto UE,0,decreciente,0.02,medio,-42620.58,-35319.21,-7301.37
+Resto UE,0,decreciente,0.02,marginal,-28105.88,-21296.81,-6809.07
+Resto UE,0,decreciente,0.03,medio,-38868.71,-35396.86,-3471.85
+Resto UE,0,decreciente,0.03,marginal,-26013.48,-22778.76,-3234.72
+Resto UE,0,decreciente,0.04,medio,-36641.77,-34970.01,-1671.75
+Resto UE,0,decreciente,0.04,marginal,-24965.66,-23409.54,-1556.12
+Resto UE,0,constante,0.02,medio,-73029.31,-70829.48,-2199.83
+Resto UE,0,constante,0.02,marginal,-53050.93,-50868.92,-2182.02
+Resto UE,0,constante,0.03,medio,-68153.23,-67103.83,-1049.40
+Resto UE,0,constante,0.03,marginal,-49613.85,-48573.29,-1040.57
+Resto UE,0,constante,0.04,medio,-64138.46,-63631.55,-506.90
+Resto UE,0,constante,0.04,marginal,-46823.59,-46321.12,-502.47
+Resto UE,20,ninguno,0.02,medio,-28799.51,181956.68,-210756.19
+Resto UE,20,ninguno,0.02,marginal,75489.25,260902.52,-185413.27
+Resto UE,20,ninguno,0.03,medio,26918.49,148196.19,-121277.71
+Resto UE,20,ninguno,0.03,marginal,106966.34,213565.28,-106598.94
+Resto UE,20,ninguno,0.04,medio,51237.67,121784.63,-70546.95
+Resto UE,20,ninguno,0.04,marginal,114880.06,176832.05,-61951.99
+Resto UE,20,decreciente_mitad,0.02,medio,-4291.53,40932.89,-45224.42
+Resto UE,20,decreciente_mitad,0.02,marginal,24142.85,65358.86,-41216.01
+Resto UE,20,decreciente_mitad,0.03,medio,7437.90,33532.09,-26094.19
+Resto UE,20,decreciente_mitad,0.03,marginal,31212.22,54972.01,-23759.80
+Resto UE,20,decreciente_mitad,0.04,medio,12445.81,27664.36,-15218.55
+Resto UE,20,decreciente_mitad,0.04,marginal,32930.94,46775.49,-13844.55
+Resto UE,20,decreciente,0.02,medio,-2149.87,5989.48,-8139.35
+Resto UE,20,decreciente,0.02,marginal,7930.69,15551.12,-7620.43
+Resto UE,20,decreciente,0.03,medio,-81.48,4623.60,-4705.08
+Resto UE,20,decreciente,0.03,marginal,9183.03,13584.30,-4401.27
+Resto UE,20,decreciente,0.04,medio,775.38,3524.41,-2749.02
+Resto UE,20,decreciente,0.04,marginal,9427.16,11996.46,-2569.30
+Resto UE,20,constante,0.02,medio,2499.48,19542.52,-17043.04
+Resto UE,20,constante,0.02,marginal,19643.53,36519.52,-16876.00
+Resto UE,20,constante,0.03,medio,6814.36,16695.98,-9881.62
+Resto UE,20,constante,0.03,marginal,22756.26,32537.16,-9780.90
+Resto UE,20,constante,0.04,medio,8524.06,14314.60,-5790.54
+Resto UE,20,constante,0.04,marginal,23459.94,29189.24,-5729.30
+Resto UE,30,ninguno,0.02,medio,-33815.70,175207.01,-209022.71
+Resto UE,30,ninguno,0.02,marginal,58372.52,239357.45,-180984.94
+Resto UE,30,ninguno,0.03,medio,21813.43,154301.19,-132487.76
+Resto UE,30,ninguno,0.03,marginal,94950.78,209534.67,-114583.89
+Resto UE,30,ninguno,0.04,medio,52008.70,136819.56,-84810.85
+Resto UE,30,ninguno,0.04,marginal,111622.62,184886.65,-73264.03
+Resto UE,30,decreciente_mitad,0.02,medio,9610.17,68501.90,-58891.73
+Resto UE,30,decreciente_mitad,0.02,marginal,41259.59,93727.17,-52467.59
+Resto UE,30,decreciente_mitad,0.03,medio,24356.12,61775.01,-37418.88
+Resto UE,30,decreciente_mitad,0.03,marginal,50995.31,84289.52,-33294.22
+Resto UE,30,decreciente_mitad,0.04,medio,32069.52,56079.01,-24009.49
+Resto UE,30,decreciente_mitad,0.04,marginal,55045.90,76381.39,-21335.49
+Resto UE,30,decreciente,0.02,medio,13757.29,28231.64,-14474.35
+Resto UE,30,decreciente,0.02,marginal,26142.34,39350.18,-13207.84
+Resto UE,30,decreciente,0.03,medio,17055.19,26268.88,-9213.69
+Resto UE,30,decreciente,0.03,marginal,28238.40,36634.59,-8396.19
+Resto UE,30,decreciente,0.04,medio,18656.93,24579.32,-5922.39
+Resto UE,30,decreciente,0.04,marginal,28926.94,34316.68,-5389.74
+Resto UE,30,constante,0.02,medio,29228.39,58001.91,-28773.52
+Resto UE,30,constante,0.02,marginal,50086.67,78122.93,-28036.27
+Resto UE,30,constante,0.03,medio,34999.58,53387.33,-18387.76
+Resto UE,30,constante,0.03,marginal,54056.79,71954.50,-17897.70
+Resto UE,30,constante,0.04,medio,37512.18,49376.84,-11864.66
+Resto UE,30,constante,0.04,marginal,55086.99,66623.47,-11536.48
+Resto UE,40,ninguno,0.02,medio,-51231.32,122029.33,-173260.65
+Resto UE,40,ninguno,0.02,marginal,27735.79,169917.62,-142181.83
+Resto UE,40,ninguno,0.03,medio,-7710.03,113011.25,-120721.28
+Resto UE,40,ninguno,0.03,marginal,57138.04,155979.76,-98841.72
+Resto UE,40,ninguno,0.04,medio,20184.82,105057.29,-84872.47
+Resto UE,40,ninguno,0.04,marginal,74506.55,143836.73,-69330.18
+Resto UE,40,decreciente_mitad,0.02,medio,3065.88,74940.54,-71874.67
+Resto UE,40,decreciente_mitad,0.02,marginal,40709.21,101513.07,-60803.86
+Resto UE,40,decreciente_mitad,0.03,medio,20159.64,70378.98,-50219.35
+Resto UE,40,decreciente_mitad,0.03,marginal,52284.90,94667.71,-42382.82
+Resto UE,40,decreciente_mitad,0.04,medio,30918.14,66319.77,-35401.63
+Resto UE,40,decreciente_mitad,0.04,marginal,58840.56,88646.46,-29805.90
+Resto UE,40,decreciente,0.02,medio,19723.58,47985.81,-28262.23
+Resto UE,40,decreciente,0.02,marginal,38875.26,63432.62,-24557.36
+Resto UE,40,decreciente,0.03,medio,25936.74,45727.73,-19791.00
+Resto UE,40,decreciente,0.03,marginal,42992.14,60146.66,-17154.52
+Resto UE,40,decreciente,0.04,medio,29715.76,43697.24,-13981.49
+Resto UE,40,decreciente,0.04,marginal,45133.67,57223.07,-12089.40
+Resto UE,40,constante,0.02,medio,30277.16,72060.58,-41783.42
+Resto UE,40,constante,0.02,marginal,56252.34,95566.99,-39314.65
+Resto UE,40,constante,0.03,medio,38672.68,68094.22,-29421.55
+Resto UE,40,constante,0.03,marginal,62265.27,89877.64,-27612.37
+Resto UE,40,constante,0.04,medio,43631.10,64528.28,-20897.17
+Resto UE,40,constante,0.04,marginal,65245.77,84808.45,-19562.68
+Resto UE,50,ninguno,0.02,medio,-109808.55,49876.87,-159685.43
+Resto UE,50,ninguno,0.02,marginal,-45046.46,79975.88,-125022.33
+Resto UE,50,ninguno,0.03,medio,-74439.75,47819.39,-122259.14
+Resto UE,50,ninguno,0.03,marginal,-19329.21,76026.24,-95355.45
+Resto UE,50,ninguno,0.04,medio,-48452.01,45923.97,-94375.97
+Resto UE,50,ninguno,0.04,marginal,-905.98,72420.12,-73326.10
+Resto UE,50,decreciente_mitad,0.02,medio,-36062.62,38371.07,-74433.69
+Resto UE,50,decreciente_mitad,0.02,marginal,-421.94,59087.26,-59509.21
+Resto UE,50,decreciente_mitad,0.03,medio,-20183.58,37031.56,-57215.15
+Resto UE,50,decreciente_mitad,0.03,marginal,11057.62,56612.10,-45554.48
+Resto UE,50,decreciente_mitad,0.04,medio,-8546.11,35790.41,-44336.52
+Resto UE,50,decreciente_mitad,0.04,marginal,19184.98,54339.56,-35154.58
+Resto UE,50,decreciente,0.02,medio,-3544.58,30116.62,-33661.20
+Resto UE,50,decreciente,0.02,marginal,17232.69,44697.64,-27464.95
+Resto UE,50,decreciente,0.03,medio,3283.56,29246.11,-25962.55
+Resto UE,50,decreciente,0.03,marginal,22066.14,43155.33,-21089.19
+Resto UE,50,decreciente,0.04,medio,8249.61,28434.47,-20184.86
+Resto UE,50,decreciente,0.04,marginal,25407.26,41730.28,-16323.02
+Resto UE,50,constante,0.02,medio,-2547.12,38671.50,-41218.62
+Resto UE,50,constante,0.02,marginal,23658.44,58945.42,-35286.98
+Resto UE,50,constante,0.03,medio,5263.05,37363.83,-32100.78
+Resto UE,50,constante,0.03,marginal,29271.86,56580.34,-27308.48
+Resto UE,50,constante,0.04,medio,10958.95,36148.58,-25189.63
+Resto UE,50,constante,0.04,marginal,33105.23,54401.34,-21296.11
+Resto del mundo,0,ninguno,0.02,medio,-271128.73,-126271.20,-144857.54
+Resto del mundo,0,ninguno,0.02,marginal,-146079.00,-21925.70,-124153.29
+Resto del mundo,0,ninguno,0.03,medio,-197624.94,-129020.67,-68604.27
+Resto del mundo,0,ninguno,0.03,marginal,-107323.80,-48585.76,-58738.04
+Resto del mundo,0,ninguno,0.04,medio,-160070.39,-127162.16,-32908.23
+Resto del mundo,0,ninguno,0.04,marginal,-91250.56,-63104.27,-28146.29
+Resto del mundo,0,decreciente_mitad,0.02,medio,-144296.52,-88951.89,-55344.63
+Resto del mundo,0,decreciente_mitad,0.02,marginal,-86390.88,-37720.22,-48670.66
+Resto del mundo,0,decreciente_mitad,0.03,medio,-113890.67,-87624.86,-26265.82
+Resto del mundo,0,decreciente_mitad,0.03,marginal,-69439.68,-46366.93,-23072.74
+Resto del mundo,0,decreciente_mitad,0.04,medio,-97379.14,-84754.69,-12624.44
+Resto del mundo,0,decreciente_mitad,0.04,marginal,-61565.55,-50488.09,-11077.46
+Resto del mundo,0,decreciente,0.02,medio,-80879.91,-60516.07,-20363.84
+Resto del mundo,0,decreciente,0.02,marginal,-52456.99,-34143.14,-18313.85
+Resto del mundo,0,decreciente,0.03,medio,-68360.86,-58680.75,-9680.11
+Resto del mundo,0,decreciente,0.03,marginal,-45069.28,-36373.79,-8695.49
+Resto del mundo,0,decreciente,0.04,medio,-61065.44,-56405.53,-4659.92
+Resto del mundo,0,decreciente,0.04,marginal,-41207.80,-37026.67,-4181.13
+Resto del mundo,0,constante,0.02,medio,-110125.80,-100143.94,-9981.86
+Resto del mundo,0,constante,0.02,marginal,-79192.92,-69477.15,-9715.76
+Resto del mundo,0,constante,0.03,medio,-98537.57,-93774.64,-4762.92
+Resto del mundo,0,constante,0.03,marginal,-71152.48,-66520.24,-4632.24
+Resto del mundo,0,constante,0.04,medio,-90141.25,-87840.02,-2301.23
+Resto del mundo,0,constante,0.04,marginal,-65532.35,-63296.01,-2236.34
+Resto del mundo,20,ninguno,0.02,medio,-113121.99,63362.34,-176484.33
+Resto del mundo,20,ninguno,0.02,marginal,-8833.23,142308.19,-151141.42
+Resto del mundo,20,ninguno,0.03,medio,-51844.70,49743.25,-101587.95
+Resto del mundo,20,ninguno,0.03,marginal,28203.15,115112.34,-86909.19
+Resto del mundo,20,ninguno,0.04,medio,-20105.33,39010.41,-59115.74
+Resto del mundo,20,ninguno,0.04,marginal,43537.06,94057.84,-50520.78
+Resto del mundo,20,decreciente_mitad,0.02,medio,-50038.51,22788.35,-72826.86
+Resto del mundo,20,decreciente_mitad,0.02,marginal,-1660.11,62457.79,-64117.90
+Resto del mundo,20,decreciente_mitad,0.03,medio,-24979.74,17031.67,-42011.41
+Resto del mundo,20,decreciente_mitad,0.03,marginal,13991.67,50938.63,-36946.96
+Resto del mundo,20,decreciente_mitad,0.04,medio,-12015.81,12482.13,-24497.94
+Resto del mundo,20,decreciente_mitad,0.04,marginal,20424.04,41945.31,-21521.27
+Resto del mundo,20,decreciente,0.02,medio,-23911.50,4931.66,-28843.16
+Resto del mundo,20,decreciente,0.02,marginal,-68.13,25943.82,-26011.95
+Resto del mundo,20,decreciente,0.03,medio,-14019.71,2646.78,-16666.49
+Resto del mundo,20,decreciente,0.03,marginal,6272.25,21285.91,-15013.66
+Resto del mundo,20,decreciente,0.04,medio,-8893.99,840.27,-9734.26
+Resto del mundo,20,decreciente,0.04,marginal,8856.73,17615.94,-8759.21
+Resto del mundo,20,constante,0.02,medio,-26470.75,9371.73,-35842.48
+Resto del mundo,20,constante,0.02,marginal,2661.82,37439.52,-34777.70
+Resto del mundo,20,constante,0.03,medio,-14442.09,6345.66,-20787.75
+Resto del mundo,20,constante,0.03,marginal,11419.16,31571.28,-20152.13
+Resto del mundo,20,constante,0.04,medio,-8277.56,3907.31,-12184.87
+Resto del mundo,20,constante,0.04,marginal,15015.40,26817.39,-11801.99
+Resto del mundo,30,ninguno,0.02,medio,-99189.39,80189.95,-179379.34
+Resto del mundo,30,ninguno,0.02,marginal,-7001.18,144340.39,-151341.57
+Resto del mundo,30,ninguno,0.03,medio,-41931.89,71829.07,-113760.96
+Resto del mundo,30,ninguno,0.03,marginal,31205.46,127062.55,-95857.09
+Resto del mundo,30,ninguno,0.04,medio,-8151.69,64716.34,-72868.03
+Resto del mundo,30,ninguno,0.04,marginal,51462.22,112783.44,-61321.21
+Resto del mundo,30,decreciente_mitad,0.02,medio,-35065.84,48181.74,-83247.58
+Resto del mundo,30,decreciente_mitad,0.02,marginal,12969.66,84739.69,-71770.02
+Resto del mundo,30,decreciente_mitad,0.03,medio,-9126.54,43775.02,-52901.56
+Resto del mundo,30,decreciente_mitad,0.03,marginal,30380.10,75923.23,-45543.13
+Resto del mundo,30,decreciente_mitad,0.04,medio,6046.82,39997.74,-33950.92
+Resto del mundo,30,decreciente_mitad,0.04,marginal,39380.99,68568.20,-29187.21
+Resto del mundo,30,decreciente,0.02,medio,-7680.43,29615.81,-37296.24
+Resto del mundo,30,decreciente,0.02,marginal,18311.10,51109.58,-32798.48
+Resto del mundo,30,decreciente,0.03,medio,3608.16,27348.20,-23740.04
+Resto del mundo,30,decreciente,0.03,marginal,25871.96,46717.17,-20845.21
+Resto del mundo,30,decreciente,0.04,medio,10127.26,25387.25,-15259.99
+Resto del mundo,30,decreciente,0.04,marginal,29633.15,43012.17,-13379.01
+Resto del mundo,30,constante,0.02,medio,-1973.09,43133.31,-45106.39
+Resto del mundo,30,constante,0.02,marginal,30038.21,72655.46,-42617.25
+Resto del mundo,30,constante,0.03,medio,10806.57,39651.30,-28844.74
+Resto del mundo,30,constante,0.03,marginal,39104.50,66311.08,-27206.58
+Resto del mundo,30,constante,0.04,medio,17999.98,36624.25,-18624.27
+Resto del mundo,30,constante,0.04,marginal,43359.09,60896.49,-17537.40
+Resto del mundo,40,ninguno,0.02,medio,-108759.79,50532.11,-159291.90
+Resto del mundo,40,ninguno,0.02,marginal,-29792.67,98420.41,-128213.08
+Resto del mundo,40,ninguno,0.03,medio,-63690.75,47399.85,-111090.59
+Resto del mundo,40,ninguno,0.03,marginal,1157.33,90368.36,-89211.04
+Resto del mundo,40,ninguno,0.04,medio,-33601.34,44588.04,-78189.38
+Resto del mundo,40,ninguno,0.04,marginal,20720.39,83367.48,-62647.09
+Resto del mundo,40,decreciente_mitad,0.02,medio,-48498.15,37467.98,-85966.13
+Resto del mundo,40,decreciente_mitad,0.02,marginal,-1033.93,69542.13,-70576.06
+Resto del mundo,40,decreciente_mitad,0.03,medio,-24690.61,35409.75,-60100.36
+Resto del mundo,40,decreciente_mitad,0.03,marginal,15328.76,64551.17,-49222.41
+Resto del mundo,40,decreciente_mitad,0.04,medio,-8848.51,33551.59,-42400.11
+Resto del mundo,40,decreciente_mitad,0.04,marginal,25536.74,60180.30,-34643.56
+Resto del mundo,40,decreciente,0.02,medio,-17309.06,28175.12,-45484.18
+Resto del mundo,40,decreciente,0.02,marginal,12017.11,50073.78,-38056.67
+Resto del mundo,40,decreciente,0.03,medio,-5033.05,26832.75,-31865.81
+Resto del mundo,40,decreciente,0.03,marginal,20408.96,47004.39,-26595.44
+Resto del mundo,40,decreciente,0.04,medio,3087.36,25613.60,-22526.24
+Resto del mundo,40,decreciente,0.04,marginal,25540.55,44294.86,-18754.32
+Resto del mundo,40,constante,0.02,medio,-14168.50,36925.67,-51094.17
+Resto del mundo,40,constante,0.02,marginal,19858.58,65704.38,-45845.81
+Resto del mundo,40,constante,0.03,medio,-1046.46,35002.54,-36049.00
+Resto del mundo,40,constante,0.03,marginal,29193.43,61434.41,-32240.98
+Resto del mundo,40,constante,0.04,medio,7600.17,33255.85,-25655.67
+Resto del mundo,40,constante,0.04,marginal,34781.58,57654.45,-22872.88
+Resto del mundo,50,ninguno,0.02,medio,-163149.04,13424.07,-176573.11
+Resto del mundo,50,ninguno,0.02,marginal,-98386.94,43523.07,-141910.02
+Resto del mundo,50,ninguno,0.03,medio,-122756.84,12963.45,-135720.29
+Resto del mundo,50,ninguno,0.03,marginal,-67646.30,41170.29,-108816.60
+Resto del mundo,50,ninguno,0.04,medio,-92646.58,12538.31,-105184.89
+Resto del mundo,50,ninguno,0.04,marginal,-45100.55,39034.47,-84135.02
+Resto del mundo,50,decreciente_mitad,0.02,medio,-87970.79,11398.30,-99369.09
+Resto del mundo,50,decreciente_mitad,0.02,marginal,-46412.01,34116.51,-80528.52
+Resto del mundo,50,decreciente_mitad,0.03,medio,-65582.06,11057.95,-76640.00
+Resto del mundo,50,decreciente_mitad,0.03,marginal,-29463.88,32483.88,-61947.76
+Resto del mundo,50,decreciente_mitad,0.04,medio,-48851.50,10741.99,-59593.49
+Resto del mundo,50,decreciente_mitad,0.04,marginal,-17050.17,30995.70,-48045.87
+Resto del mundo,50,decreciente,0.02,medio,-45205.37,9779.56,-54984.92
+Resto del mundo,50,decreciente,0.02,marginal,-17810.42,27131.28,-44941.70
+Resto del mundo,50,decreciente,0.03,medio,-33015.29,9526.76,-42542.05
+Resto del mundo,50,decreciente,0.03,marginal,-8670.50,26002.91,-34673.41
+Resto del mundo,50,decreciente,0.04,medio,-23889.94,9290.70,-33180.65
+Resto del mundo,50,decreciente,0.04,marginal,-1998.83,24969.58,-26968.42
+Resto del mundo,50,constante,0.02,medio,-48498.67,11449.74,-59948.41
+Resto del mundo,50,constante,0.02,marginal,-16480.62,33727.05,-50207.66
+Resto del mundo,50,constante,0.03,medio,-35820.45,11118.47,-46938.92
+Resto del mundo,50,constante,0.03,marginal,-6972.86,32174.26,-39147.11
+Resto del mundo,50,constante,0.04,medio,-26217.69,10810.06,-37027.75
+Resto del mundo,50,constante,0.04,marginal,-1.12,30754.98,-30756.10
+España,0,ninguno,0.02,medio,-115389.43,51410.51,-166799.95
+España,0,ninguno,0.02,marginal,-143776.54,27723.40,-171499.95
+España,0,ninguno,0.03,medio,-88290.08,-9387.15,-78902.93
+España,0,ninguno,0.03,marginal,-108789.03,-27646.40,-81142.63
+España,0,ninguno,0.04,medio,-82978.98,-45175.79,-37803.19
+España,0,ninguno,0.04,marginal,-98601.53,-59717.35,-38884.18
+España,20,ninguno,0.02,medio,62851.89,267022.46,-204170.57
+España,20,ninguno,0.02,marginal,39177.66,249101.24,-209923.58
+España,20,ninguno,0.03,medio,96026.64,213416.73,-117390.08
+España,20,ninguno,0.03,marginal,77855.25,198577.52,-120722.26
+España,20,ninguno,0.04,medio,104004.52,172236.66,-68232.14
+España,20,ninguno,0.04,marginal,89557.28,159740.54,-70183.26
+España,30,ninguno,0.02,medio,50391.50,276272.67,-225881.17
+España,30,ninguno,0.02,marginal,29464.17,261710.10,-232245.93
+España,30,ninguno,0.03,medio,97904.24,241086.38,-143182.13
+España,30,ninguno,0.03,marginal,81301.59,228548.02,-147246.43
+España,30,ninguno,0.04,medio,120461.25,212127.10,-91665.85
+España,30,ninguno,0.04,marginal,106928.50,201215.55,-94287.06
+España,40,ninguno,0.02,medio,-46094.39,204286.44,-250380.83
+España,40,ninguno,0.02,marginal,-64020.44,193415.49,-257435.93
+España,40,ninguno,0.03,medio,12039.41,187016.18,-174976.77
+España,40,ninguno,0.03,marginal,-2681.53,177262.04,-179943.58
+España,40,ninguno,0.04,medio,48542.63,171927.04,-123384.41
+España,40,ninguno,0.04,marginal,36211.24,163123.85,-126912.61
+España,50,ninguno,0.02,medio,-173980.63,105276.24,-279256.88
+España,50,ninguno,0.02,marginal,-188682.05,98443.57,-287125.63
+España,50,ninguno,0.03,medio,-114569.74,100586.40,-215156.14
+España,50,ninguno,0.03,marginal,-127080.19,94183.26,-221263.45
+España,50,ninguno,0.04,medio,-70844.91,96262.14,-167107.05
+España,50,ninguno,0.04,marginal,-81638.17,90247.34,-171885.51
