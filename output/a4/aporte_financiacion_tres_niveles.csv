@@ -1,0 +1,43 @@
+variable,grupo,nivel_ajuste,dif,ee,n_grupo,media_grupo,media_nativos
+irpf_cotiz_trab,Resto UE,bruto,-89.788,239.897,1567,4234.374,4324.162
+irpf_cotiz_trab,Resto del mundo,bruto,-1758.187,103.367,6366,2565.975,4324.162
+irpf_cotiz_trab,Resto UE,edad y sexo,-1511.136,232.179,1567,4234.374,4324.162
+irpf_cotiz_trab,Resto del mundo,edad y sexo,-2487.292,101.084,6366,2565.975,4324.162
+irpf_cotiz_trab,Resto UE,completo,-1509.540,224.090,1567,4234.374,4324.162
+irpf_cotiz_trab,Resto del mundo,completo,-2140.255,100.155,6366,2565.975,4324.162
+cotiz_empresa,Resto UE,bruto,631.679,153.156,1567,3742.583,3110.904
+cotiz_empresa,Resto del mundo,bruto,-142.857,76.902,6366,2968.047,3110.904
+cotiz_empresa,Resto UE,edad y sexo,-905.175,136.864,1567,3742.583,3110.904
+cotiz_empresa,Resto del mundo,edad y sexo,-1311.118,70.219,6366,2968.047,3110.904
+cotiz_empresa,Resto UE,completo,-905.237,132.673,1567,3742.583,3110.904
+cotiz_empresa,Resto del mundo,completo,-1143.278,67.867,6366,2968.047,3110.904
+iva,Resto UE,bruto,-420.941,47.886,1567,1822.086,2243.027
+iva,Resto del mundo,bruto,-825.796,20.961,6366,1417.230,2243.027
+iva,Resto UE,edad y sexo,-496.976,47.753,1567,1822.086,2243.027
+iva,Resto del mundo,edad y sexo,-843.111,20.194,6366,1417.230,2243.027
+iva,Resto UE,completo,-515.249,49.936,1567,1822.086,2243.027
+iva,Resto del mundo,completo,-818.646,19.972,6366,1417.230,2243.027
+especiales,Resto UE,bruto,-174.017,17.223,1567,861.864,1035.881
+especiales,Resto del mundo,bruto,-439.037,8.157,6366,596.844,1035.881
+especiales,Resto UE,edad y sexo,-205.562,17.228,1567,861.864,1035.881
+especiales,Resto del mundo,edad y sexo,-444.230,7.916,6366,596.844,1035.881
+especiales,Resto UE,completo,-211.552,18.664,1567,861.864,1035.881
+especiales,Resto del mundo,completo,-435.590,7.805,6366,596.844,1035.881
+vivienda_ibi,Resto UE,bruto,-151.801,14.376,1567,298.287,450.088
+vivienda_ibi,Resto del mundo,bruto,-293.517,6.615,6366,156.571,450.088
+vivienda_ibi,Resto UE,edad y sexo,-147.613,13.599,1567,298.287,450.088
+vivienda_ibi,Resto del mundo,edad y sexo,-255.930,6.395,6366,156.571,450.088
+vivienda_ibi,Resto UE,completo,-146.179,13.477,1567,298.287,450.088
+vivienda_ibi,Resto del mundo,completo,-243.858,6.344,6366,156.571,450.088
+sociedades_capital,Resto UE,bruto,357.299,198.179,1567,1779.585,1422.286
+sociedades_capital,Resto del mundo,bruto,-504.359,78.222,6366,917.927,1422.286
+sociedades_capital,Resto UE,edad y sexo,2.675,196.500,1567,1779.585,1422.286
+sociedades_capital,Resto del mundo,edad y sexo,-608.355,78.398,6366,917.927,1422.286
+sociedades_capital,Resto UE,completo,11.474,195.801,1567,1779.585,1422.286
+sociedades_capital,Resto del mundo,completo,-489.879,77.246,6366,917.927,1422.286
+ingresos,Resto UE,bruto,152.431,476.087,1567,14574.344,14421.913
+ingresos,Resto del mundo,bruto,-3963.755,210.124,6366,10458.158,14421.913
+ingresos,Resto UE,edad y sexo,-3263.787,453.426,1567,14574.344,14421.913
+ingresos,Resto del mundo,edad y sexo,-5950.036,195.453,6366,10458.158,14421.913
+ingresos,Resto UE,completo,-3276.283,448.414,1567,14574.344,14421.913
+ingresos,Resto del mundo,completo,-5271.505,186.846,6366,10458.158,14421.913
