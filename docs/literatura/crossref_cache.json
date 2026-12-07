@@ -215,6 +215,15 @@
   "revista": "Technological Forecasting and Social Change",
   "consulta": "2026-12-07"
  },
+ "10.1017/9781108626286": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Does Immigration Increase Crime?",
+  "primer_autor": "Fasani",
+  "anio": 2019,
+  "revista": "",
+  "consulta": "2026-12-07"
+ },
  "10.1086/209979": {
   "existe": true,
   "registro": "Crossref",
@@ -268,6 +277,15 @@
   "anio": 2025,
   "revista": "Journal of Labor Economics",
   "consulta": "2026-12-05"
+ },
+ "10.1093/aler/ahr019": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Does Immigration Cause Crime? Evidence from Spain",
+  "primer_autor": "Alonso-Borrego",
+  "anio": 2012,
+  "revista": "American Law and Economics Review",
+  "consulta": "2026-12-07"
  },
  "10.1093/ej/ueab009": {
   "existe": true,
@@ -413,6 +431,15 @@
   "revista": "Journal of the European Economic Association",
   "consulta": "2026-10-19"
  },
+ "10.1111/j.1542-4774.2012.01085.x": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Do Immigrants Cause Crime?",
+  "primer_autor": "Bianchi",
+  "anio": 2012,
+  "revista": "Journal of the European Economic Association",
+  "consulta": "2026-12-07"
+ },
  "10.1111/joes.12300": {
   "existe": true,
   "registro": "Crossref",
@@ -440,6 +467,15 @@
   "revista": "Science",
   "consulta": "2026-12-07"
  },
+ "10.1146/annurev-criminol-032317-092026": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Immigration and Crime: Assessing a Contentious Issue",
+  "primer_autor": "Ousey",
+  "anio": 2018,
+  "revista": "Annual Review of Criminology",
+  "consulta": "2026-12-07"
+ },
  "10.1162/003355303322552810": {
   "existe": true,
   "registro": "Crossref",
@@ -457,6 +493,15 @@
   "anio": 2003,
   "revista": "Review of Economics and Statistics",
   "consulta": "2026-10-19"
+ },
+ "10.1162/REST_a_00337": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Crime and Immigration: Evidence from Large Immigrant Waves",
+  "primer_autor": "Bell",
+  "anio": 2013,
+  "revista": "The Review of Economics and Statistics",
+  "consulta": "2026-12-07"
  },
  "10.1162/REST_a_00363": {
   "existe": true,
@@ -485,6 +530,15 @@
   "revista": "ILR Review",
   "consulta": "2026-12-07"
  },
+ "10.1257/aer.20150355": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Clicking on Heaven’s Door: The Effect of Immigrant Legalization on Crime",
+  "primer_autor": "Pinotti",
+  "anio": 2017,
+  "revista": "American Economic Review",
+  "consulta": "2026-12-07"
+ },
  "10.1257/aer.20181047": {
   "existe": true,
   "registro": "Crossref",
@@ -502,6 +556,15 @@
   "anio": 2009,
   "revista": "American Economic Journal: Applied Economics",
   "consulta": "2026-10-19"
+ },
+ "10.1257/app.20140039": {
+  "existe": true,
+  "registro": "Crossref",
+  "titulo": "Legal Status and the Criminal Activity of Immigrants",
+  "primer_autor": "Mastrobuoni",
+  "anio": 2015,
+  "revista": "American Economic Journal: Applied Economics",
+  "consulta": "2026-12-07"
  },
  "10.1257/app.20150114": {
   "existe": true,

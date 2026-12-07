@@ -27,7 +27,17 @@ FAMILIAS = {"77169": "MNP: nacimientos por país de nacimiento (España/Extranje
             "58930": "MNP: nacimientos por país de nacimiento de la madre",
             "1407": "IDB: indicador coyuntural de fecundidad según orden del nacimiento y nacionalidad (española/extranjera) de la madre",
             "29293": "IDB: tasas de fecundidad según nacionalidad (española/extranjera) y grupo de edad de la madre"}
-DELITO: dict[str, tuple[str, str, str]] = {}
+LIC_EST = "Eurostat: reutilización libre citando la fuente (Decisión 2011/833/UE; https://ec.europa.eu/eurostat/about-us/policies/copyright)"
+DELITO: dict[str, tuple[str, str, str]] = {
+    "ine_t25645.csv": (T.format("25645"), LIC_INE, "INE, Estadística de la Población Condenada Adulta, tabla 25645: personas condenadas según "
+                                                    "sexo, edad y nacionalidad"),
+    "ine_t49050.csv": (T.format("49050"), LIC_INE, "INE, Población Condenada Adulta, tabla 49050: delitos según tipo y nacionalidad"),
+    "ine_t26024.csv": (T.format("26024"), LIC_INE, "INE, Población Condenada Adulta, tabla 26024: delitos según lugar de condena y nacionalidad"),
+    "ine_t25721.csv": (T.format("25721"), LIC_INE, "INE, Población Condenada Menor de Edad, tabla 25721: menores condenados según sexo, edad "
+                                                    "y nacionalidad"),
+    "crim_pris_ctz.csv.gz": ("https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/crim_pris_ctz?format=SDMX-CSV&compressed=true",
+                             LIC_EST, "Eurostat crim_pris_ctz: población reclusa por nacionalidad (nacionales y extranjeros)"),
+}
 
 
 def _bajar(url, nombre, lic, ed, desc) -> int:

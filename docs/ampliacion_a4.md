@@ -162,6 +162,66 @@ la literatura.
 población extranjera. Desfavorable: la diferencia persiste a igual edad y sexo, o se concentra en tipos de delito graves. Las dos se
 publican con la misma difusión.
 
+### 11.1 Resultado (a posteriori (A4), 2026-12-07)
+
+Script `src/m1/a4_11_delincuencia.py`; salidas `output/a4/delincuencia_*.csv`; cifras `A4_B11_*`. Unidad: personas condenadas en
+sentencia firme inscritas en el año por 1.000 residentes de 18 y más años (ECP, media del 1 de enero de t y t+1), por
+**nacionalidad** (la estadística de condenados no publica el país de nacimiento: es la única dimensión de origen disponible y se dice).
+La gran mayoría de los residentes de cualquier nacionalidad no es condenada en un año: con la tasa bruta de los extranjeros,
+{{A4_B11_TASA_BRUTA_EXTRANJERA_2025}} por 1.000, más del 98 % no lo es; las cifras son agregados de registros, no rasgos de nadie.
+
+- **Tres niveles (2025).** Bruto: cociente extranjeros/españoles {{A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025}}. A igual edad y sexo:
+  {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}}. Además por provincia (factor de los delitos por lugar de condena, supuesto de
+  separabilidad): {{A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025}}. Renta y educación: NO ESTIMABLE (no hay cruce público). La edad y el
+  sexo explican cerca de la mitad del exceso bruto; la provincia casi nada.
+- **Medida (C2).** Con 0-20 % de condenados extranjeros no residentes y 0-20 % de residentes extranjeros no empadronados, el cociente
+  a igual edad y sexo queda entre {{A4_B11_COCIENTE_EST_COTAS_2025}} (cota superior, sin corrección) y la cota inferior del
+  intervalo de esa cifra.
+- **Variación interna.** A igual edad y sexo: Asia {{A4_B11_COCIENTE_EST_ASIA_2025}}, UE-27 sin España
+  {{A4_B11_COCIENTE_EST_UE_27_SIN_ESPANA_2025}}, resto de Europa {{A4_B11_COCIENTE_EST_RESTO_DE_EUROPA_2025}}, América
+  {{A4_B11_COCIENTE_EST_AMERICA_2025}}, África {{A4_B11_COCIENTE_EST_AFRICA_2025}}. Entre provincias (bruto) la mediana es
+  {{A4_B11_COCIENTE_PROV_MEDIANA_2025}}, con amplia dispersión.
+- **Evolución.** A igual edad y sexo, el cociente pasa de {{A4_B11_SERIE_COCIENTE_EST_2013}} en 2013 a
+  {{A4_B11_SERIE_COCIENTE_EST_2025}} en 2025, mientras el peso de los extranjeros entre los adultos sube de
+  {{A4_B11_PESO_EXT_ADULTOS_2013}} % a {{A4_B11_PESO_EXT_ADULTOS_2025}} % y la tasa total de condenados de
+  {{A4_B11_TASA_TOTAL_2013}} a {{A4_B11_TASA_TOTAL_2025}} por 1.000 (la de los españoles también sube, de
+  {{A4_B11_SERIE_TASA_EST_ESPANOLA_2013}} a {{A4_B11_SERIE_TASA_EST_ESPANOLA_2025}}). Correlación entre años del peso y la tasa total:
+  {{A4_B11_CORR_PESO_TASA_TOTAL}} (serie corta con tendencias comunes; C4, no causal). La serie de condenados por nacionalidad del INE
+  con esta desagregación empieza en 2013: 2008-2012 queda sin cubrir (desviación del plan).
+- **Tipo de delito (bruto, delitos condenados).** Total {{A4_B11_TIPO_TOTAL_COCIENTE_2025}}; homicidio {{A4_B11_TIPO_1_COCIENTE_2025}};
+  lesiones {{A4_B11_TIPO_3_COCIENTE_2025}}; libertad sexual {{A4_B11_TIPO_8_COCIENTE_2025}}; patrimonio
+  {{A4_B11_TIPO_13_COCIENTE_2025}}; seguridad colectiva (incluye tráfico) {{A4_B11_TIPO_17_COCIENTE_2025}}; falsedades
+  {{A4_B11_TIPO_18_COCIENTE_2025}} (el más alto; incluye falsedad documental); relaciones familiares
+  {{A4_B11_TIPO_12_COCIENTE_2025}}. La estadística no cruza tipo con edad: el ajuste por edad y sexo del total no se traslada a cada
+  tipo sin un supuesto que no se hace.
+- **Menores de 14 a 17 años.** Bruto {{A4_B11_MENORES_COCIENTE_BRUTO_2025}}; a igual sexo {{A4_B11_MENORES_COCIENTE_SEXO_2025}}.
+- **Prisión, comparación europea (Eurostat, C1).** En España los extranjeros son el {{A4_B11_PRISION_PESO_EXT_ES_2024}} % de los
+  reclusos; el cociente de tasas de reclusión extranjeros/nacionales es {{A4_B11_PRISION_COCIENTE_ES_2024}}, en la mediana de los
+  países europeos con dato (intervalo de la cifra). Los reclusos incluyen preventivos y no residentes, y la prisión preventiva depende
+  del arraigo, lo que sesga hacia arriba el cociente de los extranjeros en todos los países.
+- **Direcciones de los sesgos que no se cuantifican.** Nacionalidad en lugar de nacimiento (los nacionalizados, probablemente con
+  tasas menores, cuentan como españoles: sesgo probable hacia arriba del cociente frente a una clasificación por nacimiento); condena
+  frente a delito (denuncia, detención, prisión preventiva y conformidad pueden pesar distinto según el arraigo: dirección probable
+  hacia arriba; la menor denuncia de delitos entre personas en situación irregular iría en la otra dirección); lugar de condena
+  frente a residencia; victimización y detenidos (Interior) NO ESTIMABLE en esta ampliación.
+- **Causal: NO ESTIMABLE con un diseño propio.** La literatura con identificación está en docs/literatura/delincuencia.md (7 fichas
+  VERIFICADAS por el verificador y la metodología del INE).
+
+### 11.2 Afirmaciones del debate (formato de la fase 6; veredictos a posteriori (A4))
+
+| # | Afirmación | Dirección | Veredicto | Base |
+|---|---|---|---|---|
+| D1 | «Los extranjeros están sobrerrepresentados entre los condenados» | desfavorable | se sostiene con matices | Cociente bruto {{A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025}} y a igual edad y sexo {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}}, por encima de 1 incluso en la cota inferior de medida; matices: por nacionalidad, condenas y no delitos, la edad y el sexo explican cerca de la mitad del exceso y hay mucha variación por grupo (Asia {{A4_B11_COCIENTE_EST_ASIA_2025}}). |
+| D2 | «La diferencia se explica solo por la edad y el sexo» | favorable | incorrecta | A igual edad y sexo el cociente baja a {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}}, no a 1; con supuestos de medida generosos sigue por encima de 1 (11.1). Que el resto se deba a renta, educación, estatus legal o sesgos de registro no se puede saber con datos públicos. |
+| D3 | «La llegada de inmigrantes ha disparado la delincuencia en España» | desfavorable | no se puede saber (causal); la serie descriptiva no la apoya | Sin diseño propio. Descriptivamente, el cociente a igual edad y sexo baja de {{A4_B11_SERIE_COCIENTE_EST_2013}} a {{A4_B11_SERIE_COCIENTE_EST_2025}} mientras crece el peso de los extranjeros, y la tasa de los españoles también sube. La literatura con España (Alonso-Borrego et al., 2012) halla una relación explicada por la composición de capital humano y un aumento menor que en países comparables. |
+| D4 | «Los inmigrantes delinquen menos que los nativos» | favorable | incorrecta (para el agregado de condenas en España) | El cociente es mayor que 1 en los tres niveles para el conjunto de los extranjeros; solo el grupo de Asia queda por debajo de 1 a igual edad y sexo. El metaanálisis de Ousey y Kubrin (2018), con una asociación débil y negativa, es de EE. UU. y de efectos de la inmigración sobre la delincuencia total, no de tasas individuales en España. |
+| D5 | «Los extranjeros cometen sobre todo delitos graves y violentos» | desfavorable | engañosa | Los cocientes de homicidio ({{A4_B11_TIPO_1_COCIENTE_2025}}), lesiones ({{A4_B11_TIPO_3_COCIENTE_2025}}) y libertad sexual ({{A4_B11_TIPO_8_COCIENTE_2025}}) son del orden del total ({{A4_B11_TIPO_TOTAL_COCIENTE_2025}}); el mayor es el de falsedades ({{A4_B11_TIPO_18_COCIENTE_2025}}). La composición por tipo de delito es parecida a la de los españoles (output/a4/delincuencia_tipos.csv). Todo bruto: no hay cruce de tipo y edad. |
+| D6 | «España tiene una proporción de extranjeros en prisión excepcional en Europa» | desfavorable | incorrecta (en términos relativos) | El cociente de tasas de reclusión ({{A4_B11_PRISION_COCIENTE_ES_2024}}) está en la mediana europea; el peso de los extranjeros entre los reclusos ({{A4_B11_PRISION_PESO_EXT_ES_2024}} %) es alto porque también lo es su peso en la población. |
+| D7 | «Dar estatus legal a los inmigrantes reduce su delincuencia» | favorable (a una política) | se sostiene con matices | Evidencia identificada en Italia (Mastrobuoni y Pinotti, 2015; Pinotti, 2017) y en el Reino Unido según el acceso al empleo legal (Bell et al., 2013); validez media para España; M1 no lo estima. |
+| D8 | «Los menores extranjeros tienen tasas de condena mucho mayores» | desfavorable | se sostiene con matices | Cociente {{A4_B11_MENORES_COCIENTE_BRUTO_2025}} bruto y {{A4_B11_MENORES_COCIENTE_SEXO_2025}} a igual sexo, menor que el de los adultos; no se distingue a los menores no acompañados (no hay dato público) y la población de referencia es la empadronada. |
+
+Ninguna conclusión publicada de M1 trataba la delincuencia: el bloque 11 no pone en duda nada publicado.
+
 ## 12. Bloque 12 · Análisis multidimensional como economista (añadido el 07-12-2026, 18:18 UTC)
 
 **Tabla de síntesis por dimensión.** Empleo; salarios; cuentas públicas estáticas y de ciclo vital; servicios públicos (uso y aporte);
