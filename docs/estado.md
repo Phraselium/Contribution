@@ -118,3 +118,36 @@ documento). Resuelve los dos puntos del «Siguiente» anterior.
   docs/reproduccion_20261205_cifras_cambiadas.csv (5 de año en la ECP, 9 de valor, 1 de descripción); ningún veredicto cambia.
 - Siguen fuera del repositorio y sin registrar los datos nuevos que no son revisión (EPA del 3T 2026; ediciones mensuales de SEPE,
   IMV, pensionistas y SISLE).
+
+## Ampliación A2 (a posteriori, 07-12-2026)
+Encargo de Borja («Sí» a abrir una ampliación de M1), transmitido por el coordinador. Plan registrado antes de calcular en
+docs/ampliacion_a2.md (decisión D17). Rama claude/m1-contribucion-origen, un commit por bloque.
+- **B1 · Datos nuevos.** Se registran la EPA del 3T 2026 y las ediciones mensuales de SEPE, IMV, pensionistas y SISLE, más índices
+  y pasarelas de automatización y cuatro tablas de Eurostat (data/raw/a2; sha256 en data/fuentes.csv). Script src/m1/a2_1_datos.py.
+- **B2 · Sectores.** EPA 2008-2026 por rama y ocupación (1 dígito), en tres niveles; contribución al empleo creado; afiliación por
+  sección y provincia; brechas salariales de la EES por sector y ocupación (a2_2).
+- **B3 · Concentración.** Duncan con su valor por reparto aleatorio, Krugman, HHI y LQ; mapas; variación interna por origen,
+  estudios y años de residencia (a2_3).
+- **B4 · Automatización.** Índices OIT 2025, Eloundou, Webb y Frey-Osborne pasados a la CNO-11; EPA 2025 en tres niveles; contraste
+  con la EES 2022; uso de robots e IA por sector (Eurostat) (a2_4).
+- **B5 · Fichas.** 18 fichas (docs/literatura/a2_automatizacion_politicas.md: 15 VERIFICADA, 3 sin DOI) y sección 4 de
+  docs/bibliografia_autoridad.md.
+- **B6 · Escenarios.** Reserva nativa, subidas salariales con elasticidades de 0,1, 0,25 y 0,5, y demografía; nueve afirmaciones con
+  veredicto (a2_6).
+- **B7 · Documento.**
+  - Parte II del documento.
+  - Figuras (a2_7) y cuatro pestañas A2 en tablas_m1.xlsx.
+  - tests/test_a2.py (12 tests).
+  - `make all` ejecuta m1_a2 antes de m1_f7.
+  - Preguntas nuevas en docs/brief_revisores.md.
+- **Capas y cifras.** Solo C1 y C4; ninguna cifra anterior cambia. La comprobación es que las filas no A2 de output/cifras_clave.csv
+  sean iguales a las de 96f3c98.
+- **NO ESTIMABLE.**
+  - Robots de la IFR (de pago).
+  - Afiliación por división CNAE y por país de nacimiento.
+  - Nedelkoska y Quintini por ocupación.
+  - Anexo de 2023 de la OIT (solo en PDF).
+  - Ocupación de la EPA a más de un dígito.
+  - Agricultura y hogares en la EES.
+  - Efecto del arraigo de 2025.
+- **Subagentes:** ninguno; el tope de 6 millones de tokens no aplica.

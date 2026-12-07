@@ -199,7 +199,7 @@ def render(texto: str, cifras: pd.DataFrame) -> str:
             s = f"{v:,.0f}"
         elif u in ("p", "p ajustado"):
             s = f"{v:,.3f}"
-        elif "por p" in u or u.startswith(("razón", "elasticidad", "correlación", "t")):
+        elif "por p" in u or u.startswith(("razón", "elasticidad", "correlación", "t", "índice")):  # índice: A2 (a posteriori)
             s = f"{v:,.2f}"
         else:
             s = f"{v:,.1f}"

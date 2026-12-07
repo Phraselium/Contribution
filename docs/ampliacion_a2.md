@@ -154,3 +154,14 @@ publicar.py y --web; docs/estado.md y docs/brief_revisores.md con las preguntas 
 - Afiliación de extranjeros por división CNAE (si la TGSS no la publica) y por país de nacimiento (la afiliación es por nacionalidad).
 - Ocupación a 2 o más dígitos con país de nacimiento en una encuesta pública anual (la EPA pública da 1 dígito).
 - Cualquier efecto causal de la inmigración sobre la automatización o la productividad sectorial: no forma parte de A2.
+
+## 9. Ejecución (07-12-2026, añadido después de calcular)
+
+- **Accesos.**
+  - Índices usados: OIT 2025 (tabla A1, desde la página HTML), Eloundou et al. (2024), y Webb y Frey-Osborne a través del repositorio de replicación de Eloundou et al. (licencia MIT). Pasarela O*NET-ESCO (CC BY 4.0) y correspondencia CNO-11/CIUO-08 del INE.
+  - Índices no usados: Nedelkoska y Quintini (la OCDE devolvió 403 y no publica fichero por ocupación; no se forzó el acceso) y el anexo de 2023 de la OIT (solo en PDF; no se instaló un lector nuevo).
+  - Robots de la IFR: NO ESTIMABLE (de pago). Se usa Eurostat isoc_eb_p3dn2, isoc_eb_ain2 y ef_mp_digi.
+- **Cambios respecto al plan.**
+  - Los nativos de 2036 se aproximan por avance de cohortes de la ECP (cota superior) en lugar de con las proyecciones del INE, que no están registradas.
+  - Los veredictos siguen D15, con la excepción explicada en D17.
+- **Commits.** 9da3da4 (plan); c961d2c (bloque 1); 34332e4 (bloque 2); 1760944 (bloque 3); 723992a (bloque 4); f5aa55a (bloque 5); f44d90a (bloque 6). El bloque 7 se registra en docs/estado.md.

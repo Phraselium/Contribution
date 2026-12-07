@@ -32,15 +32,18 @@ from comun import RAW, UMBRAL_CELDA, Cifras  # noqa: E402
 
 AFIRMACIONES = [
     # id, sentido, afirmación, veredicto, confianza, razón (sin cifras: las cifras van en el documento con sus identificadores)
-    ("A2-1", "favorable a la necesidad de inmigración", "Los nativos no quieren esos trabajos, a ningún salario.", "incorrecta", "alta",
-     "En cada una de las 5 ramas con mayor cuota de nacidos fuera los ocupados nacidos en España son mayoría, y hay parados nativos "
-     "que dejaron hace menos de un año un empleo en ellas. Es contabilidad (EPA)."),
+    ("A2-1", "favorable a la necesidad de inmigración", "Los nativos no quieren esos trabajos, a ningún salario.", "incorrecta", "media",
+     "La contabilidad contradice la forma universal de la afirmación: en cada una de las 5 ramas con mayor cuota de nacidos fuera, y "
+     "también en las ocupaciones elementales, los ocupados nacidos en España son mayoría a los salarios actuales, y hay parados nativos "
+     "que dejaron hace menos de un año un empleo en esas ramas (EPA). Confianza media porque «esos trabajos» puede referirse a puestos "
+     "más finos que el dígito de la EPA. A diferencia de F6 de la fase 6, no hace falta un contrafactual para rechazarla (D17)."),
     ("A2-1c", "contraria", "Los nativos volverían a esos sectores si los salarios subieran.", "no se puede saber", "media",
      "Depende de una elasticidad de la oferta que A2 no estima. Con los supuestos declarados, cubrir una parte pequeña del empleo de "
      "nacidos fuera exige subidas moderadas si la oferta es elástica; cubrirlo entero exige subidas fuera del rango en el que el "
      "supuesto es defendible, y no se modeliza la reacción de la demanda."),
     ("A2-2", "desfavorable a esos sectores", "Los sectores intensivos en inmigración son de baja productividad y frenan la productividad agregada.",
-     "engañosa", "media",
+     "no se puede saber", "media",
+     "Criterio D15: la contabilidad apoya una parte y el núcleo es contrafactual. "
      "El salario por hora (aproximación imperfecta de la productividad) es menor que la media en 3 de las 4 ramas medibles y mayor en "
      "transporte e información; la agricultura y los hogares no están en la EES. «Frenan» exige un contrafactual: una media más baja por "
      "composición no equivale a menos producción, y la contabilidad del Banco de España atribuye a la población extranjera una "
@@ -57,12 +60,14 @@ AFIRMACIONES = [
     ("A2-3c", "contraria", "No hay sustituto técnico a medio plazo para esos trabajos (cuidados, hostelería).", "no se puede saber", "baja",
      "Los índices miden exposición técnica, no plazos; A2 no tiene datos públicos de adopción por ocupación."),
     ("A2-4", "favorable a la necesidad de inmigración", "No hay nativos suficientes en edad de trabajar para cubrir esos puestos.",
-     "se sostiene con matices", "media",
+     "no se puede saber", "media",
+     "Criterio D15: depende de cuántos inactivos estarían dispuestos a trabajar, que no se observa. "
      "La reserva estrecha (parados y inactivos que desean trabajar) es menor que el empleo de nacidos fuera de las 5 ramas, y los "
      "nativos de 15-64 años bajan entre 2026 y 2036 en la proyección mecánica. La reserva amplia es mayor, pero la forman sobre todo "
      "personas dedicadas a las labores del hogar y con estudios bajos, y los parados nativos también cubren otras ramas."),
-    ("A2-4c", "contraria", "Hay una reserva de nativos parados o inactivos suficiente.", "engañosa", "media",
-     "Solo con la definición amplia, sin descontar la caída demográfica ni que esa reserva tiene que cubrir también el resto de ramas."),
+    ("A2-4c", "contraria", "Hay una reserva de nativos parados o inactivos suficiente.", "no se puede saber", "media",
+     "Criterio D15, como su contraria: solo se cumple con la definición amplia, sin descontar la caída demográfica ni que esa reserva "
+     "tiene que cubrir también el resto de ramas, y depende de la disposición a trabajar de los inactivos, que no se observa."),
     ("A2-5", "pregunta del autor", "Que los nativos vuelvan a esos sectores aportaría más valor a largo plazo.", "no se puede saber", "baja",
      "Exige un contrafactual de equilibrio general que no se identifica con datos públicos. La evidencia de especialización por tareas "
      "(EE. UU., España, Dinamarca) indica que los nativos se desplazaron hacia tareas menos manuales con mejoras salariales; un retorno "
@@ -76,6 +81,11 @@ ECP = "Estadística Continua de Población (INE, tabla 56948)"
 # secciones CNAE de la EES que forman cada rama ACT1 (solo las que cubre la EES)
 SECC_RAMA = {"0": [], "4": ["F"], "5": ["G", "I"], "6": ["H", "J"], "9": ["R", "S"], "7": ["K", "L", "M", "N"],
              "1": ["C"], "2": ["B", "C", "D", "E"], "3": ["C"], "8": ["O", "P", "Q"]}
+
+
+def subida(aumento: float, epsilon: float) -> float:
+    """Subida relativa del salario (en tanto por uno) para que una oferta de elasticidad constante crezca en «aumento»."""
+    return (1 + aumento) ** (1 / epsilon) - 1
 
 
 def top5() -> pd.DataFrame:
@@ -191,7 +201,7 @@ def main() -> int:
             x = th * r.F / r.L
             for eps in EPSILONS:
                 filas.append({"sector": s, "etiqueta": r.etiqueta, "theta": th, "epsilon": eps, "aumento_oferta_nativa": x,
-                              "personas": th * r.F, "subida_salario_relativo_pct": 100 * ((1 + x) ** (1 / eps) - 1),
+                              "personas": th * r.F, "subida_salario_relativo_pct": 100 * subida(x, eps),
                               "extrapolacion": x > 0.25})
     esc = pd.DataFrame(filas)
     esc.to_csv(O / "escenarios_salariales.csv", index=False)

@@ -52,7 +52,11 @@ FUENTE_IDX = {"oit": "OIT, Working Paper 140 (2025)", "eloundou": "Eloundou et a
 
 # ── índices a ISCO-08 de 4 dígitos ─────────────────────────────────────────────────────────────────────────────────────
 def oit() -> pd.DataFrame:
-    t = (RAW_A2 / "oit_wp140_index.html").read_text(encoding="utf-8")
+    return leer_oit((RAW_A2 / "oit_wp140_index.html").read_text(encoding="utf-8"))
+
+
+def leer_oit(t: str) -> pd.DataFrame:
+    """Tabla A1 del Working Paper 140 de la OIT (página HTML): gradiente, ISCO-08 de 4 dígitos, título, media y desviación."""
     t = re.sub(r"\s+", " ", re.sub(r"&nbsp;", " ", re.sub(r"<[^>]+>", " ", t)))
     seg = t[t.find("Table A1. ISCO-08 occupations by exposure gradient"):]
     filas = re.findall(r"(Not Exposed|Minimal Exposure|Gradient \d) (\d{4}) ([^0-9]+?) (\d(?:\.\d+)?) (\d(?:\.\d+)?) ", seg)

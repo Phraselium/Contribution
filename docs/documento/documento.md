@@ -607,3 +607,190 @@ Al reproducir el estudio desde cero el 05-12-2026, doce crudos públicos ya no c
 
 Qué cambia: las cifras de población de la ECP pasan al 1-1-2026 (nacidos fuera, {{F3_POB_FUERA_ECP_2026}} %; 65 o más años, {{F3_POB_65MAS_nacidos fuera_2026}} % de los nacidos fuera y {{F3_POB_65MAS_España_2026}} % de los nacidos en España); con la tabla revisada de Eurostat, la UE-27 tiene un {{F3_POB_FUERA_UE27_2025}} % de nacidos fuera y España ocupa el puesto {{F3_POB_FUERA_ES_RANKING_2025}}; en P5 cambian en el tercer decimal la estimación de Anderson-Rubin ({{F5V_AR_P5}}), el F efectivo ({{F5V_FMOP_P5}}) y la heterogeneidad por bloques de países. Ningún veredicto, clasificación ni signo cambia. La lista completa, con los valores anteriores, está en docs/reproduccion_20261205_cifras_cambiadas.csv y el procedimiento en docs/reproduccion_limpia.md.
 
+
+## Parte II. Ampliación A2 (a posteriori, 07-12-2026): sectores, concentración, automatización y escenarios
+
+**Todo lo de esta parte es a posteriori.** Se planificó en docs/ampliacion_a2.md, que se escribió y se registró en el repositorio antes de calcular nada. No forma parte del pre-registro, no cambia ninguna cifra ni clasificación de la Parte I y solo usa las capas C1 (hechos con dato oficial) y C4 (exploratorio). Ningún resultado es causal. Cada comparación entre grupos se da en tres niveles: bruto; ajustado por edad y sexo; y ajustado además por educación, años de residencia y provincia. Las celdas con menos de 50 observaciones muestrales se suprimen.
+
+### Resumen de la ampliación
+
+- **Datos nuevos (C1).**
+  - EPA, tercer trimestre de 2026. En la media de enero a septiembre de 2026, la tasa de empleo de 16 a 64 años es del {{A2_EPA_TASA_EMPLEO_ESP_2026T1T3}} % para los nacidos en España y del {{A2_EPA_TASA_EMPLEO_FUERA_2026T1T3}} % para los nacidos fuera. La tasa de paro es del {{A2_EPA_TASA_PARO_ESP_2026T1T3}} % y del {{A2_EPA_TASA_PARO_FUERA_2026T1T3}} %.
+  - Paro registrado de extranjeros (SEPE, noviembre de 2026): {{A2_SEPE_PARO_EXT_2026_11}} personas, un {{A2_SEPE_PARO_EXT_VAR_2026_11}} % más que un año antes. El salto aparece en julio de 2026; A2 no analiza a qué se debe.
+  - Ingreso mínimo vital (octubre de 2026): los extranjeros son el {{A2_IMV_TITULARES_EXT_2026_10}} % de los titulares.
+- **Sectores (C1 y C4).**
+  - La cuota de nacidos fuera entre los ocupados pasó del {{A2_EPA_CUOTA_FUERA_TOTAL_2008}} % en 2008 al {{A2_EPA_CUOTA_FUERA_TOTAL_2025}} % en 2025.
+  - Esa cuota es mayor en otros servicios y hogares ({{A2_EPA_CUOTA_FUERA_RAMA9_2025}} %), construcción ({{A2_EPA_CUOTA_FUERA_RAMA4_2025}} %), agricultura ({{A2_EPA_CUOTA_FUERA_RAMA0_2025}} %) y comercio y hostelería ({{A2_EPA_CUOTA_FUERA_RAMA5_2025}} %).
+  - Entre 2019 y 2025, el {{A2_EPA_CONTRIB_FUERA_2019_2025}} % del aumento del empleo corresponde a nacidos fuera.
+- **Concentración (C4).** La distribución por ramas de los nacidos fuera se parece hoy algo más a la de los nacidos en España que en 2008 (índice de Duncan {{A2_DUNCAN_RAMA_FUERA_2025}} frente a {{A2_DUNCAN_RAMA_FUERA_2008}}). La variación interna es grande: el índice es mucho mayor para Asia y África que para la UE-14, y baja con los años de residencia.
+- **Automatización e IA (C4).**
+  - Los nacidos fuera trabajan más a menudo en ocupaciones muy expuestas a robots: {{A2_AUT_ROBOT_ALTO_FUERA_2025}} % frente a {{A2_AUT_ROBOT_ALTO_ESP_2025}} %.
+  - Trabajan menos a menudo en ocupaciones expuestas a la IA generativa: {{A2_AUT_OIT_EXPUESTA_FUERA_2025}} % frente a {{A2_AUT_OIT_EXPUESTA_ESP_2025}} %.
+  - Las dos diferencias se reducen, pero no desaparecen, con el ajuste completo.
+  - **Riesgo o exposición técnica no equivale a automatización efectiva.**
+- **«¿Volverían los nativos?» (C4).** Los nacidos en España son mayoría en cada una de las cinco ramas con mayor cuota de nacidos fuera. La reserva nativa que desea trabajar es menor que el empleo de nacidos fuera en esas ramas, y la reserva amplia es mayor. Cubrir todo ese empleo con nativos exige, con los supuestos declarados, subidas salariales fuera del rango en el que el modelo es defendible. Si aportaría más valor a largo plazo es una pregunta que no se puede responder con datos públicos.
+
+### A2.1 Datos y lo que permite cada fuente
+
+- **EPA (INE, microdatos 2008-2026T3).**
+  - La rama de actividad (ACT1) solo se publica a 1 dígito, en 10 agrupaciones; la 5 junta comercio y hostelería.
+  - La ocupación (OCUP1) solo se publica a 1 dígito: CNO-11 desde 2011 y CNO-94 antes.
+  - Con un dígito se pierde la variación dentro de cada grupo, así que las diferencias por origen salen atenuadas.
+  - El origen es el país de nacimiento.
+- **EES 2022 (INE).**
+  - Tiene 27 agrupaciones de actividad y 17 grupos de ocupación.
+  - Solo da la nacionalidad, no el país de nacimiento ni los años de residencia, y solo cubre a los asalariados en situación regular.
+  - Su ajuste completo es por edad, sexo, estudios y NUTS1.
+- **Afiliación a la Seguridad Social (TGSS).**
+  - Da los extranjeros por sección CNAE y provincia desde 2012.
+  - No hay afiliación de extranjeros por división ni por país de nacimiento, así que esos dos desgloses son NO ESTIMABLE.
+- **Índices de automatización y exposición a la IA.**
+  - OIT 2025 (Working Paper 140, tabla A1), Eloundou et al. (2024) y, recopilados en el repositorio de replicación de este último, Webb (2019) y Frey y Osborne (2017).
+  - Se pasan a la CNO-11 con la pasarela O*NET-ESCO y la correspondencia CNO-11/CIUO-08 del INE.
+  - Cada ocupación ISCO pesa según el empleo de España en 2025 (Eurostat).
+  - No son estimables con datos públicos: el índice de Nedelkoska y Quintini por ocupación (la OCDE no publica el fichero), el anexo de 2023 de la OIT (solo en PDF) y los robots instalados por sector (la IFR es de pago). En su lugar se usa la encuesta de uso de TIC de Eurostat.
+- **Fuentes nuevas registradas:** paro registrado (SEPE), ingreso mínimo vital, pensionistas extranjeros y la estadística SISLE, con URL, licencia, fecha y sha256 en data/fuentes.csv.
+
+### A2.2 Sectores y ocupaciones
+
+![Gráfico A2.1](figuras/a2_cuota_ramas.png)
+
+La cuota de nacidos fuera creció en todas las ramas entre 2008 y 2025. En otros servicios y hogares pasó del {{A2_EPA_CUOTA_FUERA_RAMA9_2008}} % al {{A2_EPA_CUOTA_FUERA_RAMA9_2025}} %, en construcción del {{A2_EPA_CUOTA_FUERA_RAMA4_2008}} % al {{A2_EPA_CUOTA_FUERA_RAMA4_2025}} % y en AAPP, educación y sanidad del {{A2_EPA_CUOTA_FUERA_RAMA8_2008}} % al {{A2_EPA_CUOTA_FUERA_RAMA8_2025}} %. Por ocupación, los nacidos fuera son el {{A2_EPA_CUOTA_FUERA_OCUP9_2025}} % de los ocupados en ocupaciones elementales y el {{A2_EPA_CUOTA_FUERA_OCUP2_2025}} % de los técnicos y profesionales científicos. En afiliación, los extranjeros son el {{A2_AFI_CUOTA_EXT_I_2025}} % de los afiliados de la hostelería y el {{A2_AFI_CUOTA_EXT_F_2025}} % de los de la construcción (total, {{A2_AFI_CUOTA_EXT_TOTAL_2025}} %).
+
+**Tres niveles.** La tabla da la diferencia entre nacidos fuera y nacidos en España en la probabilidad de trabajar en cada rama u ocupación (puntos porcentuales; EPA 2025).
+
+| Rama u ocupación | Bruto | Edad y sexo | Completo |
+|---|---|---|---|
+| Comercio, reparación y hostelería | {{A2_EPA_DIF_RAMA5_bruto}} | {{A2_EPA_DIF_RAMA5_edad_y_sexo}} | {{A2_EPA_DIF_RAMA5_completo}} |
+| Otros servicios y hogares | {{A2_EPA_DIF_RAMA9_bruto}} | {{A2_EPA_DIF_RAMA9_edad_y_sexo}} | {{A2_EPA_DIF_RAMA9_completo}} |
+| Construcción | {{A2_EPA_DIF_RAMA4_bruto}} | {{A2_EPA_DIF_RAMA4_edad_y_sexo}} | {{A2_EPA_DIF_RAMA4_completo}} |
+| AAPP, educación y sanidad | {{A2_EPA_DIF_RAMA8_bruto}} | {{A2_EPA_DIF_RAMA8_edad_y_sexo}} | {{A2_EPA_DIF_RAMA8_completo}} |
+| Ocupaciones elementales | {{A2_EPA_DIF_OCUP9_bruto}} | {{A2_EPA_DIF_OCUP9_edad_y_sexo}} | {{A2_EPA_DIF_OCUP9_completo}} |
+| Técnicos y profesionales científicos | {{A2_EPA_DIF_OCUP2_bruto}} | {{A2_EPA_DIF_OCUP2_edad_y_sexo}} | {{A2_EPA_DIF_OCUP2_completo}} |
+
+El ajuste completo reduce casi todas las diferencias, sobre todo las de ocupación: una parte de la concentración se explica por la composición (educación, años de residencia, provincia), y otra parte no. La descomposición no dice por qué.
+
+**Contribución al empleo creado.** Entre 2014 y 2025, el {{A2_EPA_CONTRIB_FUERA_2014_2025}} % del aumento de la ocupación corresponde a nacidos fuera. Es contabilidad, no un contrafactual.
+
+**Salarios dentro de cada sector (EES 2022; asalariados extranjeros frente a españoles; diferencia en % del salario por hora).**
+
+| Sector (EES) | Bruto | Completo |
+|---|---|---|
+| Construcción (F0) | {{A2_EES_BRECHA_SECTOR_F0_bruto}} | {{A2_EES_BRECHA_SECTOR_F0_completo}} |
+| Hostelería (I0) | {{A2_EES_BRECHA_SECTOR_I0_bruto}} | {{A2_EES_BRECHA_SECTOR_I0_completo}} |
+| Comercio minorista (G2) | {{A2_EES_BRECHA_SECTOR_G2_bruto}} | {{A2_EES_BRECHA_SECTOR_G2_completo}} |
+| Sanidad y servicios sociales (Q0) | {{A2_EES_BRECHA_SECTOR_Q0_bruto}} | {{A2_EES_BRECHA_SECTOR_Q0_completo}} |
+| Información y comunicaciones (J0) | {{A2_EES_BRECHA_SECTOR_J0_bruto}} | {{A2_EES_BRECHA_SECTOR_J0_completo}} |
+| Actividades profesionales (M0) | {{A2_EES_BRECHA_SECTOR_M0_bruto}} | {{A2_EES_BRECHA_SECTOR_M0_completo}} |
+
+Dentro de cada sector, la brecha ajustada va de algo por encima de cero a valores claramente negativos. El nivel intermedio (edad y sexo) está en output/a2/salarios_sector_2022.csv. La EES no recoge los años de residencia, así que su nivel completo es más corto que el de la EPA.
+
+### A2.3 Concentración
+
+El índice de disimilitud de Duncan mide qué parte de los ocupados de un grupo tendría que cambiar de rama para tener la misma distribución que los nacidos en España (0 = la misma distribución; 1 = ninguna coincidencia). Por ramas, el índice es {{A2_DUNCAN_RAMA_FUERA_2025}} en 2025 y {{A2_DUNCAN_RAMA_FUERA_2008}} en 2008; por ocupaciones, {{A2_DUNCAN_OCUP_FUERA_2025}}. Con un reparto al azar, el índice esperado sería muy pequeño en muestras de este tamaño (output/a2/concentracion_*.csv).
+
+**Variación interna.** Por grupo de origen, el índice va de {{A2_DUNCAN_RAMA_UE-14_2025}} para la UE-14 a {{A2_DUNCAN_RAMA_Asia_2025}} para Asia. Baja con los años de residencia: {{A2_DUNCAN_RAMA_FUERA_2025_residencia_0_4}} con 0-4 años y {{A2_DUNCAN_RAMA_FUERA_2025_residencia_20mas}} con 20 o más. Dentro de un mismo nivel de estudios es menor que en el total ({{A2_DUNCAN_RAMA_FUERA_2025_educ_baja}} entre quienes tienen estudios bajos). Especialización frente al empleo total (Krugman): {{A2_KRUGMAN_RAMA_FUERA_2025}} para los nacidos fuera y {{A2_KRUGMAN_RAMA_ESP_2025}} para los nacidos en España.
+
+**Provincias (afiliación, 2025).** Por secciones, el índice de los extranjeros es {{A2_DUNCAN_AFI_SECCION_2025}} ({{A2_DUNCAN_AFI_SECCION_2012}} en 2012). Por provincias va de {{A2_DUNCAN_AFI_PROV_MIN_2025}} a {{A2_DUNCAN_AFI_PROV_MAX_2025}}, con mediana {{A2_DUNCAN_AFI_PROV_MEDIANA_2025}}.
+
+![Mapa A2.1](figuras/a2_mapa_duncan_provincias.png)
+
+![Mapa A2.2](figuras/a2_mapa_lq_A.png)
+
+### A2.4 Automatización, robots e IA
+
+![Gráfico A2.2](figuras/a2_automatizacion.png)
+
+Cada índice se asigna a la ocupación del ocupado. La tabla da la diferencia entre nacidos fuera y nacidos en España en tres niveles (EPA 2025; puntos porcentuales de ocupados, o unidades del índice).
+
+| Índice | Nacidos en España | Nacidos fuera | Dif. bruta | Edad y sexo | Completo |
+|---|---|---|---|---|---|
+| Ocupación expuesta a la IA generativa (OIT, %) | {{A2_AUT_OIT_EXPUESTA_ESP_2025}} | {{A2_AUT_OIT_EXPUESTA_FUERA_2025}} | {{A2_AUT_DIF_OIT_EXPUESTA_bruto_2025}} | {{A2_AUT_DIF_OIT_EXPUESTA_edad_y_sexo_2025}} | {{A2_AUT_DIF_OIT_EXPUESTA_completo_2025}} |
+| Exposición a los LLM (Eloundou, índice) | {{A2_AUT_ELOUNDOU_ESP_2025}} | {{A2_AUT_ELOUNDOU_FUERA_2025}} | {{A2_AUT_DIF_ELOUNDOU_bruto_2025}} | {{A2_AUT_DIF_ELOUNDOU_edad_y_sexo_2025}} | {{A2_AUT_DIF_ELOUNDOU_completo_2025}} |
+| Riesgo alto de automatización (Frey-Osborne, %) | {{A2_AUT_FO_ALTO_ESP_2025}} | {{A2_AUT_FO_ALTO_FUERA_2025}} | {{A2_AUT_DIF_FO_ALTO_bruto_2025}} | {{A2_AUT_DIF_FO_ALTO_edad_y_sexo_2025}} | {{A2_AUT_DIF_FO_ALTO_completo_2025}} |
+| Muy expuesta a robots (Webb, %) | {{A2_AUT_ROBOT_ALTO_ESP_2025}} | {{A2_AUT_ROBOT_ALTO_FUERA_2025}} | {{A2_AUT_DIF_ROBOT_ALTO_bruto_2025}} | {{A2_AUT_DIF_ROBOT_ALTO_edad_y_sexo_2025}} | {{A2_AUT_DIF_ROBOT_ALTO_completo_2025}} |
+| Exposición a robots (Webb, percentil) | {{A2_AUT_WEBB_ROBOT_ESP_2025}} | {{A2_AUT_WEBB_ROBOT_FUERA_2025}} | {{A2_AUT_DIF_WEBB_ROBOT_bruto_2025}} | {{A2_AUT_DIF_WEBB_ROBOT_edad_y_sexo_2025}} | {{A2_AUT_DIF_WEBB_ROBOT_completo_2025}} |
+
+**La misma comparación con 17 grupos de ocupación (EES 2022, asalariados, por nacionalidad).**
+- Frey-Osborne: diferencia de {{A2_AUT_EES_DIF_FREY_OSBORNE_bruto_2022}} en bruto y {{A2_AUT_EES_DIF_FREY_OSBORNE_completo_2022}} con el ajuste completo.
+- Webb, robots: {{A2_AUT_EES_DIF_WEBB_ROBOT_bruto_2022}} y {{A2_AUT_EES_DIF_WEBB_ROBOT_completo_2022}} percentiles.
+- OIT: {{A2_AUT_EES_DIF_OIT_bruto_2022}} y {{A2_AUT_EES_DIF_OIT_completo_2022}}.
+
+La dirección coincide con la de la EPA. Con el ajuste, las diferencias se hacen más pequeñas.
+
+**Uso efectivo de robots e IA por sector.**
+- Robots (Eurostat, 2022): ponderado por la distribución sectorial de los afiliados extranjeros, el {{A2_SECT_ROBOTS_EXT}} % de las empresas usa robots; ponderado por la de los no extranjeros, el {{A2_SECT_ROBOTS_NOEXT}} %.
+- IA (2025): {{A2_SECT_IA_EXT}} % y {{A2_SECT_IA_NOEXT}} %.
+- La encuesta no cubre la agricultura. En las explotaciones agrarias, el {{A2_AGRO_ROBOTICA_2023}} % usaba robótica en 2023.
+
+**Lectura en las dos direcciones.** Desfavorable para el empleo de los nacidos fuera: trabajan más a menudo en ocupaciones con más riesgo técnico de automatización por robots y software. Favorable: están menos expuestos a la IA generativa, que hoy afecta sobre todo a tareas administrativas y profesionales. Ninguna de las dos es una previsión. Los índices miden lo que una tecnología podría hacer, no lo que se adopta (Arntz, Gregory y Zierahn, 2016, estiman con tareas un riesgo mucho menor que el que se obtiene con ocupaciones enteras). En las empresas españolas, la adopción de robots se asocia a más producción y a creación neta de empleo en las que los adoptan (Koch, Manuylov y Smolka, 2021). Fichas en docs/literatura/a2_automatizacion_politicas.md.
+
+### A2.5 Salarios y políticas (fichas; nada causal nuevo)
+
+docs/bibliografia_autoridad.md (sección 4) clasifica cada política por autoridad y por nivel de evidencia sobre su efecto.
+- **Regularización extraordinaria de 2005 en España.** Según Elias, Monras y Vázquez-Grenno (2025, B-E2), elevó las cotizaciones por regularizado y no produjo un efecto llamada medible.
+- **Regularizaciones de otros países.** En Italia en 2002 (Devillanova, Fasani y Frattini, 2018) y en EE. UU. con la IRCA (Kossoudji y Cobb-Clark, 2002), la regularización se asocia a más empleo y a algo más de salario. Son otros procesos y otras épocas.
+- **Arraigo del Real Decreto 1155/2024**, en vigor desde mayo de 2025: dos años de permanencia y modalidades sociolaboral, socioformativa, social, familiar y de segunda oportunidad. No se ha leído ninguna evaluación, y con datos públicos su efecto es NO ESTIMABLE, porque los microdatos no recogen la situación administrativa.
+- **Catálogo de ocupaciones de difícil cobertura y migración laboral de la UE** (COM(2022) 657; informe EURES de escaseces). Miden la escasez que se declara, no cómo respondería la oferta de trabajo.
+
+### A2.6 «¿Sería deseable que los nativos volvieran a esos sectores? ¿Aporta valor a largo plazo?»
+
+A2 evalúa afirmaciones con el mismo formato que la sección 7, no a personas. Los supuestos se fijaron antes de calcular (docs/ampliacion_a2.md, sección 6). Todo es C4.
+
+![Gráfico A2.3](figuras/a2_reserva_nativa.png)
+
+**Cuentas (EPA 2025).**
+- **Las cinco ramas con mayor cuota de nacidos fuera** emplean a {{A2_ESC_FUERA_TOP5_2025}} miles de nacidos fuera y a {{A2_ESC_NATIVOS_TOP5_2025}} miles de nacidos en España.
+- **Reserva nativa de 16 a 64 años:**
+  - {{A2_ESC_RESERVA_PARADOS_TODOS_2025}} miles de parados, de los que {{A2_ESC_PARADOS_EXP_TOP5_2025}} miles dejaron hace menos de un año un empleo en esas ramas;
+  - {{A2_ESC_RESERVA_INACTIVOS_TODOS_2025}} miles de inactivos que no estudian ni están jubilados, sobre todo dedicados a las labores del hogar y con estudios bajos ({{A2_ESC_RESERVA_INACTIVOS_BAJA_2025}} miles);
+  - de esos inactivos, {{A2_ESC_RESERVA_INACT_DESEAN_TODOS_2025}} miles desean trabajar.
+- **Empleo de nacidos fuera frente a la reserva.** El empleo de nacidos fuera en las cinco ramas equivale al {{A2_ESC_RATIO_FUERA_RESERVA_ESTRECHA}} % de la reserva estrecha (parados más inactivos que desean trabajar) y al {{A2_ESC_RATIO_FUERA_RESERVA_AMPLIA}} % de la amplia.
+- **Proyección mecánica por cohortes (ECP), cota superior:** los nacidos en España de 15 a 64 años pasarían de {{A2_ESC_NATIVOS_15_64_2026}} millones en 2026 a {{A2_ESC_NATIVOS_15_64_2036}} millones en 2036 ({{A2_ESC_NATIVOS_15_64_VAR}} millones). No descuenta mortalidad ni emigración.
+
+**Escenarios salariales (supuestos, no estimaciones).** Se supone una oferta nativa de cada rama con elasticidad constante. La tabla da la subida del salario relativo, en %, necesaria para cubrir con nativos el 25 % del empleo de nacidos fuera de la rama.
+
+| Rama | ε = 0,1 | ε = 0,25 | ε = 0,5 |
+|---|---|---|---|
+| Otros servicios y hogares | {{A2_ESC_RAMA9_SUBIDA_T25_E10}} | {{A2_ESC_RAMA9_SUBIDA_T25_E25}} | {{A2_ESC_RAMA9_SUBIDA_T25_E50}} |
+| Construcción | {{A2_ESC_RAMA4_SUBIDA_T25_E10}} | {{A2_ESC_RAMA4_SUBIDA_T25_E25}} | {{A2_ESC_RAMA4_SUBIDA_T25_E50}} |
+| Agricultura y pesca | {{A2_ESC_RAMA0_SUBIDA_T25_E10}} | {{A2_ESC_RAMA0_SUBIDA_T25_E25}} | {{A2_ESC_RAMA0_SUBIDA_T25_E50}} |
+| Comercio, reparación y hostelería | {{A2_ESC_RAMA5_SUBIDA_T25_E10}} | {{A2_ESC_RAMA5_SUBIDA_T25_E25}} | {{A2_ESC_RAMA5_SUBIDA_T25_E50}} |
+| Transporte, almacenamiento e información | {{A2_ESC_RAMA6_SUBIDA_T25_E10}} | {{A2_ESC_RAMA6_SUBIDA_T25_E25}} | {{A2_ESC_RAMA6_SUBIDA_T25_E50}} |
+
+- **Cubrir el 100 %** exige, incluso con ε = 0,5, subidas del {{A2_ESC_RAMA6_SUBIDA_T100_E50}} % (transporte) al {{A2_ESC_RAMA9_SUBIDA_T100_E50}} % (otros servicios y hogares). Están fuera del rango en el que una elasticidad constante es defendible y se marcan como extrapolación (output/a2/escenarios_salariales.csv; la hoja A2_Escenarios de tablas_m1.xlsx permite cambiar los supuestos).
+- **Lo que el escenario no recoge:**
+  - que la demanda reaccionaría (precios, producción, sustitución por capital);
+  - que los nativos pueden moverse entre ramas, lo que haría su oferta a una rama concreta más elástica y bajaría las subidas.
+- **Salario por hora de partida (EES 2022, % de la media):**
+  - otros servicios ({{A2_ESC_RAMA9_SALARIO_REL_2022}}), construcción ({{A2_ESC_RAMA4_SALARIO_REL_2022}}) y comercio y hostelería ({{A2_ESC_RAMA5_SALARIO_REL_2022}}) están por debajo de la media;
+  - transporte e información ({{A2_ESC_RAMA6_SALARIO_REL_2022}}) está por encima;
+  - la agricultura y los hogares no están en la EES.
+
+**Dos lecturas, publicadas con la misma difusión.**
+- **Favorable a la tesis de que hace falta menos inmigración.** La reserva amplia supera el empleo de nacidos fuera de esas ramas, y cubrir una parte (un cuarto) exige subidas moderadas si la oferta es elástica.
+- **Desfavorable a esa tesis.** La reserva que desea trabajar no alcanza, la población nativa en edad de trabajar baja, y cubrir todo el empleo exige subidas muy grandes.
+
+**Afirmaciones y veredicto.**
+- **A2-1 · «Los nativos no quieren esos trabajos, a ningún salario.»** Incorrecta (confianza media): a los salarios actuales, los nativos son mayoría en esas ramas y también en las ocupaciones elementales, así que la contabilidad contradice la forma universal de la afirmación.
+  - Contraria, «volverían si subieran los salarios»: no se puede saber, porque depende de una elasticidad que A2 no estima.
+- **A2-2 · «Los sectores intensivos en inmigración son de baja productividad y frenan la productividad agregada.»** No se puede saber (media). Los salarios son más bajos en tres de las cuatro ramas medibles, pero «frenan» exige un contrafactual. Una media más baja por composición no implica menos producción, y el Banco de España atribuye a la población extranjera una aportación positiva al PIB per cápita en 2022-2024 (Cuadrado y Regil, 2025).
+  - Contraria, «sostienen actividades que de otro modo no existirían»: no se puede saber.
+- **A2-3 · «La automatización puede sustituir a la mano de obra inmigrante en esos sectores.»** No se puede saber (media): la exposición técnica es mayor a los robots, pero la adopción es baja y el riesgo por tareas mucho menor.
+  - Contraria, «no hay sustituto técnico a medio plazo»: no se puede saber.
+- **A2-4 · «No hay nativos suficientes en edad de trabajar para cubrir esos puestos.»** No se puede saber (media): no alcanza la reserva que desea trabajar, sí la amplia, la población nativa en edad de trabajar baja, y depende de cuántos inactivos querrían trabajar, que no se observa.
+  - Contraria, «hay reserva suficiente»: no se puede saber, por la misma razón; además, solo se sostiene con la definición amplia y sin descontar que esa reserva debe cubrir también otras ramas.
+- **A2-5 · «Que los nativos vuelvan a esos sectores aportaría más valor a largo plazo.»** No se puede saber (baja). La evidencia de especialización por tareas (Peri y Sparber, 2009; Amuedo-Dorantes y De la Rica, 2011, para España; Foged y Peri, 2016) muestra que los nativos se desplazaron hacia tareas menos manuales y mejor pagadas. Un retorno las revertiría en parte, pero la magnitud para España no está estimada con datos públicos.
+
+Los veredictos siguen el criterio D15 de la fase 6, aplicado en los dos sentidos (docs/decisiones.md, D17). Las razones completas de cada veredicto están en output/a2/afirmaciones_a2.csv.
+
+### A2.7 Qué queda NO ESTIMABLE y por qué
+
+- **Robots instalados por sector:** los datos de la IFR son de pago.
+- **Afiliación de extranjeros por división CNAE y por país de nacimiento:** la TGSS no la publica.
+- **Índice de Nedelkoska y Quintini por ocupación:** la OCDE no publica el fichero.
+- **Anexo de 2023 de la OIT:** solo existe en PDF, sin lector en el entorno; se usa la edición de 2025.
+- **Ocupación y rama de la EPA a más de un dígito:** no se publican.
+- **Productividad por hora de la agricultura y de los hogares:** no están en la EES.
+- **Efecto del arraigo de 2025:** los microdatos públicos no recogen la situación administrativa.
+- **Si el retorno de nativos aportaría más valor a largo plazo:** haría falta un contrafactual de equilibrio general.

@@ -67,3 +67,15 @@ y Poot 2005, y dos de Fedea y una de BBVA Research). Están pendientes de verifi
 pública: ¿conoce alguna estimación publicada de la infradeclaración de rentas o de prestaciones por país de nacimiento en la ECV o
 en EU-SILC que permita sustituir la rejilla 0/10/20 % por un valor anclado?
 
+
+## Ampliación A2 (a posteriori, 07-12-2026): preguntas nuevas
+
+Parte II del documento y docs/ampliacion_a2.md. Todo es C1 o C4 y no cambia nada de la Parte I.
+
+1. **Ocupación a un dígito.** La EPA solo publica la ocupación y la rama a un dígito, y eso atenúa las diferencias de exposición a la automatización por origen. La EES (17 grupos) da la misma dirección. ¿Conoce una fuente pública con ocupación a más dígitos y país de nacimiento?
+2. **Pesos de la pasarela.** Cada ocupación ISCO-08 de 4 dígitos pesa el empleo de su grupo a 2 dígitos (Eurostat) repartido a partes iguales entre sus ocupaciones y, después, entre las CNO-11 con las que se corresponde. ¿Es aceptable, o recomienda otra ponderación pública?
+3. **Elasticidades de los escenarios.** Se han fijado de antemano en 0,1, 0,25 y 0,5 y se tratan como la elasticidad de la oferta nativa a una rama concreta. Si se tiene en cuenta la movilidad entre ramas, esa elasticidad sería mayor y las subidas salariales, menores. ¿Qué rango usaría?
+4. **Reserva nativa.** La definición amplia incluye a las personas dedicadas a las labores del hogar y con incapacidad permanente. ¿Conviene excluir las incapacidades de la reserva amplia?
+5. **Proyección demográfica.** Se avanzan cohortes sin mortalidad ni migración de nativos, lo que da una cota superior. ¿Prefiere usar las proyecciones del INE? Aún no están registradas en A2.
+6. **Veredictos.** A2-1 es «incorrecta» y no «no se puede saber» (decisión D17). ¿Es coherente con el criterio D15?
+7. **Paro registrado de extranjeros.** El SEPE muestra un salto desde julio de 2026. ¿Conoce un cambio de registro o de clasificación que lo explique?
