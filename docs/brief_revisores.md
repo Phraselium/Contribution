@@ -79,3 +79,14 @@ Parte II del documento y docs/ampliacion_a2.md. Todo es C1 o C4 y no cambia nada
 5. **Proyección demográfica.** Se avanzan cohortes sin mortalidad ni migración de nativos, lo que da una cota superior. ¿Prefiere usar las proyecciones del INE? Aún no están registradas en A2.
 6. **Veredictos.** A2-1 es «incorrecta» y no «no se puede saber» (decisión D17). ¿Es coherente con el criterio D15?
 7. **Paro registrado de extranjeros.** El SEPE muestra un salto desde julio de 2026. ¿Conoce un cambio de registro o de clasificación que lo explique?
+
+## Ampliación A3 (a posteriori, 07-12-2026): preguntas nuevas
+
+Parte III del documento y docs/ampliacion_a3.md. Todo es C1, C2 o C4 y no cambia nada de las Partes I y II; seis frases publicadas quedan en duda (A3.8).
+
+1. **Paro registrado de extranjeros.** La subida desde junio de 2026 es casi toda de no comunitarios sin empleo anterior y coincide con la regularización extraordinaria (Real Decreto 316/2026). ¿Conoce algún dato público que separe la entrada en el registro de un empeoramiento del empleo?
+2. **Perfiles por años de residencia.** Los ingresos laborales del ciclo vital se escalan con la tasa de empleo relativa por años de residencia de la EPA (no con salarios, que la ECV no da por residencia). ¿Es una aproximación aceptable, o sesga el perfil de quien llega mayor?
+3. **Regla de cierre presupuestario.** El reparto del déficit igual por persona y el proporcional a los impuestos dan signos distintos para quien llega de fuera de la UE a los 30 años. ¿Cuál defendería como principal, o deben publicarse siempre las dos?
+4. **Definición de prestaciones no contributivas.** Con la definición amplia (familia y todo el desempleo) cambia el signo de la diferencia a igual edad y sexo. ¿Qué definición usaría para la afirmación A1?
+5. **EESE 2020.** El campo cruza la pandemia y el fichero no trae la fecha de entrevista. ¿Es preferible esperar a la EESE siguiente para la variante «observado» de la contabilidad?
+6. **Pretendencia de P1-E3a.** Con la EPA 1999-2004 aparece una pretendencia del mismo signo, significativa con errores robustos y no con el wild bootstrap por comunidad, con instrumentos casi colineales entre periodos (0,97). ¿Cómo la interpretaría?

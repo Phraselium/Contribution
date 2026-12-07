@@ -794,3 +794,185 @@ Los veredictos siguen el criterio D15 de la fase 6, aplicado en los dos sentidos
 - **Productividad por hora de la agricultura y de los hogares:** no están en la EES.
 - **Efecto del arraigo de 2025:** los microdatos públicos no recogen la situación administrativa.
 - **Si el retorno de nativos aportaría más valor a largo plazo:** haría falta un contrafactual de equilibrio general.
+
+## Parte III. Ampliación A3 (a posteriori, 07-12-2026): profundidad con datos públicos
+
+**Todo lo de esta parte es a posteriori.** Se planificó en docs/ampliacion_a3.md, escrito y registrado en el repositorio antes de calcular nada. No forma parte del pre-registro y no cambia ninguna cifra ni clasificación de las Partes I y II. Solo usa las capas C1 (hechos con dato oficial) y C4 (exploratorio), y en la contabilidad fiscal las cotas C2 ya definidas. Ningún resultado es causal. Cada comparación entre grupos se da en tres niveles cuando la fuente lo permite; los registros administrativos (SEPE, IMV, afiliación) solo admiten el nivel bruto. Las celdas con menos de 50 observaciones muestrales se suprimen. Seis frases publicadas en las Partes I y II quedan en duda; se enumeran en A3.8 y no se han cambiado.
+
+### Resumen de la ampliación
+
+- **Paro registrado de extranjeros (C1).**
+  - En noviembre de 2026 hay {{A3_B1_PARO_EXT_VAR_ABS_2026_11}} parados extranjeros más que un año antes; el paro de los españoles varía en {{A3_B1_PARO_ESP_VAR_ABS_2026_11}} personas ({{A3_B1_PARO_ESP_VAR_2026_11}} %).
+  - El {{A3_B1_PARO_EXT_SEA_CONTRIB_2026_11}} % del aumento son parados sin empleo anterior, y casi todo corresponde a nacionales de fuera de la UE.
+  - Coincide en el tiempo con la regularización extraordinaria de 2026; con datos públicos no se puede saber a qué se debe.
+- **Empleo por sexo (C1 y C4).** A igual edad, la brecha de empleo de los nacidos fuera es de {{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025}} pp en las mujeres y de {{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025}} pp en los hombres, con un intervalo que contiene el cero.
+- **Prestaciones, contraste administrativo (C1 y C4).**
+  - Por cada 100 parados registrados hay {{A3_B3_DESEMPLEO_BENEF_POR100_EXT_2026_10}} beneficiarios de prestaciones por desempleo extranjeros y {{A3_B3_DESEMPLEO_BENEF_POR100_ESP_2026_10}} españoles.
+  - Por cada 100 hogares hay {{A3_B3_IMV_TITULARES_POR100_HOGARES_EXT}} titulares del IMV extranjeros y {{A3_B3_IMV_TITULARES_POR100_HOGARES_ESP}} españoles.
+- **Contabilidad fiscal (C2 y C4).**
+  - Recalibrar la ECV a la población de la ECP apenas mueve la diferencia del resto del mundo con los nativos: {{A3_B4_DIF_NAT_RAKING_Resto_del_mundo}} € con pesos ajustados y {{A3_B4_DIF_NAT_Q1_Resto_del_mundo}} € si la población no cubierta tiene la renta del quintil inferior. En la Parte I era {{F4_NETA_DIF_NAT_Resto_del_mundo_2024}} €.
+  - Con perfiles de empleo por años de residencia, la diferencia de quien llega del resto de la UE a los 50 años deja de ser positiva en todas las combinaciones.
+  - Con un presupuesto equilibrado proporcional a los impuestos, la de quien llega de fuera de la UE a los 30 años es negativa en todas.
+- **Sanidad (C4).** Con la EESE 2020, a igual edad y sexo, ningún servicio tiene un uso relativo de los nacidos fuera con intervalo por encima de 1. Por tramos de edad, la mitad de las celdas superan 1 en bruto, frente a una de cada cuatro con la ENSE 2017.
+- **Pretendencia de P1-E3a (C4, verificación).** Antes de 2005, la tasa de empleo de los nativos con estudios bajos ya evolucionaba peor en las provincias más expuestas: {{A3_B7_PRETEND_TASA_1999_2004_1DE}} pp por desviación típica del instrumento. Es significativo con errores robustos, pero no con el wild bootstrap por comunidad.
+
+### A3.1 Paro registrado de extranjeros desde julio de 2026 (C1)
+
+![Gráfico A3.1](figuras/a3_paro_extranjeros.png)
+
+**Hechos.**
+- El paro registrado de extranjeros:
+  - bajaba en el primer trimestre de 2026 ({{A3_B1_PARO_EXT_VAR_2026T1}} % interanual);
+  - supera al del mismo mes del año anterior desde el mes número {{A3_B1_PARO_EXT_PRIMER_MES_SUBE_2026}} de 2026 (enero = 1) ({{A3_B1_PARO_EXT_VAR_PRIMER_MES_2026}} %);
+  - crece un {{A3_B1_PARO_EXT_VAR_2026_07}} % en julio;
+  - en noviembre suma {{A3_B1_PARO_EXT_VAR_ABS_2026_11}} personas más ({{A2_SEPE_PARO_EXT_VAR_2026_11}} %).
+- El paro de los españoles baja en todo el periodo: {{A3_B1_PARO_ESP_VAR_2026_07}} % en julio y {{A3_B1_PARO_ESP_VAR_2026_11}} % en noviembre.
+- **Composición.**
+  - Los parados extranjeros sin empleo anterior crecen un {{A3_B1_PARO_EXT_SEA_VAR_2026_11}} % y explican el {{A3_B1_PARO_EXT_SEA_CONTRIB_2026_11}} % del aumento. Los extranjeros son ya el {{A3_B1_SEA_EXT_CUOTA_2026_11}} % de todos los parados sin empleo anterior.
+  - Los parados extranjeros con empleo anterior crecen un {{A3_B1_PARO_EXT_CONEMP_VAR_2026_11}} %; los españoles con empleo anterior bajan un {{A3_B1_PARO_ESP_CONEMP_VAR_2026_11}} %.
+  - Los nacionales de fuera de la UE explican el {{A3_B1_PARO_EXTRACOM_CONTRIB_2026_11}} % del aumento; el paro de los nacionales de otros países de la UE baja ({{A3_B1_PARO_COM_VAR_2026_11}} %).
+  - Sube más en los hombres ({{A3_B1_PARO_EXT_VAR_H_2026_11}} %) que en las mujeres ({{A3_B1_PARO_EXT_VAR_M_2026_11}} %); los menores de 25 años aportan el {{A3_B1_PARO_EXT_M25_CONTRIB_2026_11}} % del aumento.
+- **Territorio.** Sube en {{A3_B1_PARO_EXT_PROV_SUBEN_2026_11}} de 52 provincias y en {{A3_B1_PARO_EXT_CCAA_SUBEN_2026_11}} de 19 comunidades y ciudades autónomas; el de los españoles sube solo en {{A3_B1_PARO_ESP_CCAA_SUBEN_2026_11}}.
+- **Afiliación.** A la vez, los afiliados extranjeros a la Seguridad Social crecen un {{A3_B1_AFI_EXT_VAR_ULTIMO}} % ({{A3_B1_AFI_EXT_VAR_ABS_ULTIMO}} personas; no comunitarios, {{A3_B1_AFI_EXTRACOM_VAR_ULTIMO}} %) y los españoles un {{A3_B1_AFI_ESP_VAR_ULTIMO}} %.
+
+**Cronología (output/a3/cronologia.csv, con los textos del BOE).**
+- El 20-05-2025 entra en vigor el Reglamento de extranjería (Real Decreto 1155/2024). Su artículo 132.2.a condiciona la prórroga de los arraigos a estar inscrito en el servicio público de empleo y buscar empleo activamente.
+- El Real Decreto 316/2026 (en vigor el 16-04-2026) abre una regularización extraordinaria hasta el 30-06-2026. La solicitud habilita provisionalmente para trabajar.
+- Ninguno de los textos oficiales leídos exige la inscripción como demandante de empleo para la autorización extraordinaria.
+
+**Lectura.** La subida es casi toda de extranjeros de fuera de la UE sin empleo anterior, empieza cuando se abre la regularización, se da en casi todo el territorio y convive con un fuerte aumento de la afiliación. Eso es compatible con una entrada en los registros de personas que antes no constaban en ellos. También es compatible con un empeoramiento real del empleo de una parte de los extranjeros, porque el paro con empleo anterior también sube. Con datos públicos no se puede separar una explicación de la otra: la causa es NO ESTIMABLE.
+
+### A3.2 Brecha de empleo a igual edad, por sexo (C1 y C4)
+
+Mismos datos y año que la Parte I (EPA 2025, tasa de empleo de 16-64 años). Brecha de los nacidos fuera frente a los nacidos en España del mismo sexo, en puntos porcentuales:
+
+| Sexo | Bruta | Igual edad | Completa (edad, estudios, residencia, provincia) |
+|---|---|---|---|
+| Hombres | {{A3_B2_EMP_BRECHA_FUERA_H_bruto_2025}} [{{A3_B2_EMP_BRECHA_FUERA_H_bruto_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_H_bruto_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_H_completo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_H_completo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_H_completo_2025:sup}}] |
+| Mujeres | {{A3_B2_EMP_BRECHA_FUERA_M_bruto_2025}} [{{A3_B2_EMP_BRECHA_FUERA_M_bruto_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_M_bruto_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_M_completo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_M_completo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_M_completo_2025:sup}}] |
+
+- **Hombres.** Su brecha a igual edad es pequeña y su intervalo contiene el cero. Con el ajuste completo es positiva.
+- **Mujeres.** A 25-54 años trabaja el {{A3_B2_EMP_TASA_FUERA_M_25_54_2025}} % de las nacidas fuera frente al {{A3_B2_EMP_TASA_ESP_M_25_54_2025}} % de las nacidas en España; en los hombres, {{A3_B2_EMP_TASA_FUERA_H_25_54_2025}} % frente a {{A3_B2_EMP_TASA_ESP_H_25_54_2025}} %.
+- **Descomposición (Oaxaca-Blinder).** La parte de la brecha bruta no explicada por edad, estudios y provincia es de {{A3_B2_EMP_OAXACA_RESTO_FUERA_M_2025}} pp en las mujeres y de {{A3_B2_EMP_OAXACA_RESTO_FUERA_H_2025}} pp en los hombres.
+- **Variación interna.** A igual edad, tienen una brecha negativa con intervalo por debajo de cero {{A3_B2_EMP_GRUPOS_NEG_M_2025}} grupos de origen en las mujeres y {{A3_B2_EMP_GRUPOS_NEG_H_2025}} en los hombres (output/a3/empleo_sexo_tres_niveles.csv).
+
+### A3.3 Prestaciones: contraste administrativo (C1 y C4)
+
+- **Desempleo (SEPE, octubre de 2026).** Por cada 100 parados registrados hay {{A3_B3_DESEMPLEO_BENEF_POR100_EXT_2026_10}} beneficiarios de prestaciones por desempleo extranjeros y {{A3_B3_DESEMPLEO_BENEF_POR100_ESP_2026_10}} españoles. Contando solo los parados con empleo anterior, la diferencia casi desaparece: {{A3_B3_DESEMPLEO_BENEF_POR100_CONEMP_EXT_2026_10}} frente a {{A3_B3_DESEMPLEO_BENEF_POR100_CONEMP_ESP_2026_10}}.
+- **IMV (registro, octubre de 2026).** Los extranjeros son el {{A3_B3_IMV_TITULARES_EXT_PCT}} % de los titulares. Por cada 100 hogares de la ECV 2025 hay:
+  - {{A3_B3_IMV_TITULARES_POR100_HOGARES_EXT}} titulares extranjeros, con un rango de [{{A3_B3_IMV_TITULARES_POR100_HOGARES_EXT:inf}}, {{A3_B3_IMV_TITULARES_POR100_HOGARES_EXT:sup}}] según se cuenten los hogares con todos o con algún adulto extranjero;
+  - {{A3_B3_IMV_TITULARES_POR100_HOGARES_ESP}} titulares españoles.
+- **ECV por hogar (rentas mínimas o IMV, HY060G).** Perciben estas rentas el {{A3_B3_ECV_HOGARES_RMIN_Resto_del_mundo}} % de los hogares cuyo adulto de referencia nació fuera de la UE, el {{A3_B3_ECV_HOGARES_RMIN_Resto_UE}} % de los del resto de la UE y el {{A3_B3_ECV_HOGARES_RMIN_España}} % de los de nacidos en España. Diferencia del resto del mundo con los nativos, en pp:
+  - bruta, {{A3_B3_ECV_HOGARES_RMIN_BRECHA_Resto_del_mundo_bruto}};
+  - a igual edad y sexo, {{A3_B3_ECV_HOGARES_RMIN_BRECHA_Resto_del_mundo_edad_y_sexo}};
+  - con el ajuste completo, {{A3_B3_ECV_HOGARES_RMIN_BRECHA_Resto_del_mundo_completo}};
+  - a igual renta e hijos, {{A3_B3_ECV_HOGARES_RMIN_BRECHA_Resto_del_mundo_renta_hijos}} [{{A3_B3_ECV_HOGARES_RMIN_BRECHA_Resto_del_mundo_renta_hijos:inf}}, {{A3_B3_ECV_HOGARES_RMIN_BRECHA_Resto_del_mundo_renta_hijos:sup}}].
+  - Para el resto de la UE, a igual renta e hijos la diferencia es negativa: {{A3_B3_ECV_HOGARES_RMIN_BRECHA_Resto_UE_renta_hijos}} pp.
+- **Lectura.** El registro confirma lo que la ECV mostraba en la Parte I:
+  - En prestaciones por desempleo, la cobertura de los parados extranjeros es menor, sobre todo porque muchos no han trabajado antes.
+  - En rentas mínimas, los hogares de fuera de la UE las perciben más, y la diferencia se reduce mucho a igual renta e hijos.
+- **NO ESTIMABLE.**
+  - Pensiones por nacionalidad: no hay un fichero público descargable.
+  - Registro de pensiones no contributivas del IMSERSO: su servidor bloqueó la descarga automática.
+
+### A3.4 Contabilidad fiscal: recalibración a la ECP y perfiles por años de residencia (C2 y C4)
+
+**Recalibración.** La ECV no cubre a toda la población: la recalibración a la ECP de 1-1-2025 por origen, edad y sexo añade {{A3_B4_POB_ANADIDA_Resto_del_mundo}} millones de nacidos fuera de la UE. Se usan dos variantes:
+- pesos ajustados (raking);
+- una cota desfavorable que da a la población añadida la renta y las prestaciones del quintil inferior de su grupo (Q1).
+
+Contribución neta por persona en 2024 (escenario principal; entre corchetes, las 64 combinaciones de supuestos):
+
+| Grupo | Parte I | Raking | Quintil inferior |
+|---|---|---|---|
+| Nacidos en España | {{F4_NETA_PC_España_2024}} | {{A3_B4_NETA_PC_RAKING_España}} [{{A3_B4_NETA_PC_RAKING_España:inf}}, {{A3_B4_NETA_PC_RAKING_España:sup}}] | {{A3_B4_NETA_PC_Q1_España}} [{{A3_B4_NETA_PC_Q1_España:inf}}, {{A3_B4_NETA_PC_Q1_España:sup}}] |
+| Resto de la UE | {{F4_NETA_PC_Resto_UE_2024}} | {{A3_B4_NETA_PC_RAKING_Resto_UE}} [{{A3_B4_NETA_PC_RAKING_Resto_UE:inf}}, {{A3_B4_NETA_PC_RAKING_Resto_UE:sup}}] | {{A3_B4_NETA_PC_Q1_Resto_UE}} [{{A3_B4_NETA_PC_Q1_Resto_UE:inf}}, {{A3_B4_NETA_PC_Q1_Resto_UE:sup}}] |
+| Resto del mundo | {{F4_NETA_PC_Resto_del_mundo_2024}} | {{A3_B4_NETA_PC_RAKING_Resto_del_mundo}} [{{A3_B4_NETA_PC_RAKING_Resto_del_mundo:inf}}, {{A3_B4_NETA_PC_RAKING_Resto_del_mundo:sup}}] | {{A3_B4_NETA_PC_Q1_Resto_del_mundo}} [{{A3_B4_NETA_PC_Q1_Resto_del_mundo:inf}}, {{A3_B4_NETA_PC_Q1_Resto_del_mundo:sup}}] |
+
+La diferencia del resto del mundo con los nativos es {{A3_B4_DIF_NAT_RAKING_Resto_del_mundo}} € [{{A3_B4_DIF_NAT_RAKING_Resto_del_mundo:inf}}, {{A3_B4_DIF_NAT_RAKING_Resto_del_mundo:sup}}] con raking y {{A3_B4_DIF_NAT_Q1_Resto_del_mundo}} € [{{A3_B4_DIF_NAT_Q1_Resto_del_mundo:inf}}, {{A3_B4_DIF_NAT_Q1_Resto_del_mundo:sup}}] con el quintil inferior. En la Parte I era {{F4_NETA_DIF_NAT_Resto_del_mundo_2024}} €. El intervalo sigue conteniendo el cero (D11).
+
+**Perfiles por años de residencia (ciclo vital).** El perfil transversal por edad mezcla a recién llegados con residentes antiguos. Aquí, los ingresos laborales (IRPF y cotizaciones) del ciclo vital se multiplican por la tasa de empleo relativa por años de residencia (EPA 2025), de modo que quien llega empieza con la tasa de los recién llegados. Diferencia con un nacido en España de la misma edad, en miles de euros (24 combinaciones):
+- quien llega de fuera de la UE a los 20 años: {{A3_B4_VA_RESID_DIF_NAT_Resto_del_mundo_LLEGADA_20}} [{{A3_B4_VA_RESID_DIF_NAT_Resto_del_mundo_LLEGADA_20:inf}}, {{A3_B4_VA_RESID_DIF_NAT_Resto_del_mundo_LLEGADA_20:sup}}], negativa en todas, como en la Parte I;
+- quien llega del resto de la UE a los 50 años: {{A3_B4_VA_RESID_DIF_NAT_Resto_UE_LLEGADA_50}} [{{A3_B4_VA_RESID_DIF_NAT_Resto_UE_LLEGADA_50:inf}}, {{A3_B4_VA_RESID_DIF_NAT_Resto_UE_LLEGADA_50:sup}}]. El intervalo pasa a contener el cero. En la Parte I era positiva en todas: [{{F4_VA_DIF_NAT_Resto_UE_LLEGADA_50:inf}}, {{F4_VA_DIF_NAT_Resto_UE_LLEGADA_50:sup}}].
+
+### A3.5 Presupuesto equilibrado proporcional y prestaciones no contributivas amplias (C2 y C4)
+
+**Presupuesto equilibrado proporcional.** La Parte I reparte el déficit de 2024 igual por persona. Aquí se reparte en proporción a los impuestos y cotizaciones que paga cada uno: el saldo es el {{A3_B5_SALDO_SOBRE_IMPUESTOS}} % de lo imputado.
+- Contribución neta por persona: nacidos en España {{A3_B5_NETA_EQUIL_PROP_España}} €, resto de la UE {{A3_B5_NETA_EQUIL_PROP_Resto_UE}} € y resto del mundo {{A3_B5_NETA_EQUIL_PROP_Resto_del_mundo}} € [{{A3_B5_NETA_EQUIL_PROP_Resto_del_mundo:inf}}, {{A3_B5_NETA_EQUIL_PROP_Resto_del_mundo:sup}}].
+- Diferencia del resto del mundo con los nativos: {{A3_B5_DIF_NAT_EQUIL_PROP_Resto_del_mundo}} € [{{A3_B5_DIF_NAT_EQUIL_PROP_Resto_del_mundo:inf}}, {{A3_B5_DIF_NAT_EQUIL_PROP_Resto_del_mundo:sup}}].
+- **Ciclo vital.** Diferencia con un nacido en España de la misma edad, en miles de euros:
+  - quien llega de fuera de la UE a los 30 años: {{A3_B5_VA_EQUIL_PROP_DIF_NAT_Resto_del_mundo_LLEGADA_30}} [{{A3_B5_VA_EQUIL_PROP_DIF_NAT_Resto_del_mundo_LLEGADA_30:inf}}, {{A3_B5_VA_EQUIL_PROP_DIF_NAT_Resto_del_mundo_LLEGADA_30:sup}}], negativa en todas; en la Parte I contenía el cero;
+  - quien llega del resto de la UE a los 50 años: {{A3_B5_VA_EQUIL_PROP_DIF_NAT_Resto_UE_LLEGADA_50}} [{{A3_B5_VA_EQUIL_PROP_DIF_NAT_Resto_UE_LLEGADA_50:inf}}, {{A3_B5_VA_EQUIL_PROP_DIF_NAT_Resto_UE_LLEGADA_50:sup}}], que sigue siendo positiva.
+- **Lectura.** Las dos reglas de cierre son convenciones; ninguna es la correcta. El reparto proporcional carga más a quien paga más impuestos, y por eso empeora el resultado de los grupos que cotizan más años.
+
+**Prestaciones no contributivas, definición amplia.**
+- **Definiciones.**
+  - Estricta (Parte I): rentas mínimas, IMV y vivienda.
+  - Amplia: suma las prestaciones familiares y todas las de desempleo.
+- **Peso.** La amplia pesa el {{A3_B5_NOCONTRIB_AMPLIA_CUOTA}} % de las prestaciones monetarias; la estricta, el {{F6_PREST_NO_CONTRIB_CUOTA}} %.
+- **Por persona (amplia).** Nacidos en España {{A3_B5_NOCONTRIB_AMPLIA_PC_España}} €, resto de la UE {{A3_B5_NOCONTRIB_AMPLIA_PC_Resto_UE}} € y resto del mundo {{A3_B5_NOCONTRIB_AMPLIA_PC_Resto_del_mundo}} €.
+- **A igual edad y sexo.** El resto del mundo recibe {{A3_B5_NOCONTRIB_ESTRICTA_EST_DIF_Resto_del_mundo}} € más que los nativos con la definición estricta y {{A3_B5_NOCONTRIB_AMPLIA_EST_DIF_Resto_del_mundo}} € con la amplia. El signo depende de la definición.
+
+### A3.6 Uso sanitario: EESE 2020 frente a ENSE 2017 (C4)
+
+**Datos y método.**
+- Encuesta Europea de Salud en España 2020, fichero de adultos: {{A3_B6_EESE_N_NACIDOS_FUERA}} nacidos fuera en la muestra.
+- El trabajo de campo va de julio de 2019 a julio de 2020, con la pandemia en medio, y el fichero no trae la fecha de entrevista.
+- Las razones de la ENSE 2017 se recalculan con el mismo código, y las brutas reproducen exactamente las de la Parte I.
+- Ninguna de las dos encuestas trae años de residencia, así que el ajuste completo es por edad, sexo, estudios y comunidad.
+
+Uso relativo de los nacidos fuera, 15 años y más (nacidos en España = 1):
+
+| Servicio | EESE bruto | EESE igual edad y sexo | EESE completo | ENSE igual edad y sexo |
+|---|---|---|---|---|
+| Consultas | {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO:sup}}] |
+| Días de hospital | {{A3_B6_EESE_RAZON_HOSP_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_HOSP_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_HOSP_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_HOSP_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_HOSP_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_HOSP_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_HOSP_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_HOSP_15MAS_EDADSEXO:sup}}] |
+| Urgencias | {{A3_B6_EESE_RAZON_URG_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_URG_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_URG_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_URG_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_URG_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_URG_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_URG_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_URG_15MAS_EDADSEXO:sup}}] |
+| Fármacos recetados | {{A3_B6_EESE_RAZON_FAR_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_FAR_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_FAR_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_FAR_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_FAR_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO:sup}}] |
+
+**Por tramos de edad.** Entre 15 y 74 años hay 12 celdas (tres tramos por cuatro servicios). Tienen una razón bruta mayor que 1 {{A3_B6_EESE_CELDAS_MAYOR1}} celdas con la EESE y {{A3_B6_ENSE_CELDAS_MAYOR1}} con la ENSE (detalle en output/a3/salud_razones.csv).
+- Con la EESE suben las urgencias de 35-74 años y los días de hospital de 15-34. Bajan los usos de 75 y más años, aunque con muestras pequeñas.
+- **Segunda generación.** Son los nacidos en España con al menos un progenitor nacido fuera; hay {{A3_B6_EESE_SEGGEN_N}} en la muestra, que incluye a hijos de emigrantes españoles. A igual edad y sexo, sus intervalos contienen el 1 en los cuatro servicios.
+- **Lectura.** A igual edad y sexo, ni la EESE ni la ENSE muestran un uso por persona claramente mayor. La EESE da razones algo más altas que la ENSE, dentro de intervalos que se solapan. La variante «observado» de la Parte I usa la ENSE 2017 y no se ha recalculado.
+
+### A3.7 Pretendencia de P1-E3a con la EPA 1999-2004 (C4, verificación)
+
+**Datos.**
+- Microdatos trimestrales anonimizados de la EPA de 1999 a 2004, que el INE publica.
+- Los de 1996-1998 no están en su servidor: NO ESTIMABLE.
+
+**Medida.** Tasa de empleo de los nacidos en España de 16-64 años con estudios bajos por provincia, con medias anuales. Su variación entre 1999 o 2000 y 2004 se regresa sobre el instrumento del periodo A (z_A), controlando el del periodo previo y la suma de cuotas; es la regresión de la pretendencia publicada, que usaba la afiliación total de 1999-2001.
+
+| Ventana | Coeficiente | Por desviación típica de z_A (pp) | p (HC1) | p (wild bootstrap por comunidad) |
+|---|---|---|---|---|
+| 1999-2004 | {{A3_B7_PRETEND_TASA_1999_2004_COEF}} [{{A3_B7_PRETEND_TASA_1999_2004_COEF:inf}}, {{A3_B7_PRETEND_TASA_1999_2004_COEF:sup}}] | {{A3_B7_PRETEND_TASA_1999_2004_1DE}} | {{A3_B7_PRETEND_TASA_1999_2004_p}} | {{A3_B7_PRETEND_TASA_1999_2004_p_WCB}} |
+| 2000-2004 | {{A3_B7_PRETEND_TASA_2000_2004_COEF}} [{{A3_B7_PRETEND_TASA_2000_2004_COEF:inf}}, {{A3_B7_PRETEND_TASA_2000_2004_COEF:sup}}] | {{A3_B7_PRETEND_TASA_2000_2004_1DE}} | {{A3_B7_PRETEND_TASA_2000_2004_p}} | {{A3_B7_PRETEND_TASA_2000_2004_p_WCB}} |
+| 1999-2004, estandarizada por edad | {{A3_B7_PRETEND_ESTAND_1999_2004_COEF}} [{{A3_B7_PRETEND_ESTAND_1999_2004_COEF:inf}}, {{A3_B7_PRETEND_ESTAND_1999_2004_COEF:sup}}] | {{A3_B7_PRETEND_ESTAND_1999_2004_1DE}} | {{A3_B7_PRETEND_ESTAND_1999_2004_p}} | {{A3_B7_PRETEND_ESTAND_1999_2004_p_WCB}} |
+| 2000-2004, estandarizada por edad | {{A3_B7_PRETEND_ESTAND_2000_2004_COEF}} [{{A3_B7_PRETEND_ESTAND_2000_2004_COEF:inf}}, {{A3_B7_PRETEND_ESTAND_2000_2004_COEF:sup}}] | {{A3_B7_PRETEND_ESTAND_2000_2004_1DE}} | {{A3_B7_PRETEND_ESTAND_2000_2004_p}} | {{A3_B7_PRETEND_ESTAND_2000_2004_p_WCB}} |
+
+**Lectura.**
+- La pretendencia tiene el mismo signo que P1-E3a: antes de la gran llegada de 2005-2009, el empleo de los nativos con estudios bajos ya evolucionaba peor donde después llegaron más inmigrantes.
+- Con 17 comunidades y el wild bootstrap, que es la inferencia pre-registrada para la forma reducida, no rechaza el cero al 5 %.
+- La correlación de 0,97 entre los instrumentos de los dos periodos hace que el coeficiente controlado sea poco preciso.
+- Esto debilita la asociación publicada de P1-E3a. Su clasificación (ASOCIACIÓN) no cambia.
+- La correspondencia de los estudios de 1999 con la clasificación posterior es aproximada; la ventana 2000-2004 no la necesita.
+
+### A3.8 Conclusiones publicadas en duda (no cambiadas)
+
+Ninguna se ha modificado; decide el autor (docs/ampliacion_a3.md, sección 10).
+
+1. **Parte I, ciclo vital.** «Positiva en todas para quien llega del resto de la UE a los 50 años»: con perfiles por años de residencia, el intervalo contiene el cero (A3.4).
+2. **Parte I, ciclo vital.** Para quien llega de fuera de la UE a los 30 años, la diferencia con los nativos «contiene el cero»: con presupuesto equilibrado proporcional, es negativa en todas las combinaciones (A3.5).
+3. **Afirmación F4.** «A igual edad y sexo trabajan menos»: solo se sostiene para las mujeres (A3.2). El veredicto no cambia.
+4. **Afirmación A1.** «Cierta para las prestaciones no contributivas, también a igualdad de características»: vale para la definición estricta y no para la amplia (A3.5). El veredicto no cambia.
+5. **Afirmación A4.** «El uso por persona a igual edad no es mayor en la mayoría de los tramos y partidas»: con la EESE 2020 es mayor en la mitad de las celdas en bruto (A3.6). El veredicto no cambia.
+6. **P1-E3a.** La pretendencia publicada (afiliación total) no detectaba tendencia previa; con el mismo resultado que P1-E3a sí aparece una del mismo signo, que no supera el wild bootstrap (A3.7). La clasificación no cambia.
+
+### A3.9 Qué queda NO ESTIMABLE y por qué
+
+- **Por qué sube el paro registrado de extranjeros:** no hay contrafactual público.
+- **Pensiones por nacionalidad:** no hay un fichero público descargable.
+- **Registro de pensiones no contributivas del IMSERSO:** su servidor bloqueó la descarga automática y no se insistió.
+- **Microdatos de la EPA de 1996-1998:** no están publicados en el servidor del INE.
+- **Años de residencia en la ECV, el SEPE, el IMV y la EESE:** no se recogen o no se publican.
+- **Uso sanitario antes y después de marzo de 2020 en la EESE:** el fichero no trae la fecha de entrevista.

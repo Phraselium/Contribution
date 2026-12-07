@@ -151,3 +151,28 @@ docs/ampliacion_a2.md (decisión D17). Rama claude/m1-contribucion-origen, un co
   - Agricultura y hogares en la EES.
   - Efecto del arraigo de 2025.
 - **Subagentes:** ninguno; el tope de 6 millones de tokens no aplica.
+
+## Ampliación A3 (a posteriori, 07-12-2026)
+Encargo de Borja («Vivienda está pendiente de revisión, sigue con el otro»), transmitido por el coordinador. Plan registrado antes
+de calcular en docs/ampliacion_a3.md (decisión D18). Rama claude/m1-contribucion-origen, un commit por bloque.
+- **B1 · Paro registrado de extranjeros** (a3_1): descomposición por empleo anterior, sector, sexo y edad, nacionalidad, territorio;
+  serie mensual; afiliación; cronología normativa leída en el BOE; figura.
+- **B2 · Empleo por sexo** (a3_2): tres niveles y Oaxaca-Blinder por sexo con la EPA 2025.
+- **B3 · Prestaciones** (a3_3): SEPE y IMV por nacionalidad; ECV por hogar en cuatro niveles.
+- **B4 · Recalibración y residencia** (a3_4): ECV ajustada a la ECP (raking y quintil inferior) y ciclo vital con perfiles de empleo
+  por años de residencia.
+- **B5 · Equilibrio proporcional y no contributivas amplias** (a3_5).
+- **B6 · Sanidad** (a3_6): EESE 2020 frente a ENSE 2017 con el mismo código; segunda generación.
+- **B7 · Pretendencia de P1-E3a** (a3_7): EPA 1999-2004 (solo verificación).
+- **B8 · Documento.** Parte III del documento; tests/test_a3.py; mejoras 2, 4, 5, 7, 9, 16, 17 y 18 tachadas; brief y D18.
+- **Capas y cifras.** C1, C2 y C4; ninguna cifra anterior cambia: las filas no A3 de output/cifras_clave.csv son iguales a las de
+  009dafb.
+- **Conclusiones publicadas en duda (decide el autor):** seis, en docs/ampliacion_a3.md, sección 10.
+- **NO ESTIMABLE.**
+  - Causa de la subida del paro.
+  - Pensiones por nacionalidad.
+  - Registro de pensiones no contributivas del IMSERSO (página antibots).
+  - EPA 1996-1998.
+  - Años de residencia en la ECV, el SEPE, el IMV y la EESE.
+  - Fecha de entrevista de la EESE.
+- **Subagentes:** ninguno; el tope de 6 millones de tokens no aplica.

@@ -110,7 +110,8 @@ def main() -> int:
         shutil.rmtree(DOC)
     (DOC / "figuras").mkdir(parents=True)
     (DOC / "documento.md").write_text(texto, encoding="utf-8")
-    for p in sorted((OUT / "f7" / "figuras").glob("*.png")) + sorted((OUT / "a2" / "figuras").glob("*.png")):  # A2: a posteriori
+    figuras = [OUT / d / "figuras" for d in ("f7", "a2", "a3")]   # a2 y a3: ampliaciones a posteriori
+    for p in [x for d in figuras for x in sorted(d.glob("*.png"))]:
         shutil.copy2(p, DOC / "figuras" / p.name)
     shutil.copy2(OUT / "f7" / "tablas_m1.xlsx", DOC / "tablas_m1.xlsx")
     shutil.copy2(OUT / "f6" / "afirmaciones.md", DOC / "afirmaciones.md")

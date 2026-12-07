@@ -174,4 +174,52 @@ hechas); brief_revisores.md; estado.md; decisión D18; tests; make check 12/12; 
 
 ## 10. Conclusiones publicadas que A3 pone en duda
 
-(Se rellena después de calcular. Si no hay ninguna, se dice «ninguna».)
+Ninguna cifra ni clasificación publicada se ha cambiado. Estas seis frases publicadas quedan en duda por resultados de A3; decide
+Borja (sección D del plan). Para cada una: dónde está, qué dice, qué encuentra A3 y qué cambiaría.
+
+1. **F4, ciclo vital, párrafo «Signo (D11)» del documento (cifra F4_VA_DIF_NAT_Resto_UE_LLEGADA_50).** Dice que la diferencia con un
+   nacido en España es «positiva en todas para quien llega del resto de la UE a los 50». Con perfiles de empleo por años de residencia
+   (bloque 4) el intervalo de las 24 combinaciones pasa a contener el cero (A3_B4_VA_RESID_DIF_NAT_Resto_UE_LLEGADA_50). Cambio
+   posible: por D11, ese caso dejaría de tener signo.
+2. **F4, ciclo vital, mismo párrafo («En las demás contiene el cero (fuera de la UE, llegada a los 30)»).** Con presupuesto equilibrado
+   proporcional a los impuestos (bloque 5), la diferencia de quien llega de fuera de la UE a los 30 es negativa en todas las
+   combinaciones (A3_B5_VA_EQUIL_PROP_DIF_NAT_Resto_del_mundo_LLEGADA_30). Es otra regla de cierre presupuestario, no un error del
+   principal: cambio posible, añadir que el signo depende de esa regla.
+3. **Afirmación F4 de la fase 6 («Los inmigrantes trabajan tanto como los españoles»), razón del veredicto.** Dice que a igual edad y
+   sexo los nacidos fuera trabajan menos. Por sexo (bloque 2), eso solo se sostiene para las mujeres (A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025);
+   en los hombres el intervalo contiene el cero (A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025). El veredicto no cambia; cambio posible,
+   precisar la frase.
+4. **Afirmación A1, razón del veredicto («es cierta para las prestaciones no contributivas, también a igualdad de características»).**
+   Depende de la definición (bloque 5): a igual edad y sexo, el resto del mundo recibe más con la definición estricta
+   (A3_B5_NOCONTRIB_ESTRICTA_EST_DIF_Resto_del_mundo) y menos con la amplia (A3_B5_NOCONTRIB_AMPLIA_EST_DIF_Resto_del_mundo), que pesa
+   un 14,9 % de las prestaciones monetarias (A3_B5_NOCONTRIB_AMPLIA_CUOTA) frente al 2,5 % de la estricta (F6_PREST_NO_CONTRIB_CUOTA). El contraste
+   administrativo (bloque 3) no contradice A1: los registros del IMV y la ECV por hogar mantienen la diferencia en rentas mínimas.
+   El veredicto («engañosa») no cambia; cambio posible, decir que la frase vale para la definición estricta.
+5. **Afirmación A4, razón del veredicto («El uso por persona a igual edad no es mayor en la mayoría de los tramos y partidas»).** Con la
+   EESE 2020 (bloque 6), 6 de 12 celdas tramo × servicio tienen razón bruta mayor que 1 (A3_B6_EESE_CELDAS_MAYOR1), frente a 3 de 12 en
+   la ENSE 2017 con el mismo código (A3_B6_ENSE_CELDAS_MAYOR1); a igual edad y sexo, para 15 años y más, ningún servicio tiene un
+   intervalo por encima de 1. El veredicto («no se puede saber») no cambia; cambio posible, decir «en la mitad» y citar las dos
+   encuestas. La variante «observado» de F4 usa la ENSE 2017 y no se ha recalculado.
+6. **P1-E3a, pretendencia (sección 5 del documento: la prueba de pretendencia publicada usa la afiliación total de 1999-2001,
+   F5_P1_PRETEND_p).** Con el mismo resultado que P1-E3a (bloque 7), la tasa de empleo de los nativos con estudios bajos ya evolucionaba
+   peor en 1999-2004 en las provincias más expuestas (A3_B7_PRETEND_TASA_1999_2004_COEF; p HC1 A3_B7_PRETEND_TASA_1999_2004_p; p del
+   wild bootstrap por comunidad A3_B7_PRETEND_TASA_1999_2004_p_WCB). Debilita la asociación; la clasificación ya es ASOCIACIÓN y no
+   cambia. Cambio posible, añadirlo a los hechos que la debilitan.
+
+## 11. Ejecución y desviaciones respecto a este plan
+
+Commits por bloque: 2725159 (1), ac4303e (2), 3f0879a (3), e7bf387 (4), a254cb4 (5), 51f8791 (6), 075d819 (7) y el del bloque 8.
+Ninguna fila no A3 de output/cifras_clave.csv cambió respecto a 009dafb (comprobado tras cada bloque).
+
+- **Bloque 3.** Pensiones por nacionalidad: NO ESTIMABLE (el INSS no publica un fichero descargable por nacionalidad). Registro de
+  pensiones no contributivas del IMSERSO: el servidor devolvió una página antibots y no se insistió (regla: no esquivar bloqueos).
+- **Bloque 4.** La variante «solo impuestos indirectos» para la población no cubierta se sustituyó por la imputación del quintil
+  inferior de renta (Q1), que es más desfavorable para el grupo y por eso es una cota más exigente; se mantiene el raking. La ECV no trae
+  años de residencia, así que la recalibración es por origen, edad y sexo, y el perfil por años de residencia usa factores de empleo
+  de la EPA aplicados a los ingresos laborales.
+- **Bloque 6.** El fichero de la EESE no trae fecha de entrevista: no se puede separar lo anterior a marzo de 2020. Días de hospital:
+  noches totales (O68) en la EESE frente a ingresos × días del último ingreso en la ENSE. Diseño: sin secciones publicadas; bootstrap de
+  personas estratificado por comunidad.
+- **Bloque 7.** No hay AKM0 (la pretendencia publicada tampoco lo usa en la forma reducida); se añade el wild bootstrap de Webb por
+  comunidad. En 1999 los estudios se clasifican con ESTUD (anterior a la CNED-2000): la correspondencia con «estudios bajos» es
+  aproximada, y por eso se añade la ventana 2000-2004, que no la necesita. La población contada aparte (servicio militar) se excluye.

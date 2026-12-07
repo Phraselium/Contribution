@@ -23,6 +23,7 @@ from niveles import oaxaca_celdas, tres_niveles  # noqa: E402
 
 EPA = "EPA (INE, microdatos trimestrales)"
 SEXOS = {"hombre": "H", "mujer": "M"}
+PL = {"hombre": "hombres", "mujer": "mujeres"}
 
 
 def main() -> int:
@@ -43,7 +44,7 @@ def main() -> int:
             if agr == "FUERA":
                 for _, r in t.iterrows():
                     cf.add(f"A3_B2_EMP_BRECHA_FUERA_{k}_{r.nivel_ajuste.replace(' ', '_')}_{ult}", round(100 * r.brecha, 1), "pp",
-                           f"Brecha de tasa de empleo 16-64 de los nacidos fuera frente a los nacidos en España, {sx}es ({r.nivel_ajuste}; "
+                           f"Brecha de tasa de empleo 16-64 de los nacidos fuera frente a los nacidos en España, {PL[sx]} ({r.nivel_ajuste}; "
                            f"en el nivel 2 el ajuste es por edad, al ser un solo sexo) ({C.A3})",
                            "C1" if r.nivel_ajuste == "bruto" else "C4", EPA, str(ult), "España", "nacidos fuera", nivel_ajuste=r.nivel_ajuste,
                            ic_inf=round(100 * (r.brecha - 1.96 * r.ee), 1), ic_sup=round(100 * (r.brecha + 1.96 * r.ee), 1))
@@ -51,7 +52,7 @@ def main() -> int:
         r = oaxaca_celdas(f, "tasa", "pob", "FUERA", covs=("edad6", "educ", "prov"))
         ox.append({"sexo": sx, "grupo": "FUERA", **r, "n_muestral": f.loc[f.grupo == "FUERA", "n_obs"].sum()})
         cf.add(f"A3_B2_EMP_OAXACA_RESTO_FUERA_{k}_{ult}", round(100 * r["resto"], 1), "pp",
-               f"Parte de la brecha bruta de empleo 16-64 de los nacidos fuera, {sx}es, no explicada por edad, educación y provincia "
+               f"Parte de la brecha bruta de empleo 16-64 de los nacidos fuera, {PL[sx]}, no explicada por edad, educación y provincia "
                f"(Oaxaca-Blinder; composición: {100 * r['composicion']:.1f} pp) ({C.A3})", "C4", EPA, str(ult), "España", "nacidos fuera",
                nivel_ajuste="Oaxaca (edad, educación, provincia)")
         for tramo, edades in (("25_54", ["25-34", "35-44", "45-54"]),):
@@ -60,7 +61,7 @@ def main() -> int:
             for g_, rr in g.iterrows():
                 tasas.append({"sexo": sx, "tramo": tramo, "grupo": g_, "tasa": rr.ocu / rr.pob, "n_muestral": rr.n_obs})
                 cf.add(f"A3_B2_EMP_TASA_{'ESP' if g_ == 'España' else 'FUERA'}_{k}_{tramo}_{ult}", round(100 * rr.ocu / rr.pob, 1),
-                       "% de la población", f"Tasa de empleo {tramo.replace('_', '-')}, {sx}es, "
+                       "% de la población", f"Tasa de empleo {tramo.replace('_', '-')}, {PL[sx]}, "
                        f"{'nacidos en España' if g_ == 'España' else 'nacidos fuera'} ({C.A3})", "C1", EPA, str(ult), "España",
                        "nacidos en España" if g_ == "España" else "nacidos fuera")
     tn = pd.concat(filas, ignore_index=True)
@@ -78,7 +79,7 @@ def main() -> int:
         neg = int(((x.brecha + 1.96 * x.ee) < 0).sum())
         pos = int(((x.brecha - 1.96 * x.ee) > 0).sum())
         cf.add(f"A3_B2_EMP_GRUPOS_NEG_{k}_{ult}", neg, f"grupos de {len(x)}", f"Grupos de origen con brecha de empleo negativa a igual "
-               f"edad, {sx}es (IC 95 % por debajo de cero; con IC por encima de cero: {pos}) ({C.A3})", "C4", EPA, str(ult), "España",
+               f"edad, {PL[sx]} (IC 95 % por debajo de cero; con IC por encima de cero: {pos}) ({C.A3})", "C4", EPA, str(ult), "España",
                "nacidos fuera, por grupo", nivel_ajuste="edad")
     cf.escribir()
     print(f"a3_2_empleo_sexo: {len(cf.filas)} cifras")
