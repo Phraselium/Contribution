@@ -18,6 +18,8 @@ Documento de trabajo M1 · octubre de 2026 · Formato de la serie Documentos de 
 
 **Empleo.** En 2025 la tasa de empleo de 16 a 64 años es del 67,3 % entre los nacidos fuera y del 68,4 % entre los nacidos en España; a 25-54 años, del 73,2 % frente al 82,3 %, y para 16-64 años a igual edad y sexo la brecha es de -5,3 pp. La brecha bruta de 16-64 años es pequeña porque el 74,0 % de los nacidos fuera de esas edades tiene entre 25 y 54 años, las de más empleo, frente al 59,4 % de los nacidos en España, entre quienes pesan más los de 16-24 años (16,5 %, muchos estudiando) y los de 55-64 (24,1 %); en cada tramo de 25 a 64 años la tasa de los nacidos fuera es menor, y al compararlos con la misma estructura por edad y sexo la brecha se amplía (también pesa que entre ellos hay más mujeres: 52,7 % frente a 48,9 %). La variación interna es amplia: África 50,8 %, UE-14 73,3 %. El paro es mayor entre los nacidos fuera: 14,0 % frente a 9,4 %. Al aumento de la ocupación entre 2014 y 2025, de 4,9 millones, los nacidos fuera aportan el 55,6 %. Es contabilidad: no dice qué habría ocurrido sin inmigración.
 
+*A posteriori (A3, 07-12-2026): por sexo, la brecha de empleo a igual edad es de -9,6 pp en las mujeres y de -0,8 pp en los hombres, con un intervalo que contiene el cero ([-1,9, 0,4]): la menor tasa de empleo a igual edad se concentra en las mujeres (A3.2 y A3.8).*
+
 **Salarios.** Los extranjeros cobran por hora un 18,1 % menos que los españoles (Encuesta de Estructura Salarial, EES, 2022). A igual edad, sexo, estudios y región la diferencia baja al 6,2 % menos (exploratorio, C4). En la descomposición de Oaxaca-Blinder, alrededor del 68,0 % de la brecha media corresponde a diferencias de composición observables.
 
 **Vivienda.** Vive en vivienda en propiedad el 81,9 % de los nacidos en España, frente al 32,9 % de los nacidos fuera de la UE. La sobrecarga del gasto en vivienda afecta al 26,1 % de los segundos y al 4,9 % de los primeros.
@@ -39,19 +41,35 @@ En niveles, la contribución neta estática en 2024, en euros por persona (escen
 
 Los niveles incluyen el déficit de las administraciones, que se reparte entre todos: por eso los nacidos en España salen negativos en todas las combinaciones, en buena parte por el déficit y por el peso de los pensionistas, y no porque «aporten negativo» en otro sentido. Con presupuesto equilibrado (criterio de la OCDE) las cifras suben para todos (sección 4). Lo que tiene lectura económica son las diferencias. El principal es solo una referencia y lo que se afirma es el intervalo (decisión del autor, D11; tablas de signo en output/f4/signo_por_supuestos.csv, output/f4/escenarios_por_hijos.csv y output/f4/ciclo_vital_signos.csv). En el ciclo vital (valor actual de por vida) se dan cotas con escenarios de convergencia salarial con los nativos de la misma edad. En el rango anclado en la única estimación española leída (Izquierdo, Lacuesta y Vegas 2009, un único estudio con datos de 2005, del periodo expansivo: sin convergencia adicional a la del perfil transversal o cerrando la mitad de la brecha), quien llega del resto de la UE a los 50 años aporta más que un nativo de esa edad ([22, 209] miles de euros sin convergencia adicional), y quien llega de fuera de la UE a los 20 años aporta menos que un nativo de 20 solo sin convergencia ([-176, -37]). **En la prueba de estrés con divergencia ninguna diferencia con los nativos conserva el signo** (resto de la UE a los 50: [-3, 199]). El valor de las llegadas entre 20 y 50 años depende de supuestos en el escenario sin convergencia, y el de las llegadas a los 0 años es negativo salvo con convergencia completa, como el de un recién nacido en España. Todos los valores incluyen el déficit de 2024 y excluyen a los descendientes. Las sumas de las contribuciones cuadran con el saldo de las AAPP de 2024 y con cada partida de la contabilidad nacional (pruebas automáticas añadidas a posteriori, que detectaron y corrigieron dos errores; docs/cuadre.md).
 
+*A posteriori (A3, 07-12-2026): con perfiles de empleo por años de residencia, la diferencia de quien llega del resto de la UE a los 50 años con un nativo de esa edad pasa a [-10, 186] miles de euros, un intervalo que contiene el cero (A3.4 y A3.8).*
+
+*A posteriori (A3, 07-12-2026): con el déficit de 2024 repartido en proporción a los impuestos en lugar de igual por persona, la diferencia de quien llega de fuera de la UE a los 30 años con un nativo de esa edad es negativa en todas las combinaciones ([-175, -43] miles de euros); con el reparto por persona contiene el cero (A3.5 y A3.8).*
+
 **Pensiones.** La comparación de escenarios de EUROPOP2023 con una regla demográfica mecánica se ha movido al anexo J (a posteriori): es contabilidad demográfica con supuestos, y como efecto de la inmigración sobre el gasto en pensiones la pregunta es NO ESTIMABLE con datos públicos.
 
 **Impacto sobre la población local.** La estimación causal se hizo con el diseño fijado en el plan de análisis interno (shift-share provincial con cuotas de 1998). Tras corregir un error de código en el control de cuotas incompletas detectado en la revisión (que cambió los signos de las confirmatorias; las tres lecturas del control se publican), el F efectivo de Montiel Olea y Pflueger de la primera etapa es 17,9, por debajo de su valor crítico para un sesgo del 10 % (23,1): no es una primera etapa fuerte (anexo A explica el otro diagnóstico de primera etapa que exigía el plan). **Los conjuntos de confianza AKM0, que tienen en cuenta la correlación entre provincias con orígenes parecidos, no están acotados: con esa inferencia no se puede descartar ningún efecto, de ningún tamaño ni signo.** Con la inferencia agrupada por provincia (intervalos de Anderson-Rubin, a posteriori), que tiende a rechazar de más en estos diseños, en la tasa de empleo de los nativos quedarían fuera los valores fuera de [-0,92, 0,98] puntos por punto, y no se pueden descartar los de dentro. **Con información pública, el diseño no tiene potencia para detectar efectos del tamaño que encuentra la literatura**: el efecto mínimo detectable (80 % de potencia, 5 %) en la tasa de empleo de los nativos es de 1,15 puntos por punto con el error al nivel del shock y de 1,21 con el implícito de AKM0, frente a efectos publicados de una décima o dos (anexo H). Por las reglas fijadas antes de estimar, **ningún efecto queda IDENTIFICADO ni SUGESTIVO**: todas las preguntas causales son ASOCIACIÓN o NO ESTIMABLE. Con información pública, el diseño no tiene potencia para detectar efectos del tamaño que encuentra la literatura en el empleo, los salarios o los servicios de la población local (efectos mínimos detectables de la sección 5). El indicio más consistente es desfavorable y exploratorio: la tasa de empleo de los nacidos en España con educación baja tiene una estimación de -0,61 puntos por punto, con un conjunto de confianza sin cota inferior, que no supera la corrección por multiplicidad ni el wild bootstrap; estandarizada por edad baja a -0,30 y pierde las señales que la apoyaban, y depende de una sola comunidad. Hay también indicios favorables más débiles, apoyados solo en el placebo de permutación, en el paro y en el empleo de los nativos con educación alta; la variante por nacionalidad y el multiverso no los acompañan (sección 5).
 
+*A posteriori (A3, 07-12-2026): con la EPA 1999-2004, la tasa de empleo de los nativos con estudios bajos ya evolucionaba peor antes de 2005 en las provincias más expuestas (-2,5 pp por desviación típica del instrumento; p del wild bootstrap por comunidad 0,156): esa tendencia previa debilita el indicio desfavorable, cuya clasificación no cambia (A3.7 y A3.8).*
+
 **Afirmaciones del debate.** Se evalúan doce afirmaciones: de las seis desfavorables a la inmigración, cinco con veredicto «no se puede saber» y una con veredicto «engañosa»; de las seis favorables a la inmigración, cuatro con veredicto «no se puede saber» y una con veredicto «engañosa» y una con veredicto «se sostiene con matices» (sección 7).
+
+*A posteriori (A3, 07-12-2026): la razón del veredicto de A1 («cierta para las prestaciones no contributivas, también a igualdad de características») vale para la definición estricta (71 € por persona a igual edad y sexo, resto del mundo) y no para la amplia, que suma familia y desempleo (-40 €; 14,9 % de las prestaciones monetarias frente a 2,5 %). El veredicto no cambia (A3.5 y A3.8).*
+
+*A posteriori (A3, 07-12-2026): la razón del veredicto de A4 («no es mayor en la mayoría de los tramos y partidas») no se sostiene con la EESE 2020: el uso por persona de los nacidos fuera supera al de los nativos de su tramo de edad en 6 de 12 celdas tramo × servicio, frente a 3 con la ENSE 2017; a igual edad y sexo ningún servicio tiene un intervalo por encima de 1. El veredicto no cambia (A3.6 y A3.8).*
 
 ## Resumen no técnico
 
 Casi una de cada cinco personas que viven en España nació fuera. Entre los 16 y los 64 años su tasa de empleo se parece a la de los nacidos en España, porque hay entre ellos más personas en las edades en que más se trabaja; pero en las edades centrales (25-54 años) y a igual edad y sexo trabajan menos, con más paro y empleos más temporales, y con grandes diferencias entre grupos. Cobran menos por hora; unos dos tercios de esa diferencia se corresponden con diferencias de edad, sexo, estudios y región, y el resto no se explica con esas variables. Viven mucho más de alquiler y dedican más parte de su renta a la vivienda.
 
+*A posteriori (A3, 07-12-2026): separando por sexo, a igual edad la menor tasa de empleo se concentra en las mujeres; en los hombres la diferencia es pequeña y no se distingue de cero (Parte III).*
+
 En las cuentas públicas de un año (2024), los nacidos en otros países de la UE aportan más de lo que reciben en todas las combinaciones de supuestos estudiadas. Para los nacidos fuera de la UE, el resultado depende de cómo se repartan gastos como la defensa o los intereses de la deuda, y de si la educación de sus hijos nacidos en España se les imputa a ellos. Buena parte de esa ventaja corresponde a una estructura por edad más joven: comparados con nativos de la misma edad y sexo, la ventaja de los nacidos en otros países de la UE se reduce mucho, y para los nacidos fuera de la UE el resultado depende de supuestos. Cuando se mira toda la vida (impuestos de hoy y pensiones de mañana), el saldo de quien llega depende de supuestos; frente a un nacido en España de la misma edad, el resultado depende de cómo evolucione su salario respecto al de los nativos: quien llega de otro país de la UE a los 50 años aporta más si su salario converge o se mantiene, pero no si se aleja; quien llega de fuera de la UE a los 20 aporta menos si su salario no converge o se aleja.
 
+*A posteriori (A3, 07-12-2026): si se tiene en cuenta que los recién llegados trabajan menos los primeros años, la ventaja de quien llega de otro país de la UE a los 50 deja de estar asegurada; y si el déficit se reparte según los impuestos que paga cada uno, quien llega de fuera de la UE a los 30 aporta menos que un nativo de su edad en todas las combinaciones (Parte III).*
+
 Que la inmigración cambie el empleo o los salarios de los nacidos en España es otra pregunta. Con los datos públicos y el diseño fijado de antemano, la respuesta es que no se puede saber: las estimaciones son demasiado imprecisas para afirmar o descartar un efecto en cualquier sentido, incluso grande. Hay un indicio, no concluyente, de menor tasa de empleo de los nativos con estudios bajos en las provincias con más llegadas, y otros más débiles en sentido favorable (menos paro y más empleo de los nativos con estudios altos).
+
+*A posteriori (A3, 07-12-2026): ese indicio desfavorable se debilita: el empleo de los nativos con estudios bajos ya iba peor en esas provincias antes de la gran llegada de 2005-2009 (Parte III).*
 
 ## 1. Introducción
 
@@ -836,7 +854,7 @@ Los veredictos siguen el criterio D15 de la fase 6, aplicado en los dos sentidos
 **Hechos.**
 - El paro registrado de extranjeros:
   - bajaba en el primer trimestre de 2026 (-4,2 % interanual);
-  - supera al del mismo mes del año anterior desde el mes número 6,0 de 2026 (enero = 1) (3,0 %);
+  - supera al del mismo mes del año anterior desde el mes número 6 de 2026 (enero = 1) (3,0 %);
   - crece un 9,5 % en julio;
   - en noviembre suma 100.297 personas más (29,6 %).
 - El paro de los españoles baja en todo el periodo: -6,0 % en julio y -5,1 % en noviembre.
@@ -845,7 +863,7 @@ Los veredictos siguen el criterio D15 de la fase 6, aplicado en los dos sentidos
   - Los parados extranjeros con empleo anterior crecen un 15,5 %; los españoles con empleo anterior bajan un -4,8 %.
   - Los nacionales de fuera de la UE explican el 102 % del aumento; el paro de los nacionales de otros países de la UE baja (-1,9 %).
   - Sube más en los hombres (36,6 %) que en las mujeres (25,5 %); los menores de 25 años aportan el 17,3 % del aumento.
-- **Territorio.** Sube en 51 de 52 provincias y en 18,0 de 19 comunidades y ciudades autónomas; el de los españoles sube solo en 3,0.
+- **Territorio.** Sube en 51 de 52 provincias y en 18 de 19 comunidades y ciudades autónomas; el de los españoles sube solo en 3.
 - **Afiliación.** A la vez, los afiliados extranjeros a la Seguridad Social crecen un 17,7 % (547.637 personas; no comunitarios, 24,5 %) y los españoles un 1,0 %.
 
 **Cronología (output/a3/cronologia.csv, con los textos del BOE).**
@@ -867,7 +885,7 @@ Mismos datos y año que la Parte I (EPA 2025, tasa de empleo de 16-64 años). Br
 - **Hombres.** Su brecha a igual edad es pequeña y su intervalo contiene el cero. Con el ajuste completo es positiva.
 - **Mujeres.** A 25-54 años trabaja el 65,9 % de las nacidas fuera frente al 79,2 % de las nacidas en España; en los hombres, 81,8 % frente a 85,2 %.
 - **Descomposición (Oaxaca-Blinder).** La parte de la brecha bruta no explicada por edad, estudios y provincia es de -6,0 pp en las mujeres y de 0,7 pp en los hombres.
-- **Variación interna.** A igual edad, tienen una brecha negativa con intervalo por debajo de cero 3,0 grupos de origen en las mujeres y 2,0 en los hombres (output/a3/empleo_sexo_tres_niveles.csv).
+- **Variación interna.** A igual edad, tienen una brecha negativa con intervalo por debajo de cero 3 grupos de origen en las mujeres y 2 en los hombres (output/a3/empleo_sexo_tres_niveles.csv).
 
 ### A3.3 Prestaciones: contraste administrativo (C1 y C4)
 
@@ -943,7 +961,7 @@ Uso relativo de los nacidos fuera, 15 años y más (nacidos en España = 1):
 | Urgencias | 1,14 | 1,12 [0,97, 1,27] | 1,04 | 1,00 [0,88, 1,12] |
 | Fármacos recetados | 0,77 | 0,96 [0,91, 1,00] | 0,96 | 0,91 [0,87, 0,96] |
 
-**Por tramos de edad.** Entre 15 y 74 años hay 12 celdas (tres tramos por cuatro servicios). Tienen una razón bruta mayor que 1 6,0 celdas con la EESE y 3,0 con la ENSE (detalle en output/a3/salud_razones.csv).
+**Por tramos de edad.** Entre 15 y 74 años hay 12 celdas (tres tramos por cuatro servicios). La razón bruta es mayor que 1 en 6 celdas con la EESE y en 3 con la ENSE (detalle en output/a3/salud_razones.csv).
 - Con la EESE suben las urgencias de 35-74 años y los días de hospital de 15-34. Bajan los usos de 75 y más años, aunque con muestras pequeñas.
 - **Segunda generación.** Son los nacidos en España con al menos un progenitor nacido fuera; hay 240 en la muestra, que incluye a hijos de emigrantes españoles. A igual edad y sexo, sus intervalos contienen el 1 en los cuatro servicios.
 - **Lectura.** A igual edad y sexo, ni la EESE ni la ENSE muestran un uso por persona claramente mayor. La EESE da razones algo más altas que la ENSE, dentro de intervalos que se solapan. La variante «observado» de la Parte I usa la ENSE 2017 y no se ha recalculado.

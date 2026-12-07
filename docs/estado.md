@@ -176,3 +176,5 @@ de calcular en docs/ampliacion_a3.md (decisión D18). Rama claude/m1-contribucio
   - Años de residencia en la ECV, el SEPE, el IMV y la EESE.
   - Fecha de entrevista de la EESE.
 - **Subagentes:** ninguno; el tope de 6 millones de tokens no aplica.
+- **Notas en los resúmenes (D19, 07-12-2026).** Por decisión de Borja, los seis matices de A3 figuran como notas a posteriori junto a
+  cada conclusión afectada del resumen ejecutivo (y cuatro de ellos en el resumen no técnico); nada original cambia.
