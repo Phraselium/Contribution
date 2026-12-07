@@ -25,7 +25,8 @@ def main() -> int:
     # orden alfabético salvo dependencias declaradas (verificación a posteriori: en la fase 4 el ciclo vital corría antes que la
     # contabilidad fiscal de la que lee sus perfiles, así que `make m1_f4` dejaba el ciclo vital con los perfiles anteriores)
     primero = {"f4_fiscal": 0, "f4_pensiones": 1, "f4_ciclo_vital": 2, "f4_convenciones": 3, "f4_infradeclaracion": 4, "f4_x_escenarios": 5}
-    scripts = sorted((p for p in SRC.glob(f"f{n}_{patron}.py") if red == p.stem.endswith("_descarga")),
+    pref = "a2_" if n == "a2" else f"f{n}_"   # ampliación A2 (a posteriori): src/m1/a2_*.py salvo a2_comun
+    scripts = sorted((p for p in SRC.glob(f"{pref}{patron}.py") if red == p.stem.endswith("_descarga") and p.stem != "a2_comun"),
                      key=lambda p: (primero.get(p.stem, 9), p.name))
     if n != "0" and not red:      # aviso (no bloquea) si faltan crudos descargables o no coinciden con su sha256 (a posteriori)
         sys.path.insert(0, str(SRC))

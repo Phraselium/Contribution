@@ -1,4 +1,11 @@
 id,valor,ic_inf,ic_sup,unidad,descripcion,capa,clasificacion,fuente,periodo,ambito,grupo_origen,nivel_ajuste,script
+A2_EPA_TASA_EMPLEO_ESP_2026T1T3,68.8,,,% (16-64),"Tasa de empleo 16-64, media de 2026T1-T3 (a posteriori (A2); 2025T1-T3: 68.3)",C1,,"EPA (INE, microdatos trimestrales)",2026T1-T3,España,España,bruto,src/m1/a2_1_datos.py
+A2_EPA_TASA_EMPLEO_FUERA_2026T1T3,68.1,,,% (16-64),"Tasa de empleo 16-64, media de 2026T1-T3 (a posteriori (A2); 2025T1-T3: 67.1)",C1,,"EPA (INE, microdatos trimestrales)",2026T1-T3,España,nacidos fuera,bruto,src/m1/a2_1_datos.py
+A2_EPA_TASA_PARO_ESP_2026T1T3,9.2,,,%,"Tasa de paro, media de 2026T1-T3 (a posteriori (A2); 2025T1-T3: 9.7)",C1,,"EPA (INE, microdatos trimestrales)",2026T1-T3,España,España,bruto,src/m1/a2_1_datos.py
+A2_EPA_TASA_PARO_FUERA_2026T1T3,13.8,,,%,"Tasa de paro, media de 2026T1-T3 (a posteriori (A2); 2025T1-T3: 14.2)",C1,,"EPA (INE, microdatos trimestrales)",2026T1-T3,España,nacidos fuera,bruto,src/m1/a2_1_datos.py
+A2_IMV_TITULARES_EXT_2026_10,17.3,,,% de titulares,"Titulares del IMV de nacionalidad extranjera, nómina de octubre de 2026 (a posteriori (A2))",C1,,"INSS, dosier del IMV (octubre de 2026)",2026-10,España,extranjeros,bruto,src/m1/a2_1_datos.py
+A2_SEPE_PARO_EXT_2026_11,438607.0,,,personas,Paro registrado de extranjeros en noviembre de 2026 (a posteriori (A2)),C1,,"SEPE, datos avance (noviembre de 2026)",2026-11,España,extranjeros,bruto,src/m1/a2_1_datos.py
+A2_SEPE_PARO_EXT_VAR_2026_11,29.6,,,%,"Variación interanual del paro registrado de extranjeros, noviembre de 2026 frente a noviembre de 2025 (a posteriori (A2))",C1,,"SEPE, datos avance (noviembre de 2026)",2025-11 a 2026-11,España,extranjeros,bruto,src/m1/a2_1_datos.py
 F3_ALC_CUOTA_16_24_España_2025,16.5,,,% de 16-64,"Peso de 16-24 años en la población de 16-64 años, España",C1,,EPA (INE),2025,España,España,bruto,src/m1/f3_alcance.py
 F3_ALC_CUOTA_16_24_FUERA_2025,10.9,,,% de 16-64,"Peso de 16-24 años en la población de 16-64 años, nacidos fuera",C1,,EPA (INE),2025,España,nacidos fuera,bruto,src/m1/f3_alcance.py
 F3_ALC_CUOTA_25_54_España_2025,59.4,,,% de 16-64,"Peso de 25-54 años en la población de 16-64 años, España",C1,,EPA (INE),2025,España,España,bruto,src/m1/f3_alcance.py
