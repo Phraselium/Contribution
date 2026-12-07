@@ -1,0 +1,37 @@
+variable,grupo,nivel_ajuste,brecha,ee,n_muestral,media_grupo,media_referencia
+ocupado,segunda generación,bruto,-0.01074,0.03341,381,0.68635,0.70729
+ocupado,primera generación,bruto,-0.08869,0.01274,3857,0.61731,0.70729
+ocupado,segunda generación,edad y sexo,-0.00512,0.03220,381,0.68635,0.70729
+ocupado,primera generación,edad y sexo,-0.10051,0.01290,3857,0.61731,0.70729
+ocupado,segunda generación,completo,-0.00707,0.03028,381,0.68635,0.70729
+ocupado,primera generación,completo,-0.09352,0.01294,3857,0.61731,0.70729
+ocupado,segunda generación (progenitor extranjero),bruto,0.02248,0.05285,150,0.72687,0.70729
+ocupado,segunda generación (progenitor extranjero),edad y sexo,0.00211,0.05146,150,0.72687,0.70729
+ocupado,segunda generación (progenitor extranjero),completo,0.02353,0.05002,150,0.72687,0.70729
+renta_eq_rel,segunda generación,bruto,-3.74842,4.07280,381,96.31250,100.00000
+renta_eq_rel,primera generación,bruto,-34.85632,2.21467,3857,65.15136,100.00000
+renta_eq_rel,segunda generación,edad y sexo,-3.57945,4.10265,381,96.31250,100.00000
+renta_eq_rel,primera generación,edad y sexo,-34.14214,2.16107,3857,65.15136,100.00000
+renta_eq_rel,segunda generación,completo,-3.83439,3.83484,381,96.31250,100.00000
+renta_eq_rel,primera generación,completo,-32.41285,2.09667,3857,65.15136,100.00000
+renta_eq_rel,segunda generación (progenitor extranjero),bruto,-26.56715,4.95659,150,73.43639,100.00000
+renta_eq_rel,segunda generación (progenitor extranjero),edad y sexo,-26.14602,4.87332,150,73.43639,100.00000
+renta_eq_rel,segunda generación (progenitor extranjero),completo,-23.14850,4.74853,150,73.43639,100.00000
+prestaciones_rel,segunda generación,bruto,-33.30258,11.35942,381,66.92951,100.00000
+prestaciones_rel,primera generación,bruto,-30.25337,4.81080,3857,69.77589,100.00000
+prestaciones_rel,segunda generación,edad y sexo,-27.92398,10.95887,381,66.92951,100.00000
+prestaciones_rel,primera generación,edad y sexo,-20.10134,4.79969,3857,69.77589,100.00000
+prestaciones_rel,segunda generación,completo,-27.24352,10.91823,381,66.92951,100.00000
+prestaciones_rel,primera generación,completo,-23.33318,5.21175,3857,69.77589,100.00000
+prestaciones_rel,segunda generación (progenitor extranjero),bruto,-48.62775,10.36893,150,51.37090,100.00000
+prestaciones_rel,segunda generación (progenitor extranjero),edad y sexo,-43.02491,9.76110,150,51.37090,100.00000
+prestaciones_rel,segunda generación (progenitor extranjero),completo,-47.25713,9.33966,150,51.37090,100.00000
+contrib_directa_rel,segunda generación,bruto,-0.59602,9.79991,381,99.34574,100.00000
+contrib_directa_rel,primera generación,bruto,-49.40568,3.58242,3857,50.58697,100.00000
+contrib_directa_rel,segunda generación,edad y sexo,3.27348,9.41495,381,99.34574,100.00000
+contrib_directa_rel,primera generación,edad y sexo,-47.42679,3.61204,3857,50.58697,100.00000
+contrib_directa_rel,segunda generación,completo,3.81138,8.94346,381,99.34574,100.00000
+contrib_directa_rel,primera generación,completo,-40.41525,3.74609,3857,50.58697,100.00000
+contrib_directa_rel,segunda generación (progenitor extranjero),bruto,-11.83986,13.28173,150,88.16802,100.00000
+contrib_directa_rel,segunda generación (progenitor extranjero),edad y sexo,-15.90450,12.69997,150,88.16802,100.00000
+contrib_directa_rel,segunda generación (progenitor extranjero),completo,-1.82027,12.30171,150,88.16802,100.00000
