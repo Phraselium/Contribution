@@ -2,7 +2,8 @@
 
 Fecha: 07-12-2026. Encargo del autor: «Continúa con ambos informes si puedes» (18:08 UTC) y «En el de la inmigración analiza su
 impacto en los servicios públicos, tanto consumo como aporte, y la evolución de las familias, ciclo de vida, dinastías» (18:09 UTC),
-concretados por el coordinador en diez bloques. Este plan se escribe y se versiona **antes** de calcular ningún resultado de A4. Lo
+concretados por el coordinador en diez bloques; el mismo día (18:18 UTC) el autor añadió «delincuencia y todos los aspectos, análisis
+multidimensional pero como economista» (bloques 11 y 12, escritos en este plan antes de calcular nada de ellos). Este plan se escribe y se versiona **antes** de calcular ningún resultado de A4. Lo
 único consultado es la estructura de los ficheros: nombres y códigos de variables de los módulos de la ECV de 2011 y 2019, existencia
 de tablas y URL, y el tamaño muestral de la segunda generación en el módulo de 2019 (149 adultos de 25-59 años nacidos en España con
 algún progenitor nacido fuera, 80 con los dos), necesario para saber si el bloque 1 es factible. Ningún valor de resultado.
@@ -131,13 +132,55 @@ valor de un recién nacido nativo es negativo con déficit y ese signo pasa a la
 **Lecturas.** Favorable: el valor dinástico supera al individual. Desfavorable: lo reduce. Se compara el orden de magnitud con NASEM
 (2017) y van de Beek y otros (2023, 2024), con sus diferencias de método.
 
-## 11. Lo que ya se sabe que no es estimable con datos públicos
+## 11. Bloque 11 · Delincuencia (añadido por el autor el 07-12-2026, 18:18 UTC, antes de mirar resultados)
+
+**Encargo.** «Añade también delincuencia y todos los aspectos, análisis multidimensional pero como economista». Se evalúan
+afirmaciones del debate, nunca se atribuyen rasgos a un grupo: se dan agregados y su variación interna (por edad, sexo, tipo de delito,
+provincia y año).
+**Fuentes públicas (familia «a4» de fuentes.py).** INE, Estadística de Condenados (adultos y menores) por nacionalidad, sexo, edad y
+tipo de delito; Ministerio del Interior, detenidos e investigados y victimizaciones por nacionalidad, y Balance de Criminalidad por
+provincia; Secretaría General de Instituciones Penitenciarias, población reclusa por nacionalidad; Eurostat (crim_*) si sirve para
+comparar países. Lo que solo exista en PDF se lee y se registra; si no se puede tabular sin teclear cifras a mano, se dice.
+**Medidas (C1 los recuentos oficiales; C4 las tasas ajustadas).** Tasas por 1.000 residentes de 18 y más años (o de la edad que cubra
+la fuente) en tres niveles: bruto; ajustado por edad y sexo (estandarización directa con la estructura de los españoles; es lo que más
+pesa porque la delincuencia registrada se concentra en hombres jóvenes); y, donde haya cruce público, por provincia y por nivel de
+renta o educación (si no lo hay, NO ESTIMABLE el tercer nivel y se dice). Victimización por nacionalidad con los mismos niveles. Serie
+2008-2025 de tasas frente al crecimiento de la población extranjera (asociación descriptiva, C4).
+**Problemas que se declaran y, donde se pueda, se cuantifican.** (1) Denominador: residentes empadronados frente a población presente
+(turistas, estancias cortas, personas en situación irregular no empadronadas), con cotas de sensibilidad; (2) nacionalidad en lugar de
+país de nacimiento: los nacionalizados cuentan como españoles, lo que sesga la comparación en una dirección que se dice; (3) condena
+frente a detención o investigación: medidas distintas, con filtros distintos; (4) sesgos posibles de denuncia y de actuación policial,
+en las dos direcciones, sin cuantificar si no hay dato público; (5) tipo de delito: se separan los delitos ligados a la condición de
+extranjero si la fuente los distingue; (6) presos preventivos frente a penados.
+**Causal: NO ESTIMABLE con un diseño propio** (no está en el pre-registro). Se resume la literatura con fichas que pasan por el
+verificador (VERIFICADA / NO VERIFICADA) y se dice el nivel de evidencia de cada estudio: Bell, Fasani y Machin (2013); Bianchi,
+Buonanno y Pinotti (2012); Mastrobuoni y Pinotti (2015); Pinotti (2017, legalización); Alonso-Borrego, Garoupa y Vázquez (2012,
+España); Ousey y Kubrin (2018, metaanálisis); y las de organismos que se encuentren. Nada no leído al menos en su resumen.
+**Afirmaciones del debate** en el formato de la fase 6, una favorable y una desfavorable como mínimo, con veredicto según los datos y
+la literatura.
+**Lecturas.** Favorable: a igual edad y sexo la diferencia se reduce mucho o desaparece, o la tasa no sigue al crecimiento de la
+población extranjera. Desfavorable: la diferencia persiste a igual edad y sexo, o se concentra en tipos de delito graves. Las dos se
+publican con la misma difusión.
+
+## 12. Bloque 12 · Análisis multidimensional como economista (añadido el 07-12-2026, 18:18 UTC)
+
+**Tabla de síntesis por dimensión.** Empleo; salarios; cuentas públicas estáticas y de ciclo vital; servicios públicos (uso y aporte);
+vivienda; familias y demografía; segunda generación; educación de los hijos si hay dato público (PISA por origen); delincuencia;
+cohesión y percepciones con microdatos públicos del CIS si existen. Para cada dimensión: indicador, nivel de ajuste, capa, dirección
+(favorable, desfavorable, neutra o indeterminada), veredicto y cifra con su {{id}}.
+**Marco económico de cada dimensión.** Bienestar de los residentes previos; externalidades; distribución (quién gana y quién pierde
+dentro de cada grupo); corto frente a largo plazo.
+**Sin índice compuesto con pesos arbitrarios.** Si se muestra alguno, con pesos explícitos y su sensibilidad a los pesos.
+**Cierre.** Lo que no se puede saber con datos públicos.
+
+## 13. Lo que ya se sabe que no es estimable con datos públicos
 
 - Totalización de cotizaciones y coste sanitario S1 por origen (bloque 2).
 - Uso de justicia y seguridad por origen (bloque 7).
 - Años de residencia en la Estadística de Migraciones y en el MNP; fecundidad de la segunda generación (bloques 2 y 9).
 - Ocupación y rama de la EPA a más de un dígito (bloque 8).
+- Efecto causal de la inmigración sobre la delincuencia con un diseño propio (bloque 11: no está en el pre-registro).
 
-## 12. Conclusiones publicadas que A4 pone en duda
+## 14. Conclusiones publicadas que A4 pone en duda
 
 (Se rellena después de calcular. Si no hay ninguna, se dice «ninguna».)
