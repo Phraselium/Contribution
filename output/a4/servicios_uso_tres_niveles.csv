@@ -1,0 +1,31 @@
+variable,grupo,nivel_ajuste,dif,ee,n_grupo,media_grupo,media_nativos
+estudia,Resto UE,bruto,-13.448,1.323,1567,9.713,23.161
+estudia,Resto del mundo,bruto,-5.488,0.808,6366,17.673,23.161
+estudia,Resto UE,edad y sexo,-1.205,0.860,1567,9.713,23.161
+estudia,Resto del mundo,edad y sexo,-2.430,0.558,6366,17.673,23.161
+estudia,Resto UE,completo,-1.966,0.849,1567,9.713,23.161
+estudia,Resto del mundo,completo,-2.216,0.526,6366,17.673,23.161
+prest_personal,Resto UE,bruto,-14.339,1.854,1514,27.517,41.856
+prest_personal,Resto del mundo,bruto,-16.077,0.905,5888,25.779,41.856
+prest_personal,Resto UE,edad y sexo,-5.464,1.941,1514,27.517,41.856
+prest_personal,Resto del mundo,edad y sexo,-4.629,0.960,5888,25.779,41.856
+prest_personal,Resto UE,completo,-5.328,1.877,1514,27.517,41.856
+prest_personal,Resto del mundo,completo,-5.172,0.943,5888,25.779,41.856
+pension_vejez,Resto UE,bruto,-14.049,1.042,1514,7.047,21.096
+pension_vejez,Resto del mundo,bruto,-16.906,0.436,5888,4.190,21.096
+pension_vejez,Resto UE,edad y sexo,-3.692,0.884,1514,7.047,21.096
+pension_vejez,Resto del mundo,edad y sexo,-3.967,0.433,5888,4.190,21.096
+pension_vejez,Resto UE,completo,-4.001,0.877,1514,7.047,21.096
+pension_vejez,Resto del mundo,completo,-4.195,0.451,5888,4.190,21.096
+prest_desempleo,Resto UE,bruto,3.878,1.392,1514,14.099,10.221
+prest_desempleo,Resto del mundo,bruto,5.630,0.733,5888,15.851,10.221
+prest_desempleo,Resto UE,edad y sexo,1.012,1.356,1514,14.099,10.221
+prest_desempleo,Resto del mundo,edad y sexo,2.620,0.726,5888,15.851,10.221
+prest_desempleo,Resto UE,completo,1.122,1.330,1514,14.099,10.221
+prest_desempleo,Resto del mundo,completo,2.272,0.716,5888,15.851,10.221
+hogar_exclusion_vivienda,Resto UE,bruto,-1.796,1.146,1567,6.814,8.611
+hogar_exclusion_vivienda,Resto del mundo,bruto,6.718,1.005,6366,15.329,8.611
+hogar_exclusion_vivienda,Resto UE,edad y sexo,-0.804,1.163,1567,6.814,8.611
+hogar_exclusion_vivienda,Resto del mundo,edad y sexo,6.803,1.031,6366,15.329,8.611
+hogar_exclusion_vivienda,Resto UE,completo,-0.176,1.173,1567,6.814,8.611
+hogar_exclusion_vivienda,Resto del mundo,completo,7.052,1.024,6366,15.329,8.611

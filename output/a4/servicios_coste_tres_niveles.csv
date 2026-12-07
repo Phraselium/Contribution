@@ -1,0 +1,31 @@
+variable,grupo,nivel_ajuste,dif,ee,n_grupo,media_grupo,media_nativos
+sanidad,Resto UE,bruto,-138.501,30.745,1567,2027.239,2165.740
+sanidad,Resto del mundo,bruto,-314.887,15.398,6366,1850.853,2165.740
+sanidad,Resto UE,edad y sexo,0.000,0.000,1567,2027.239,2165.740
+sanidad,Resto del mundo,edad y sexo,0.000,0.000,6366,1850.853,2165.740
+sanidad,Resto UE,completo,0.000,0.000,1567,2027.239,2165.740
+sanidad,Resto del mundo,completo,0.000,0.000,6366,1850.853,2165.740
+educacion,Resto UE,bruto,-862.656,78.213,1567,570.477,1433.132
+educacion,Resto del mundo,bruto,-336.359,52.806,6366,1096.774,1433.132
+educacion,Resto UE,edad y sexo,-29.910,42.210,1567,570.477,1433.132
+educacion,Resto del mundo,edad y sexo,-56.103,31.097,6366,1096.774,1433.132
+educacion,Resto UE,completo,-32.660,42.110,1567,570.477,1433.132
+educacion,Resto del mundo,completo,-44.339,29.498,6366,1096.774,1433.132
+prot_social_especie,Resto UE,bruto,-207.681,14.801,1567,455.342,663.023
+prot_social_especie,Resto del mundo,bruto,-200.057,7.103,6366,462.966,663.023
+prot_social_especie,Resto UE,edad y sexo,2.733,1.807,1567,455.342,663.023
+prot_social_especie,Resto del mundo,edad y sexo,3.888,1.737,6366,462.966,663.023
+prot_social_especie,Resto UE,completo,7.099,1.676,1567,455.342,663.023
+prot_social_especie,Resto del mundo,completo,4.350,1.611,6366,462.966,663.023
+prestaciones_monetarias,Resto UE,bruto,-3439.920,262.318,1567,2812.534,6252.454
+prestaciones_monetarias,Resto del mundo,bruto,-4325.246,109.581,6366,1927.208,6252.454
+prestaciones_monetarias,Resto UE,edad y sexo,-2106.347,321.795,1567,2812.534,6252.454
+prestaciones_monetarias,Resto del mundo,edad y sexo,-1940.675,132.370,6366,1927.208,6252.454
+prestaciones_monetarias,Resto UE,completo,-2167.339,326.514,1567,2812.534,6252.454
+prestaciones_monetarias,Resto del mundo,completo,-1891.650,140.013,6366,1927.208,6252.454
+gasto_total,Resto UE,bruto,-4648.757,265.307,1567,11176.750,15825.508
+gasto_total,Resto del mundo,bruto,-5176.549,116.402,6366,10648.959,15825.508
+gasto_total,Resto UE,edad y sexo,-2133.524,327.986,1567,11176.750,15825.508
+gasto_total,Resto del mundo,edad y sexo,-1992.890,130.503,6366,10648.959,15825.508
+gasto_total,Resto UE,completo,-2192.900,331.606,1567,11176.750,15825.508
+gasto_total,Resto del mundo,completo,-1931.640,136.773,6366,10648.959,15825.508
