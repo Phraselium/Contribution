@@ -178,3 +178,24 @@ de calcular en docs/ampliacion_a3.md (decisión D18). Rama claude/m1-contribucio
 - **Subagentes:** ninguno; el tope de 6 millones de tokens no aplica.
 - **Notas en los resúmenes (D19, 07-12-2026).** Por decisión de Borja, los seis matices de A3 figuran como notas a posteriori junto a
   cada conclusión afectada del resumen ejecutivo (y cuatro de ellos en el resumen no técnico); nada original cambia.
+
+## Ampliación A4 (a posteriori, 07-12-2026)
+Encargos de Borja transmitidos por el coordinador: servicios públicos (consumo y aporte), familias, ciclo de vida y dinastías, mejoras
+6, 8, 10 y 11; y, a las 18:18 UTC, delincuencia y análisis multidimensional (decisión D20). Plan registrado antes de calcular en
+docs/ampliacion_a4.md. Rama claude/m1-contribucion-origen, un commit por bloque (lista en docs/ampliacion_a4.md, 15).
+- **B1 · Segunda generación** (a4_1): ECV 2011 y 2019, tres niveles.
+- **B2 · Salidas por grupo y edad** (a4_2): Eurostat y ECP; ciclo vital con ellas.
+- **B3 · Bootstrap por combinación** (a4_3): 200 réplicas × 64 combinaciones (2.680 s con 14 procesos).
+- **B4 · Ciclo inmobiliario previo** (a4_4): construcción en la EPA 1999-2004 y jackknife de P1-E3a.
+- **B5 · IBI e IVA informal** (a4_5).
+- **B7 y B8 · Servicios públicos** (a4_7, a4_8): consumo y aporte en tres niveles; trabajo en los servicios.
+- **B9 · Familias** (a4_9): MNP, IDB, EPA (hijos propios, hogares, parejas mixtas).
+- **B10 · Dinastías** (a4_10).
+- **B11 · Delincuencia** (a4_11): INE condenados y Eurostat; 7 fichas VERIFICADAS (docs/literatura/delincuencia.md); 8 afirmaciones.
+- **B12 · Síntesis** (a4_12): 14 dimensiones, sin índice compuesto. Figuras (a4_13).
+- **B6 · Documento y control.** Parte IV del documento; pestañas A3 y A4 de tablas_m1.xlsx; tests/test_a4.py; mejoras 6, 8, 10 y 11
+  tachadas; brief, D20, Makefile (m1_a4, m1_a4_descarga).
+- **Capas y cifras.** C1, C2 y C4; las 1.730 filas anteriores de output/cifras_clave.csv no cambian.
+- **Conclusiones publicadas en duda (decide el autor):** dos, en docs/ampliacion_a4.md, sección 14, y Parte IV, A4.11.
+- **NO ESTIMABLE:** docs/ampliacion_a4.md, sección 13.
+- **Subagentes:** ninguno.

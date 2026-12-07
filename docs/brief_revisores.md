@@ -91,3 +91,20 @@ Parte III del documento y docs/ampliacion_a3.md. Todo es C1, C2 o C4 y no cambia
 5. **EESE 2020.** El campo cruza la pandemia y el fichero no trae la fecha de entrevista. ¿Es preferible esperar a la EESE siguiente para la variante «observado» de la contabilidad?
 6. **Pretendencia de P1-E3a.** Con la EPA 1999-2004 aparece una pretendencia del mismo signo, significativa con errores robustos y no con el wild bootstrap por comunidad, con instrumentos casi colineales entre periodos (0,97). ¿Cómo la interpretaría?
 7. **Notas a posteriori en los resúmenes (D19).** Los seis matices de A3 aparecen como notas junto a las conclusiones originales, que no se han cambiado. ¿Prefiere este formato o que la conclusión se reescriba?
+
+## Ampliación A4 (a posteriori, 07-12-2026): preguntas nuevas
+
+Parte IV del documento y docs/ampliacion_a4.md. Todo es C1, C2 o C4 y no cambia nada de las Partes I a III; las conclusiones
+publicadas que A4 pone en duda están en A4.11.
+
+1. **Segunda generación.** La muestra de la ECV 2011 y 2019 es pequeña y anterior a la gran oleada. ¿Conoce una fuente pública con
+   país de nacimiento de los padres y rentas para cohortes más recientes?
+2. **Dinastías.** Con los perfiles de 2024, un recién nacido en España tiene un valor actual negativo, y cualquier descendiente resta.
+   ¿Debe el valor dinástico publicarse solo con presupuesto equilibrado, o con las dos reglas como en la Parte I?
+3. **Servicios: aporte como trabajadores.** La razón entre el peso de los nacidos fuera entre los trabajadores de los servicios en
+   especie y su peso en el coste de esos servicios es una medida descriptiva. ¿Le parece útil, o engaña por mezclar producción y uso?
+4. **Delincuencia.** Solo hay nacionalidad (no país de nacimiento) y condenas (no delitos). ¿Considera adecuadas las cotas de medida
+   (0-20 % de no residentes y de no empadronados), o propondría otras con algún dato público?
+5. **Síntesis sin índice compuesto.** ¿Echa en falta alguna dimensión, o alguna dirección o veredicto le parece mal calificado?
+6. **P1-E3a con el ciclo inmobiliario previo.** La estimación cae un 29 % con el control de construcción de 1999-2004 y el conjunto
+   AKM0 deja de estar acotado por arriba. ¿Lo interpretaría como un indicio de confusión con el ciclo de la vivienda?

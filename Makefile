@@ -6,10 +6,10 @@ SEED := 20261019
 export PYTHONHASHSEED := 0
 
 
-.PHONY: m1_a2 m1_a2_descarga m1_a3 m1_a3_descarga
+.PHONY: m1_a2 m1_a2_descarga m1_a3 m1_a3_descarga m1_a4 m1_a4_descarga
 .PHONY: all m1_f0 m1_f1 m1_f2 m1_f2_descarga m1_f3 m1_f4 m1_f5 m1_f6 m1_f7 check publicacion web cifras estado prereg
 
-all: m1_f0 m1_f1 m1_f2 m1_f3 m1_f4 m1_f5 m1_f6 m1_a2 m1_a3 m1_f7 publicacion web   ## Todo el pipeline en orden, sin red y sin borrar nada (solo por orden del autor); m1_a2 y m1_a3 = ampliaciones A2 y A3 (a posteriori)
+all: m1_f0 m1_f1 m1_f2 m1_f3 m1_f4 m1_f5 m1_f6 m1_a2 m1_a3 m1_a4 m1_f7 publicacion web   ## Todo el pipeline en orden, sin red y sin borrar nada (solo por orden del autor); m1_a2, m1_a3 y m1_a4 = ampliaciones A2, A3 y A4 (a posteriori)
 
 m1_f0:                ## Montaje e inventario de lo público (sin red)
 	$(PY) src/m1/fase.py 0
@@ -51,6 +51,12 @@ m1_a3_descarga:       ## Ampliación A3 (a posteriori): descarga y registro de s
 
 m1_a3:                ## Ampliación A3 (a posteriori): profundidad con datos públicos (paro registrado, brechas, prestaciones, sensibilidades fiscales, salud, pretendencia; sin red)
 	$(PY) src/m1/fase.py a3
+
+m1_a4_descarga:       ## Ampliación A4 (a posteriori): descarga y registro de sus fuentes nuevas (CON red)
+	$(PY) src/m1/fase.py a4 --red
+
+m1_a4:                ## Ampliación A4 (a posteriori): segunda generación, salidas por edad, bootstrap por combinación (lento: 200 réplicas × 64), ciclo inmobiliario, IBI e IVA, servicios, familias, dinastías, delincuencia y síntesis (sin red)
+	$(PY) src/m1/fase.py a4
 
 cifras:
 	$(PY) src/m1/cifras.py

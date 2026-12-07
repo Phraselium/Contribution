@@ -313,4 +313,26 @@ Añadido tras la ejecución (a posteriori (A4)):
 
 ## 14. Conclusiones publicadas que A4 pone en duda
 
-(Se rellena después de calcular. Si no hay ninguna, se dice «ninguna».)
+Rellenado tras calcular (a posteriori (A4), 2026-12-07). Ninguna se ha cambiado; decide el autor. Están también en la Parte IV del
+documento (A4.11) y no se llevan al resumen sin su decisión.
+
+1. **Parte I, contabilidad estática a igual edad y sexo, resto de la UE.** «Positiva en las 64 combinaciones» es cierto para la
+   estimación puntual; con el bootstrap recalibrado dentro de cada combinación (bloque 3, 200 réplicas), el intervalo del 95 % solo
+   queda por encima de cero en 32 de 64 (en ninguna por debajo). La diferencia bruta conserva el signo en las 64.
+2. **P1-E3a.** Con el control de construcción de 1999-2004 (bloque 4), la estimación baja de −0,607 a −0,431 y el conjunto AKM0 deja
+   de estar acotado por arriba; negativa en las 17 comunidades del jackknife. La clasificación (ASOCIACIÓN) no cambia.
+
+Los bloques 1, 2, 5, 7, 8, 9, 10, 11 y 12 no ponen en duda ninguna conclusión publicada.
+
+## 15. Ejecución y desviaciones (a posteriori (A4), 2026-12-07)
+
+- **Commits por bloque:** plan 9f789f1; B1 edfed84; B2 7643f5c; bloques 11 y 12 añadidos al plan e804653; B4 c4ce019; B7 1006d29;
+  B8 020c59c; B9 f6eea10; B5 e8e782f; B10 073ec4e; B11 7235c53; B12 7ebd5ce; B3 a830ac4; B6 (documento y control) el último.
+- **Desviaciones.** Delincuencia: serie desde 2013 y no desde 2008 (la desagregación por nacionalidad empieza ahí), y por nacionalidad
+  y no por país de nacimiento (es lo único publicado); victimización y detenidos del Ministerio del Interior NO ESTIMABLE. Bloque 4:
+  sin visados ni precios (servidor no disponible), solo el empleo en construcción de la EPA. Bloque 8: sin afiliación por rama a dos
+  dígitos ni empleados de hogar (descarga automática denegada). Bloque 9: el grupo Europa de la ECP se obtiene por diferencia antes de
+  2021. Los identificadores A4_B9_HIJOS_PROPIOS_* se corrigieron antes de publicarse (acentos perdidos); los valores no cambiaron.
+- **Bloqueos de servidores:** ninguno se esquivó (sin cambiar el agente de usuario ni otros rodeos).
+- **Subagentes:** ninguno; el tope de 6 millones de tokens no aplica.
+

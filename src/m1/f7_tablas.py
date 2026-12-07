@@ -119,6 +119,95 @@ def hojas_a2(wb) -> None:
     anchos(ws, [44, 16, 16, 12])
 
 
+def hojas_a3(wb) -> None:
+    """Pestaña de la ampliación A3 (a posteriori): tasas de empleo de 25-54 años por sexo (dato) y brecha calculada en la hoja."""
+    e = pd.read_csv(OUT / "a3" / "empleo_sexo_tasas.csv")
+    e = e[e.tramo == "25_54"].pivot_table(index="sexo", columns="grupo", values="tasa")
+    ws = wb.create_sheet("A3_Empleo_sexo")
+    cabecera(ws, 1, ["Sexo (25-54 años, 2025, bruto)", "Tasa de empleo nacidos en España", "Tasa de empleo nacidos fuera", "Brecha (pp)"])
+    f = "EPA (INE), microdatos 2025; output/a3/empleo_sexo_tasas.csv (A3, a posteriori)"
+    for i, s in enumerate(e.index, 2):
+        ws.cell(i, 1, s)
+        dato(ws, i, 2, round(float(e.loc[s, "España"]), 5), f)
+        dato(ws, i, 3, round(float(e.loc[s, "FUERA"]), 5), f)
+        ws.cell(i, 4, f"=100*(C{i}-B{i})").font = NEGRO
+    ws.cell(len(e) + 3, 1, "Brechas a igual edad y sexo y su intervalo: pestaña «Cifras», identificadores A3_B2_EMP_BRECHA_*.")
+    anchos(ws, [32, 20, 20, 12])
+
+
+def hojas_a4(wb) -> None:
+    """Pestañas de la ampliación A4 (a posteriori; C4 salvo que se diga): delincuencia, fecundidad, servicios y síntesis."""
+    A4 = OUT / "a4"
+    d = pd.read_csv(A4 / "delincuencia_tasas_adultos.csv")
+    d = d[d.anio == d.anio.max()].set_index("nac")
+    ws = wb.create_sheet("A4_Delincuencia")
+    cabecera(ws, 1, [f"Nacionalidad ({int(d.anio.iloc[0])})", "Condenados (18 y más)", "Residentes de 18 y más",
+                     "Tasa bruta por 1.000", "Cociente bruto con la española", "Tasa a igual edad y sexo por 1.000",
+                     "Cociente a igual edad y sexo"])
+    f = "INE, Estadística de la Población Condenada (tabla 25645) y ECP (tabla 56947); output/a4/delincuencia_tasas_adultos.csv (A4)"
+    orden = ["española"] + [n for n in d.index if n != "española"]
+    for i, n in enumerate(orden, 2):
+        ws.cell(i, 1, n)
+        dato(ws, i, 2, round(float(d.loc[n, "condenados"])), f)
+        dato(ws, i, 3, round(float(d.loc[n, "poblacion_18"])), f)
+        ws.cell(i, 4, f"=1000*B{i}/C{i}").font = NEGRO
+        ws.cell(i, 5, f"=D{i}/$D$2").font = NEGRO
+        dato(ws, i, 6, round(float(d.loc[n, "tasa_edad_sexo"]), 4), f + "; estandarización directa con la estructura de los españoles")
+        ws.cell(i, 7, f"=F{i}/$F$2").font = NEGRO
+    ws.cell(len(orden) + 3, 1, "Por nacionalidad (no país de nacimiento), condenas firmes y no delitos; causal NO ESTIMABLE (docs/ampliacion_a4.md, 11).")
+    anchos(ws, [24, 16, 18, 14, 16, 18, 16])
+    c = pd.read_csv(A4 / "fecundidad_icf_espana_extranjero.csv").set_index(["madre", "anio"]).icf
+    ws = wb.create_sheet("A4_Fecundidad")
+    cabecera(ws, 1, ["Nacionalidad de la madre", "ICF 2009", "ICF 2024", "Variación"])
+    f = "INE, Indicadores Demográficos Básicos (tabla 1407); output/a4/fecundidad_icf_espana_extranjero.csv (A4, C1)"
+    for i, m in enumerate(["España", "Extranjero"], 2):
+        ws.cell(i, 1, m)
+        dato(ws, i, 2, round(float(c[(m, 2009)]), 4), f)
+        dato(ws, i, 3, round(float(c[(m, 2024)]), 4), f)
+        ws.cell(i, 4, f"=C{i}-B{i}").font = NEGRO
+    ws.cell(4, 1, "Diferencia extranjero - España").font = CAB
+    for j in "BCD":
+        ws[f"{j}4"] = f"={j}3-{j}2"
+        ws[f"{j}4"].font = NEGRO
+    anchos(ws, [30, 12, 12, 12])
+    cf = pd.read_csv(OUT / "cifras_clave.csv").set_index("id")
+    ws = wb.create_sheet("A4_Servicios")
+    serv = ["SANIDAD", "EDUCACION", "PROT_SOCIAL_ESPECIE", "PRESTACIONES_MONETARIAS", "BIENES_PUBLICOS_PUROS", "RESTO_SERVICIOS"]
+    grupos = ["España", "Resto_UE", "Resto_del_mundo"]
+    cabecera(ws, 1, ["Gasto público recibido, € por persona (bruto)", "Nacidos en España", "Resto de la UE", "Resto del mundo",
+                     "Diferencia resto de la UE", "Diferencia resto del mundo"])
+    f = "Perfiles de M1 (ECV y cuentas de las AAPP), output/a4/servicios_coste_tres_niveles.csv; ids A4_B7_NIVEL_* (A4, C2)"
+    for i, s in enumerate(serv, 2):
+        ws.cell(i, 1, s.lower().replace("_", " "))
+        for j, g in enumerate(grupos, 2):
+            dato(ws, i, j, float(cf.loc[f"A4_B7_NIVEL_{s}_{g}", "valor"]), f)
+        ws.cell(i, 5, f"=C{i}-B{i}").font = NEGRO
+        ws.cell(i, 6, f"=D{i}-B{i}").font = NEGRO
+    k = len(serv) + 2
+    ws.cell(k, 1, "Total").font = CAB
+    for j in "BCDEF":
+        ws[f"{j}{k}"] = f"=SUM({j}2:{j}{k - 1})"
+        ws[f"{j}{k}"].font = NEGRO
+    ws.cell(k + 2, 1, "A igual edad y sexo y con el ajuste completo: pestaña «Cifras», A4_B7_COSTE_*.")
+    anchos(ws, [40, 16, 16, 16, 18, 18])
+    s = pd.read_csv(A4 / "sintesis_multidimensional.csv")
+    ws = wb.create_sheet("A4_Sintesis")
+    cab = ["Dimensión", "Indicador", "Bruto", "Edad y sexo", "Completo", "Capa", "Dirección", "Veredicto", "Bienestar de los residentes previos",
+           "Externalidades", "Distribución", "Corto frente a largo plazo"]
+    cabecera(ws, 1, cab)
+    for i, (_, r) in enumerate(s.iterrows(), 2):
+        for j, k2 in enumerate(["dimension", "indicador"], 1):
+            ws.cell(i, j, r[k2])
+        for j, (v, idc) in enumerate((("valor_bruto", "id_bruto"), ("valor_edad_sexo", "id_edad_sexo"), ("valor_completo", "id_completo")), 3):
+            if not pd.isna(r[v]):
+                dato(ws, i, j, float(r[v]), f"output/cifras_clave.csv, id {r[idc]} (A4, bloque 12)")
+        for j, k2 in enumerate(["capa", "direccion", "veredicto", "bienestar_residentes_previos", "externalidades", "distribucion",
+                                "corto_largo_plazo"], 6):
+            ws.cell(i, j, r[k2])
+    ws.cell(len(s) + 3, 1, "Sin índice compuesto: las dimensiones no se suman ni se cuentan (docs/ampliacion_a4.md, 12.1).")
+    anchos(ws, [26, 50, 12, 12, 12, 8, 50, 40, 50, 40, 40, 40])
+
+
 def main() -> int:
     wb = Workbook()
     # Leyenda
@@ -178,6 +267,10 @@ def main() -> int:
     anchos(ws3, [26, 16, 14, 14, 14, 14, 18])
     if (OUT / "a2" / "escenarios_ramas_2025.csv").exists():
         hojas_a2(wb)
+    if (OUT / "a3" / "empleo_sexo_tasas.csv").exists():
+        hojas_a3(wb)
+    if (OUT / "a4" / "sintesis_multidimensional.csv").exists():
+        hojas_a4(wb)
     # Cifras clave
     c = pd.read_csv(OUT / "cifras_clave.csv")
     ws4 = wb.create_sheet("Cifras")

@@ -5,6 +5,7 @@ La fase 5 exige la puerta prereg-m1 (src/m1/etiquetas.py); cada script f5_* la v
 """
 from __future__ import annotations
 
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -25,9 +26,13 @@ def main() -> int:
     # orden alfabético salvo dependencias declaradas (verificación a posteriori: en la fase 4 el ciclo vital corría antes que la
     # contabilidad fiscal de la que lee sus perfiles, así que `make m1_f4` dejaba el ciclo vital con los perfiles anteriores)
     primero = {"f4_fiscal": 0, "f4_pensiones": 1, "f4_ciclo_vital": 2, "f4_convenciones": 3, "f4_infradeclaracion": 4, "f4_x_escenarios": 5}
-    pref = f"{n}_" if n in ("a2", "a3") else f"f{n}_"   # ampliaciones A2 y A3 (a posteriori): src/m1/a2_*.py, a3_*.py salvo *_comun
+    pref = f"{n}_" if n in ("a2", "a3", "a4") else f"f{n}_"   # ampliaciones A2-A4 (a posteriori): src/m1/a2_*.py… salvo *_comun
+
+    def bloque(p: Path) -> int:   # A4 por número de bloque (a4_10-a4_12 leen salidas de a4_1 y a4_9; el orden alfabético las ponía antes)
+        m = re.match(r"a4_(\d+)_", p.stem)
+        return int(m.group(1)) if m else 0
     scripts = sorted((p for p in SRC.glob(f"{pref}{patron}.py") if red == p.stem.endswith("_descarga") and not p.stem.endswith("_comun")),
-                     key=lambda p: (primero.get(p.stem, 9), p.name))
+                     key=lambda p: (primero.get(p.stem, 9), bloque(p), p.name))
     if n != "0" and not red:      # aviso (no bloquea) si faltan crudos descargables o no coinciden con su sha256 (a posteriori)
         sys.path.insert(0, str(SRC))
         import fuentes
