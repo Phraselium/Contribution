@@ -1,0 +1,241 @@
+grupo,edad_llegada,retorno,descuento,bienes,va,va_nativo,dif_nat
+Resto UE,0,ninguno,0,medio,-146105,-60870,-85236
+Resto UE,0,decreciente_mitad,0,medio,-94136,-60870,-33266
+Resto UE,0,decreciente,0,medio,-62229,-60870,-1359
+Resto UE,0,constante,0,medio,-91921,-60870,-31051
+Resto del mundo,0,ninguno,0,medio,-239112,-60870,-178243
+Resto del mundo,0,decreciente_mitad,0,medio,-132530,-60870,-71660
+Resto del mundo,0,decreciente,0,medio,-77899,-60870,-17030
+Resto del mundo,0,constante,0,medio,-105319,-60870,-44449
+Resto UE,0,ninguno,0,marginal,-21056,-89257,68201
+Resto UE,0,decreciente_mitad,0,marginal,-36361,-89257,52896
+Resto UE,0,decreciente,0,marginal,-33487,-89257,55769
+Resto UE,0,constante,0,marginal,-61615,-89257,27641
+Resto del mundo,0,ninguno,0,marginal,-114062,-89257,-24806
+Resto del mundo,0,decreciente_mitad,0,marginal,-74755,-89257,14502
+Resto del mundo,0,decreciente,0,marginal,-49158,-89257,40098
+Resto del mundo,0,constante,0,marginal,-75013,-89257,14243
+Resto UE,0,ninguno,0,medio,-104351,-52391,-51960
+Resto UE,0,decreciente_mitad,0,medio,-75850,-52391,-23459
+Resto UE,0,decreciente,0,medio,-54081,-52391,-1691
+Resto UE,0,constante,0,medio,-83169,-52391,-30779
+Resto del mundo,0,ninguno,0,medio,-176195,-52391,-123804
+Resto del mundo,0,decreciente_mitad,0,medio,-106320,-52391,-53930
+Resto del mundo,0,decreciente,0,medio,-66828,-52391,-14438
+Resto del mundo,0,constante,0,medio,-94794,-52391,-42403
+Resto UE,0,ninguno,0,marginal,-14050,-72890,58840
+Resto UE,0,decreciente_mitad,0,marginal,-31293,-72890,41597
+Resto UE,0,decreciente,0,marginal,-30363,-72890,42527
+Resto UE,0,constante,0,marginal,-56197,-72890,16692
+Resto del mundo,0,ninguno,0,marginal,-85894,-72890,-13004
+Resto del mundo,0,decreciente_mitad,0,marginal,-61763,-72890,11126
+Resto del mundo,0,decreciente,0,marginal,-43109,-72890,29780
+Resto del mundo,0,constante,0,marginal,-67822,-72890,5068
+Resto UE,0,ninguno,0,medio,-90370,-58437,-31933
+Resto UE,0,decreciente_mitad,0,medio,-68579,-58437,-10142
+Resto UE,0,decreciente,0,medio,-50223,-58437,8214
+Resto UE,0,constante,0,medio,-77284,-58437,-18847
+Resto del mundo,0,ninguno,0,medio,-145190,-58437,-86753
+Resto del mundo,0,decreciente_mitad,0,medio,-92370,-58437,-33933
+Resto del mundo,0,decreciente,0,medio,-60399,-58437,-1961
+Resto del mundo,0,constante,0,medio,-87150,-58437,-28713
+Resto UE,0,ninguno,0,marginal,-21550,-74060,52509
+Resto UE,0,decreciente_mitad,0,marginal,-32550,-74060,41509
+Resto UE,0,decreciente,0,marginal,-29899,-74060,44161
+Resto UE,0,constante,0,marginal,-52948,-74060,21111
+Resto del mundo,0,ninguno,0,marginal,-76370,-74060,-2310
+Resto del mundo,0,decreciente_mitad,0,marginal,-56341,-74060,17718
+Resto del mundo,0,decreciente,0,marginal,-40074,-74060,33986
+Resto del mundo,0,constante,0,marginal,-62814,-74060,11245
+Resto UE,20,ninguno,0,medio,18981,123783,-104802
+Resto UE,20,decreciente_mitad,0,medio,13813,123783,-109970
+Resto UE,20,decreciente,0,medio,8317,123783,-115466
+Resto UE,20,constante,0,medio,15088,123783,-108695
+Resto del mundo,20,ninguno,0,medio,-77564,123783,-201347
+Resto del mundo,20,decreciente_mitad,0,medio,-35636,123783,-159419
+Resto del mundo,20,decreciente,0,medio,-18013,123783,-141796
+Resto del mundo,20,constante,0,medio,-17551,123783,-141334
+Resto UE,20,ninguno,0,marginal,123270,100109,23161
+Resto UE,20,decreciente_mitad,0,marginal,65070,100109,-35039
+Resto UE,20,decreciente,0,marginal,35094,100109,-65015
+Resto UE,20,constante,0,marginal,45142,100109,-54967
+Resto del mundo,20,ninguno,0,marginal,26725,100109,-73384
+Resto del mundo,20,decreciente_mitad,0,marginal,15621,100109,-84488
+Resto del mundo,20,decreciente,0,marginal,8763,100109,-91346
+Resto del mundo,20,constante,0,marginal,12503,100109,-87605
+Resto UE,20,ninguno,0,medio,64556,143013,-78457
+Resto UE,20,decreciente_mitad,0,medio,34635,143013,-108378
+Resto UE,20,decreciente,0,medio,17606,143013,-125407
+Resto UE,20,constante,0,medio,27042,143013,-115971
+Resto del mundo,20,ninguno,0,medio,-23996,143013,-167009
+Resto del mundo,20,decreciente_mitad,0,medio,-11978,143013,-154991
+Resto del mundo,20,decreciente,0,medio,-7723,143013,-150736
+Resto del mundo,20,constante,0,medio,-5820,143013,-148833
+Resto UE,20,ninguno,0,marginal,144604,124842,19762
+Resto UE,20,decreciente_mitad,0,marginal,75939,124842,-48903
+Resto UE,20,decreciente,0,marginal,40337,124842,-84505
+Resto UE,20,constante,0,marginal,53883,124842,-70959
+Resto del mundo,20,ninguno,0,marginal,56052,124842,-68790
+Resto del mundo,20,decreciente_mitad,0,marginal,29326,124842,-95516
+Resto del mundo,20,decreciente,0,marginal,15008,124842,-109834
+Resto del mundo,20,constante,0,marginal,21021,124842,-103821
+Resto UE,20,ninguno,0,medio,81599,141175,-59576
+Resto UE,20,decreciente_mitad,0,medio,42302,141175,-98872
+Resto UE,20,decreciente,0,medio,20970,141175,-120205
+Resto UE,20,constante,0,medio,31478,141175,-109697
+Resto del mundo,20,ninguno,0,medio,2261,141175,-138914
+Resto del mundo,20,decreciente_mitad,0,medio,-442,141175,-141616
+Resto del mundo,20,decreciente,0,medio,-2716,141175,-143891
+Resto del mundo,20,constante,0,medio,-172,141175,-141347
+Resto UE,20,ninguno,0,marginal,145241,126728,18514
+Resto UE,20,decreciente_mitad,0,marginal,76673,126728,-50055
+Resto UE,20,decreciente,0,marginal,40789,126728,-85939
+Resto UE,20,constante,0,marginal,55748,126728,-70979
+Resto del mundo,20,ninguno,0,marginal,65903,126728,-60825
+Resto del mundo,20,decreciente_mitad,0,marginal,33929,126728,-92799
+Resto del mundo,20,decreciente,0,marginal,17103,126728,-109625
+Resto del mundo,20,constante,0,marginal,24099,126728,-102629
+Resto UE,30,ninguno,0,medio,9579,108773,-99194
+Resto UE,30,decreciente_mitad,0,medio,27517,108773,-81256
+Resto UE,30,decreciente,0,medio,28687,108773,-80086
+Resto UE,30,constante,0,medio,49127,108773,-59646
+Resto del mundo,30,ninguno,0,medio,-66214,108773,-174987
+Resto del mundo,30,decreciente_mitad,0,medio,-14579,108773,-123351
+Resto del mundo,30,decreciente,0,medio,4724,108773,-104049
+Resto del mundo,30,constante,0,medio,15537,108773,-93236
+Resto UE,30,ninguno,0,marginal,101767,87845,13921
+Resto UE,30,decreciente_mitad,0,marginal,74517,87845,-13329
+Resto UE,30,decreciente,0,marginal,54018,87845,-33827
+Resto UE,30,constante,0,marginal,78763,87845,-9083
+Resto del mundo,30,ninguno,0,marginal,25974,87845,-61871
+Resto del mundo,30,decreciente_mitad,0,marginal,32421,87845,-55424
+Resto del mundo,30,decreciente,0,marginal,30056,87845,-57790
+Resto del mundo,30,constante,0,marginal,45173,87845,-42672
+Resto UE,30,ninguno,0,medio,57801,145749,-87948
+Resto UE,30,decreciente_mitad,0,medio,48534,145749,-97215
+Resto UE,30,decreciente,0,medio,37432,145749,-108317
+Resto UE,30,constante,0,medio,58339,145749,-87410
+Resto del mundo,30,ninguno,0,medio,-14661,145749,-160410
+Resto del mundo,30,decreciente_mitad,0,medio,7823,145749,-137926
+Resto del mundo,30,decreciente,0,medio,14106,145749,-131643
+Resto del mundo,30,constante,0,medio,25127,145749,-120622
+Resto UE,30,ninguno,0,marginal,130938,129147,1792
+Resto UE,30,decreciente_mitad,0,marginal,87378,129147,-41769
+Resto UE,30,decreciente,0,marginal,59316,129147,-69831
+Resto UE,30,constante,0,marginal,84905,129147,-44241
+Resto del mundo,30,ninguno,0,marginal,58477,129147,-70670
+Resto del mundo,30,decreciente_mitad,0,marginal,46667,129147,-82480
+Resto del mundo,30,decreciente,0,marginal,35990,129147,-93157
+Resto del mundo,30,constante,0,marginal,51694,129147,-77453
+Resto UE,30,ninguno,0,medio,82401,160472,-78071
+Resto UE,30,decreciente_mitad,0,medio,58828,160472,-101645
+Resto UE,30,decreciente,0,medio,41450,160472,-119023
+Resto UE,30,constante,0,medio,62044,160472,-98428
+Resto del mundo,30,ninguno,0,medio,14848,160472,-145624
+Resto del mundo,30,decreciente_mitad,0,medio,20436,160472,-140036
+Resto del mundo,30,decreciente,0,medio,19256,160472,-141216
+Resto del mundo,30,constante,0,medio,30115,160472,-130357
+Resto UE,30,ninguno,0,marginal,142015,146940,-4924
+Resto UE,30,decreciente_mitad,0,marginal,91744,146940,-55196
+Resto UE,30,decreciente,0,marginal,60760,146940,-86180
+Resto UE,30,constante,0,marginal,86128,146940,-60811
+Resto del mundo,30,ninguno,0,marginal,74462,146940,-72477
+Resto del mundo,30,decreciente_mitad,0,marginal,53353,146940,-93587
+Resto del mundo,30,decreciente,0,marginal,38566,146940,-108373
+Resto del mundo,30,constante,0,marginal,54199,146940,-92740
+Resto UE,40,ninguno,0,medio,-16352,2563,-18915
+Resto UE,40,decreciente_mitad,0,medio,19581,2563,17018
+Resto UE,40,decreciente,0,medio,30644,2563,28081
+Resto UE,40,constante,0,medio,45456,2563,42893
+Resto del mundo,40,ninguno,0,medio,-82301,2563,-84864
+Resto del mundo,40,decreciente_mitad,0,medio,-23142,2563,-25705
+Resto del mundo,40,decreciente,0,medio,1266,2563,-1297
+Resto del mundo,40,constante,0,medio,7703,2563,5140
+Resto UE,40,ninguno,0,marginal,62615,-15363,77978
+Resto UE,40,decreciente_mitad,0,marginal,61577,-15363,76940
+Resto UE,40,decreciente,0,marginal,54146,-15363,69509
+Resto UE,40,constante,0,marginal,74283,-15363,89646
+Resto del mundo,40,ninguno,0,marginal,-3334,-15363,12029
+Resto del mundo,40,decreciente_mitad,0,marginal,18853,-15363,34216
+Resto del mundo,40,decreciente,0,marginal,24768,-15363,40131
+Resto del mundo,40,constante,0,marginal,36531,-15363,51894
+Resto UE,40,ninguno,0,medio,22365,53557,-31192
+Resto UE,40,decreciente_mitad,0,medio,36863,53557,-16694
+Resto UE,40,decreciente,0,medio,37923,53557,-15634
+Resto UE,40,constante,0,medio,53915,53557,358
+Resto del mundo,40,ninguno,0,medio,-41021,53557,-94578
+Resto del mundo,40,decreciente_mitad,0,medio,-4777,53557,-58334
+Resto del mundo,40,decreciente,0,medio,9086,53557,-44471
+Resto del mundo,40,constante,0,medio,16293,53557,-37264
+Resto UE,40,ninguno,0,marginal,87213,38836,48377
+Resto UE,40,decreciente_mitad,0,marginal,72532,38836,33696
+Resto UE,40,decreciente,0,marginal,58630,38836,19794
+Resto UE,40,constante,0,marginal,79910,38836,41074
+Resto del mundo,40,ninguno,0,marginal,23828,38836,-15009
+Resto del mundo,40,decreciente_mitad,0,marginal,30892,38836,-7944
+Resto del mundo,40,decreciente,0,marginal,29793,38836,-9043
+Resto del mundo,40,constante,0,marginal,42288,38836,3452
+Resto UE,40,ninguno,0,medio,46469,84497,-38027
+Resto UE,40,decreciente_mitad,0,medio,47361,84497,-37136
+Resto UE,40,decreciente,0,medio,42158,84497,-42339
+Resto UE,40,constante,0,medio,58613,84497,-25884
+Resto del mundo,40,ninguno,0,medio,-13898,84497,-98394
+Resto del mundo,40,decreciente_mitad,0,medio,7184,84497,-77313
+Resto del mundo,40,decreciente,0,medio,14097,84497,-70400
+Resto del mundo,40,constante,0,medio,21700,84497,-62797
+Resto UE,40,ninguno,0,marginal,100791,72165,28626
+Resto UE,40,decreciente_mitad,0,marginal,78224,72165,6059
+Resto UE,40,decreciente,0,marginal,60695,72165,-11470
+Resto UE,40,constante,0,marginal,82284,72165,10119
+Resto del mundo,40,ninguno,0,marginal,40424,72165,-31741
+Resto del mundo,40,decreciente_mitad,0,marginal,38047,72165,-34118
+Resto del mundo,40,decreciente,0,marginal,32635,72165,-39531
+Resto del mundo,40,constante,0,marginal,45371,72165,-26795
+Resto UE,50,ninguno,0,medio,-84817,-137787,52970
+Resto UE,50,decreciente_mitad,0,medio,-22404,-137787,115383
+Resto UE,50,decreciente,0,medio,4969,-137787,142756
+Resto UE,50,constante,0,medio,6920,-137787,144707
+Resto del mundo,50,ninguno,0,medio,-144049,-137787,-6262
+Resto del mundo,50,decreciente_mitad,0,medio,-60305,-137787,77482
+Resto del mundo,50,decreciente,0,medio,-21241,-137787,116546
+Resto del mundo,50,constante,0,medio,-24678,-137787,113109
+Resto UE,50,ninguno,0,marginal,-20055,-152489,132434
+Resto UE,50,decreciente_mitad,0,marginal,13809,-152489,166298
+Resto UE,50,decreciente,0,marginal,26192,-152489,178681
+Resto UE,50,constante,0,marginal,34268,-152489,186757
+Resto del mundo,50,ninguno,0,marginal,-79287,-152489,73202
+Resto del mundo,50,decreciente_mitad,0,marginal,-24092,-152489,128397
+Resto del mundo,50,decreciente,0,marginal,-17,-152489,152471
+Resto del mundo,50,constante,0,marginal,2670,-152489,155159
+Resto UE,50,ninguno,0,medio,-52154,-82600,30445
+Resto UE,50,decreciente_mitad,0,medio,-7436,-82600,75164
+Resto UE,50,decreciente,0,medio,11481,-82600,94080
+Resto UE,50,constante,0,medio,14751,-82600,97351
+Resto del mundo,50,ninguno,0,medio,-105873,-82600,-23274
+Resto del mundo,50,decreciente_mitad,0,medio,-42850,-82600,39749
+Resto del mundo,50,decreciente,0,medio,-13574,-82600,69025
+Resto del mundo,50,constante,0,medio,-15908,-82600,66692
+Resto UE,50,ninguno,0,marginal,2956,-95110,98066
+Resto UE,50,decreciente_mitad,0,marginal,24226,-95110,119336
+Resto UE,50,decreciente,0,marginal,30589,-95110,125699
+Resto UE,50,constante,0,marginal,39635,-95110,134745
+Resto del mundo,50,ninguno,0,marginal,-50763,-95110,44347
+Resto del mundo,50,decreciente_mitad,0,marginal,-11188,-95110,83922
+Resto del mundo,50,decreciente,0,marginal,5533,-95110,100643
+Resto del mundo,50,constante,0,marginal,8976,-95110,104086
+Resto UE,50,ninguno,0,medio,-28383,-42298,13915
+Resto UE,50,decreciente_mitad,0,medio,3394,-42298,45692
+Resto UE,50,decreciente,0,medio,16134,-42298,58432
+Resto UE,50,constante,0,medio,20349,-42298,62647
+Resto del mundo,50,ninguno,0,medio,-77571,-42298,-35273
+Resto del mundo,50,decreciente_mitad,0,medio,-29898,-42298,12400
+Resto del mundo,50,decreciente,0,medio,-7891,-42298,34406
+Resto del mundo,50,constante,0,medio,-9343,-42298,32955
+Resto UE,50,ninguno,0,marginal,19163,-53091,72254
+Resto UE,50,decreciente_mitad,0,marginal,31436,-53091,84527
+Resto UE,50,decreciente,0,marginal,33529,-53091,86620
+Resto UE,50,constante,0,marginal,43169,-53091,96260
+Resto del mundo,50,ninguno,0,marginal,-30025,-53091,23066
+Resto del mundo,50,decreciente_mitad,0,marginal,-1857,-53091,51234
+Resto del mundo,50,decreciente,0,marginal,9503,-53091,62594
+Resto del mundo,50,constante,0,marginal,13477,-53091,66568
