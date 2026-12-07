@@ -1,0 +1,513 @@
+variante,calibrar,sanidad,bienes,educ_hijos,indirectos,capital,grupo,neta_pc,poblacion,dif_nativos
+raking,True,edad_sexo,medio,hijo,epf,rentas,España,-1392.841,39664087.000,0.000
+raking,True,edad_sexo,medio,hijo,epf,rentas,Resto UE,2905.865,1601863.000,4298.706
+raking,True,edad_sexo,medio,hijo,epf,rentas,Resto del mundo,-85.983,7862347.000,1306.858
+raking,True,edad_sexo,medio,hijo,epf,persona,España,-1464.848,39664087.000,0.000
+raking,True,edad_sexo,medio,hijo,epf,persona,Resto UE,2527.840,1601863.000,3992.688
+raking,True,edad_sexo,medio,hijo,epf,persona,Resto del mundo,354.297,7862347.000,1819.145
+raking,True,edad_sexo,medio,hijo,uniforme,rentas,España,-1420.419,39664087.000,0.000
+raking,True,edad_sexo,medio,hijo,uniforme,rentas,Resto UE,2972.779,1601863.000,4393.198
+raking,True,edad_sexo,medio,hijo,uniforme,rentas,Resto del mundo,39.510,7862347.000,1459.930
+raking,True,edad_sexo,medio,hijo,uniforme,persona,España,-1492.426,39664087.000,0.000
+raking,True,edad_sexo,medio,hijo,uniforme,persona,Resto UE,2594.754,1601863.000,4087.180
+raking,True,edad_sexo,medio,hijo,uniforme,persona,Resto del mundo,479.790,7862347.000,1972.216
+raking,True,edad_sexo,medio,padres,epf,rentas,España,-919.243,37664812.082,0.000
+raking,True,edad_sexo,medio,padres,epf,rentas,Resto UE,504.569,1985280.311,1423.812
+raking,True,edad_sexo,medio,padres,epf,rentas,Resto del mundo,-1861.703,9478204.607,-942.460
+raking,True,edad_sexo,medio,padres,epf,persona,España,-1059.301,37664812.082,0.000
+raking,True,edad_sexo,medio,padres,epf,persona,Resto UE,400.619,1985280.311,1459.920
+raking,True,edad_sexo,medio,padres,epf,persona,Resto del mundo,-1283.364,9478204.607,-224.063
+raking,True,edad_sexo,medio,padres,uniforme,rentas,España,-948.563,37664812.082,0.000
+raking,True,edad_sexo,medio,padres,uniforme,rentas,Resto UE,569.618,1985280.311,1518.181
+raking,True,edad_sexo,medio,padres,uniforme,rentas,Resto del mundo,-1758.814,9478204.607,-810.251
+raking,True,edad_sexo,medio,padres,uniforme,persona,España,-1088.621,37664812.082,0.000
+raking,True,edad_sexo,medio,padres,uniforme,persona,Resto UE,465.668,1985280.311,1554.288
+raking,True,edad_sexo,medio,padres,uniforme,persona,Resto del mundo,-1180.475,9478204.607,-91.854
+raking,True,edad_sexo,marginal,hijo,epf,rentas,España,-1911.476,39664087.000,0.000
+raking,True,edad_sexo,marginal,hijo,epf,rentas,Resto UE,5079.439,1601863.000,6990.915
+raking,True,edad_sexo,marginal,hijo,epf,rentas,Resto del mundo,2087.591,7862347.000,3999.067
+raking,True,edad_sexo,marginal,hijo,epf,persona,España,-1983.482,39664087.000,0.000
+raking,True,edad_sexo,marginal,hijo,epf,persona,Resto UE,4701.414,1601863.000,6684.897
+raking,True,edad_sexo,marginal,hijo,epf,persona,Resto del mundo,2527.871,7862347.000,4511.353
+raking,True,edad_sexo,marginal,hijo,uniforme,rentas,España,-1939.054,39664087.000,0.000
+raking,True,edad_sexo,marginal,hijo,uniforme,rentas,Resto UE,5146.353,1601863.000,7085.407
+raking,True,edad_sexo,marginal,hijo,uniforme,rentas,Resto del mundo,2213.085,7862347.000,4152.138
+raking,True,edad_sexo,marginal,hijo,uniforme,persona,España,-2011.061,39664087.000,0.000
+raking,True,edad_sexo,marginal,hijo,uniforme,persona,Resto UE,4768.328,1601863.000,6779.389
+raking,True,edad_sexo,marginal,hijo,uniforme,persona,Resto del mundo,2653.364,7862347.000,4664.425
+raking,True,edad_sexo,marginal,padres,epf,rentas,España,-1437.877,37664812.082,0.000
+raking,True,edad_sexo,marginal,padres,epf,rentas,Resto UE,2158.197,1985280.311,3596.074
+raking,True,edad_sexo,marginal,padres,epf,rentas,Resto del mundo,-147.101,9478204.607,1290.777
+raking,True,edad_sexo,marginal,padres,epf,persona,España,-1577.935,37664812.082,0.000
+raking,True,edad_sexo,marginal,padres,epf,persona,Resto UE,2054.247,1985280.311,3632.182
+raking,True,edad_sexo,marginal,padres,epf,persona,Resto del mundo,431.239,9478204.607,2009.174
+raking,True,edad_sexo,marginal,padres,uniforme,rentas,España,-1467.198,37664812.082,0.000
+raking,True,edad_sexo,marginal,padres,uniforme,rentas,Resto UE,2223.245,1985280.311,3690.443
+raking,True,edad_sexo,marginal,padres,uniforme,rentas,Resto del mundo,-44.211,9478204.607,1422.986
+raking,True,edad_sexo,marginal,padres,uniforme,persona,España,-1607.255,37664812.082,0.000
+raking,True,edad_sexo,marginal,padres,uniforme,persona,Resto UE,2119.295,1985280.311,3726.551
+raking,True,edad_sexo,marginal,padres,uniforme,persona,Resto del mundo,534.128,9478204.607,2141.383
+raking,True,observado,medio,hijo,epf,rentas,España,-1376.133,39664087.000,0.000
+raking,True,observado,medio,hijo,epf,rentas,Resto UE,2722.684,1601863.000,4098.817
+raking,True,observado,medio,hijo,epf,rentas,Resto del mundo,-132.952,7862347.000,1243.180
+raking,True,observado,medio,hijo,epf,persona,España,-1448.140,39664087.000,0.000
+raking,True,observado,medio,hijo,epf,persona,Resto UE,2344.659,1601863.000,3792.799
+raking,True,observado,medio,hijo,epf,persona,Resto del mundo,307.327,7862347.000,1755.467
+raking,True,observado,medio,hijo,uniforme,rentas,España,-1403.711,39664087.000,0.000
+raking,True,observado,medio,hijo,uniforme,rentas,Resto UE,2789.598,1601863.000,4193.309
+raking,True,observado,medio,hijo,uniforme,rentas,Resto del mundo,-7.459,7862347.000,1396.252
+raking,True,observado,medio,hijo,uniforme,persona,España,-1475.718,39664087.000,0.000
+raking,True,observado,medio,hijo,uniforme,persona,Resto UE,2411.573,1601863.000,3887.291
+raking,True,observado,medio,hijo,uniforme,persona,Resto del mundo,432.820,7862347.000,1908.538
+raking,True,observado,medio,padres,epf,rentas,España,-901.607,37664812.082,0.000
+raking,True,observado,medio,padres,epf,rentas,Resto UE,356.506,1985280.311,1258.114
+raking,True,observado,medio,padres,epf,rentas,Resto del mundo,-1900.771,9478204.607,-999.164
+raking,True,observado,medio,padres,epf,persona,España,-1041.665,37664812.082,0.000
+raking,True,observado,medio,padres,epf,persona,Resto UE,252.556,1985280.311,1294.221
+raking,True,observado,medio,padres,epf,persona,Resto del mundo,-1322.431,9478204.607,-280.766
+raking,True,observado,medio,padres,uniforme,rentas,España,-930.928,37664812.082,0.000
+raking,True,observado,medio,padres,uniforme,rentas,Resto UE,421.555,1985280.311,1352.483
+raking,True,observado,medio,padres,uniforme,rentas,Resto del mundo,-1797.882,9478204.607,-866.954
+raking,True,observado,medio,padres,uniforme,persona,España,-1070.985,37664812.082,0.000
+raking,True,observado,medio,padres,uniforme,persona,Resto UE,317.605,1985280.311,1388.590
+raking,True,observado,medio,padres,uniforme,persona,Resto del mundo,-1219.542,9478204.607,-148.557
+raking,True,observado,marginal,hijo,epf,rentas,España,-1894.767,39664087.000,0.000
+raking,True,observado,marginal,hijo,epf,rentas,Resto UE,4896.258,1601863.000,6791.026
+raking,True,observado,marginal,hijo,epf,rentas,Resto del mundo,2040.622,7862347.000,3935.389
+raking,True,observado,marginal,hijo,epf,persona,España,-1966.774,39664087.000,0.000
+raking,True,observado,marginal,hijo,epf,persona,Resto UE,4518.233,1601863.000,6485.008
+raking,True,observado,marginal,hijo,epf,persona,Resto del mundo,2480.901,7862347.000,4447.675
+raking,True,observado,marginal,hijo,uniforme,rentas,España,-1922.345,39664087.000,0.000
+raking,True,observado,marginal,hijo,uniforme,rentas,Resto UE,4963.172,1601863.000,6885.518
+raking,True,observado,marginal,hijo,uniforme,rentas,Resto del mundo,2166.115,7862347.000,4088.460
+raking,True,observado,marginal,hijo,uniforme,persona,España,-1994.352,39664087.000,0.000
+raking,True,observado,marginal,hijo,uniforme,persona,Resto UE,4585.147,1601863.000,6579.500
+raking,True,observado,marginal,hijo,uniforme,persona,Resto del mundo,2606.395,7862347.000,4600.747
+raking,True,observado,marginal,padres,epf,rentas,España,-1420.242,37664812.082,0.000
+raking,True,observado,marginal,padres,epf,rentas,Resto UE,2010.134,1985280.311,3430.376
+raking,True,observado,marginal,padres,epf,rentas,Resto del mundo,-186.168,9478204.607,1234.074
+raking,True,observado,marginal,padres,epf,persona,España,-1560.300,37664812.082,0.000
+raking,True,observado,marginal,padres,epf,persona,Resto UE,1906.184,1985280.311,3466.484
+raking,True,observado,marginal,padres,epf,persona,Resto del mundo,392.171,9478204.607,1952.471
+raking,True,observado,marginal,padres,uniforme,rentas,España,-1449.562,37664812.082,0.000
+raking,True,observado,marginal,padres,uniforme,rentas,Resto UE,2075.183,1985280.311,3524.745
+raking,True,observado,marginal,padres,uniforme,rentas,Resto del mundo,-83.279,9478204.607,1366.283
+raking,True,observado,marginal,padres,uniforme,persona,España,-1589.620,37664812.082,0.000
+raking,True,observado,marginal,padres,uniforme,persona,Resto UE,1971.233,1985280.311,3560.853
+raking,True,observado,marginal,padres,uniforme,persona,Resto del mundo,495.060,9478204.607,2084.680
+raking,False,edad_sexo,medio,hijo,epf,rentas,España,-1222.650,39664087.000,0.000
+raking,False,edad_sexo,medio,hijo,epf,rentas,Resto UE,3148.190,1601863.000,4370.840
+raking,False,edad_sexo,medio,hijo,epf,rentas,Resto del mundo,133.032,7862347.000,1355.682
+raking,False,edad_sexo,medio,hijo,epf,persona,España,-1294.656,39664087.000,0.000
+raking,False,edad_sexo,medio,hijo,epf,persona,Resto UE,2770.166,1601863.000,4064.822
+raking,False,edad_sexo,medio,hijo,epf,persona,Resto del mundo,573.312,7862347.000,1867.968
+raking,False,edad_sexo,medio,hijo,uniforme,rentas,España,-1250.228,39664087.000,0.000
+raking,False,edad_sexo,medio,hijo,uniforme,rentas,Resto UE,3215.104,1601863.000,4465.332
+raking,False,edad_sexo,medio,hijo,uniforme,rentas,Resto del mundo,258.525,7862347.000,1508.753
+raking,False,edad_sexo,medio,hijo,uniforme,persona,España,-1322.234,39664087.000,0.000
+raking,False,edad_sexo,medio,hijo,uniforme,persona,Resto UE,2837.080,1601863.000,4159.314
+raking,False,edad_sexo,medio,hijo,uniforme,persona,Resto del mundo,698.805,7862347.000,2021.039
+raking,False,edad_sexo,medio,padres,epf,rentas,España,-756.508,37664812.082,0.000
+raking,False,edad_sexo,medio,padres,epf,rentas,Resto UE,763.066,1985280.311,1519.573
+raking,False,edad_sexo,medio,padres,epf,rentas,Resto del mundo,-1627.685,9478204.607,-871.177
+raking,False,edad_sexo,medio,padres,epf,persona,España,-896.566,37664812.082,0.000
+raking,False,edad_sexo,medio,padres,epf,persona,Resto UE,659.115,1985280.311,1555.681
+raking,False,edad_sexo,medio,padres,epf,persona,Resto del mundo,-1049.346,9478204.607,-152.780
+raking,False,edad_sexo,medio,padres,uniforme,rentas,España,-785.828,37664812.082,0.000
+raking,False,edad_sexo,medio,padres,uniforme,rentas,Resto UE,828.114,1985280.311,1613.942
+raking,False,edad_sexo,medio,padres,uniforme,rentas,Resto del mundo,-1524.796,9478204.607,-738.968
+raking,False,edad_sexo,medio,padres,uniforme,persona,España,-925.886,37664812.082,0.000
+raking,False,edad_sexo,medio,padres,uniforme,persona,Resto UE,724.164,1985280.311,1650.050
+raking,False,edad_sexo,medio,padres,uniforme,persona,Resto del mundo,-946.457,9478204.607,-20.571
+raking,False,edad_sexo,marginal,hijo,epf,rentas,España,-1741.284,39664087.000,0.000
+raking,False,edad_sexo,marginal,hijo,epf,rentas,Resto UE,5321.765,1601863.000,7063.049
+raking,False,edad_sexo,marginal,hijo,epf,rentas,Resto del mundo,2306.606,7862347.000,4047.890
+raking,False,edad_sexo,marginal,hijo,epf,persona,España,-1813.291,39664087.000,0.000
+raking,False,edad_sexo,marginal,hijo,epf,persona,Resto UE,4943.740,1601863.000,6757.031
+raking,False,edad_sexo,marginal,hijo,epf,persona,Resto del mundo,2746.886,7862347.000,4560.177
+raking,False,edad_sexo,marginal,hijo,uniforme,rentas,España,-1768.862,39664087.000,0.000
+raking,False,edad_sexo,marginal,hijo,uniforme,rentas,Resto UE,5388.679,1601863.000,7157.541
+raking,False,edad_sexo,marginal,hijo,uniforme,rentas,Resto del mundo,2432.100,7862347.000,4200.962
+raking,False,edad_sexo,marginal,hijo,uniforme,persona,España,-1840.869,39664087.000,0.000
+raking,False,edad_sexo,marginal,hijo,uniforme,persona,Resto UE,5010.654,1601863.000,6851.523
+raking,False,edad_sexo,marginal,hijo,uniforme,persona,Resto del mundo,2872.379,7862347.000,4713.248
+raking,False,edad_sexo,marginal,padres,epf,rentas,España,-1275.142,37664812.082,0.000
+raking,False,edad_sexo,marginal,padres,epf,rentas,Resto UE,2416.693,1985280.311,3691.836
+raking,False,edad_sexo,marginal,padres,epf,rentas,Resto del mundo,86.917,9478204.607,1362.060
+raking,False,edad_sexo,marginal,padres,epf,persona,España,-1415.200,37664812.082,0.000
+raking,False,edad_sexo,marginal,padres,epf,persona,Resto UE,2312.743,1985280.311,3727.943
+raking,False,edad_sexo,marginal,padres,epf,persona,Resto del mundo,665.257,9478204.607,2080.457
+raking,False,edad_sexo,marginal,padres,uniforme,rentas,España,-1304.463,37664812.082,0.000
+raking,False,edad_sexo,marginal,padres,uniforme,rentas,Resto UE,2481.742,1985280.311,3786.205
+raking,False,edad_sexo,marginal,padres,uniforme,rentas,Resto del mundo,189.807,9478204.607,1494.269
+raking,False,edad_sexo,marginal,padres,uniforme,persona,España,-1444.520,37664812.082,0.000
+raking,False,edad_sexo,marginal,padres,uniforme,persona,Resto UE,2377.792,1985280.311,3822.312
+raking,False,edad_sexo,marginal,padres,uniforme,persona,Resto del mundo,768.146,9478204.607,2212.666
+raking,False,observado,medio,hijo,epf,rentas,España,-1205.941,39664087.000,0.000
+raking,False,observado,medio,hijo,epf,rentas,Resto UE,2965.010,1601863.000,4170.951
+raking,False,observado,medio,hijo,epf,rentas,Resto del mundo,86.063,7862347.000,1292.004
+raking,False,observado,medio,hijo,epf,persona,España,-1277.948,39664087.000,0.000
+raking,False,observado,medio,hijo,epf,persona,Resto UE,2586.985,1601863.000,3864.933
+raking,False,observado,medio,hijo,epf,persona,Resto del mundo,526.342,7862347.000,1804.290
+raking,False,observado,medio,hijo,uniforme,rentas,España,-1233.519,39664087.000,0.000
+raking,False,observado,medio,hijo,uniforme,rentas,Resto UE,3031.923,1601863.000,4265.443
+raking,False,observado,medio,hijo,uniforme,rentas,Resto del mundo,211.556,7862347.000,1445.075
+raking,False,observado,medio,hijo,uniforme,persona,España,-1305.526,39664087.000,0.000
+raking,False,observado,medio,hijo,uniforme,persona,Resto UE,2653.899,1601863.000,3959.425
+raking,False,observado,medio,hijo,uniforme,persona,Resto del mundo,651.835,7862347.000,1957.361
+raking,False,observado,medio,padres,epf,rentas,España,-738.872,37664812.082,0.000
+raking,False,observado,medio,padres,epf,rentas,Resto UE,615.003,1985280.311,1353.875
+raking,False,observado,medio,padres,epf,rentas,Resto del mundo,-1666.753,9478204.607,-927.881
+raking,False,observado,medio,padres,epf,persona,España,-878.930,37664812.082,0.000
+raking,False,observado,medio,padres,epf,persona,Resto UE,511.053,1985280.311,1389.983
+raking,False,observado,medio,padres,epf,persona,Resto del mundo,-1088.414,9478204.607,-209.483
+raking,False,observado,medio,padres,uniforme,rentas,España,-768.193,37664812.082,0.000
+raking,False,observado,medio,padres,uniforme,rentas,Resto UE,680.052,1985280.311,1448.244
+raking,False,observado,medio,padres,uniforme,rentas,Resto del mundo,-1563.864,9478204.607,-795.671
+raking,False,observado,medio,padres,uniforme,persona,España,-908.250,37664812.082,0.000
+raking,False,observado,medio,padres,uniforme,persona,Resto UE,576.101,1985280.311,1484.352
+raking,False,observado,medio,padres,uniforme,persona,Resto del mundo,-985.524,9478204.607,-77.274
+raking,False,observado,marginal,hijo,epf,rentas,España,-1724.576,39664087.000,0.000
+raking,False,observado,marginal,hijo,epf,rentas,Resto UE,5138.584,1601863.000,6863.159
+raking,False,observado,marginal,hijo,epf,rentas,Resto del mundo,2259.637,7862347.000,3984.212
+raking,False,observado,marginal,hijo,epf,persona,España,-1796.582,39664087.000,0.000
+raking,False,observado,marginal,hijo,epf,persona,Resto UE,4760.559,1601863.000,6557.141
+raking,False,observado,marginal,hijo,epf,persona,Resto del mundo,2699.916,7862347.000,4496.499
+raking,False,observado,marginal,hijo,uniforme,rentas,España,-1752.154,39664087.000,0.000
+raking,False,observado,marginal,hijo,uniforme,rentas,Resto UE,5205.498,1601863.000,6957.651
+raking,False,observado,marginal,hijo,uniforme,rentas,Resto del mundo,2385.130,7862347.000,4137.284
+raking,False,observado,marginal,hijo,uniforme,persona,España,-1824.161,39664087.000,0.000
+raking,False,observado,marginal,hijo,uniforme,persona,Resto UE,4827.473,1601863.000,6651.633
+raking,False,observado,marginal,hijo,uniforme,persona,Resto del mundo,2825.410,7862347.000,4649.570
+raking,False,observado,marginal,padres,epf,rentas,España,-1257.507,37664812.082,0.000
+raking,False,observado,marginal,padres,epf,rentas,Resto UE,2268.631,1985280.311,3526.137
+raking,False,observado,marginal,padres,epf,rentas,Resto del mundo,47.850,9478204.607,1305.357
+raking,False,observado,marginal,padres,epf,persona,España,-1397.565,37664812.082,0.000
+raking,False,observado,marginal,padres,epf,persona,Resto UE,2164.681,1985280.311,3562.245
+raking,False,observado,marginal,padres,epf,persona,Resto del mundo,626.189,9478204.607,2023.754
+raking,False,observado,marginal,padres,uniforme,rentas,España,-1286.827,37664812.082,0.000
+raking,False,observado,marginal,padres,uniforme,rentas,Resto UE,2333.679,1985280.311,3620.506
+raking,False,observado,marginal,padres,uniforme,rentas,Resto del mundo,150.739,9478204.607,1437.566
+raking,False,observado,marginal,padres,uniforme,persona,España,-1426.885,37664812.082,0.000
+raking,False,observado,marginal,padres,uniforme,persona,Resto UE,2229.729,1985280.311,3656.614
+raking,False,observado,marginal,padres,uniforme,persona,Resto del mundo,729.078,9478204.607,2155.963
+quintil inferior,True,edad_sexo,medio,hijo,epf,rentas,España,-1337.769,40134265.601,0.000
+quintil inferior,True,edad_sexo,medio,hijo,epf,rentas,Resto UE,3096.450,1776672.595,4434.219
+quintil inferior,True,edad_sexo,medio,hijo,epf,rentas,Resto del mundo,-390.261,7887028.741,947.508
+quintil inferior,True,edad_sexo,medio,hijo,epf,persona,España,-1411.203,40134265.601,0.000
+quintil inferior,True,edad_sexo,medio,hijo,epf,persona,Resto UE,2711.177,1776672.595,4122.381
+quintil inferior,True,edad_sexo,medio,hijo,epf,persona,Resto del mundo,70.208,7887028.741,1481.411
+quintil inferior,True,edad_sexo,medio,hijo,uniforme,rentas,España,-1361.957,40134265.601,0.000
+quintil inferior,True,edad_sexo,medio,hijo,uniforme,rentas,Resto UE,3171.767,1776672.595,4533.724
+quintil inferior,True,edad_sexo,medio,hijo,uniforme,rentas,Resto del mundo,-284.142,7887028.741,1077.816
+quintil inferior,True,edad_sexo,medio,hijo,uniforme,persona,España,-1435.392,40134265.601,0.000
+quintil inferior,True,edad_sexo,medio,hijo,uniforme,persona,Resto UE,2786.494,1776672.595,4221.886
+quintil inferior,True,edad_sexo,medio,hijo,uniforme,persona,Resto del mundo,176.328,7887028.741,1611.719
+quintil inferior,True,edad_sexo,medio,padres,epf,rentas,España,-862.851,38087345.972,0.000
+quintil inferior,True,edad_sexo,medio,padres,epf,rentas,Resto UE,849.971,2166148.156,1712.822
+quintil inferior,True,edad_sexo,medio,padres,epf,rentas,Resto del mundo,-2121.066,9544472.809,-1258.215
+quintil inferior,True,edad_sexo,medio,padres,epf,persona,España,-1004.463,38087345.972,0.000
+quintil inferior,True,edad_sexo,medio,padres,epf,persona,Resto UE,719.065,2166148.156,1723.528
+quintil inferior,True,edad_sexo,medio,padres,epf,persona,Resto del mundo,-1526.252,9544472.809,-521.789
+quintil inferior,True,edad_sexo,medio,padres,uniforme,rentas,España,-888.780,38087345.972,0.000
+quintil inferior,True,edad_sexo,medio,padres,uniforme,rentas,Resto UE,922.790,2166148.156,1811.570
+quintil inferior,True,edad_sexo,medio,padres,uniforme,rentas,Resto del mundo,-2034.122,9544472.809,-1145.342
+quintil inferior,True,edad_sexo,medio,padres,uniforme,persona,España,-1030.392,38087345.972,0.000
+quintil inferior,True,edad_sexo,medio,padres,uniforme,persona,Resto UE,791.885,2166148.156,1822.277
+quintil inferior,True,edad_sexo,medio,padres,uniforme,persona,Resto del mundo,-1439.307,9544472.809,-408.915
+quintil inferior,True,edad_sexo,marginal,hijo,epf,rentas,España,-1854.094,40134265.601,0.000
+quintil inferior,True,edad_sexo,marginal,hijo,epf,rentas,Resto UE,5240.795,1776672.595,7094.888
+quintil inferior,True,edad_sexo,marginal,hijo,epf,rentas,Resto del mundo,1754.083,7887028.741,3608.177
+quintil inferior,True,edad_sexo,marginal,hijo,epf,persona,España,-1927.528,40134265.601,0.000
+quintil inferior,True,edad_sexo,marginal,hijo,epf,persona,Resto UE,4855.522,1776672.595,6783.050
+quintil inferior,True,edad_sexo,marginal,hijo,epf,persona,Resto del mundo,2214.552,7887028.741,4142.080
+quintil inferior,True,edad_sexo,marginal,hijo,uniforme,rentas,España,-1878.282,40134265.601,0.000
+quintil inferior,True,edad_sexo,marginal,hijo,uniforme,rentas,Resto UE,5316.112,1776672.595,7194.393
+quintil inferior,True,edad_sexo,marginal,hijo,uniforme,rentas,Resto del mundo,1860.203,7887028.741,3738.485
+quintil inferior,True,edad_sexo,marginal,hijo,uniforme,persona,España,-1951.716,40134265.601,0.000
+quintil inferior,True,edad_sexo,marginal,hijo,uniforme,persona,Resto UE,4930.839,1776672.595,6882.555
+quintil inferior,True,edad_sexo,marginal,hijo,uniforme,persona,Resto del mundo,2320.672,7887028.741,4272.388
+quintil inferior,True,edad_sexo,marginal,padres,epf,rentas,España,-1379.175,38087345.972,0.000
+quintil inferior,True,edad_sexo,marginal,padres,epf,rentas,Resto UE,2515.924,2166148.156,3895.100
+quintil inferior,True,edad_sexo,marginal,padres,epf,rentas,Resto del mundo,-438.760,9544472.809,940.416
+quintil inferior,True,edad_sexo,marginal,padres,epf,persona,España,-1520.788,38087345.972,0.000
+quintil inferior,True,edad_sexo,marginal,padres,epf,persona,Resto UE,2385.019,2166148.156,3905.807
+quintil inferior,True,edad_sexo,marginal,padres,epf,persona,Resto del mundo,156.055,9544472.809,1676.842
+quintil inferior,True,edad_sexo,marginal,padres,uniforme,rentas,España,-1405.105,38087345.972,0.000
+quintil inferior,True,edad_sexo,marginal,padres,uniforme,rentas,Resto UE,2588.744,2166148.156,3993.848
+quintil inferior,True,edad_sexo,marginal,padres,uniforme,rentas,Resto del mundo,-351.815,9544472.809,1053.289
+quintil inferior,True,edad_sexo,marginal,padres,uniforme,persona,España,-1546.717,38087345.972,0.000
+quintil inferior,True,edad_sexo,marginal,padres,uniforme,persona,Resto UE,2457.838,2166148.156,4004.555
+quintil inferior,True,edad_sexo,marginal,padres,uniforme,persona,Resto del mundo,242.999,9544472.809,1789.716
+quintil inferior,True,observado,medio,hijo,epf,rentas,España,-1322.116,40134265.601,0.000
+quintil inferior,True,observado,medio,hijo,epf,rentas,Resto UE,2935.113,1776672.595,4257.229
+quintil inferior,True,observado,medio,hijo,epf,rentas,Resto del mundo,-433.571,7887028.741,888.545
+quintil inferior,True,observado,medio,hijo,epf,persona,España,-1395.550,40134265.601,0.000
+quintil inferior,True,observado,medio,hijo,epf,persona,Resto UE,2549.840,1776672.595,3945.390
+quintil inferior,True,observado,medio,hijo,epf,persona,Resto del mundo,26.899,7887028.741,1422.449
+quintil inferior,True,observado,medio,hijo,uniforme,rentas,España,-1346.304,40134265.601,0.000
+quintil inferior,True,observado,medio,hijo,uniforme,rentas,Resto UE,3010.430,1776672.595,4356.734
+quintil inferior,True,observado,medio,hijo,uniforme,rentas,Resto del mundo,-327.451,7887028.741,1018.854
+quintil inferior,True,observado,medio,hijo,uniforme,persona,España,-1419.739,40134265.601,0.000
+quintil inferior,True,observado,medio,hijo,uniforme,persona,Resto UE,2625.157,1776672.595,4044.895
+quintil inferior,True,observado,medio,hijo,uniforme,persona,Resto del mundo,133.018,7887028.741,1552.757
+quintil inferior,True,observado,medio,padres,epf,rentas,España,-846.290,38087345.972,0.000
+quintil inferior,True,observado,medio,padres,epf,rentas,Resto UE,717.320,2166148.156,1563.609
+quintil inferior,True,observado,medio,padres,epf,rentas,Resto del mundo,-2157.049,9544472.809,-1310.759
+quintil inferior,True,observado,medio,padres,epf,persona,España,-987.902,38087345.972,0.000
+quintil inferior,True,observado,medio,padres,epf,persona,Resto UE,586.415,2166148.156,1574.316
+quintil inferior,True,observado,medio,padres,epf,persona,Resto del mundo,-1562.234,9544472.809,-574.333
+quintil inferior,True,observado,medio,padres,uniforme,rentas,España,-872.219,38087345.972,0.000
+quintil inferior,True,observado,medio,padres,uniforme,rentas,Resto UE,790.139,2166148.156,1662.358
+quintil inferior,True,observado,medio,padres,uniforme,rentas,Resto del mundo,-2070.104,9544472.809,-1197.885
+quintil inferior,True,observado,medio,padres,uniforme,persona,España,-1013.831,38087345.972,0.000
+quintil inferior,True,observado,medio,padres,uniforme,persona,Resto UE,659.234,2166148.156,1673.065
+quintil inferior,True,observado,medio,padres,uniforme,persona,Resto del mundo,-1475.290,9544472.809,-461.459
+quintil inferior,True,observado,marginal,hijo,epf,rentas,España,-1838.440,40134265.601,0.000
+quintil inferior,True,observado,marginal,hijo,epf,rentas,Resto UE,5079.457,1776672.595,6917.898
+quintil inferior,True,observado,marginal,hijo,epf,rentas,Resto del mundo,1710.774,7887028.741,3549.214
+quintil inferior,True,observado,marginal,hijo,epf,persona,España,-1911.875,40134265.601,0.000
+quintil inferior,True,observado,marginal,hijo,epf,persona,Resto UE,4694.185,1776672.595,6606.059
+quintil inferior,True,observado,marginal,hijo,epf,persona,Resto del mundo,2171.243,7887028.741,4083.118
+quintil inferior,True,observado,marginal,hijo,uniforme,rentas,España,-1862.629,40134265.601,0.000
+quintil inferior,True,observado,marginal,hijo,uniforme,rentas,Resto UE,5154.774,1776672.595,7017.403
+quintil inferior,True,observado,marginal,hijo,uniforme,rentas,Resto del mundo,1816.894,7887028.741,3679.523
+quintil inferior,True,observado,marginal,hijo,uniforme,persona,España,-1936.063,40134265.601,0.000
+quintil inferior,True,observado,marginal,hijo,uniforme,persona,Resto UE,4769.501,1776672.595,6705.565
+quintil inferior,True,observado,marginal,hijo,uniforme,persona,Resto del mundo,2277.363,7887028.741,4213.426
+quintil inferior,True,observado,marginal,padres,epf,rentas,España,-1362.614,38087345.972,0.000
+quintil inferior,True,observado,marginal,padres,epf,rentas,Resto UE,2383.273,2166148.156,3745.888
+quintil inferior,True,observado,marginal,padres,epf,rentas,Resto del mundo,-474.742,9544472.809,887.872
+quintil inferior,True,observado,marginal,padres,epf,persona,España,-1504.226,38087345.972,0.000
+quintil inferior,True,observado,marginal,padres,epf,persona,Resto UE,2252.368,2166148.156,3756.595
+quintil inferior,True,observado,marginal,padres,epf,persona,Resto del mundo,120.072,9544472.809,1624.298
+quintil inferior,True,observado,marginal,padres,uniforme,rentas,España,-1388.543,38087345.972,0.000
+quintil inferior,True,observado,marginal,padres,uniforme,rentas,Resto UE,2456.093,2166148.156,3844.636
+quintil inferior,True,observado,marginal,padres,uniforme,rentas,Resto del mundo,-387.798,9544472.809,1000.746
+quintil inferior,True,observado,marginal,padres,uniforme,persona,España,-1530.156,38087345.972,0.000
+quintil inferior,True,observado,marginal,padres,uniforme,persona,Resto UE,2325.188,2166148.156,3855.343
+quintil inferior,True,observado,marginal,padres,uniforme,persona,Resto del mundo,207.017,9544472.809,1737.172
+quintil inferior,False,edad_sexo,medio,hijo,epf,rentas,España,-1148.099,40134265.601,0.000
+quintil inferior,False,edad_sexo,medio,hijo,epf,rentas,Resto UE,3339.545,1776672.595,4487.644
+quintil inferior,False,edad_sexo,medio,hijo,epf,rentas,Resto del mundo,-174.527,7887028.741,973.571
+quintil inferior,False,edad_sexo,medio,hijo,epf,persona,España,-1221.533,40134265.601,0.000
+quintil inferior,False,edad_sexo,medio,hijo,epf,persona,Resto UE,2954.272,1776672.595,4175.805
+quintil inferior,False,edad_sexo,medio,hijo,epf,persona,Resto del mundo,285.942,7887028.741,1507.475
+quintil inferior,False,edad_sexo,medio,hijo,uniforme,rentas,España,-1172.287,40134265.601,0.000
+quintil inferior,False,edad_sexo,medio,hijo,uniforme,rentas,Resto UE,3414.862,1776672.595,4587.149
+quintil inferior,False,edad_sexo,medio,hijo,uniforme,rentas,Resto del mundo,-68.408,7887028.741,1103.879
+quintil inferior,False,edad_sexo,medio,hijo,uniforme,persona,España,-1245.721,40134265.601,0.000
+quintil inferior,False,edad_sexo,medio,hijo,uniforme,persona,Resto UE,3029.589,1776672.595,4275.310
+quintil inferior,False,edad_sexo,medio,hijo,uniforme,persona,Resto del mundo,392.062,7887028.741,1637.783
+quintil inferior,False,edad_sexo,medio,padres,epf,rentas,España,-678.904,38087345.972,0.000
+quintil inferior,False,edad_sexo,medio,padres,epf,rentas,Resto UE,1106.570,2166148.156,1785.473
+quintil inferior,False,edad_sexo,medio,padres,epf,rentas,Resto del mundo,-1892.264,9544472.809,-1213.360
+quintil inferior,False,edad_sexo,medio,padres,epf,persona,España,-820.516,38087345.972,0.000
+quintil inferior,False,edad_sexo,medio,padres,epf,persona,Resto UE,975.664,2166148.156,1796.180
+quintil inferior,False,edad_sexo,medio,padres,epf,persona,Resto del mundo,-1297.449,9544472.809,-476.933
+quintil inferior,False,edad_sexo,medio,padres,uniforme,rentas,España,-704.833,38087345.972,0.000
+quintil inferior,False,edad_sexo,medio,padres,uniforme,rentas,Resto UE,1179.389,2166148.156,1884.222
+quintil inferior,False,edad_sexo,medio,padres,uniforme,rentas,Resto del mundo,-1805.319,9544472.809,-1100.486
+quintil inferior,False,edad_sexo,medio,padres,uniforme,persona,España,-846.445,38087345.972,0.000
+quintil inferior,False,edad_sexo,medio,padres,uniforme,persona,Resto UE,1048.484,2166148.156,1894.929
+quintil inferior,False,edad_sexo,medio,padres,uniforme,persona,Resto del mundo,-1210.505,9544472.809,-364.059
+quintil inferior,False,edad_sexo,marginal,hijo,epf,rentas,España,-1664.423,40134265.601,0.000
+quintil inferior,False,edad_sexo,marginal,hijo,epf,rentas,Resto UE,5483.890,1776672.595,7148.313
+quintil inferior,False,edad_sexo,marginal,hijo,epf,rentas,Resto del mundo,1969.817,7887028.741,3634.240
+quintil inferior,False,edad_sexo,marginal,hijo,epf,persona,España,-1737.857,40134265.601,0.000
+quintil inferior,False,edad_sexo,marginal,hijo,epf,persona,Resto UE,5098.617,1776672.595,6836.474
+quintil inferior,False,edad_sexo,marginal,hijo,epf,persona,Resto del mundo,2430.286,7887028.741,4168.144
+quintil inferior,False,edad_sexo,marginal,hijo,uniforme,rentas,España,-1688.611,40134265.601,0.000
+quintil inferior,False,edad_sexo,marginal,hijo,uniforme,rentas,Resto UE,5559.206,1776672.595,7247.818
+quintil inferior,False,edad_sexo,marginal,hijo,uniforme,rentas,Resto del mundo,2075.937,7887028.741,3764.548
+quintil inferior,False,edad_sexo,marginal,hijo,uniforme,persona,España,-1762.046,40134265.601,0.000
+quintil inferior,False,edad_sexo,marginal,hijo,uniforme,persona,Resto UE,5173.934,1776672.595,6935.979
+quintil inferior,False,edad_sexo,marginal,hijo,uniforme,persona,Resto del mundo,2536.406,7887028.741,4298.452
+quintil inferior,False,edad_sexo,marginal,padres,epf,rentas,España,-1195.228,38087345.972,0.000
+quintil inferior,False,edad_sexo,marginal,padres,epf,rentas,Resto UE,2772.523,2166148.156,3967.752
+quintil inferior,False,edad_sexo,marginal,padres,epf,rentas,Resto del mundo,-209.957,9544472.809,985.271
+quintil inferior,False,edad_sexo,marginal,padres,epf,persona,España,-1336.841,38087345.972,0.000
+quintil inferior,False,edad_sexo,marginal,padres,epf,persona,Resto UE,2641.618,2166148.156,3978.459
+quintil inferior,False,edad_sexo,marginal,padres,epf,persona,Resto del mundo,384.857,9544472.809,1721.698
+quintil inferior,False,edad_sexo,marginal,padres,uniforme,rentas,España,-1221.158,38087345.972,0.000
+quintil inferior,False,edad_sexo,marginal,padres,uniforme,rentas,Resto UE,2845.343,2166148.156,4066.500
+quintil inferior,False,edad_sexo,marginal,padres,uniforme,rentas,Resto del mundo,-123.013,9544472.809,1098.145
+quintil inferior,False,edad_sexo,marginal,padres,uniforme,persona,España,-1362.770,38087345.972,0.000
+quintil inferior,False,edad_sexo,marginal,padres,uniforme,persona,Resto UE,2714.437,2166148.156,4077.207
+quintil inferior,False,edad_sexo,marginal,padres,uniforme,persona,Resto del mundo,471.802,9544472.809,1834.572
+quintil inferior,False,observado,medio,hijo,epf,rentas,España,-1132.445,40134265.601,0.000
+quintil inferior,False,observado,medio,hijo,epf,rentas,Resto UE,3178.208,1776672.595,4310.653
+quintil inferior,False,observado,medio,hijo,epf,rentas,Resto del mundo,-217.837,7887028.741,914.609
+quintil inferior,False,observado,medio,hijo,epf,persona,España,-1205.880,40134265.601,0.000
+quintil inferior,False,observado,medio,hijo,epf,persona,Resto UE,2792.935,1776672.595,3998.815
+quintil inferior,False,observado,medio,hijo,epf,persona,Resto del mundo,242.633,7887028.741,1448.512
+quintil inferior,False,observado,medio,hijo,uniforme,rentas,España,-1156.634,40134265.601,0.000
+quintil inferior,False,observado,medio,hijo,uniforme,rentas,Resto UE,3253.525,1776672.595,4410.159
+quintil inferior,False,observado,medio,hijo,uniforme,rentas,Resto del mundo,-111.717,7887028.741,1044.917
+quintil inferior,False,observado,medio,hijo,uniforme,persona,España,-1230.068,40134265.601,0.000
+quintil inferior,False,observado,medio,hijo,uniforme,persona,Resto UE,2868.252,1776672.595,4098.320
+quintil inferior,False,observado,medio,hijo,uniforme,persona,Resto del mundo,348.752,7887028.741,1578.821
+quintil inferior,False,observado,medio,padres,epf,rentas,España,-662.343,38087345.972,0.000
+quintil inferior,False,observado,medio,padres,epf,rentas,Resto UE,973.919,2166148.156,1636.261
+quintil inferior,False,observado,medio,padres,epf,rentas,Resto del mundo,-1928.246,9544472.809,-1265.903
+quintil inferior,False,observado,medio,padres,epf,persona,España,-803.955,38087345.972,0.000
+quintil inferior,False,observado,medio,padres,epf,persona,Resto UE,843.014,2166148.156,1646.968
+quintil inferior,False,observado,medio,padres,epf,persona,Resto del mundo,-1333.432,9544472.809,-529.477
+quintil inferior,False,observado,medio,padres,uniforme,rentas,España,-688.272,38087345.972,0.000
+quintil inferior,False,observado,medio,padres,uniforme,rentas,Resto UE,1046.738,2166148.156,1735.010
+quintil inferior,False,observado,medio,padres,uniforme,rentas,Resto del mundo,-1841.302,9544472.809,-1153.030
+quintil inferior,False,observado,medio,padres,uniforme,persona,España,-829.884,38087345.972,0.000
+quintil inferior,False,observado,medio,padres,uniforme,persona,Resto UE,915.833,2166148.156,1745.717
+quintil inferior,False,observado,medio,padres,uniforme,persona,Resto del mundo,-1246.487,9544472.809,-416.603
+quintil inferior,False,observado,marginal,hijo,epf,rentas,España,-1648.770,40134265.601,0.000
+quintil inferior,False,observado,marginal,hijo,epf,rentas,Resto UE,5322.552,1776672.595,6971.322
+quintil inferior,False,observado,marginal,hijo,epf,rentas,Resto del mundo,1926.508,7887028.741,3575.278
+quintil inferior,False,observado,marginal,hijo,epf,persona,España,-1722.204,40134265.601,0.000
+quintil inferior,False,observado,marginal,hijo,epf,persona,Resto UE,4937.280,1776672.595,6659.484
+quintil inferior,False,observado,marginal,hijo,epf,persona,Resto del mundo,2386.977,7887028.741,4109.181
+quintil inferior,False,observado,marginal,hijo,uniforme,rentas,España,-1672.958,40134265.601,0.000
+quintil inferior,False,observado,marginal,hijo,uniforme,rentas,Resto UE,5397.869,1776672.595,7070.828
+quintil inferior,False,observado,marginal,hijo,uniforme,rentas,Resto del mundo,2032.628,7887028.741,3705.586
+quintil inferior,False,observado,marginal,hijo,uniforme,persona,España,-1746.393,40134265.601,0.000
+quintil inferior,False,observado,marginal,hijo,uniforme,persona,Resto UE,5012.596,1776672.595,6758.989
+quintil inferior,False,observado,marginal,hijo,uniforme,persona,Resto del mundo,2493.097,7887028.741,4239.490
+quintil inferior,False,observado,marginal,padres,epf,rentas,España,-1178.667,38087345.972,0.000
+quintil inferior,False,observado,marginal,padres,epf,rentas,Resto UE,2639.872,2166148.156,3818.540
+quintil inferior,False,observado,marginal,padres,epf,rentas,Resto del mundo,-245.940,9544472.809,932.728
+quintil inferior,False,observado,marginal,padres,epf,persona,España,-1320.279,38087345.972,0.000
+quintil inferior,False,observado,marginal,padres,epf,persona,Resto UE,2508.967,2166148.156,3829.246
+quintil inferior,False,observado,marginal,padres,epf,persona,Resto del mundo,348.875,9544472.809,1669.154
+quintil inferior,False,observado,marginal,padres,uniforme,rentas,España,-1204.596,38087345.972,0.000
+quintil inferior,False,observado,marginal,padres,uniforme,rentas,Resto UE,2712.692,2166148.156,3917.288
+quintil inferior,False,observado,marginal,padres,uniforme,rentas,Resto del mundo,-158.995,9544472.809,1045.601
+quintil inferior,False,observado,marginal,padres,uniforme,persona,España,-1346.209,38087345.972,0.000
+quintil inferior,False,observado,marginal,padres,uniforme,persona,Resto UE,2581.787,2166148.156,3927.995
+quintil inferior,False,observado,marginal,padres,uniforme,persona,Resto del mundo,435.819,9544472.809,1782.028
+quintil inferior,False,edad_sexo,marginal,hijo,epf,persona,nacidos fuera,2920.859,9663701.336,4658.717
+quintil inferior,False,edad_sexo,marginal,hijo,epf,rentas,nacidos fuera,2615.880,9663701.336,4280.303
+quintil inferior,False,edad_sexo,marginal,hijo,uniforme,persona,nacidos fuera,3021.316,9663701.336,4783.362
+quintil inferior,False,edad_sexo,marginal,hijo,uniforme,rentas,nacidos fuera,2716.337,9663701.336,4404.948
+quintil inferior,False,edad_sexo,marginal,padres,epf,persona,nacidos fuera,802.297,11710620.964,2139.138
+quintil inferior,False,edad_sexo,marginal,padres,epf,rentas,nacidos fuera,341.721,11710620.964,1536.950
+quintil inferior,False,edad_sexo,marginal,padres,uniforme,persona,nacidos fuera,886.629,11710620.964,2249.399
+quintil inferior,False,edad_sexo,marginal,padres,uniforme,rentas,nacidos fuera,426.053,11710620.964,1647.210
+quintil inferior,False,edad_sexo,medio,hijo,epf,persona,nacidos fuera,776.515,9663701.336,1998.048
+quintil inferior,False,edad_sexo,medio,hijo,epf,rentas,nacidos fuera,471.535,9663701.336,1619.634
+quintil inferior,False,edad_sexo,medio,hijo,uniforme,persona,nacidos fuera,876.971,9663701.336,2122.693
+quintil inferior,False,edad_sexo,medio,hijo,uniforme,rentas,nacidos fuera,571.992,9663701.336,1744.279
+quintil inferior,False,edad_sexo,medio,padres,epf,persona,nacidos fuera,-876.985,11710620.964,-56.469
+quintil inferior,False,edad_sexo,medio,padres,epf,rentas,nacidos fuera,-1337.561,11710620.964,-658.657
+quintil inferior,False,edad_sexo,medio,padres,uniforme,persona,nacidos fuera,-792.653,11710620.964,53.792
+quintil inferior,False,edad_sexo,medio,padres,uniforme,rentas,nacidos fuera,-1253.229,11710620.964,-548.396
+quintil inferior,False,observado,marginal,hijo,epf,persona,nacidos fuera,2855.851,9663701.336,4578.055
+quintil inferior,False,observado,marginal,hijo,epf,rentas,nacidos fuera,2550.871,9663701.336,4199.641
+quintil inferior,False,observado,marginal,hijo,uniforme,persona,nacidos fuera,2956.307,9663701.336,4702.700
+quintil inferior,False,observado,marginal,hijo,uniforme,rentas,nacidos fuera,2651.328,9663701.336,4324.286
+quintil inferior,False,observado,marginal,padres,epf,persona,nacidos fuera,748.433,11710620.964,2068.713
+quintil inferior,False,observado,marginal,padres,epf,rentas,nacidos fuera,287.858,11710620.964,1466.525
+quintil inferior,False,observado,marginal,padres,uniforme,persona,nacidos fuera,832.765,11710620.964,2178.974
+quintil inferior,False,observado,marginal,padres,uniforme,rentas,nacidos fuera,372.189,11710620.964,1576.786
+quintil inferior,False,observado,medio,hijo,epf,persona,nacidos fuera,711.506,9663701.336,1917.386
+quintil inferior,False,observado,medio,hijo,epf,rentas,nacidos fuera,406.527,9663701.336,1538.972
+quintil inferior,False,observado,medio,hijo,uniforme,persona,nacidos fuera,811.963,9663701.336,2042.031
+quintil inferior,False,observado,medio,hijo,uniforme,rentas,nacidos fuera,506.983,9663701.336,1663.617
+quintil inferior,False,observado,medio,padres,epf,persona,nacidos fuera,-930.848,11710620.964,-126.893
+quintil inferior,False,observado,medio,padres,epf,rentas,nacidos fuera,-1391.424,11710620.964,-729.081
+quintil inferior,False,observado,medio,padres,uniforme,persona,nacidos fuera,-846.516,11710620.964,-16.632
+quintil inferior,False,observado,medio,padres,uniforme,rentas,nacidos fuera,-1307.092,11710620.964,-618.820
+quintil inferior,True,edad_sexo,marginal,hijo,epf,persona,nacidos fuera,2700.095,9663701.336,4627.623
+quintil inferior,True,edad_sexo,marginal,hijo,epf,rentas,nacidos fuera,2395.116,9663701.336,4249.209
+quintil inferior,True,edad_sexo,marginal,hijo,uniforme,persona,nacidos fuera,2800.552,9663701.336,4752.268
+quintil inferior,True,edad_sexo,marginal,hijo,uniforme,rentas,nacidos fuera,2495.572,9663701.336,4373.854
+quintil inferior,True,edad_sexo,marginal,padres,epf,persona,nacidos fuera,568.353,11710620.964,2089.140
+quintil inferior,True,edad_sexo,marginal,padres,epf,rentas,nacidos fuera,107.777,11710620.964,1486.952
+quintil inferior,True,edad_sexo,marginal,padres,uniforme,persona,nacidos fuera,652.684,11710620.964,2199.401
+quintil inferior,True,edad_sexo,marginal,padres,uniforme,rentas,nacidos fuera,192.109,11710620.964,1597.213
+quintil inferior,True,edad_sexo,medio,hijo,epf,persona,nacidos fuera,555.750,9663701.336,1966.954
+quintil inferior,True,edad_sexo,medio,hijo,epf,rentas,nacidos fuera,250.771,9663701.336,1588.540
+quintil inferior,True,edad_sexo,medio,hijo,uniforme,persona,nacidos fuera,656.207,9663701.336,2091.599
+quintil inferior,True,edad_sexo,medio,hijo,uniforme,rentas,nacidos fuera,351.228,9663701.336,1713.185
+quintil inferior,True,edad_sexo,medio,padres,epf,persona,nacidos fuera,-1110.929,11710620.964,-106.466
+quintil inferior,True,edad_sexo,medio,padres,epf,rentas,nacidos fuera,-1571.505,11710620.964,-708.654
+quintil inferior,True,edad_sexo,medio,padres,uniforme,persona,nacidos fuera,-1026.597,11710620.964,3.795
+quintil inferior,True,edad_sexo,medio,padres,uniforme,rentas,nacidos fuera,-1487.173,11710620.964,-598.393
+quintil inferior,True,observado,marginal,hijo,epf,persona,nacidos fuera,2635.086,9663701.336,4546.961
+quintil inferior,True,observado,marginal,hijo,epf,rentas,nacidos fuera,2330.107,9663701.336,4168.547
+quintil inferior,True,observado,marginal,hijo,uniforme,persona,nacidos fuera,2735.543,9663701.336,4671.606
+quintil inferior,True,observado,marginal,hijo,uniforme,rentas,nacidos fuera,2430.564,9663701.336,4293.192
+quintil inferior,True,observado,marginal,padres,epf,persona,nacidos fuera,514.489,11710620.964,2018.716
+quintil inferior,True,observado,marginal,padres,epf,rentas,nacidos fuera,53.913,11710620.964,1416.527
+quintil inferior,True,observado,marginal,padres,uniforme,persona,nacidos fuera,598.821,11710620.964,2128.976
+quintil inferior,True,observado,marginal,padres,uniforme,rentas,nacidos fuera,138.245,11710620.964,1526.788
+quintil inferior,True,observado,medio,hijo,epf,persona,nacidos fuera,490.742,9663701.336,1886.292
+quintil inferior,True,observado,medio,hijo,epf,rentas,nacidos fuera,185.762,9663701.336,1507.878
+quintil inferior,True,observado,medio,hijo,uniforme,persona,nacidos fuera,591.198,9663701.336,2010.937
+quintil inferior,True,observado,medio,hijo,uniforme,rentas,nacidos fuera,286.219,9663701.336,1632.523
+quintil inferior,True,observado,medio,padres,epf,persona,nacidos fuera,-1164.792,11710620.964,-176.891
+quintil inferior,True,observado,medio,padres,epf,rentas,nacidos fuera,-1625.368,11710620.964,-779.079
+quintil inferior,True,observado,medio,padres,uniforme,persona,nacidos fuera,-1080.461,11710620.964,-66.630
+quintil inferior,True,observado,medio,padres,uniforme,rentas,nacidos fuera,-1541.037,11710620.964,-668.818
+raking,False,edad_sexo,marginal,hijo,epf,persona,nacidos fuera,3118.714,9464210.000,4932.005
+raking,False,edad_sexo,marginal,hijo,epf,rentas,nacidos fuera,2816.936,9464210.000,4558.220
+raking,False,edad_sexo,marginal,hijo,uniforme,persona,nacidos fuera,3234.292,9464210.000,5075.161
+raking,False,edad_sexo,marginal,hijo,uniforme,rentas,nacidos fuera,2932.515,9464210.000,4701.377
+raking,False,edad_sexo,marginal,padres,epf,persona,nacidos fuera,950.573,11463484.918,2365.774
+raking,False,edad_sexo,marginal,padres,epf,rentas,nacidos fuera,490.395,11463484.918,1765.537
+raking,False,edad_sexo,marginal,padres,uniforme,persona,nacidos fuera,1046.909,11463484.918,2491.430
+raking,False,edad_sexo,marginal,padres,uniforme,rentas,nacidos fuera,586.731,11463484.918,1891.193
+raking,False,edad_sexo,medio,hijo,epf,persona,nacidos fuera,945.140,9464210.000,2239.796
+raking,False,edad_sexo,medio,hijo,epf,rentas,nacidos fuera,643.362,9464210.000,1866.012
+raking,False,edad_sexo,medio,hijo,uniforme,persona,nacidos fuera,1060.718,9464210.000,2382.953
+raking,False,edad_sexo,medio,hijo,uniforme,rentas,nacidos fuera,758.941,9464210.000,2009.168
+raking,False,edad_sexo,medio,padres,epf,persona,nacidos fuera,-753.469,11463484.918,143.096
+raking,False,edad_sexo,medio,padres,epf,rentas,nacidos fuera,-1213.648,11463484.918,-457.140
+raking,False,edad_sexo,medio,padres,uniforme,persona,nacidos fuera,-657.134,11463484.918,268.752
+raking,False,edad_sexo,medio,padres,uniforme,rentas,nacidos fuera,-1117.312,11463484.918,-331.484
+raking,False,observado,marginal,hijo,epf,persona,nacidos fuera,3048.690,9464210.000,4845.272
+raking,False,observado,marginal,hijo,epf,rentas,nacidos fuera,2746.912,9464210.000,4471.488
+raking,False,observado,marginal,hijo,uniforme,persona,nacidos fuera,3164.268,9464210.000,4988.429
+raking,False,observado,marginal,hijo,uniforme,rentas,nacidos fuera,2862.491,9464210.000,4614.645
+raking,False,observado,marginal,padres,epf,persona,nacidos fuera,892.630,11463484.918,2290.194
+raking,False,observado,marginal,padres,epf,rentas,nacidos fuera,432.451,11463484.918,1689.958
+raking,False,observado,marginal,padres,uniforme,persona,nacidos fuera,988.965,11463484.918,2415.850
+raking,False,observado,marginal,padres,uniforme,rentas,nacidos fuera,528.787,11463484.918,1815.614
+raking,False,observado,medio,hijo,epf,persona,nacidos fuera,875.116,9464210.000,2153.064
+raking,False,observado,medio,hijo,epf,rentas,nacidos fuera,573.338,9464210.000,1779.279
+raking,False,observado,medio,hijo,uniforme,persona,nacidos fuera,990.694,9464210.000,2296.220
+raking,False,observado,medio,hijo,uniforme,rentas,nacidos fuera,688.917,9464210.000,1922.436
+raking,False,observado,medio,padres,epf,persona,nacidos fuera,-811.413,11463484.918,67.517
+raking,False,observado,medio,padres,epf,rentas,nacidos fuera,-1271.592,11463484.918,-532.719
+raking,False,observado,medio,padres,uniforme,persona,nacidos fuera,-715.077,11463484.918,193.173
+raking,False,observado,medio,padres,uniforme,rentas,nacidos fuera,-1175.256,11463484.918,-407.063
+raking,True,edad_sexo,marginal,hijo,epf,persona,nacidos fuera,2895.754,9464210.000,4879.236
+raking,True,edad_sexo,marginal,hijo,epf,rentas,nacidos fuera,2593.976,9464210.000,4505.452
+raking,True,edad_sexo,marginal,hijo,uniforme,persona,nacidos fuera,3011.332,9464210.000,5022.393
+raking,True,edad_sexo,marginal,hijo,uniforme,rentas,nacidos fuera,2709.554,9464210.000,4648.608
+raking,True,edad_sexo,marginal,padres,epf,persona,nacidos fuera,712.316,11463484.918,2290.251
+raking,True,edad_sexo,marginal,padres,epf,rentas,nacidos fuera,252.138,11463484.918,1690.015
+raking,True,edad_sexo,marginal,padres,uniforme,persona,nacidos fuera,808.652,11463484.918,2415.907
+raking,True,edad_sexo,marginal,padres,uniforme,rentas,nacidos fuera,348.474,11463484.918,1815.671
+raking,True,edad_sexo,medio,hijo,epf,persona,nacidos fuera,722.179,9464210.000,2187.027
+raking,True,edad_sexo,medio,hijo,epf,rentas,nacidos fuera,420.402,9464210.000,1813.243
+raking,True,edad_sexo,medio,hijo,uniforme,persona,nacidos fuera,837.758,9464210.000,2330.184
+raking,True,edad_sexo,medio,hijo,uniforme,rentas,nacidos fuera,535.980,9464210.000,1956.399
+raking,True,edad_sexo,medio,padres,epf,persona,nacidos fuera,-991.727,11463484.918,67.574
+raking,True,edad_sexo,medio,padres,epf,rentas,nacidos fuera,-1451.905,11463484.918,-532.662
+raking,True,edad_sexo,medio,padres,uniforme,persona,nacidos fuera,-895.391,11463484.918,193.230
+raking,True,edad_sexo,medio,padres,uniforme,rentas,nacidos fuera,-1355.569,11463484.918,-407.006
+raking,True,observado,marginal,hijo,epf,persona,nacidos fuera,2825.730,9464210.000,4792.504
+raking,True,observado,marginal,hijo,epf,rentas,nacidos fuera,2523.952,9464210.000,4418.719
+raking,True,observado,marginal,hijo,uniforme,persona,nacidos fuera,2941.308,9464210.000,4935.660
+raking,True,observado,marginal,hijo,uniforme,rentas,nacidos fuera,2639.530,9464210.000,4561.876
+raking,True,observado,marginal,padres,epf,persona,nacidos fuera,654.372,11463484.918,2214.672
+raking,True,observado,marginal,padres,epf,rentas,nacidos fuera,194.194,11463484.918,1614.436
+raking,True,observado,marginal,padres,uniforme,persona,nacidos fuera,750.708,11463484.918,2340.328
+raking,True,observado,marginal,padres,uniforme,rentas,nacidos fuera,290.530,11463484.918,1740.092
+raking,True,observado,medio,hijo,epf,persona,nacidos fuera,652.155,9464210.000,2100.295
+raking,True,observado,medio,hijo,epf,rentas,nacidos fuera,350.378,9464210.000,1726.510
+raking,True,observado,medio,hijo,uniforme,persona,nacidos fuera,767.734,9464210.000,2243.451
+raking,True,observado,medio,hijo,uniforme,rentas,nacidos fuera,465.956,9464210.000,1869.667
+raking,True,observado,medio,padres,epf,persona,nacidos fuera,-1049.670,11463484.918,-8.005
+raking,True,observado,medio,padres,epf,rentas,nacidos fuera,-1509.849,11463484.918,-608.242
+raking,True,observado,medio,padres,uniforme,persona,nacidos fuera,-953.335,11463484.918,117.651
+raking,True,observado,medio,padres,uniforme,rentas,nacidos fuera,-1413.513,11463484.918,-482.586
