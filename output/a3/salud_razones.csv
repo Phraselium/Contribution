@@ -1,0 +1,121 @@
+encuesta,comparacion,tramo,servicio,nivel_ajuste,n_grupo,n_referencia,media_grupo,media_referencia,razon,ic_inf,ic_sup,suprimida
+EESE,nacido_fuera,15_34,consultas,bruto,559,2845,3.38279,3.80244,0.88964,0.67472,1.15900,False
+EESE,nacido_fuera,15_34,consultas,edad y sexo,559,2845,3.38279,3.80244,0.79207,0.58791,1.07318,False
+EESE,nacido_fuera,15_34,consultas,completo,559,2845,3.38279,3.80244,0.70775,0.47371,0.94452,False
+EESE,nacido_fuera,15_34,hosp,bruto,561,2852,0.30430,0.20740,1.46718,0.44939,3.62452,False
+EESE,nacido_fuera,15_34,hosp,edad y sexo,561,2852,0.30430,0.20740,1.41549,0.37511,3.34117,False
+EESE,nacido_fuera,15_34,hosp,completo,561,2852,0.30430,0.20740,1.18827,0.18266,3.01159,False
+EESE,nacido_fuera,15_34,urg,bruto,560,2854,0.48593,0.49529,0.98109,0.80086,1.20231,False
+EESE,nacido_fuera,15_34,urg,edad y sexo,560,2854,0.48593,0.49529,0.94713,0.77234,1.24390,False
+EESE,nacido_fuera,15_34,urg,completo,560,2854,0.48593,0.49529,0.86096,0.67347,1.08887,False
+EESE,nacido_fuera,15_34,far,bruto,561,2855,0.28354,0.27816,1.01936,0.86136,1.15744,False
+EESE,nacido_fuera,15_34,far,edad y sexo,561,2855,0.28354,0.27816,0.94884,0.79455,1.12535,False
+EESE,nacido_fuera,15_34,far,completo,561,2855,0.28354,0.27816,0.90877,0.74350,1.09518,False
+EESE,nacido_fuera,35_54,consultas,bruto,1030,6495,5.41547,4.57578,1.18351,0.99793,1.36786,False
+EESE,nacido_fuera,35_54,consultas,edad y sexo,1030,6495,5.41547,4.57578,1.18900,1.00723,1.39561,False
+EESE,nacido_fuera,35_54,consultas,completo,1030,6495,5.41547,4.57578,1.16800,0.95759,1.38977,False
+EESE,nacido_fuera,35_54,hosp,bruto,1033,6514,0.29172,0.34691,0.84090,0.48652,1.30408,False
+EESE,nacido_fuera,35_54,hosp,edad y sexo,1033,6514,0.29172,0.34691,0.87880,0.55492,1.38776,False
+EESE,nacido_fuera,35_54,hosp,completo,1033,6514,0.29172,0.34691,0.81416,0.44633,1.31229,False
+EESE,nacido_fuera,35_54,urg,bruto,1032,6515,0.49804,0.37646,1.32296,1.07410,1.60019,False
+EESE,nacido_fuera,35_54,urg,edad y sexo,1032,6515,0.49804,0.37646,1.29823,1.07587,1.56520,False
+EESE,nacido_fuera,35_54,urg,completo,1032,6515,0.49804,0.37646,1.20945,0.99326,1.44864,False
+EESE,nacido_fuera,35_54,far,bruto,1033,6521,0.42132,0.42539,0.99043,0.90338,1.08962,False
+EESE,nacido_fuera,35_54,far,edad y sexo,1033,6521,0.42132,0.42539,1.01406,0.93235,1.09836,False
+EESE,nacido_fuera,35_54,far,completo,1033,6521,0.42132,0.42539,0.99120,0.91410,1.08820,False
+EESE,nacido_fuera,55_74,consultas,bruto,374,6933,5.53816,6.35189,0.87189,0.65841,1.11462,False
+EESE,nacido_fuera,55_74,consultas,edad y sexo,374,6933,5.53816,6.35189,0.88281,0.67643,1.11394,False
+EESE,nacido_fuera,55_74,consultas,completo,374,6933,5.53816,6.35189,0.89455,0.67867,1.14687,False
+EESE,nacido_fuera,55_74,hosp,bruto,374,6956,1.78731,0.87799,2.03567,0.58177,4.32868,False
+EESE,nacido_fuera,55_74,hosp,edad y sexo,374,6956,1.78731,0.87799,2.19507,0.69096,4.50954,False
+EESE,nacido_fuera,55_74,hosp,completo,374,6956,1.78731,0.87799,2.12487,0.62902,4.22143,False
+EESE,nacido_fuera,55_74,urg,bruto,374,6955,0.41457,0.32621,1.27088,0.91005,1.67874,False
+EESE,nacido_fuera,55_74,urg,edad y sexo,374,6955,0.41457,0.32621,1.26541,0.95047,1.68747,False
+EESE,nacido_fuera,55_74,urg,completo,374,6955,0.41457,0.32621,1.23378,0.88271,1.61703,False
+EESE,nacido_fuera,55_74,far,bruto,375,6964,0.61058,0.72041,0.84754,0.76532,0.93523,False
+EESE,nacido_fuera,55_74,far,edad y sexo,375,6964,0.61058,0.72041,0.88050,0.78229,0.96360,False
+EESE,nacido_fuera,55_74,far,completo,375,6964,0.61058,0.72041,0.93106,0.84250,1.01148,False
+EESE,nacido_fuera,75mas,consultas,bruto,74,3667,5.09270,8.39545,0.60660,0.33261,0.95507,False
+EESE,nacido_fuera,75mas,consultas,edad y sexo,74,3667,5.09270,8.39545,0.62163,0.36864,0.93110,False
+EESE,nacido_fuera,75mas,consultas,completo,74,3667,5.09270,8.39545,0.67120,0.40597,1.02626,False
+EESE,nacido_fuera,75mas,hosp,bruto,74,3684,0.57905,1.58236,0.36594,0.09340,0.66432,False
+EESE,nacido_fuera,75mas,hosp,edad y sexo,74,3684,0.57905,1.58236,0.36192,0.05910,0.73585,False
+EESE,nacido_fuera,75mas,hosp,completo,74,3684,0.57905,1.58236,0.47907,0.03844,0.96130,False
+EESE,nacido_fuera,75mas,urg,bruto,73,3679,0.22422,0.57013,0.39327,0.17480,0.71287,False
+EESE,nacido_fuera,75mas,urg,edad y sexo,73,3679,0.22422,0.57013,0.37191,-0.03079,0.74479,False
+EESE,nacido_fuera,75mas,urg,completo,73,3679,0.22422,0.57013,0.42161,0.05169,0.83529,False
+EESE,nacido_fuera,75mas,far,bruto,74,3689,0.70372,0.92925,0.75730,0.63141,0.87383,False
+EESE,nacido_fuera,75mas,far,edad y sexo,74,3689,0.70372,0.92925,0.76179,0.63483,0.89784,False
+EESE,nacido_fuera,75mas,far,completo,74,3689,0.70372,0.92925,0.80836,0.67892,0.92730,False
+EESE,nacido_fuera,15mas,consultas,bruto,2037,19940,4.74915,5.38201,0.88241,0.77579,0.97760,False
+EESE,nacido_fuera,15mas,consultas,edad y sexo,2037,19940,4.74915,5.38201,0.98561,0.88205,1.09807,False
+EESE,nacido_fuera,15mas,consultas,completo,2037,19940,4.74915,5.38201,0.96743,0.87301,1.09866,False
+EESE,nacido_fuera,15mas,hosp,bruto,2042,20006,0.53602,0.62124,0.86281,0.48986,1.36570,False
+EESE,nacido_fuera,15mas,hosp,edad y sexo,2042,20006,0.53602,0.62124,1.25149,0.81213,1.80152,False
+EESE,nacido_fuera,15mas,hosp,completo,2042,20006,0.53602,0.62124,1.15393,0.74320,1.80328,False
+EESE,nacido_fuera,15mas,urg,bruto,2039,20003,0.47360,0.41389,1.14426,0.98630,1.30174,False
+EESE,nacido_fuera,15mas,urg,edad y sexo,2039,20003,0.47360,0.41389,1.11648,0.97086,1.27153,False
+EESE,nacido_fuera,15mas,urg,completo,2039,20003,0.47360,0.41389,1.04479,0.89623,1.19599,False
+EESE,nacido_fuera,15mas,far,bruto,2043,20029,0.41267,0.53877,0.76595,0.72247,0.81295,False
+EESE,nacido_fuera,15mas,far,edad y sexo,2043,20029,0.41267,0.53877,0.95570,0.90992,1.00303,False
+EESE,nacido_fuera,15mas,far,completo,2043,20029,0.41267,0.53877,0.95626,0.90921,1.00068,False
+ENSE,nacido_fuera,15_34,consultas,bruto,655,3239,5.27426,5.15046,1.02404,0.83729,1.24225,False
+ENSE,nacido_fuera,15_34,consultas,edad y sexo,655,3239,5.27426,5.15046,0.96246,0.77049,1.14495,False
+ENSE,nacido_fuera,15_34,consultas,completo,655,3239,5.27426,5.15046,0.98860,0.81517,1.23286,False
+ENSE,nacido_fuera,15_34,hosp,bruto,655,3239,0.24466,0.40951,0.59743,0.16445,1.91642,False
+ENSE,nacido_fuera,15_34,hosp,edad y sexo,655,3239,0.24466,0.40951,0.53141,0.09528,1.63185,False
+ENSE,nacido_fuera,15_34,hosp,completo,655,3239,0.24466,0.40951,0.47284,-0.05372,1.58685,False
+ENSE,nacido_fuera,15_34,urg,bruto,655,3237,0.60191,0.67137,0.89654,0.73282,1.08491,False
+ENSE,nacido_fuera,15_34,urg,edad y sexo,655,3237,0.60191,0.67137,0.89409,0.74959,1.07548,False
+ENSE,nacido_fuera,15_34,urg,completo,655,3237,0.60191,0.67137,0.90448,0.73907,1.09711,False
+ENSE,nacido_fuera,15_34,far,bruto,655,3239,0.27657,0.30827,0.89715,0.77045,1.03443,False
+ENSE,nacido_fuera,15_34,far,edad y sexo,655,3239,0.27657,0.30827,0.86314,0.72561,0.98112,False
+ENSE,nacido_fuera,15_34,far,completo,655,3239,0.27657,0.30827,0.91653,0.78310,1.07475,False
+ENSE,nacido_fuera,35_54,consultas,bruto,1126,7137,5.71233,6.77594,0.84303,0.73276,0.96224,False
+ENSE,nacido_fuera,35_54,consultas,edad y sexo,1126,7137,5.71233,6.77594,0.83655,0.71994,0.94937,False
+ENSE,nacido_fuera,35_54,consultas,completo,1126,7137,5.71233,6.77594,0.77792,0.66226,0.89773,False
+ENSE,nacido_fuera,35_54,hosp,bruto,1126,7137,0.34582,0.42118,0.82108,0.46424,1.48923,False
+ENSE,nacido_fuera,35_54,hosp,edad y sexo,1126,7137,0.34582,0.42118,0.87562,0.52866,1.44790,False
+ENSE,nacido_fuera,35_54,hosp,completo,1126,7137,0.34582,0.42118,0.83296,0.45107,1.44522,False
+ENSE,nacido_fuera,35_54,urg,bruto,1124,7134,0.56511,0.48691,1.16062,0.98151,1.39239,False
+ENSE,nacido_fuera,35_54,urg,edad y sexo,1124,7134,0.56511,0.48691,1.11726,0.92421,1.33045,False
+ENSE,nacido_fuera,35_54,urg,completo,1124,7134,0.56511,0.48691,1.09370,0.88501,1.32626,False
+ENSE,nacido_fuera,35_54,far,bruto,1126,7137,0.40233,0.45197,0.89017,0.82327,0.96226,False
+ENSE,nacido_fuera,35_54,far,edad y sexo,1126,7137,0.40233,0.45197,0.91425,0.83410,0.98190,False
+ENSE,nacido_fuera,35_54,far,completo,1126,7137,0.40233,0.45197,0.90622,0.83383,0.98713,False
+ENSE,nacido_fuera,55_74,consultas,bruto,389,6903,8.84831,9.21162,0.96056,0.79418,1.12136,False
+ENSE,nacido_fuera,55_74,consultas,edad y sexo,389,6903,8.84831,9.21162,0.98282,0.77532,1.16867,False
+ENSE,nacido_fuera,55_74,consultas,completo,389,6903,8.84831,9.21162,0.96468,0.78063,1.15466,False
+ENSE,nacido_fuera,55_74,hosp,bruto,389,6903,2.38004,0.92260,2.57969,0.34618,8.38769,False
+ENSE,nacido_fuera,55_74,hosp,edad y sexo,389,6903,2.38004,0.92260,2.61887,0.39488,7.07867,False
+ENSE,nacido_fuera,55_74,hosp,completo,389,6903,2.38004,0.92260,2.52499,0.38365,7.04157,False
+ENSE,nacido_fuera,55_74,urg,bruto,387,6901,0.44961,0.45104,0.99684,0.75508,1.25823,False
+ENSE,nacido_fuera,55_74,urg,edad y sexo,387,6901,0.44961,0.45104,0.99574,0.75630,1.22334,False
+ENSE,nacido_fuera,55_74,urg,completo,387,6901,0.44961,0.45104,1.02414,0.74295,1.30241,False
+ENSE,nacido_fuera,55_74,far,bruto,389,6903,0.66458,0.78512,0.84647,0.78583,0.91446,False
+ENSE,nacido_fuera,55_74,far,edad y sexo,389,6903,0.66458,0.78512,0.88050,0.80690,0.94609,False
+ENSE,nacido_fuera,55_74,far,completo,389,6903,0.66458,0.78512,0.88587,0.81300,0.95001,False
+ENSE,nacido_fuera,75mas,consultas,bruto,73,3567,9.69366,11.01988,0.87965,0.60823,1.21472,False
+ENSE,nacido_fuera,75mas,consultas,edad y sexo,73,3567,9.69366,11.01988,0.88595,0.59538,1.15913,False
+ENSE,nacido_fuera,75mas,consultas,completo,73,3567,9.69366,11.01988,0.78079,0.49550,1.15627,False
+ENSE,nacido_fuera,75mas,hosp,bruto,73,3567,0.78223,2.03083,0.38518,0.11631,0.69886,False
+ENSE,nacido_fuera,75mas,hosp,edad y sexo,73,3567,0.78223,2.03083,0.47088,0.20465,0.85836,False
+ENSE,nacido_fuera,75mas,hosp,completo,73,3567,0.78223,2.03083,0.54031,0.16336,1.06112,False
+ENSE,nacido_fuera,75mas,urg,bruto,73,3559,0.47948,0.61201,0.78345,0.36067,1.32017,False
+ENSE,nacido_fuera,75mas,urg,edad y sexo,73,3559,0.47948,0.61201,0.82448,0.39158,1.43630,False
+ENSE,nacido_fuera,75mas,urg,completo,73,3559,0.47948,0.61201,0.82502,0.42396,1.39135,False
+ENSE,nacido_fuera,75mas,far,bruto,73,3567,0.86686,0.94674,0.91562,0.82046,0.97924,False
+ENSE,nacido_fuera,75mas,far,edad y sexo,73,3567,0.86686,0.94674,0.91730,0.82861,1.00373,False
+ENSE,nacido_fuera,75mas,far,completo,73,3567,0.86686,0.94674,0.92458,0.83053,1.00105,False
+ENSE,nacido_fuera,15mas,consultas,bruto,2243,20846,6.10267,7.58193,0.80490,0.74012,0.88685,False
+ENSE,nacido_fuera,15mas,consultas,edad y sexo,2243,20846,6.10267,7.58193,0.91453,0.83869,0.99058,False
+ENSE,nacido_fuera,15mas,consultas,completo,2243,20846,6.10267,7.58193,0.89062,0.81564,0.96273,False
+ENSE,nacido_fuera,15mas,hosp,bruto,2243,20846,0.61127,0.75106,0.81388,0.35358,1.65600,False
+ENSE,nacido_fuera,15mas,hosp,edad y sexo,2243,20846,0.61127,0.75106,1.15285,0.65138,2.06702,False
+ENSE,nacido_fuera,15mas,hosp,completo,2243,20846,0.61127,0.75106,1.08316,0.60537,1.92248,False
+ENSE,nacido_fuera,15mas,urg,bruto,2239,20831,0.55968,0.53527,1.04561,0.94968,1.18445,False
+ENSE,nacido_fuera,15mas,urg,edad y sexo,2239,20831,0.55968,0.53527,0.99814,0.87744,1.12262,False
+ENSE,nacido_fuera,15mas,urg,completo,2239,20831,0.55968,0.53527,0.99138,0.87887,1.11096,False
+ENSE,nacido_fuera,15mas,far,bruto,2243,20846,0.40646,0.57053,0.71244,0.67721,0.75602,False
+ENSE,nacido_fuera,15mas,far,edad y sexo,2243,20846,0.40646,0.57053,0.91276,0.87337,0.95548,False
+ENSE,nacido_fuera,15mas,far,completo,2243,20846,0.40646,0.57053,0.91564,0.87976,0.95752,False

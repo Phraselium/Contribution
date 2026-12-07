@@ -1,0 +1,13 @@
+encuesta,comparacion,tramo,servicio,nivel_ajuste,n_grupo,n_referencia,media_grupo,media_referencia,razon,ic_inf,ic_sup,suprimida
+EESE,seg,15mas,consultas,bruto,240,19690,4.98666,5.38869,0.92539,0.64528,1.20156,False
+EESE,seg,15mas,consultas,edad y sexo,240,19690,4.98666,5.38869,1.13450,0.88691,1.45688,False
+EESE,seg,15mas,consultas,completo,240,19690,4.98666,5.38869,1.13972,0.86775,1.43077,False
+EESE,seg,15mas,hosp,bruto,242,19753,0.24944,0.62730,0.39764,0.09709,0.76940,False
+EESE,seg,15mas,hosp,edad y sexo,242,19753,0.24944,0.62730,0.82264,0.52893,1.22318,False
+EESE,seg,15mas,hosp,completo,242,19753,0.24944,0.62730,0.70093,0.37308,1.13566,False
+EESE,seg,15mas,urg,bruto,242,19750,0.56444,0.41147,1.37175,0.98999,1.86250,False
+EESE,seg,15mas,urg,edad y sexo,242,19750,0.56444,0.41147,1.27382,0.89946,1.65650,False
+EESE,seg,15mas,urg,completo,242,19750,0.56444,0.41147,1.26827,0.86706,1.66888,False
+EESE,seg,15mas,far,bruto,242,19776,0.40482,0.54094,0.74836,0.64100,0.89393,False
+EESE,seg,15mas,far,edad y sexo,242,19776,0.40482,0.54094,1.08058,0.95199,1.21930,False
+EESE,seg,15mas,far,completo,242,19776,0.40482,0.54094,1.08328,0.96543,1.20867,False
