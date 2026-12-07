@@ -1,0 +1,29 @@
+concepto,educ,personas,n_muestral
+parados,todos,1743781.8824999998,16611
+inactivos que no estudian ni están jubilados,todos,2658209.6825,27885
+"de ellos, desean trabajar",todos,515799.49999999994,5403
+parados,baja,786296.4775,7634
+inactivos que no estudian ni están jubilados,baja,1616995.1649999998,17128
+"de ellos, desean trabajar",baja,299998.53750000003,3186
+parados,media,436236.1675,4150
+inactivos que no estudian ni están jubilados,media,551834.0725,5736
+"de ellos, desean trabajar",media,114300.4925,1196
+parados,alta,521249.23750000005,4827
+inactivos que no estudian ni están jubilados,alta,489380.44500000007,5021
+"de ellos, desean trabajar",alta,101500.47,1021
+parados con último empleo (< 1 año) en la rama 0,todos,76398.1775,784
+parados con último empleo (< 1 año) en la rama 1,todos,47517.695,487
+parados con último empleo (< 1 año) en la rama 2,todos,32058.31,302
+parados con último empleo (< 1 año) en la rama 3,todos,20072.257500000003,204
+parados con último empleo (< 1 año) en la rama 4,todos,54362.425,462
+parados con último empleo (< 1 año) en la rama 5,todos,269761.74,2389
+parados con último empleo (< 1 año) en la rama 6,todos,67885.8075,552
+parados con último empleo (< 1 año) en la rama 7,todos,97941.79500000001,851
+parados con último empleo (< 1 año) en la rama 8,todos,178126.65250000003,1902
+parados con último empleo (< 1 año) en la rama 9,todos,77102.595,701
+inactivos: labores del hogar,todos,1985797.2099999997,21257
+inactivos: incapacidad permanente,todos,286990.00749999995,2875
+inactivos: otra pensión,todos,134339.04499999998,1398
+inactivos: otras situaciones,todos,127122.8125,1174
+inactivos: trabajo social no remunerado,todos,,30
+inactivos: no consta,todos,11093.5175,101
