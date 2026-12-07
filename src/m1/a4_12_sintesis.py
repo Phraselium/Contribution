@@ -1,0 +1,134 @@
+"""M1-A4 · Bloque 12 (a posteriori): síntesis multidimensional como economista (docs/ampliacion_a4.md, 12). Sin cifras nuevas.
+
+Una fila por dimensión con: indicador; identificadores de las cifras en los tres niveles (bruto; edad y sexo; completo) o la razón de que
+falte un nivel; capa; dirección de la diferencia; veredicto o clasificación; y el marco económico (bienestar de los residentes previos,
+externalidades, distribución, corto frente a largo plazo). **No hay índice compuesto**: las dimensiones se miden en unidades distintas,
+con capas y niveles de evidencia distintos, y cualquier ponderación sería un juicio de valor arbitrario que M1 no hace. Tampoco se
+cuentan dimensiones «a favor» y «en contra»: el recuento sería otra ponderación (todas igual).
+Las cifras no se teclean: se leen de output/cifras/*.csv (de los scripts de las fases y de A2-A4) y el script falla si un identificador
+no existe. Salidas: output/a4/sintesis_multidimensional.csv (con valores, para la hoja A4 del Excel) y
+output/a4/sintesis_multidimensional.md (tabla con marcadores {{id}} para el documento).
+"""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import a4_comun as C  # noqa: E402
+from comun import OUT  # noqa: E402
+
+NA = "—"
+# (dimensión, indicador, bruto, edad y sexo, completo, capa, dirección, veredicto, bienestar, externalidades, distribución, plazo)
+FILAS: list[tuple[str, ...]] = [
+    ("Población", "Nacidos fuera, % de la población (ECP 1-1-2026)", "F3_POB_FUERA_ECP_2026", NA, NA, "C1",
+     "descriptiva", "hecho (C1)",
+     "Escala de todas las demás dimensiones; por sí sola no mide bienestar.", "—",
+     "Estructura por edad más joven (sección 3).", "Corto y largo: el stock cambia lento; la edad de llegada fija el ciclo vital."),
+    ("Empleo", "Brecha de tasa de empleo 16-64 con los nacidos en España, pp", "F3_EMP_BRECHA_FUERA_bruto_2025",
+     "F3_EMP_BRECHA_FUERA_edad_y_sexo_2025", "F3_EMP_BRECHA_FUERA_completo_2025", "C1/C4",
+     "menor empleo a igual edad y sexo, concentrado en las mujeres (A3)", "hecho (bruto); exploratorio (ajustado)",
+     "Canal fiscal: menos empleo, menos impuestos y cotizaciones por persona.", "Complementariedad o sustitución con los nativos: ver «Impacto en nativos».",
+     "Variación interna amplia por grupo (sección 3).", "Converge con los años de residencia (A3, bloque 4)."),
+    ("Salarios", "Brecha salarial por hora con los españoles, % (EES 2022)", "F3_SAL_BRECHA_bruto_2022", "F3_SAL_BRECHA_edad_2022",
+     "F3_SAL_BRECHA_completo_2022", "C1/C4", "menor salario; la mayor parte se corresponde con composición",
+     "hecho (bruto); exploratorio (ajustado)",
+     "Menor base imponible por hora.", "Posible excedente de la inmigración para empleadores y consumidores (no medido).",
+     "Brecha mayor en la parte baja de la distribución (F3_SAL_BRECHA_P10).", "Reducción con la residencia: no estimada con la EES (sin años de residencia)."),
+    ("Impacto en nativos (empleo)", "Efecto en la tasa de empleo de los nativos con estudios bajos, puntos por punto (shift-share)",
+     NA, NA, "F5_P1_E3a_beta", "C4", "indicio desfavorable no concluyente, debilitado por la tendencia previa (A3) "
+     "y por el control de construcción anterior a 2005 (A4_B4_E3a_DCONS)", "ASOCIACIÓN (ningún efecto IDENTIFICADO ni SUGESTIVO; AKM0 no acotado)",
+     "Es la dimensión que mide directamente el bienestar de los residentes previos en el mercado de trabajo, y no se puede conocer con "
+     "datos públicos.", "Efectos de equilibrio general (demanda, vivienda, servicios) incluidos en el diseño pero sin potencia.",
+     "Si existe, recaería en los nativos de estudios bajos.", "Corto plazo: no estimable; largo plazo: ajuste del capital no observado."),
+    ("Cuentas públicas (estático)", "Diferencia de la contribución neta por persona con los nativos, €, 2024 (resto del mundo)",
+     "F4_NETA_DIF_NAT_Resto_del_mundo_2024", "F4_NETA_EST_DIF_NAT_Resto_del_mundo_2024", NA, "C2/C4",
+     "referencia positiva en bruto y negativa a igual edad y sexo; ninguna diferencia con signo negativo determinado (sección 4)", "cotas de supuestos (C2); signo no determinado",
+     "Transferencia fiscal neta hacia o desde los residentes previos en un año.", "Bienes públicos puros: coste medio o marginal cero (supuesto que mueve el signo).",
+     "Depende de imputar a los padres la educación de sus hijos nacidos en España.", "Un año; no dice nada del ciclo vital."),
+    ("Ciclo vital", "Diferencia de valor actual con un nativo de la misma edad, llegada a los 30, miles de € (tasas de salida por edad, A4)",
+     "A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30", NA, NA, "C4",
+     "negativa a los 30 sin convergencia; depende de la edad de llegada", "escenarios (C4)",
+     "Valor actual de impuestos menos gasto de por vida.", "—",
+     "Distribución entre generaciones: pensiones futuras.", "Largo plazo; muy sensible a la convergencia salarial y a las salidas."),
+    ("Dinastías", "Valor dinástico (inmigrante, hijos y nietos), llegada a los 30, con déficit, perfil nativo de los descendientes, miles de €",
+     "A4_B10_VA_DIN_Resto_del_mundo_30_DEF_NATIVO", NA, NA, "C4",
+     "los descendientes restan porque un recién nacido nativo tiene valor negativo con los perfiles de 2024",
+     "escenarios (C4)", "Extiende el horizonte a los descendientes nacidos en España.", "—",
+     "Entre generaciones; depende del reparto del déficit (A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF).",
+     "Muy largo plazo; supuestos de fecundidad y perfiles."),
+    ("Servicios públicos: consumo", "Diferencia de gasto público recibido por persona con los nacidos en España, € (resto del mundo)",
+     "A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_BRUTO", "A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_EDADSEXO",
+     "A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_COMPLETO", "C2/C4",
+     "menor gasto por persona, sobre todo por prestaciones monetarias (pensiones)", "contabilidad (C2) y exploratorio (C4)",
+     "Uso de servicios financiado por todos.", "Congestión local de servicios: NO ESTIMABLE con datos públicos (sin uso por centro).",
+     "Mayor uso relativo de desempleo y de ayudas a la vivienda (bloque 7).", "El gasto en pensiones llega con la edad: ver ciclo vital."),
+    ("Servicios públicos: aporte", "Diferencia de ingresos públicos pagados por persona con los nacidos en España, € (resto del mundo)",
+     "A4_B8_ING_INGRESOS_Resto_del_mundo_BRUTO", "A4_B8_ING_INGRESOS_Resto_del_mundo_EDADSEXO",
+     "A4_B8_ING_INGRESOS_Resto_del_mundo_COMPLETO", "C2/C4",
+     "menor aporte por persona; alta presencia en el trabajo de cuidados (rama 9 de la EPA)", "contabilidad (C2) y exploratorio (C4)",
+     "Aporte en impuestos y como trabajadores de los servicios (sanidad y educación: A4_B8_EPA_RAMA8_PESO_FUERA_2025 %).",
+     "Oferta de cuidados que libera trabajo de los hogares (no medida).", "—", "Corto plazo (un año)."),
+    ("Vivienda", "Hogares en propiedad, % (ECV 2021-2025), nacidos en España frente a fuera de la UE",
+     "F3_VIV_propietario_Resto_del_mundo_2021_2025", NA, NA, "C1",
+     "mucho más alquiler y sobrecarga del gasto", "hecho (C1); efecto en precios: NO ESTIMABLE en M1",
+     "Mayor demanda de alquiler: transferencia hacia los propietarios previos, en contra de los inquilinos previos (no medida).",
+     "Precios y alquileres locales: informe de vivienda pendiente de revisión, fuera de A4.", "Entre propietarios e inquilinos.",
+     "Corto plazo: precios; largo: oferta de vivienda."),
+    ("Familias y fecundidad", "Indicador coyuntural de fecundidad, madres extranjeras (2024)", "A4_B9_ICF_EXTRANJERO_2024",
+     NA, NA, "C1/C4",
+     "fecundidad algo mayor que la de las españolas (A4_B9_ICF_ESPANA_2024) y en descenso desde 2009; a igual edad, la diferencia "
+     "varía con los años de residencia (A4_B9_HIJOS04_DIF_RESID_*)", "hecho (C1) y exploratorio (C4)",
+     "Más nacimientos: más gasto en educación hoy y más contribuyentes mañana.", "—",
+     "Variación interna amplia por origen (bloque 9).", "Largo plazo: estructura de edades."),
+    ("Segunda generación", "Contribución directa de los nacidos en España con padres nacidos fuera, % de la referencia",
+     "A4_B1_CONTRIB_SEGGEN_BRUTO", "A4_B1_CONTRIB_SEGGEN_EDADSEXO", "A4_B1_CONTRIB_SEGGEN_COMPLETO", "C4",
+     "próxima a la de la referencia (muestra pequeña)", "exploratorio (C4)",
+     "Convergencia entre generaciones: clave para el valor dinástico.", "—",
+     "Con un progenitor extranjero, menor (A4_B1_CONTRIB_SEGGEN_EXT_BRUTO).", "Largo plazo."),
+    ("Delincuencia registrada", "Cociente extranjeros/españoles de condenados por 1.000 residentes de 18 y más (2025)",
+     "A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025", "A4_B11_COCIENTE_EST_EXTRANJERA_2025", "A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025",
+     "C1/C4", "mayor que 1 en los tres niveles, reducido a la mitad del exceso por edad y sexo, y descendente desde 2013",
+     "hecho (C1) y exploratorio (C4); efecto causal NO ESTIMABLE",
+     "Coste del delito para las víctimas y gasto en seguridad y justicia (no imputado por origen: NO ESTIMABLE).",
+     "Externalidad negativa si el efecto causal existe; la literatura con diseño la liga al acceso al empleo legal.",
+     "Las víctimas no se conocen por nacionalidad con datos tabulables (Interior).", "La literatura apunta a efectos de la política migratoria."),
+    ("Pensiones y demografía", "Efecto de la inmigración sobre el gasto en pensiones", NA, NA, NA, "—", "—",
+     "NO ESTIMABLE con datos públicos (anexo J)", "Las cotizaciones de hoy generan derechos de mañana.", "—",
+     "Entre generaciones.", "Muy largo plazo."),
+]
+COLS = ["dimension", "indicador", "id_bruto", "id_edad_sexo", "id_completo", "capa", "direccion", "veredicto", "bienestar_residentes_previos",
+        "externalidades", "distribucion", "corto_largo_plazo"]
+NIVEL_FALTA = {"Población": "no aplica (descriptiva)", "Impacto en nativos (empleo)": "el diseño compara provincias con controles",
+               "Familias y fecundidad": "el ICF no se ajusta; ajuste por edad y residencia en el bloque 9",
+               "Cuentas públicas (estático)": "F4 no ajusta por educación", "Ciclo vital": "escenarios por edad de llegada",
+               "Dinastías": "escenarios", "Vivienda": "no estimado en A4", "Pensiones y demografía": "NO ESTIMABLE"}
+
+
+def main() -> int:
+    C.O.mkdir(parents=True, exist_ok=True)
+    cf = pd.concat([pd.read_csv(p) for p in sorted((OUT / "cifras").glob("*.csv"))]).drop_duplicates("id").set_index("id")
+    t = pd.DataFrame(FILAS, columns=COLS)
+    for c in ("id_bruto", "id_edad_sexo", "id_completo"):
+        falta = [i for i in t[c] if i != NA and i not in cf.index]
+        if falta:
+            raise SystemExit(f"identificadores inexistentes en output/cifras: {falta}")
+        t[c.replace("id_", "valor_")] = [cf.loc[i, "valor"] if i != NA else None for i in t[c]]
+    t.to_csv(C.O / "sintesis_multidimensional.csv", index=False)
+    md = ["| Dimensión | Indicador | Bruto | Edad y sexo | Completo | Capa | Dirección | Veredicto |", "|---|---|---|---|---|---|---|---|"]
+    for _, r in t.iterrows():
+        cel = [f"{{{{{r[c]}}}}}" if r[c] != NA else NIVEL_FALTA.get(r.dimension, NA) for c in ("id_bruto", "id_edad_sexo", "id_completo")]
+        md.append(f"| {r.dimension} | {r.indicador} | {' | '.join(cel)} | {r.capa} | {r.direccion} | {r.veredicto} |")
+    md += ["", "| Dimensión | Bienestar de los residentes previos | Externalidades | Distribución | Corto frente a largo plazo |",
+           "|---|---|---|---|---|"]
+    md += [f"| {r.dimension} | {r.bienestar_residentes_previos} | {r.externalidades} | {r.distribucion} | {r.corto_largo_plazo} |"
+           for _, r in t.iterrows()]
+    (C.O / "sintesis_multidimensional.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    print(t[["dimension", "valor_bruto", "valor_edad_sexo", "valor_completo"]].to_string())
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

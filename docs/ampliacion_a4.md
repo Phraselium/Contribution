@@ -233,6 +233,66 @@ dentro de cada grupo); corto frente a largo plazo.
 **Sin índice compuesto con pesos arbitrarios.** Si se muestra alguno, con pesos explícitos y su sensibilidad a los pesos.
 **Cierre.** Lo que no se puede saber con datos públicos.
 
+### 12.1 Resultado (a posteriori (A4), 2026-12-07)
+
+Script `src/m1/a4_12_sintesis.py` (sin cifras nuevas: lee las de las fases y de A2-A4 y falla si un identificador no existe);
+salidas `output/a4/sintesis_multidimensional.csv` (con valores, para la hoja A4 del Excel) y `output/a4/sintesis_multidimensional.md`
+(esta tabla). La columna «Dirección» describe el signo de la diferencia con los nacidos en España, no un juicio sobre nadie; el
+«Veredicto» usa las capas y clasificaciones de M1. Todas las cifras del bloque son agregados.
+
+| Dimensión | Indicador | Bruto | Edad y sexo | Completo | Capa | Dirección | Veredicto |
+|---|---|---|---|---|---|---|---|
+| Población | Nacidos fuera, % de la población (ECP 1-1-2026) | {{F3_POB_FUERA_ECP_2026}} | no aplica (descriptiva) | no aplica (descriptiva) | C1 | descriptiva | hecho (C1) |
+| Empleo | Brecha de tasa de empleo 16-64 con los nacidos en España, pp | {{F3_EMP_BRECHA_FUERA_bruto_2025}} | {{F3_EMP_BRECHA_FUERA_edad_y_sexo_2025}} | {{F3_EMP_BRECHA_FUERA_completo_2025}} | C1/C4 | menor empleo a igual edad y sexo, concentrado en las mujeres (A3) | hecho (bruto); exploratorio (ajustado) |
+| Salarios | Brecha salarial por hora con los españoles, % (EES 2022) | {{F3_SAL_BRECHA_bruto_2022}} | {{F3_SAL_BRECHA_edad_2022}} | {{F3_SAL_BRECHA_completo_2022}} | C1/C4 | menor salario; la mayor parte se corresponde con composición | hecho (bruto); exploratorio (ajustado) |
+| Impacto en nativos (empleo) | Efecto en la tasa de empleo de los nativos con estudios bajos, puntos por punto (shift-share) | el diseño compara provincias con controles | el diseño compara provincias con controles | {{F5_P1_E3a_beta}} | C4 | indicio desfavorable no concluyente, debilitado por la tendencia previa (A3) y por el control de construcción anterior a 2005 (A4_B4_E3a_DCONS) | ASOCIACIÓN (ningún efecto IDENTIFICADO ni SUGESTIVO; AKM0 no acotado) |
+| Cuentas públicas (estático) | Diferencia de la contribución neta por persona con los nativos, €, 2024 (resto del mundo) | {{F4_NETA_DIF_NAT_Resto_del_mundo_2024}} | {{F4_NETA_EST_DIF_NAT_Resto_del_mundo_2024}} | F4 no ajusta por educación | C2/C4 | referencia positiva en bruto y negativa a igual edad y sexo; ninguna diferencia con signo negativo determinado (sección 4) | cotas de supuestos (C2); signo no determinado |
+| Ciclo vital | Diferencia de valor actual con un nativo de la misma edad, llegada a los 30, miles de € (tasas de salida por edad, A4) | {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30}} | escenarios por edad de llegada | escenarios por edad de llegada | C4 | negativa a los 30 sin convergencia; depende de la edad de llegada | escenarios (C4) |
+| Dinastías | Valor dinástico (inmigrante, hijos y nietos), llegada a los 30, con déficit, perfil nativo de los descendientes, miles de € | {{A4_B10_VA_DIN_Resto_del_mundo_30_DEF_NATIVO}} | escenarios | escenarios | C4 | los descendientes restan porque un recién nacido nativo tiene valor negativo con los perfiles de 2024 | escenarios (C4) |
+| Servicios públicos: consumo | Diferencia de gasto público recibido por persona con los nacidos en España, € (resto del mundo) | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_BRUTO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_EDADSEXO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_COMPLETO}} | C2/C4 | menor gasto por persona, sobre todo por prestaciones monetarias (pensiones) | contabilidad (C2) y exploratorio (C4) |
+| Servicios públicos: aporte | Diferencia de ingresos públicos pagados por persona con los nacidos en España, € (resto del mundo) | {{A4_B8_ING_INGRESOS_Resto_del_mundo_BRUTO}} | {{A4_B8_ING_INGRESOS_Resto_del_mundo_EDADSEXO}} | {{A4_B8_ING_INGRESOS_Resto_del_mundo_COMPLETO}} | C2/C4 | menor aporte por persona; alta presencia en el trabajo de cuidados (rama 9 de la EPA) | contabilidad (C2) y exploratorio (C4) |
+| Vivienda | Hogares en propiedad, % (ECV 2021-2025), nacidos en España frente a fuera de la UE | {{F3_VIV_propietario_Resto_del_mundo_2021_2025}} | no estimado en A4 | no estimado en A4 | C1 | mucho más alquiler y sobrecarga del gasto | hecho (C1); efecto en precios: NO ESTIMABLE en M1 |
+| Familias y fecundidad | Indicador coyuntural de fecundidad, madres extranjeras (2024) | {{A4_B9_ICF_EXTRANJERO_2024}} | el ICF no se ajusta; ajuste por edad y residencia en el bloque 9 | el ICF no se ajusta; ajuste por edad y residencia en el bloque 9 | C1/C4 | fecundidad algo mayor que la de las españolas (A4_B9_ICF_ESPANA_2024) y en descenso desde 2009; a igual edad, la diferencia varía con los años de residencia (A4_B9_HIJOS04_DIF_RESID_*) | hecho (C1) y exploratorio (C4) |
+| Segunda generación | Contribución directa de los nacidos en España con padres nacidos fuera, % de la referencia | {{A4_B1_CONTRIB_SEGGEN_BRUTO}} | {{A4_B1_CONTRIB_SEGGEN_EDADSEXO}} | {{A4_B1_CONTRIB_SEGGEN_COMPLETO}} | C4 | próxima a la de la referencia (muestra pequeña) | exploratorio (C4) |
+| Delincuencia registrada | Cociente extranjeros/españoles de condenados por 1.000 residentes de 18 y más (2025) | {{A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025}} | {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}} | {{A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025}} | C1/C4 | mayor que 1 en los tres niveles, reducido a la mitad del exceso por edad y sexo, y descendente desde 2013 | hecho (C1) y exploratorio (C4); efecto causal NO ESTIMABLE |
+| Pensiones y demografía | Efecto de la inmigración sobre el gasto en pensiones | NO ESTIMABLE | NO ESTIMABLE | NO ESTIMABLE | — | — | NO ESTIMABLE con datos públicos (anexo J) |
+
+| Dimensión | Bienestar de los residentes previos | Externalidades | Distribución | Corto frente a largo plazo |
+|---|---|---|---|---|
+| Población | Escala de todas las demás dimensiones; por sí sola no mide bienestar. | — | Estructura por edad más joven (sección 3). | Corto y largo: el stock cambia lento; la edad de llegada fija el ciclo vital. |
+| Empleo | Canal fiscal: menos empleo, menos impuestos y cotizaciones por persona. | Complementariedad o sustitución con los nativos: ver «Impacto en nativos». | Variación interna amplia por grupo (sección 3). | Converge con los años de residencia (A3, bloque 4). |
+| Salarios | Menor base imponible por hora. | Posible excedente de la inmigración para empleadores y consumidores (no medido). | Brecha mayor en la parte baja de la distribución (F3_SAL_BRECHA_P10). | Reducción con la residencia: no estimada con la EES (sin años de residencia). |
+| Impacto en nativos (empleo) | Es la dimensión que mide directamente el bienestar de los residentes previos en el mercado de trabajo, y no se puede conocer con datos públicos. | Efectos de equilibrio general (demanda, vivienda, servicios) incluidos en el diseño pero sin potencia. | Si existe, recaería en los nativos de estudios bajos. | Corto plazo: no estimable; largo plazo: ajuste del capital no observado. |
+| Cuentas públicas (estático) | Transferencia fiscal neta hacia o desde los residentes previos en un año. | Bienes públicos puros: coste medio o marginal cero (supuesto que mueve el signo). | Depende de imputar a los padres la educación de sus hijos nacidos en España. | Un año; no dice nada del ciclo vital. |
+| Ciclo vital | Valor actual de impuestos menos gasto de por vida. | — | Distribución entre generaciones: pensiones futuras. | Largo plazo; muy sensible a la convergencia salarial y a las salidas. |
+| Dinastías | Extiende el horizonte a los descendientes nacidos en España. | — | Entre generaciones; depende del reparto del déficit (A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF). | Muy largo plazo; supuestos de fecundidad y perfiles. |
+| Servicios públicos: consumo | Uso de servicios financiado por todos. | Congestión local de servicios: NO ESTIMABLE con datos públicos (sin uso por centro). | Mayor uso relativo de desempleo y de ayudas a la vivienda (bloque 7). | El gasto en pensiones llega con la edad: ver ciclo vital. |
+| Servicios públicos: aporte | Aporte en impuestos y como trabajadores de los servicios (sanidad y educación: A4_B8_EPA_RAMA8_PESO_FUERA_2025 %). | Oferta de cuidados que libera trabajo de los hogares (no medida). | — | Corto plazo (un año). |
+| Vivienda | Mayor demanda de alquiler: transferencia hacia los propietarios previos, en contra de los inquilinos previos (no medida). | Precios y alquileres locales: informe de vivienda pendiente de revisión, fuera de A4. | Entre propietarios e inquilinos. | Corto plazo: precios; largo: oferta de vivienda. |
+| Familias y fecundidad | Más nacimientos: más gasto en educación hoy y más contribuyentes mañana. | — | Variación interna amplia por origen (bloque 9). | Largo plazo: estructura de edades. |
+| Segunda generación | Convergencia entre generaciones: clave para el valor dinástico. | — | Con un progenitor extranjero, menor (A4_B1_CONTRIB_SEGGEN_EXT_BRUTO). | Largo plazo. |
+| Delincuencia registrada | Coste del delito para las víctimas y gasto en seguridad y justicia (no imputado por origen: NO ESTIMABLE). | Externalidad negativa si el efecto causal existe; la literatura con diseño la liga al acceso al empleo legal. | Las víctimas no se conocen por nacionalidad con datos tabulables (Interior). | La literatura apunta a efectos de la política migratoria. |
+| Pensiones y demografía | Las cotizaciones de hoy generan derechos de mañana. | — | Entre generaciones. | Muy largo plazo. |
+
+**Por qué no hay índice compuesto.** Las dimensiones se miden en unidades distintas (personas, euros, puntos, cocientes), con capas
+distintas (hechos, cotas de supuestos, exploratorio) y con niveles de ajuste distintos. Sumarlas exige ponderarlas, y cualquier
+ponderación (también la de contar dimensiones «a favor» y «en contra», que pesa todas igual) es un juicio de valor que M1 no hace. El
+lector que quiera un balance tiene que elegir sus pesos y decirlos.
+
+**Lectura de economista.** (1) La dimensión que mide directamente el bienestar de los residentes previos en el mercado de trabajo
+(impacto en nativos) es la que menos se puede conocer con datos públicos: ningún efecto queda IDENTIFICADO ni SUGESTIVO. (2) Lo que sí
+se mide con precisión son contribuciones contables (empleo, salarios, cuentas públicas, servicios), que no son efectos: dicen quién
+paga y quién recibe, no qué habría pasado sin inmigración. (3) En casi todas las dimensiones, la brecha bruta y la ajustada difieren
+mucho y en ocasiones cambian de signo (cuentas públicas, segunda generación): la composición por edad explica una parte grande de lo
+que se discute. (4) Varias dimensiones son de largo plazo (ciclo vital, dinastías, pensiones) y dependen de supuestos sobre
+convergencia, salidas y reparto del déficit más que de datos. (5) Las externalidades (congestión de servicios, vivienda, delincuencia
+como coste para las víctimas, cuidados que liberan trabajo) son las menos medidas.
+
+**Lo que no se puede saber con datos públicos** (lista completa en el apartado 13): el efecto causal de la inmigración en el empleo,
+los salarios, los precios de la vivienda, los servicios y la delincuencia; la congestión de servicios por centro; la incidencia de la
+demanda de alquiler en los inquilinos previos; el gasto en seguridad y justicia por origen; la victimización por nacionalidad; la
+trayectoria fiscal individual (sin datos longitudinales administrativos públicos); y el efecto sobre el gasto en pensiones.
+
 ## 13. Lo que ya se sabe que no es estimable con datos públicos
 
 - Totalización de cotizaciones y coste sanitario S1 por origen (bloque 2).
@@ -240,6 +300,16 @@ dentro de cada grupo); corto frente a largo plazo.
 - Años de residencia en la Estadística de Migraciones y en el MNP; fecundidad de la segunda generación (bloques 2 y 9).
 - Ocupación y rama de la EPA a más de un dígito (bloque 8).
 - Efecto causal de la inmigración sobre la delincuencia con un diseño propio (bloque 11: no está en el pre-registro).
+
+Añadido tras la ejecución (a posteriori (A4)):
+- Visados de obra nueva y precios de la vivienda por provincia antes de 2005 (bloque 4): el servidor del Ministerio de Transportes
+  (apps.fomento.gob.es) respondió 503; no se ha esquivado.
+- Afiliación de empleados de hogar y por CNAE a dos dígitos según nacionalidad (bloque 8): la Seguridad Social deniega la descarga
+  automática («Acceso denegado»); no se ha esquivado.
+- Reagrupación familiar por origen (bloque 9): sin serie pública tabulable.
+- Tercer nivel de la delincuencia por renta o educación, victimización y detenidos por nacionalidad (bloque 11): sin cruce público;
+  el portal del Ministerio del Interior es una aplicación interactiva sin descarga tabulable directa.
+- Congestión de servicios por centro (bloque 12): no hay uso público por centro y origen.
 
 ## 14. Conclusiones publicadas que A4 pone en duda
 

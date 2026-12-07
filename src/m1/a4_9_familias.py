@@ -216,8 +216,7 @@ def main() -> int:
     tn = tres_niveles(m, clases, "nacidas en España")
     tn.to_csv(C.O / "fecundidad_hijos_propios_tres_niveles.csv", index=False, float_format="%.5f")
     for _, r in idx.dropna(subset=["indice"]).iterrows():
-        k = re.sub(r"[^A-Za-z0-9]", "_", r.clase.upper().replace("·", "")).strip("_")
-        k = re.sub(r"_+", "_", k)
+        k = slug(r.clase.replace("·", ""))
         cf.add(f"A4_B9_HIJOS_PROPIOS_{k}", round(r.indice, 2), "índice (≈ hijos por mujer)", f"Índice de hijos propios (suma por quinquenio "
                f"de edad de la madre de los hijos de 0-4 años que conviven con ella por mujer de 15-49), {r.clase}, EPA 2025 (no cuenta a los "
                f"hijos que no conviven con la madre) ({C.A4})", "C4", "EPA 2025 (INE, microdatos)", "2025", "España", r.clase)
