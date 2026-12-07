@@ -1,0 +1,161 @@
+grupo,edad_llegada,descuento,presupuesto,fecundidad,perfil_descendientes,va_individual,va_hijo_al_nacer,va_nieto_al_nacer,hijos_esperados,nietos_esperados,va_descendientes,va_dinastico
+Resto UE,20,0.03,con déficit,grupo,nativo,7635.84,-88290.08,-88290.08,0.18,0.09,-17295.83,-9660.00
+Resto UE,20,0.03,con déficit,grupo,segunda generación observada,7635.84,-89718.20,-88290.08,0.18,0.09,-17514.15,-9878.31
+Resto UE,20,0.03,con déficit,grupo,segunda generación observada (cota inferior),7635.84,-135418.02,-88290.08,0.18,0.09,-24500.26,-16864.42
+Resto UE,20,0.03,con déficit,grupo,segunda generación con progenitor extranjero,7635.84,-116376.43,-88290.08,0.18,0.09,-21589.38,-13953.54
+Resto UE,20,0.03,con déficit,grupo,desfavorable,7635.84,-133249.84,-133249.84,0.18,0.11,-27259.20,-19623.36
+Resto UE,20,0.03,con déficit,nativas,nativo,7635.84,-88290.08,-88290.08,0.19,0.10,-18612.57,-10976.73
+Resto UE,20,0.03,con déficit,nativas,segunda generación observada,7635.84,-89718.20,-88290.08,0.19,0.10,-18847.51,-11211.67
+Resto UE,20,0.03,con déficit,nativas,segunda generación observada (cota inferior),7635.84,-135418.02,-88290.08,0.19,0.10,-26365.47,-18729.63
+Resto UE,20,0.03,con déficit,nativas,segunda generación con progenitor extranjero,7635.84,-116376.43,-88290.08,0.19,0.10,-23232.99,-15597.15
+Resto UE,20,0.03,con déficit,nativas,desfavorable,7635.84,-133249.84,-133249.84,0.19,0.12,-29334.45,-21698.61
+Resto UE,20,0.03,equilibrado,grupo,nativo,18548.88,-44936.50,-44936.50,0.18,0.09,-8802.96,9745.92
+Resto UE,20,0.03,equilibrado,grupo,segunda generación observada,18548.88,-46364.62,-44936.50,0.18,0.09,-9021.28,9527.60
+Resto UE,20,0.03,equilibrado,grupo,segunda generación observada (cota inferior),18548.88,-92064.44,-44936.50,0.18,0.09,-16007.39,2541.50
+Resto UE,20,0.03,equilibrado,grupo,segunda generación con progenitor extranjero,18548.88,-73022.85,-44936.50,0.18,0.09,-13096.51,5452.37
+Resto UE,20,0.03,equilibrado,grupo,desfavorable,18548.88,-89896.26,-89896.26,0.18,0.11,-18390.27,158.61
+Resto UE,20,0.03,equilibrado,nativas,nativo,18548.88,-44936.50,-44936.50,0.19,0.10,-9473.13,9075.75
+Resto UE,20,0.03,equilibrado,nativas,segunda generación observada,18548.88,-46364.62,-44936.50,0.19,0.10,-9708.07,8840.81
+Resto UE,20,0.03,equilibrado,nativas,segunda generación observada (cota inferior),18548.88,-92064.44,-44936.50,0.19,0.10,-17226.03,1322.85
+Resto UE,20,0.03,equilibrado,nativas,segunda generación con progenitor extranjero,18548.88,-73022.85,-44936.50,0.19,0.10,-14093.55,4455.33
+Resto UE,20,0.03,equilibrado,nativas,desfavorable,18548.88,-89896.26,-89896.26,0.19,0.12,-19790.32,-1241.44
+Resto UE,20,0.02,con déficit,grupo,nativo,-3499.08,-115389.43,-115389.43,0.18,0.09,-26298.74,-29797.81
+Resto UE,20,0.02,con déficit,grupo,segunda generación observada,-3499.08,-117527.15,-115389.43,0.18,0.09,-26650.33,-30149.41
+Resto UE,20,0.02,con déficit,grupo,segunda generación observada (cota inferior),-3499.08,-185934.12,-115389.43,0.18,0.09,-37901.42,-41400.50
+Resto UE,20,0.02,con déficit,grupo,segunda generación con progenitor extranjero,-3499.08,-157431.21,-115389.43,0.18,0.09,-33213.47,-36712.54
+Resto UE,20,0.02,con déficit,grupo,desfavorable,-3499.08,-189098.54,-189098.54,0.18,0.11,-45133.02,-48632.09
+Resto UE,20,0.02,con déficit,nativas,nativo,-3499.08,-115389.43,-115389.43,0.19,0.10,-28300.87,-31799.95
+Resto UE,20,0.02,con déficit,nativas,segunda generación observada,-3499.08,-117527.15,-115389.43,0.19,0.10,-28679.23,-32178.31
+Resto UE,20,0.02,con déficit,nativas,segunda generación observada (cota inferior),-3499.08,-185934.12,-115389.43,0.19,0.10,-40786.87,-44285.94
+Resto UE,20,0.02,con déficit,nativas,segunda generación con progenitor extranjero,-3499.08,-157431.21,-115389.43,0.19,0.10,-35742.02,-39241.10
+Resto UE,20,0.02,con déficit,nativas,desfavorable,-3499.08,-189098.54,-189098.54,0.19,0.12,-48569.01,-52068.09
+Resto UE,20,0.02,equilibrado,grupo,nativo,9356.36,-55353.05,-55353.05,0.18,0.09,-12615.67,-3259.32
+Resto UE,20,0.02,equilibrado,grupo,segunda generación observada,9356.36,-57490.77,-55353.05,0.18,0.09,-12967.27,-3610.91
+Resto UE,20,0.02,equilibrado,grupo,segunda generación observada (cota inferior),9356.36,-125897.73,-55353.05,0.18,0.09,-24218.35,-14862.00
+Resto UE,20,0.02,equilibrado,grupo,segunda generación con progenitor extranjero,9356.36,-97394.83,-55353.05,0.18,0.09,-19530.40,-10174.05
+Resto UE,20,0.02,equilibrado,grupo,desfavorable,9356.36,-129062.16,-129062.16,0.18,0.11,-30803.86,-21447.50
+Resto UE,20,0.02,equilibrado,nativas,nativo,9356.36,-55353.05,-55353.05,0.19,0.10,-13576.11,-4219.75
+Resto UE,20,0.02,equilibrado,nativas,segunda generación observada,9356.36,-57490.77,-55353.05,0.19,0.10,-13954.47,-4598.12
+Resto UE,20,0.02,equilibrado,nativas,segunda generación observada (cota inferior),9356.36,-125897.73,-55353.05,0.19,0.10,-26062.11,-16705.75
+Resto UE,20,0.02,equilibrado,nativas,segunda generación con progenitor extranjero,9356.36,-97394.83,-55353.05,0.19,0.10,-21017.26,-11660.90
+Resto UE,20,0.02,equilibrado,nativas,desfavorable,9356.36,-129062.16,-129062.16,0.19,0.12,-33148.97,-23792.61
+Resto UE,30,0.03,con déficit,grupo,nativo,26112.34,-88290.08,-88290.08,0.15,0.08,-15613.85,10498.49
+Resto UE,30,0.03,con déficit,grupo,segunda generación observada,26112.34,-89718.20,-88290.08,0.15,0.08,-15810.93,10301.41
+Resto UE,30,0.03,con déficit,grupo,segunda generación observada (cota inferior),26112.34,-135418.02,-88290.08,0.15,0.08,-22117.66,3994.69
+Resto UE,30,0.03,con déficit,grupo,segunda generación con progenitor extranjero,26112.34,-116376.43,-88290.08,0.15,0.08,-19489.86,6622.49
+Resto UE,30,0.03,con déficit,grupo,desfavorable,26112.34,-133249.84,-133249.84,0.15,0.09,-24608.30,1504.05
+Resto UE,30,0.03,con déficit,nativas,nativo,26112.34,-88290.08,-88290.08,0.16,0.08,-16802.54,9309.81
+Resto UE,30,0.03,con déficit,nativas,segunda generación observada,26112.34,-89718.20,-88290.08,0.16,0.08,-17014.63,9097.72
+Resto UE,30,0.03,con déficit,nativas,segunda generación observada (cota inferior),26112.34,-135418.02,-88290.08,0.16,0.08,-23801.48,2310.86
+Resto UE,30,0.03,con déficit,nativas,segunda generación con progenitor extranjero,26112.34,-116376.43,-88290.08,0.16,0.08,-20973.62,5138.72
+Resto UE,30,0.03,con déficit,nativas,desfavorable,26112.34,-133249.84,-133249.84,0.16,0.10,-26481.74,-369.39
+Resto UE,30,0.03,equilibrado,grupo,nativo,36618.81,-44936.50,-44936.50,0.15,0.08,-7946.89,28671.92
+Resto UE,30,0.03,equilibrado,grupo,segunda generación observada,36618.81,-46364.62,-44936.50,0.15,0.08,-8143.98,28474.83
+Resto UE,30,0.03,equilibrado,grupo,segunda generación observada (cota inferior),36618.81,-92064.44,-44936.50,0.15,0.08,-14450.70,22168.11
+Resto UE,30,0.03,equilibrado,grupo,segunda generación con progenitor extranjero,36618.81,-73022.85,-44936.50,0.15,0.08,-11822.90,24795.91
+Resto UE,30,0.03,equilibrado,grupo,desfavorable,36618.81,-89896.26,-89896.26,0.15,0.09,-16601.85,20016.96
+Resto UE,30,0.03,equilibrado,nativas,nativo,36618.81,-44936.50,-44936.50,0.16,0.08,-8551.89,28066.92
+Resto UE,30,0.03,equilibrado,nativas,segunda generación observada,36618.81,-46364.62,-44936.50,0.16,0.08,-8763.98,27854.83
+Resto UE,30,0.03,equilibrado,nativas,segunda generación observada (cota inferior),36618.81,-92064.44,-44936.50,0.16,0.08,-15550.84,21067.97
+Resto UE,30,0.03,equilibrado,nativas,segunda generación con progenitor extranjero,36618.81,-73022.85,-44936.50,0.16,0.08,-12722.98,23895.83
+Resto UE,30,0.03,equilibrado,nativas,desfavorable,36618.81,-89896.26,-89896.26,0.16,0.10,-17865.75,18753.05
+Resto UE,30,0.02,con déficit,grupo,nativo,15857.72,-115389.43,-115389.43,0.15,0.08,-22843.42,-6985.70
+Resto UE,30,0.02,con déficit,grupo,segunda generación observada,15857.72,-117527.15,-115389.43,0.15,0.08,-23148.82,-7291.10
+Resto UE,30,0.02,con déficit,grupo,segunda generación observada (cota inferior),15857.72,-185934.12,-115389.43,0.15,0.08,-32921.66,-17063.94
+Resto UE,30,0.02,con déficit,grupo,segunda generación con progenitor extranjero,15857.72,-157431.21,-115389.43,0.15,0.08,-28849.64,-12991.92
+Resto UE,30,0.02,con déficit,grupo,desfavorable,15857.72,-189098.54,-189098.54,0.15,0.09,-39203.11,-23345.40
+Resto UE,30,0.02,con déficit,nativas,nativo,15857.72,-115389.43,-115389.43,0.16,0.08,-24582.50,-8724.78
+Resto UE,30,0.02,con déficit,nativas,segunda generación observada,15857.72,-117527.15,-115389.43,0.16,0.08,-24911.15,-9053.43
+Resto UE,30,0.02,con déficit,nativas,segunda generación observada (cota inferior),15857.72,-185934.12,-115389.43,0.16,0.08,-35427.99,-19570.27
+Resto UE,30,0.02,con déficit,nativas,segunda generación con progenitor extranjero,15857.72,-157431.21,-115389.43,0.16,0.08,-31045.97,-15188.25
+Resto UE,30,0.02,con déficit,nativas,desfavorable,15857.72,-189098.54,-189098.54,0.16,0.10,-42187.66,-26329.94
+Resto UE,30,0.02,equilibrado,grupo,nativo,28019.51,-55353.05,-55353.05,0.15,0.08,-10958.13,17061.38
+Resto UE,30,0.02,equilibrado,grupo,segunda generación observada,28019.51,-57490.77,-55353.05,0.15,0.08,-11263.54,16755.98
+Resto UE,30,0.02,equilibrado,grupo,segunda generación observada (cota inferior),28019.51,-125897.73,-55353.05,0.15,0.08,-21036.37,6983.14
+Resto UE,30,0.02,equilibrado,grupo,segunda generación con progenitor extranjero,28019.51,-97394.83,-55353.05,0.15,0.08,-16964.36,11055.16
+Resto UE,30,0.02,equilibrado,grupo,desfavorable,28019.51,-129062.16,-129062.16,0.15,0.09,-26756.62,1262.89
+Resto UE,30,0.02,equilibrado,nativas,nativo,28019.51,-55353.05,-55353.05,0.16,0.08,-11792.38,16227.13
+Resto UE,30,0.02,equilibrado,nativas,segunda generación observada,28019.51,-57490.77,-55353.05,0.16,0.08,-12121.03,15898.48
+Resto UE,30,0.02,equilibrado,nativas,segunda generación observada (cota inferior),28019.51,-125897.73,-55353.05,0.16,0.08,-22637.88,5381.64
+Resto UE,30,0.02,equilibrado,nativas,segunda generación con progenitor extranjero,28019.51,-97394.83,-55353.05,0.16,0.08,-18255.86,9763.66
+Resto UE,30,0.02,equilibrado,nativas,desfavorable,28019.51,-129062.16,-129062.16,0.16,0.10,-28793.61,-774.10
+Resto del mundo,20,0.03,con déficit,grupo,nativo,-15118.13,-88290.08,-88290.08,0.22,0.12,-21191.08,-36309.21
+Resto del mundo,20,0.03,con déficit,grupo,segunda generación observada,-15118.13,-89718.20,-88290.08,0.22,0.12,-21458.57,-36576.70
+Resto del mundo,20,0.03,con déficit,grupo,segunda generación observada (cota inferior),-15118.13,-135418.02,-88290.08,0.22,0.12,-30018.04,-45136.17
+Resto del mundo,20,0.03,con déficit,grupo,segunda generación con progenitor extranjero,-15118.13,-116376.43,-88290.08,0.22,0.12,-26451.59,-41569.72
+Resto del mundo,20,0.03,con déficit,grupo,desfavorable,-15118.13,-197624.94,-197624.94,0.22,0.13,-49533.59,-64651.72
+Resto del mundo,20,0.03,con déficit,nativas,nativo,-15118.13,-88290.08,-88290.08,0.19,0.10,-18612.57,-33730.70
+Resto del mundo,20,0.03,con déficit,nativas,segunda generación observada,-15118.13,-89718.20,-88290.08,0.19,0.10,-18847.51,-33965.64
+Resto del mundo,20,0.03,con déficit,nativas,segunda generación observada (cota inferior),-15118.13,-135418.02,-88290.08,0.19,0.10,-26365.47,-41483.60
+Resto del mundo,20,0.03,con déficit,nativas,segunda generación con progenitor extranjero,-15118.13,-116376.43,-88290.08,0.19,0.10,-23232.99,-38351.12
+Resto del mundo,20,0.03,con déficit,nativas,desfavorable,-15118.13,-197624.94,-197624.94,0.19,0.12,-43506.39,-58624.52
+Resto del mundo,20,0.03,equilibrado,grupo,nativo,-4205.09,-44936.50,-44936.50,0.22,0.12,-10785.50,-14990.59
+Resto del mundo,20,0.03,equilibrado,grupo,segunda generación observada,-4205.09,-46364.62,-44936.50,0.22,0.12,-11052.99,-15258.08
+Resto del mundo,20,0.03,equilibrado,grupo,segunda generación observada (cota inferior),-4205.09,-92064.44,-44936.50,0.22,0.12,-19612.46,-23817.55
+Resto del mundo,20,0.03,equilibrado,grupo,segunda generación con progenitor extranjero,-4205.09,-73022.85,-44936.50,0.22,0.12,-16046.01,-20251.10
+Resto del mundo,20,0.03,equilibrado,grupo,desfavorable,-4205.09,-154271.37,-154271.37,0.22,0.13,-38667.25,-42872.34
+Resto del mundo,20,0.03,equilibrado,nativas,nativo,-4205.09,-44936.50,-44936.50,0.19,0.10,-9473.13,-13678.22
+Resto del mundo,20,0.03,equilibrado,nativas,segunda generación observada,-4205.09,-46364.62,-44936.50,0.19,0.10,-9708.07,-13913.16
+Resto del mundo,20,0.03,equilibrado,nativas,segunda generación observada (cota inferior),-4205.09,-92064.44,-44936.50,0.19,0.10,-17226.03,-21431.12
+Resto del mundo,20,0.03,equilibrado,nativas,segunda generación con progenitor extranjero,-4205.09,-73022.85,-44936.50,0.19,0.10,-14093.55,-18298.64
+Resto del mundo,20,0.03,equilibrado,nativas,desfavorable,-4205.09,-154271.37,-154271.37,0.19,0.12,-33962.26,-38167.35
+Resto del mundo,20,0.02,con déficit,grupo,nativo,-26789.95,-115389.43,-115389.43,0.22,0.12,-32221.56,-59011.50
+Resto del mundo,20,0.02,con déficit,grupo,segunda generación observada,-26789.95,-117527.15,-115389.43,0.22,0.12,-32652.34,-59442.28
+Resto del mundo,20,0.02,con déficit,grupo,segunda generación observada (cota inferior),-26789.95,-185934.12,-115389.43,0.22,0.12,-46437.31,-73227.26
+Resto del mundo,20,0.02,con déficit,grupo,segunda generación con progenitor extranjero,-26789.95,-157431.21,-115389.43,0.22,0.12,-40693.57,-67483.52
+Resto del mundo,20,0.02,con déficit,grupo,desfavorable,-26789.95,-271128.73,-271128.73,0.22,0.13,-79285.42,-106075.37
+Resto del mundo,20,0.02,con déficit,nativas,nativo,-26789.95,-115389.43,-115389.43,0.19,0.10,-28300.87,-55090.82
+Resto del mundo,20,0.02,con déficit,nativas,segunda generación observada,-26789.95,-117527.15,-115389.43,0.19,0.10,-28679.23,-55469.18
+Resto del mundo,20,0.02,con déficit,nativas,segunda generación observada (cota inferior),-26789.95,-185934.12,-115389.43,0.19,0.10,-40786.87,-67576.81
+Resto del mundo,20,0.02,con déficit,nativas,segunda generación con progenitor extranjero,-26789.95,-157431.21,-115389.43,0.19,0.10,-35742.02,-62531.97
+Resto del mundo,20,0.02,con déficit,nativas,desfavorable,-26789.95,-271128.73,-271128.73,0.19,0.12,-69638.05,-96428.00
+Resto del mundo,20,0.02,equilibrado,grupo,nativo,-13934.51,-55353.05,-55353.05,0.22,0.12,-15456.89,-29391.40
+Resto del mundo,20,0.02,equilibrado,grupo,segunda generación observada,-13934.51,-57490.77,-55353.05,0.22,0.12,-15887.67,-29822.18
+Resto del mundo,20,0.02,equilibrado,grupo,segunda generación observada (cota inferior),-13934.51,-125897.73,-55353.05,0.22,0.12,-29672.64,-43607.16
+Resto del mundo,20,0.02,equilibrado,grupo,segunda generación con progenitor extranjero,-13934.51,-97394.83,-55353.05,0.22,0.12,-23928.90,-37863.42
+Resto del mundo,20,0.02,equilibrado,grupo,desfavorable,-13934.51,-211092.35,-211092.35,0.22,0.13,-61729.15,-75663.66
+Resto del mundo,20,0.02,equilibrado,nativas,nativo,-13934.51,-55353.05,-55353.05,0.19,0.10,-13576.11,-27510.62
+Resto del mundo,20,0.02,equilibrado,nativas,segunda generación observada,-13934.51,-57490.77,-55353.05,0.19,0.10,-13954.47,-27888.99
+Resto del mundo,20,0.02,equilibrado,nativas,segunda generación observada (cota inferior),-13934.51,-125897.73,-55353.05,0.19,0.10,-26062.11,-39996.62
+Resto del mundo,20,0.02,equilibrado,nativas,segunda generación con progenitor extranjero,-13934.51,-97394.83,-55353.05,0.19,0.10,-21017.26,-34951.77
+Resto del mundo,20,0.02,equilibrado,nativas,desfavorable,-13934.51,-211092.35,-211092.35,0.19,0.12,-54218.01,-68152.52
+Resto del mundo,30,0.03,con déficit,grupo,nativo,5264.83,-88290.08,-88290.08,0.18,0.10,-19130.29,-13865.46
+Resto del mundo,30,0.03,con déficit,grupo,segunda generación observada,5264.83,-89718.20,-88290.08,0.18,0.10,-19371.76,-14106.93
+Resto del mundo,30,0.03,con déficit,grupo,segunda generación observada (cota inferior),5264.83,-135418.02,-88290.08,0.18,0.10,-27098.84,-21834.01
+Resto del mundo,30,0.03,con déficit,grupo,segunda generación con progenitor extranjero,5264.83,-116376.43,-88290.08,0.18,0.10,-23879.23,-18614.39
+Resto del mundo,30,0.03,con déficit,grupo,desfavorable,5264.83,-197624.94,-197624.94,0.18,0.11,-44716.54,-39451.71
+Resto del mundo,30,0.03,con déficit,nativas,nativo,5264.83,-88290.08,-88290.08,0.16,0.08,-16802.54,-11537.70
+Resto del mundo,30,0.03,con déficit,nativas,segunda generación observada,5264.83,-89718.20,-88290.08,0.16,0.08,-17014.63,-11749.79
+Resto del mundo,30,0.03,con déficit,nativas,segunda generación observada (cota inferior),5264.83,-135418.02,-88290.08,0.16,0.08,-23801.48,-18536.65
+Resto del mundo,30,0.03,con déficit,nativas,segunda generación con progenitor extranjero,5264.83,-116376.43,-88290.08,0.16,0.08,-20973.62,-15708.79
+Resto del mundo,30,0.03,con déficit,nativas,desfavorable,5264.83,-197624.94,-197624.94,0.16,0.10,-39275.48,-34010.65
+Resto del mundo,30,0.03,equilibrado,grupo,nativo,15771.30,-44936.50,-44936.50,0.18,0.10,-9736.64,6034.67
+Resto del mundo,30,0.03,equilibrado,grupo,segunda generación observada,15771.30,-46364.62,-44936.50,0.18,0.10,-9978.11,5793.19
+Resto del mundo,30,0.03,equilibrado,grupo,segunda generación observada (cota inferior),15771.30,-92064.44,-44936.50,0.18,0.10,-17705.19,-1933.88
+Resto del mundo,30,0.03,equilibrado,grupo,segunda generación con progenitor extranjero,15771.30,-73022.85,-44936.50,0.18,0.10,-14485.57,1285.73
+Resto del mundo,30,0.03,equilibrado,grupo,desfavorable,15771.30,-154271.37,-154271.37,0.18,0.11,-34906.94,-19135.64
+Resto del mundo,30,0.03,equilibrado,nativas,nativo,15771.30,-44936.50,-44936.50,0.16,0.08,-8551.89,7219.41
+Resto del mundo,30,0.03,equilibrado,nativas,segunda generación observada,15771.30,-46364.62,-44936.50,0.16,0.08,-8763.98,7007.32
+Resto del mundo,30,0.03,equilibrado,nativas,segunda generación observada (cota inferior),15771.30,-92064.44,-44936.50,0.16,0.08,-15550.84,220.46
+Resto del mundo,30,0.03,equilibrado,nativas,segunda generación con progenitor extranjero,15771.30,-73022.85,-44936.50,0.16,0.08,-12722.98,3048.32
+Resto del mundo,30,0.03,equilibrado,nativas,desfavorable,15771.30,-154271.37,-154271.37,0.16,0.10,-30659.50,-14888.20
+Resto del mundo,30,0.02,con déficit,grupo,nativo,-5262.44,-115389.43,-115389.43,0.18,0.10,-27988.05,-33250.49
+Resto del mundo,30,0.02,con déficit,grupo,segunda generación observada,-5262.44,-117527.15,-115389.43,0.18,0.10,-28362.24,-33624.67
+Resto del mundo,30,0.02,con déficit,grupo,segunda generación observada (cota inferior),-5262.44,-185934.12,-115389.43,0.18,0.10,-40336.04,-45598.48
+Resto del mundo,30,0.02,con déficit,grupo,segunda generación con progenitor extranjero,-5262.44,-157431.21,-115389.43,0.18,0.10,-35346.96,-40609.39
+Resto del mundo,30,0.02,con déficit,grupo,desfavorable,-5262.44,-271128.73,-271128.73,0.18,0.11,-68868.33,-74130.77
+Resto del mundo,30,0.02,con déficit,nativas,nativo,-5262.44,-115389.43,-115389.43,0.16,0.08,-24582.50,-29844.93
+Resto del mundo,30,0.02,con déficit,nativas,segunda generación observada,-5262.44,-117527.15,-115389.43,0.16,0.08,-24911.15,-30173.59
+Resto del mundo,30,0.02,con déficit,nativas,segunda generación observada (cota inferior),-5262.44,-185934.12,-115389.43,0.16,0.08,-35427.99,-40690.43
+Resto del mundo,30,0.02,con déficit,nativas,segunda generación con progenitor extranjero,-5262.44,-157431.21,-115389.43,0.16,0.08,-31045.97,-36308.41
+Resto del mundo,30,0.02,con déficit,nativas,desfavorable,-5262.44,-271128.73,-271128.73,0.16,0.10,-60488.50,-65750.94
+Resto del mundo,30,0.02,equilibrado,grupo,nativo,6899.36,-55353.05,-55353.05,0.18,0.10,-13426.05,-6526.69
+Resto del mundo,30,0.02,equilibrado,grupo,segunda generación observada,6899.36,-57490.77,-55353.05,0.18,0.10,-13800.23,-6900.87
+Resto del mundo,30,0.02,equilibrado,grupo,segunda generación observada (cota inferior),6899.36,-125897.73,-55353.05,0.18,0.10,-25774.04,-18874.68
+Resto del mundo,30,0.02,equilibrado,grupo,segunda generación con progenitor extranjero,6899.36,-97394.83,-55353.05,0.18,0.10,-20784.95,-13885.59
+Resto del mundo,30,0.02,equilibrado,grupo,desfavorable,6899.36,-211092.35,-211092.35,0.18,0.11,-53618.73,-46719.37
+Resto del mundo,30,0.02,equilibrado,nativas,nativo,6899.36,-55353.05,-55353.05,0.16,0.08,-11792.38,-4893.02
+Resto del mundo,30,0.02,equilibrado,nativas,segunda generación observada,6899.36,-57490.77,-55353.05,0.16,0.08,-12121.03,-5221.68
+Resto del mundo,30,0.02,equilibrado,nativas,segunda generación observada (cota inferior),6899.36,-125897.73,-55353.05,0.16,0.08,-22637.88,-15738.52
+Resto del mundo,30,0.02,equilibrado,nativas,segunda generación con progenitor extranjero,6899.36,-97394.83,-55353.05,0.16,0.08,-18255.86,-11356.50
+Resto del mundo,30,0.02,equilibrado,nativas,desfavorable,6899.36,-211092.35,-211092.35,0.16,0.10,-47094.45,-40195.10
