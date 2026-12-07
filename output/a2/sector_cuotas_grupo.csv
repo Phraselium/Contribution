@@ -1,0 +1,1311 @@
+anio,grupo,sector,ocu,n_muestral,cuota_en_sector,distribucion_grupo,etiqueta
+2008,América Latina,0,54209.825,419,0.06545800582326369,0.03240346786128833,Agricultura y pesca
+2008,América Latina,1,55789.4175,463,0.05599181840492468,0.03334765601920403,"Ind. alimentaria, textil, madera y papel"
+2008,América Latina,2,54407.72,425,0.04249552804864757,0.03252175793642526,"Ind. extractiva, química, energía y agua"
+2008,América Latina,3,47572.705,350,0.04955645019694835,0.028436185092684783,"Ind. de maquinaria, equipo y transporte"
+2008,América Latina,4,296037.635,1922,0.12034587173323012,0.17695401140760567,Construcción
+2008,América Latina,5,471230.88,3450,0.10069045729816023,0.2816743030497999,"Comercio, reparación y hostelería"
+2008,América Latina,6,87194.8125,621,0.05646695279133384,0.052119967266354615,"Transporte, almacenamiento e información"
+2008,América Latina,7,179270.815,1236,0.0724716760338705,0.10715762488293343,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2008,América Latina,8,98452.8,970,0.026246326660129087,0.05884933479593133,"AAPP, educación y sanidad"
+2008,América Latina,9,328797.075,2396,0.21978582653268378,0.19653569168777266,Otros servicios y hogares
+2008,Asia,0,992.47,7,,,Agricultura y pesca
+2008,Asia,1,6794.65,51,0.006819300612432841,0.057347455769762454,"Ind. alimentaria, textil, madera y papel"
+2008,Asia,2,2971.48,30,,,"Ind. extractiva, química, energía y agua"
+2008,Asia,3,1623.54,15,,,"Ind. de maquinaria, equipo y transporte"
+2008,Asia,4,7598.66,35,,,Construcción
+2008,Asia,5,69922.1225,414,0.014940639055282154,0.590148988895184,"Comercio, reparación y hostelería"
+2008,Asia,6,6311.985,29,,,"Transporte, almacenamiento e información"
+2008,Asia,7,6890.2675,36,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2008,Asia,8,3222.1825,42,,,"AAPP, educación y sanidad"
+2008,Asia,9,12154.795,67,0.008124925276206707,0.10258756060327315,Otros servicios y hogares
+2008,España,0,668649.3675,11688,0.807389697191175,0.03913620556745216,Agricultura y pesca
+2008,España,1,852438.9025,12848,0.8555315034445966,0.04989345050406155,"Ind. alimentaria, textil, madera y papel"
+2008,España,2,1129786.72,16510,0.8824277740134955,0.06612668383522775,"Ind. extractiva, química, energía y agua"
+2008,España,3,857228.1575,11872,0.8929739121323991,0.05017376673152728,"Ind. de maquinaria, equipo y transporte"
+2008,España,4,1817755.4975,26866,0.738957970477331,0.10639365903763645,Construcción
+2008,España,5,3772540.1725,55655,0.8060991146096055,0.22080766823193237,"Comercio, reparación y hostelería"
+2008,España,6,1353612.5075,16904,0.8765931294222524,0.0792272600963679,"Transporte, almacenamiento e información"
+2008,España,7,2134797.5325,28503,0.8630091583688408,0.12495020430391665,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2008,España,8,3534895.8,56382,0.9423605004257709,0.20689828692363676,"AAPP, educación y sanidad"
+2008,España,9,963481.7525,14038,0.6440435436427503,0.05639281476824109,Otros servicios y hogares
+2008,Resto,3,1068.8975,11,,,"Ind. de maquinaria, equipo y transporte"
+2008,Resto,4,1170.46,5,,,Construcción
+2008,Resto,5,4167.162499999999,31,,,"Comercio, reparación y hostelería"
+2008,Resto,6,1507.8425,9,,,"Transporte, almacenamiento e información"
+2008,Resto,7,3822.26,25,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2008,Resto,8,4321.685,38,,,"AAPP, educación y sanidad"
+2008,Resto,9,2174.75,15,,,Otros servicios y hogares
+2008,UE-13 y otros de Europa,0,44206.01,324,0.053378465250593476,0.061352410931932375,Agricultura y pesca
+2008,UE-13 y otros de Europa,1,36365.8375,290,0.03649777073659176,0.0504712324451783,"Ind. alimentaria, textil, madera y papel"
+2008,UE-13 y otros de Europa,2,37741.7725,277,0.0294784738614194,0.05238085807154965,"Ind. extractiva, química, energía y agua"
+2008,UE-13 y otros de Europa,3,23662.2125,179,0.024648908555985175,0.032840190391729696,"Ind. de maquinaria, equipo y transporte"
+2008,UE-13 y otros de Europa,4,175641.545,1246,0.07140218791977705,0.24376848861861752,Construcción
+2008,UE-13 y otros de Europa,5,157828.4725,1243,0.03372406551687594,0.21904617271676832,"Comercio, reparación y hostelería"
+2008,UE-13 y otros de Europa,6,42315.4875,291,0.027403311808311733,0.05872860223949295,"Transporte, almacenamiento e información"
+2008,UE-13 y otros de Europa,7,48437.61,334,0.019581295370219444,0.0672253422844694,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2008,UE-13 y otros de Europa,8,25025.0825,232,0.006671384561857864,0.03473168343276196,"AAPP, educación y sanidad"
+2008,UE-13 y otros de Europa,9,129302.015,928,0.08643249104061061,0.1794550188674998,Otros servicios y hogares
+2008,UE-14,0,7067.83,89,0.00853435806697103,0.01854528254639256,Agricultura y pesca
+2008,UE-14,1,14430.1125,172,0.01448246414586841,0.03786317914957365,"Ind. alimentaria, textil, madera y papel"
+2008,UE-14,2,18011.265,212,0.014067823775727493,0.04725976692180644,"Ind. extractiva, química, energía y agua"
+2008,UE-14,3,17619.6475,163,0.018354373244521945,0.04623220157464728,"Ind. de maquinaria, equipo y transporte"
+2008,UE-14,4,43071.6525,423,0.017509583087647825,0.11301572977173127,Construcción
+2008,UE-14,5,90339.4225,917,0.019303314255586786,0.23704165427584328,"Comercio, reparación y hostelería"
+2008,UE-14,6,35813.6825,282,0.0231927732972798,0.09397153878761866,"Transporte, almacenamiento e información"
+2008,UE-14,7,66279.27,517,0.02679393064175802,0.1739102085249136,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2008,UE-14,8,64424.245,660,0.01717472513836263,0.1690428075325833,"AAPP, educación y sanidad"
+2008,UE-14,9,24054.8875,245,0.016079593564931268,0.06311763091488995,Otros servicios y hogares
+2008,África,0,53036.375,378,0.06404107269475223,0.11209126162688168,Agricultura y pesca
+2008,África,1,30566.25,233,0.030677142655585694,0.06460112565579137,"Ind. alimentaria, textil, madera y papel"
+2008,África,2,37397.4075,285,0.02920950518350986,0.07903863316920902,"Ind. extractiva, química, energía y agua"
+2008,África,3,11194.83,101,0.011661645797906661,0.02366003744408369,"Ind. de maquinaria, equipo y transporte"
+2008,África,4,118614.7875,841,0.04821954479584782,0.2506898553771723,Construcción
+2008,África,5,113967.1975,871,0.024351989057391023,0.24086727178950287,"Comercio, reparación y hostelería"
+2008,África,6,17417.8975,138,0.011279748962781378,0.03681235954875703,"Transporte, almacenamiento e información"
+2008,África,7,34169.5425,272,0.013813313752634917,0.07221660846991057,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2008,África,8,20765.98,243,0.005535959307380871,0.04388846140254858,"AAPP, educación y sanidad"
+2008,África,9,36023.2525,264,0.024079898901497428,0.07613438551614284,Otros servicios y hogares
+2009,América Latina,0,52323.6625,407,0.0663923851944965,0.034178119989467515,Agricultura y pesca
+2009,América Latina,1,48478.145,444,0.05615693133672937,0.03166620564217584,"Ind. alimentaria, textil, madera y papel"
+2009,América Latina,2,38251.045,323,0.03509249401646892,0.024985804572310307,"Ind. extractiva, química, energía y agua"
+2009,América Latina,3,34108.4725,253,0.03992507421724483,0.02227985217515026,"Ind. de maquinaria, equipo y transporte"
+2009,América Latina,4,208028.84,1357,0.11008163742192023,0.13588564552012658,Construcción
+2009,América Latina,5,449392.42,3277,0.10181611763119147,0.2935457366562821,"Comercio, reparación y hostelería"
+2009,América Latina,6,79675.04,568,0.05468262452293723,0.05204419849787128,"Transporte, almacenamiento e información"
+2009,América Latina,7,162833.6275,1133,0.06862440480438604,0.10636387043845139,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2009,América Latina,8,127016.49,1133,0.03239813935573181,0.08296790836958329,"AAPP, educación y sanidad"
+2009,América Latina,9,330803.335,2408,0.22699415554611518,0.21608265813858157,Otros servicios y hogares
+2009,Asia,0,2594.3624999999997,22,,,Agricultura y pesca
+2009,Asia,1,5110.2225,43,,,"Ind. alimentaria, textil, madera y papel"
+2009,Asia,2,3311.5,33,,,"Ind. extractiva, química, energía y agua"
+2009,Asia,3,1296.335,13,,,"Ind. de maquinaria, equipo y transporte"
+2009,Asia,4,7192.6625,47,,,Construcción
+2009,Asia,5,84729.85,484,0.01919672871757207,0.6319697763816523,"Comercio, reparación y hostelería"
+2009,Asia,6,4980.2675,31,,,"Transporte, almacenamiento e información"
+2009,Asia,7,3797.3175,24,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2009,Asia,8,4414.29,73,0.001125954453446268,0.0329246170527124,"AAPP, educación y sanidad"
+2009,Asia,9,16645.8225,82,0.011422207765100141,0.12415526196510054,Otros servicios y hogares
+2009,España,0,623445.865,11505,0.7910772304403588,0.03894313116638874,Agricultura y pesca
+2009,España,1,736577.4675,11740,0.8532490314260067,0.046009821447863704,"Ind. alimentaria, textil, madera y papel"
+2009,España,2,980811.2875,14697,0.8998215405063816,0.06126572452058386,"Ind. extractiva, química, energía y agua"
+2009,España,3,768580.8775,11032,0.8996488651358588,0.04800889316101351,"Ind. de maquinaria, equipo y transporte"
+2009,España,4,1456540.9875,21825,0.7707509058654591,0.09098186371872702,Construcción
+2009,España,5,3511998.0825,53119,0.7956921255777721,0.21937462362173699,"Comercio, reparación y hostelería"
+2009,España,6,1270758.73,16149,0.8721479461050108,0.07937709860859142,"Transporte, almacenamiento e información"
+2009,España,7,2063321.6525,28171,0.8695637534870662,0.12888401425480217,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2009,España,8,3666550.5275,58861,0.9352282915767627,0.2290286392718706,"AAPP, educación y sanidad"
+2009,España,9,930550.0575,13829,0.638534749039339,0.05812619022842198,Otros servicios y hogares
+2009,Resto,1,101.4125,2,,,"Ind. alimentaria, textil, madera y papel"
+2009,Resto,2,76.9925,3,,,"Ind. extractiva, química, energía y agua"
+2009,Resto,3,546.0525,6,,,"Ind. de maquinaria, equipo y transporte"
+2009,Resto,4,882.4175,8,,,Construcción
+2009,Resto,5,2851.5875,23,,,"Comercio, reparación y hostelería"
+2009,Resto,6,1126.6299999999999,6,,,"Transporte, almacenamiento e información"
+2009,Resto,7,2766.8325,26,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2009,Resto,8,4687.9925,43,,,"AAPP, educación y sanidad"
+2009,Resto,9,2176.88,21,,,Otros servicios y hogares
+2009,UE-13 y otros de Europa,0,45955.29,339,0.05831169244707962,0.07116761556480056,Agricultura y pesca
+2009,UE-13 y otros de Europa,1,37179.6175,305,0.04306875246718623,0.05757736976714392,"Ind. alimentaria, textil, madera y papel"
+2009,UE-13 y otros de Europa,2,32266.4325,267,0.0296020563474553,0.049968677464718135,"Ind. extractiva, química, energía y agua"
+2009,UE-13 y otros de Europa,3,22535.655,159,0.02637871568154289,0.034899330012735756,"Ind. de maquinaria, equipo y transporte"
+2009,UE-13 y otros de Europa,4,115388.0925,823,0.06105937119772428,0.17869314735682543,Construcción
+2009,UE-13 y otros de Europa,5,152582.2725,1126,0.034569640950540534,0.2362930690086743,"Comercio, reparación y hostelería"
+2009,UE-13 y otros de Europa,6,44807.5375,299,0.03075233785775231,0.06939017473734546,"Transporte, almacenamiento e información"
+2009,UE-13 y otros de Europa,7,43696.9875,324,0.018415604964227655,0.06767034671612117,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2009,UE-13 y otros de Europa,8,27231.8075,270,0.006946026411952201,0.04217191986590994,"AAPP, educación y sanidad"
+2009,UE-13 y otros de Europa,9,124089.4775,896,0.08514903925400619,0.19216834950572542,Otros servicios y hogares
+2009,UE-14,0,4563.5725,75,0.005790620319879393,0.01183364199239166,Agricultura y pesca
+2009,UE-14,1,10494.385,144,0.01215666271607964,0.02721262673493741,"Ind. alimentaria, textil, madera y papel"
+2009,UE-14,2,14755.3425,174,0.013536931301934355,0.038261568238506426,"Ind. extractiva, química, energía y agua"
+2009,UE-14,3,19450.3075,191,0.02276721628286736,0.05043591957768403,"Ind. de maquinaria, equipo y transporte"
+2009,UE-14,4,31763.255,348,0.016808011428848014,0.08236419782594544,Construcción
+2009,UE-14,5,104608.56,956,0.023700527592765253,0.27125683844830395,"Comercio, reparación y hostelería"
+2009,UE-14,6,41556.0375,297,0.028520766293604612,0.10775752338708382,"Transporte, almacenamiento e información"
+2009,UE-14,7,67853.625,533,0.02859614872514591,0.17594888788027288,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2009,UE-14,8,69243.85,749,0.017662052398294034,0.17955383223885876,"AAPP, educación y sanidad"
+2009,UE-14,9,21355.02,208,0.014653615059746602,0.05537496367601561,Otros servicios y hogares
+2009,África,0,59214.5925,406,0.07513614006655485,0.15333599360963998,Agricultura y pesca
+2009,África,1,25320.7525,206,0.029331480392593784,0.06556800578389989,"Ind. alimentaria, textil, madera y papel"
+2009,África,2,20533.855,154,0.018838287521884444,0.05317235036382753,"Ind. extractiva, química, energía y agua"
+2009,África,3,7794.3625,72,0.009123554310109019,0.02018347620126268,"Ind. de maquinaria, equipo y transporte"
+2009,África,4,69972.51,516,0.03702702219231568,0.18119358579070638,Construcción
+2009,África,5,107602.2625,786,0.024378792628683733,0.27863570681640343,"Comercio, reparación y hostelería"
+2009,África,6,14140.6725,124,0.0097050354140936,0.03661722518982144,"Transporte, almacenamiento e información"
+2009,África,7,28553.8525,240,0.012033700672084643,0.07394010765962128,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2009,África,8,21342.2225,263,0.005443767960491074,0.05526561536120534,"AAPP, educación y sanidad"
+2009,África,9,31700.3425,233,0.021752478632992393,0.08208793322361205,Otros servicios y hogares
+2010,América Latina,0,45984.465,420,0.05849900096066819,0.030545574198951635,Agricultura y pesca
+2010,América Latina,1,50574.6725,498,0.06075335306323513,0.033594658792625486,"Ind. alimentaria, textil, madera y papel"
+2010,América Latina,2,40785.9675,335,0.03993827159481366,0.027092427769840968,"Ind. extractiva, química, energía y agua"
+2010,América Latina,3,31343.64,258,0.03933886058370583,0.02082028096413057,"Ind. de maquinaria, equipo y transporte"
+2010,América Latina,4,161230.71,1129,0.09763552778616283,0.10709887818537529,Construcción
+2010,América Latina,5,393977.06,3038,0.09120217302523748,0.26170263194134846,"Comercio, reparación y hostelería"
+2010,América Latina,6,100528.0975,713,0.06915895476496872,0.0667766486196087,"Transporte, almacenamiento e información"
+2010,América Latina,7,166856.91,1213,0.07111665072978406,0.1108361296584139,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2010,América Latina,8,142404.4775,1251,0.03518441402098719,0.09459339221928947,"AAPP, educación y sanidad"
+2010,América Latina,9,371751.8975,2845,0.2529640300764701,0.24693937765041551,Otros servicios y hogares
+2010,Asia,0,2451.02,23,,,Agricultura y pesca
+2010,Asia,1,1893.5025,18,,,"Ind. alimentaria, textil, madera y papel"
+2010,Asia,2,1573.54,18,,,"Ind. extractiva, química, energía y agua"
+2010,Asia,3,690.1875,8,,,"Ind. de maquinaria, equipo y transporte"
+2010,Asia,4,3959.9575,30,,,Construcción
+2010,Asia,5,88670.8125,544,0.020526501679852604,0.6566653009407586,"Comercio, reparación y hostelería"
+2010,Asia,6,5514.415,33,,,"Transporte, almacenamiento e información"
+2010,Asia,7,6576.805,39,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2010,Asia,8,5194.9325,66,0.0012835316634695142,0.038471869347982204,"AAPP, educación y sanidad"
+2010,Asia,9,18506.8025,89,0.012593225147503901,0.13705496420384877,Otros servicios y hogares
+2010,España,0,618903.6725,11839,0.7873364740057012,0.0394246726242252,Agricultura y pesca
+2010,España,1,714014.9925,11289,0.8577179601468636,0.04548334188160939,"Ind. alimentaria, textil, madera y papel"
+2010,España,2,916576.5825,13748,0.8975264467940139,0.05838668165294114,"Ind. extractiva, química, energía y agua"
+2010,España,3,724144.585,10353,0.9088613470471367,0.04612860524951953,"Ind. de maquinaria, equipo y transporte"
+2010,España,4,1293462.805,20036,0.7832746232894813,0.08239464379448651,Construcción
+2010,España,5,3469076.5175,52324,0.803060251241083,0.22098302544944867,"Comercio, reparación y hostelería"
+2010,España,6,1245839.875,16019,0.8570835985384014,0.07936102401150423,"Transporte, almacenamiento e información"
+2010,España,7,2028541.6525,27625,0.8645916323852664,0.12921977055228623,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2010,España,8,3771751.7525,59759,0.9319010018090478,0.24026368669214865,"AAPP, educación y sanidad"
+2010,España,9,916072.1375,13676,0.6233547193737358,0.05835454809183042,Otros servicios y hogares
+2010,Resto,0,39.1975,1,,,Agricultura y pesca
+2010,Resto,1,847.6,10,,,"Ind. alimentaria, textil, madera y papel"
+2010,Resto,2,195.07,7,,,"Ind. extractiva, química, energía y agua"
+2010,Resto,3,139.475,3,,,"Ind. de maquinaria, equipo y transporte"
+2010,Resto,4,493.0975,4,,,Construcción
+2010,Resto,5,1077.7725,9,,,"Comercio, reparación y hostelería"
+2010,Resto,6,1225.7675,6,,,"Transporte, almacenamiento e información"
+2010,Resto,7,2253.5375,25,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2010,Resto,8,7921.0875,63,0.001957093112444209,0.5371932353463276,"AAPP, educación y sanidad"
+2010,Resto,9,552.7175,8,,,Otros servicios y hogares
+2010,UE-13 y otros de Europa,0,44523.729999999996,330,0.05664073125657831,0.0730771212489928,Agricultura y pesca
+2010,UE-13 y otros de Europa,1,33599.9075,287,0.04036223948340035,0.0551477720831665,"Ind. alimentaria, textil, madera y papel"
+2010,UE-13 y otros de Europa,2,25951.01,202,0.025411643981222837,0.04259358109268529,"Ind. extractiva, química, energía y agua"
+2010,UE-13 y otros de Europa,3,16223.445,128,0.020361765290898552,0.02662765804530227,"Ind. de maquinaria, equipo y transporte"
+2010,UE-13 y otros de Europa,4,106756.045,767,0.06464762698085463,0.17521947160599374,Construcción
+2010,UE-13 y otros de Europa,5,157605.39,1153,0.03648424110908902,0.25867887067244366,"Comercio, reparación y hostelería"
+2010,UE-13 y otros de Europa,6,38044.3975,273,0.02617288928364519,0.062442545782942685,"Transporte, almacenamiento e información"
+2010,UE-13 y otros de Europa,7,46996.9925,359,0.020030747908329243,0.07713650494377955,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2010,UE-13 y otros de Europa,8,25113.6375,252,0.006204921606997853,0.041219195529906244,"AAPP, educación y sanidad"
+2010,UE-13 y otros de Europa,9,114455.8875,845,0.07788318704675631,0.18785727899478727,Otros servicios y hogares
+2010,UE-14,0,5731.5175,86,0.007291333012977025,0.014461685796202757,Agricultura y pesca
+2010,UE-14,1,11490.6525,126,0.013803266215108865,0.028993055686971504,"Ind. alimentaria, textil, madera y papel"
+2010,UE-14,2,17057.495,188,0.016702971874755113,0.04303923579755266,"Ind. extractiva, química, energía y agua"
+2010,UE-14,3,18059.23,184,0.022665827300820132,0.045566799714274395,"Ind. de maquinaria, equipo y transporte"
+2010,UE-14,4,34603.8425,337,0.020954844309230867,0.08731193747140914,Construcción
+2010,UE-14,5,110164.0275,983,0.025501989118889356,0.27796435267784486,"Comercio, reparación y hostelería"
+2010,UE-14,6,43582.275,345,0.0299827079218268,0.10996619435144402,"Transporte, almacenamiento e información"
+2010,UE-14,7,67881.55,531,0.02893202614351646,0.17127778942648736,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2010,UE-14,8,68517.0975,767,0.016928778984188517,0.17288139410074024,"AAPP, educación y sanidad"
+2010,UE-14,9,19236.6125,206,0.013089835064041338,0.048537554977073065,Otros servicios y hogares
+2010,África,0,68439.0525,485,0.08706453794655915,0.1873620148561464,Agricultura y pesca
+2010,África,1,20037.6225,169,0.024070403111168426,0.054855951206028944,"Ind. alimentaria, textil, madera y papel"
+2010,África,2,19085.4875,154,0.018688814560900664,0.052249341010555284,"Ind. extractiva, química, energía y agua"
+2010,África,3,6159.6775,67,0.007730904719843952,0.01686302695765799,"Ind. de maquinaria, equipo y transporte"
+2010,África,4,50846.4225,418,0.030790767446386143,0.13919959175102395,Construcción
+2010,África,5,99249.395,786,0.02297534911154507,0.2717098782227229,"Comercio, reparación y hostelería"
+2010,África,6,18845.52,144,0.012964897353223195,0.05159239453544165,"Transporte, almacenamiento e información"
+2010,África,7,27135.075,219,0.011565332543324067,0.07428627573814886,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2010,África,8,26470.8725,276,0.006540258802864989,0.07246792328985205,"AAPP, educación y sanidad"
+2010,África,9,29007.97,241,0.019738898563489763,0.07941360243242188,Otros servicios y hogares
+2011,América Latina,0,52151.29,431,0.0690515632640616,0.0363401228934371,Agricultura y pesca
+2011,América Latina,1,45807.895,421,0.05592345135310878,0.03191991097036454,"Ind. alimentaria, textil, madera y papel"
+2011,América Latina,2,34556.23,289,0.03439666832719702,0.024079512605227556,"Ind. extractiva, química, energía y agua"
+2011,América Latina,3,24684.69,253,0.03160907130658745,0.017200814556771225,"Ind. de maquinaria, equipo y transporte"
+2011,América Latina,4,127274.4325,915,0.09065802206132469,0.08868751891357748,Construcción
+2011,América Latina,5,403167.4075,3104,0.09239550119385263,0.28093558443479405,"Comercio, reparación y hostelería"
+2011,América Latina,6,92974.715,644,0.0648994925666059,0.06478674964861443,"Transporte, almacenamiento e información"
+2011,América Latina,7,165583.7475,1186,0.0711099900120167,0.11538226059807642,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2011,América Latina,8,145714.0825,1323,0.03535577970947221,0.1015366573934112,"AAPP, educación y sanidad"
+2011,América Latina,9,343173.9425,2663,0.24311838856349444,0.23913086798572605,Otros servicios y hogares
+2011,Asia,0,3059.2125,22,,,Agricultura y pesca
+2011,Asia,1,2678.6375,25,,,"Ind. alimentaria, textil, madera y papel"
+2011,Asia,2,1912.5475000000001,17,,,"Ind. extractiva, química, energía y agua"
+2011,Asia,3,844.8425,12,,,"Ind. de maquinaria, equipo y transporte"
+2011,Asia,4,1455.545,9,,,Construcción
+2011,Asia,5,79461.765,523,0.018210573241645624,0.6546548491156454,"Comercio, reparación y hostelería"
+2011,Asia,6,7694.4475,34,,,"Transporte, almacenamiento e información"
+2011,Asia,7,5271.61,38,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2011,Asia,8,2707.69,30,,,"AAPP, educación y sanidad"
+2011,Asia,9,16293.335,89,0.011542861677282456,0.13423450594151368,Otros servicios y hogares
+2011,España,0,588178.1275,11086,0.7787845551203726,0.03794367356459302,Agricultura y pesca
+2011,España,1,709220.3875,11026,0.8658344121464042,0.0457521720214837,"Ind. alimentaria, textil, madera y papel"
+2011,España,2,912359.165,13427,0.9081463919467898,0.05885675905285116,"Ind. extractiva, química, energía y agua"
+2011,España,3,710217.2475,10060,0.9094425580955553,0.04581647997286974,"Ind. de maquinaria, equipo y transporte"
+2011,España,4,1111195.2375,17046,0.7915082422835705,0.07168377637135176,Construcción
+2011,España,5,3499730.2275,51715,0.8020472944930163,0.22576939724165263,"Comercio, reparación y hostelería"
+2011,España,6,1240183.3,15371,0.8656898476061882,0.08000486263484823,"Transporte, almacenamiento e información"
+2011,España,7,2006259.0325,26752,0.8615885430579067,0.12942480220874286,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2011,España,8,3845339.785,59840,0.9330257173086152,0.24806484757796837,"AAPP, educación y sanidad"
+2011,España,9,878666.5225,13078,0.6224831275902872,0.05668322935363851,Otros servicios y hogares
+2011,Resto,0,179.91250000000002,5,,,Agricultura y pesca
+2011,Resto,1,412.1125,6,,,"Ind. alimentaria, textil, madera y papel"
+2011,Resto,2,429.935,6,,,"Ind. extractiva, química, energía y agua"
+2011,Resto,3,1985.015,13,,,"Ind. de maquinaria, equipo y transporte"
+2011,Resto,4,567.3199999999999,6,,,Construcción
+2011,Resto,5,2109.445,15,,,"Comercio, reparación y hostelería"
+2011,Resto,6,684.5975000000001,5,,,"Transporte, almacenamiento e información"
+2011,Resto,7,3293.55,34,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2011,Resto,8,8312.1475,55,0.0020168431964881646,0.4415131010127877,"AAPP, educación y sanidad"
+2011,Resto,9,852.4675,8,,,Otros servicios y hogares
+2011,UE-13 y otros de Europa,0,36315.18,285,0.048083565127838346,0.0611286401880615,Agricultura y pesca
+2011,UE-13 y otros de Europa,1,23004.8725,221,0.02808493750123685,0.038723656983793854,"Ind. alimentaria, textil, madera y papel"
+2011,UE-13 y otros de Europa,2,19868.8425,149,0.019777099108259668,0.03344483833305423,"Ind. extractiva, química, energía y agua"
+2011,UE-13 y otros de Europa,3,18882.65,144,0.024179482517598303,0.03178479956996219,"Ind. de maquinaria, equipo y transporte"
+2011,UE-13 y otros de Europa,4,97991.4475,713,0.06979964973936253,0.16494710850214203,Construcción
+2011,UE-13 y otros de Europa,5,156715.6125,1209,0.035915149122859334,0.2637963597692252,"Comercio, reparación y hostelería"
+2011,UE-13 y otros de Europa,6,30703.63,278,0.02143217117635497,0.05168282659585801,"Transporte, almacenamiento e información"
+2011,UE-13 y otros de Europa,7,54216.815,379,0.02328342745795965,0.09126211618055304,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2011,UE-13 y otros de Europa,8,37100.6125,312,0.009002019984145945,0.06245074352568808,"AAPP, educación y sanidad"
+2011,UE-13 y otros de Europa,9,119278.3325,805,0.08450162555084055,0.20077891035166184,Otros servicios y hogares
+2011,UE-14,0,8352.1125,88,0.01105871829215173,0.021639209439542697,Agricultura y pesca
+2011,UE-14,1,14255.35,149,0.017403296358554334,0.03693371039769699,"Ind. alimentaria, textil, madera y papel"
+2011,UE-14,2,13299.5375,183,0.01323812754726482,0.03445732770141112,"Ind. extractiva, química, energía y agua"
+2011,UE-14,3,16896.4775,148,0.021636162420012185,0.04377651946295274,"Ind. de maquinaria, equipo y transporte"
+2011,UE-14,4,23869.595,280,0.017002395749082487,0.06184293679497986,Construcción
+2011,UE-14,5,114197.7775,977,0.026171165354770317,0.29587120921237553,"Comercio, reparación y hostelería"
+2011,UE-14,6,42350.6075,304,0.02956215500781577,0.10972477508946003,"Transporte, almacenamiento e información"
+2011,UE-14,7,69325.17,570,0.02977171504275418,0.17961226852031772,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2011,UE-14,8,59325.45,691,0.014394611044991536,0.1537043278146838,"AAPP, educación y sanidad"
+2011,UE-14,9,24099.1625,214,0.017072827587222165,0.06243771556657952,Otros servicios y hogares
+2011,África,0,67015.5675,468,0.08873279450811745,0.18374838219885478,Agricultura y pesca
+2011,África,1,23738.555,179,0.02898063588679631,0.06508817637019242,"Ind. alimentaria, textil, madera y papel"
+2011,África,2,22212.6125,162,0.02211004686689059,0.060904231114435596,"Ind. extractiva, química, energía y agua"
+2011,África,3,7425.9725,71,0.00950905578612725,0.020361096444168517,"Ind. de maquinaria, equipo y transporte"
+2011,África,4,41542.4,308,0.02959079637365796,0.11390411328916532,Construcción
+2011,África,5,108113.8475,870,0.024776886573496772,0.29643477347884434,"Comercio, reparación y hostelería"
+2011,África,6,18004.11,145,0.012567477115830417,0.04936503873417506,"Transporte, almacenamiento e información"
+2011,África,7,24608.235,213,0.010568013899210488,0.06747273116831004,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2011,África,8,22865.5,224,0.005548040155603606,0.0626943677402704,"AAPP, educación y sanidad"
+2011,África,9,29186.9825,258,0.020677246357161606,0.08002708946158348,Otros servicios y hogares
+2012,América Latina,0,52792.6325,421,0.07101717786104478,0.04137855237541932,Agricultura y pesca
+2012,América Latina,1,42554.1925,433,0.05382608083173757,0.03335372380142108,"Ind. alimentaria, textil, madera y papel"
+2012,América Latina,2,27270.6,252,0.028620966913218835,0.02137453460781881,"Ind. extractiva, química, energía y agua"
+2012,América Latina,3,20858.795000000002,225,0.028175670011749334,0.016348999860835406,"Ind. de maquinaria, equipo y transporte"
+2012,América Latina,4,77759.6925,646,0.06695631818098012,0.06094758598764233,Construcción
+2012,América Latina,5,366111.74,3017,0.08722304307203954,0.2869562113396391,"Comercio, reparación y hostelería"
+2012,América Latina,6,80486.8725,606,0.05803392573842374,0.06308513350371278,"Transporte, almacenamiento e información"
+2012,América Latina,7,148471.6675,1107,0.06495754381253066,0.11637121278077187,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2012,América Latina,8,139514.9775,1314,0.035095572874264236,0.10935101225799258,"AAPP, educación y sanidad"
+2012,América Latina,9,320024.1525,2509,0.22876092875796278,0.2508330334847468,Otros servicios y hogares
+2012,Asia,0,1971.8474999999999,13,,,Agricultura y pesca
+2012,Asia,1,3890.34,43,,,"Ind. alimentaria, textil, madera y papel"
+2012,Asia,2,1088.945,10,,,"Ind. extractiva, química, energía y agua"
+2012,Asia,3,241.005,5,,,"Ind. de maquinaria, equipo y transporte"
+2012,Asia,4,2479.3875,18,,,Construcción
+2012,Asia,5,97964.295,669,0.023339169408517157,0.6697585809397771,"Comercio, reparación y hostelería"
+2012,Asia,6,8965.6025,42,,,"Transporte, almacenamiento e información"
+2012,Asia,7,5960.07,34,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2012,Asia,8,4829.8525,44,,,"AAPP, educación y sanidad"
+2012,Asia,9,18876.725,115,0.013493535125942266,0.12905567838558338,Otros servicios y hogares
+2012,España,0,563868.155,10873,0.7585210882184018,0.03783529804289165,Agricultura y pesca
+2012,España,1,686948.515,10776,0.8689095979351997,0.04609393450344225,"Ind. alimentaria, textil, madera y papel"
+2012,España,2,877999.375,12693,0.9214755473550936,0.05891336075646547,"Ind. extractiva, química, energía y agua"
+2012,España,3,678089.035,9404,0.9159499812307252,0.04549946740447115,"Ind. de maquinaria, equipo y transporte"
+2012,España,4,950211.1725,14561,0.8181956430065895,0.0637587396919463,Construcción
+2012,España,5,3366204.395,50011,0.8019698874840063,0.22587079165362117,"Comercio, reparación y hostelería"
+2012,España,6,1206400.3125,15108,0.8698579528784175,0.08094891505705819,"Transporte, almacenamiento e información"
+2012,España,7,1986267.9825,26140,0.8690081526609825,0.13327768281388508,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2012,España,8,3706115.51,57385,0.9322887713732811,0.24867867365596016,"AAPP, educación y sanidad"
+2012,España,9,881125.71,12990,0.6298497603930671,0.059123136420258585,Otros servicios y hogares
+2012,Resto,0,448.3075,3,,,Agricultura y pesca
+2012,Resto,2,1164.58,11,,,"Ind. extractiva, química, energía y agua"
+2012,Resto,3,1051.0775,8,,,"Ind. de maquinaria, equipo y transporte"
+2012,Resto,5,3399.48,27,,,"Comercio, reparación y hostelería"
+2012,Resto,6,3894.5825,27,,,"Transporte, almacenamiento e información"
+2012,Resto,7,5131.4125,33,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2012,Resto,8,3784.005,38,,,"AAPP, educación y sanidad"
+2012,Resto,9,1610.755,16,,,Otros servicios y hogares
+2012,UE-13 y otros de Europa,0,45253.8375,312,0.0608759153397459,0.08396551336176257,Agricultura y pesca
+2012,UE-13 y otros de Europa,1,21083.45,213,0.026668100538199558,0.039118952126149596,"Ind. alimentaria, textil, madera y papel"
+2012,UE-13 y otros de Europa,2,17125.9875,157,0.017974020432029343,0.031776141244698394,"Ind. extractiva, química, energía y agua"
+2012,UE-13 y otros de Europa,3,12311.105,117,0.01662961028956837,0.022842444055171277,"Ind. de maquinaria, equipo y transporte"
+2012,UE-13 y otros de Europa,4,77388.5,576,0.06663669650633945,0.14358926203323116,Construcción
+2012,UE-13 y otros de Europa,5,140476.45,1068,0.03346733281199125,0.26064479591345097,"Comercio, reparación y hostelería"
+2012,UE-13 y otros de Europa,6,36676.7025,277,0.026445219737110053,0.06805120458191288,"Transporte, almacenamiento e información"
+2012,UE-13 y otros de Europa,7,44769.59,363,0.019587054236418773,0.08306702403626282,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2012,UE-13 y otros de Europa,8,37402.925,290,0.009408861353600115,0.06939866257433977,"AAPP, educación y sanidad"
+2012,UE-13 y otros de Europa,9,106468.885,791,0.07610650891865023,0.1975460000730206,Otros servicios y hogares
+2012,UE-14,0,8106.6275,94,0.010905116486106972,0.020206954949269475,Agricultura y pesca
+2012,UE-14,1,14803.1975,138,0.0187243150061695,0.03689913530474152,"Ind. alimentaria, textil, madera y papel"
+2012,UE-14,2,15136.5825,163,0.015886105436319967,0.03773014618759783,"Ind. extractiva, química, energía y agua"
+2012,UE-14,3,19188.09,165,0.025918912957136175,0.04782912131987416,"Ind. de maquinaria, equipo y transporte"
+2012,UE-14,4,23140.9725,197,0.01992593164803617,0.057682259211957604,Construcción
+2012,UE-14,5,110606.445,918,0.02635105532611484,0.27570274460172894,"Comercio, reparación y hostelería"
+2012,UE-14,6,35474.9725,276,0.025578729247277245,0.08842655853301186,"Transporte, almacenamiento e información"
+2012,UE-14,7,67805.79,512,0.0296655762599841,0.1690158507751376,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2012,UE-14,8,63194.8375,668,0.01589692421918311,0.15752237714005057,"AAPP, educación y sanidad"
+2012,UE-14,9,43722.55,312,0.0312539258913168,0.1089848519766305,Otros servicios y hogares
+2012,África,0,70936.9425,510,0.09542508535525684,0.20460636544599292,Agricultura y pesca
+2012,África,1,21307.17,171,0.026951080195343237,0.061457154170972285,"Ind. alimentaria, textil, madera y papel"
+2012,África,2,13032.8925,124,0.013678246354170349,0.03759131239231717,"Ind. extractiva, química, energía y agua"
+2012,África,3,8573.19,78,0.011580504645068388,0.02472800750015314,"Ind. de maquinaria, equipo y transporte"
+2012,África,4,30369.8625,232,0.02615049148583781,0.08759705403456818,Construcción
+2012,África,5,112657.1325,823,0.026839614376801917,0.3249416398570131,"Comercio, reparación y hostelería"
+2012,África,6,14994.4225,136,0.010811517143439137,0.04324903472808429,"Transporte, almacenamiento e información"
+2012,África,7,27265.925,231,0.011929060591824194,0.07864423836385441,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2012,África,8,20444.975,200,0.005143018497960267,0.05897028937191913,"AAPP, educación y sanidad"
+2012,África,9,27117.075,241,0.019383934661616933,0.07821490413512534,Otros servicios y hogares
+2013,América Latina,0,45564.295,413,0.061860649342337225,0.041286177147741486,Agricultura y pesca
+2013,América Latina,1,35165.44,353,0.04675883844427426,0.03186369031537247,"Ind. alimentaria, textil, madera y papel"
+2013,América Latina,2,23315.4525,214,0.026182754850124335,0.02112632055855911,"Ind. extractiva, química, energía y agua"
+2013,América Latina,3,17383.415,189,0.024382304908907766,0.015751253281164706,"Ind. de maquinaria, equipo y transporte"
+2013,América Latina,4,58104.2525,515,0.05644138927082257,0.05264873431602752,Construcción
+2013,América Latina,5,314775.29,2810,0.0753204016775474,0.2852204425564293,"Comercio, reparación y hostelería"
+2013,América Latina,6,64372.45,588,0.047524300317274275,0.058328398895102655,"Transporte, almacenamiento e información"
+2013,América Latina,7,121019.7225,925,0.05341650588978412,0.10965695181952263,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2013,América Latina,8,118791.9575,1168,0.031206734850927693,0.10763835588967147,"AAPP, educación y sanidad"
+2013,América Latina,9,305128.795,2605,0.21615582448941284,0.2764796752204088,Otros servicios y hogares
+2013,Asia,0,2326.62,15,,,Agricultura y pesca
+2013,Asia,1,5309.1975,55,0.007059542214493684,0.03178910863562662,"Ind. alimentaria, textil, madera y papel"
+2013,Asia,2,553.6825,6,,,"Ind. extractiva, química, energía y agua"
+2013,Asia,3,436.75,7,,,"Ind. de maquinaria, equipo y transporte"
+2013,Asia,4,2732.1775000000002,25,,,Construcción
+2013,Asia,5,124241.485,813,0.029728885501828877,0.7439026451203924,"Comercio, reparación y hostelería"
+2013,Asia,6,3116.785,24,,,"Transporte, almacenamiento e información"
+2013,Asia,7,4500.675,26,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2013,Asia,8,5452.985,53,0.0014325031813798162,0.03265004410806763,"AAPP, educación y sanidad"
+2013,Asia,9,18342.74,116,0.01299415247943064,0.10982815284891055,Otros servicios y hogares
+2013,España,0,574212.14,10929,0.7795826938758309,0.03928207901171353,Agricultura y pesca
+2013,España,1,657120.6975,10292,0.8737612989569109,0.04495388613592758,"Ind. alimentaria, textil, madera y papel"
+2013,España,2,813440.17,12039,0.9134759257343801,0.05564776291431541,"Ind. extractiva, química, energía y agua"
+2013,España,3,660604.45,9019,0.9265762293589213,0.04519221101871786,"Ind. de maquinaria, equipo y transporte"
+2013,España,4,853316.195,12840,0.8288954673858361,0.05837569751479784,Construcción
+2013,España,5,3382414.1575,49160,0.8093544858070756,0.23139228680406074,"Comercio, reparación y hostelería"
+2013,España,6,1199116.875,14695,0.8852729775394822,0.08203205844451324,"Transporte, almacenamiento e información"
+2013,España,7,2008257.785,26295,0.8864184414293075,0.13738570728626323,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2013,España,8,3556798.33,55375,0.9343735446276522,0.24332197683558335,"AAPP, educación y sanidad"
+2013,España,9,912380.8525,13464,0.6463383287719237,0.06241633403410724,Otros servicios y hogares
+2013,Resto,0,989.5575,9,,,Agricultura y pesca
+2013,Resto,1,66.675,3,,,"Ind. alimentaria, textil, madera y papel"
+2013,Resto,2,1501.71,11,,,"Ind. extractiva, química, energía y agua"
+2013,Resto,3,354.1175,6,,,"Ind. de maquinaria, equipo y transporte"
+2013,Resto,5,3424.3725,26,,,"Comercio, reparación y hostelería"
+2013,Resto,6,2879.48,20,,,"Transporte, almacenamiento e información"
+2013,Resto,7,3119.5775,24,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2013,Resto,8,6525.6475,47,,,"AAPP, educación y sanidad"
+2013,Resto,9,2119.3775,19,,,Otros servicios y hogares
+2013,UE-13 y otros de Europa,0,50460.6725,347,0.06850824679940773,0.09471530551252533,Agricultura y pesca
+2013,UE-13 y otros de Europa,1,23219.2825,238,0.030874252652873517,0.043582880029376,"Ind. alimentaria, textil, madera y papel"
+2013,UE-13 y otros de Europa,2,21959.4725,171,0.02466001829068284,0.04121820109970588,"Ind. extractiva, química, energía y agua"
+2013,UE-13 y otros de Europa,3,9923.5225,88,0.013918919347286285,0.0186265742960108,"Ind. de maquinaria, equipo y transporte"
+2013,UE-13 y otros de Europa,4,63426.08,474,0.06161091343877686,0.11905153552327057,Construcción
+2013,UE-13 y otros de Europa,5,147856.65,1138,0.0353795949761385,0.27752875819894246,"Comercio, reparación y hostelería"
+2013,UE-13 y otros de Europa,6,37641.26,289,0.0277894432254886,0.07065310991993615,"Transporte, almacenamiento e información"
+2013,UE-13 y otros de Europa,7,44474.95,320,0.019630655066349652,0.08348003045152218,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2013,UE-13 y otros de Europa,8,26753.1,264,0.007028059101899669,0.050215899122373786,"AAPP, educación y sanidad"
+2013,UE-13 y otros de Europa,9,107046.555,814,0.07583268683237936,0.20092770584633696,Otros servicios y hogares
+2013,UE-14,0,6699.25,74,0.009095278553232364,0.017670477775772117,Agricultura y pesca
+2013,UE-14,1,9547.415,120,0.01269502203144453,0.02518302564818052,"Ind. alimentaria, textil, madera y papel"
+2013,UE-14,2,16453.385,198,0.01847679970653424,0.04339876463465646,"Ind. extractiva, química, energía y agua"
+2013,UE-14,3,18213.3875,189,0.025546439951476124,0.04804108803825438,"Ind. de maquinaria, equipo y transporte"
+2013,UE-14,4,24863.3425,191,0.02415178807465575,0.06558154137816327,Construcción
+2013,UE-14,5,94732.685,924,0.022667928877748218,0.24987450907664596,"Comercio, reparación y hostelería"
+2013,UE-14,6,34940.3425,298,0.02579543469540808,0.09216144279197162,"Transporte, almacenamiento e información"
+2013,UE-14,7,61583.1625,513,0.027181993929896692,0.16243667639183682,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2013,UE-14,8,73662.995,752,0.01935132311705708,0.19429940904493972,"AAPP, educación y sanidad"
+2013,UE-14,9,38425.08,287,0.02722065234279724,0.10135306521957915,Otros servicios y hogares
+2013,África,0,56310.9425,414,0.07645090235960009,0.17716286645412302,Agricultura y pesca
+2013,África,1,21631.035,204,0.028762389179473994,0.06805455555941833,"Ind. alimentaria, textil, madera y papel"
+2013,África,2,13265.025,134,0.014896339569466668,0.04173380427055724,"Ind. extractiva, química, energía y agua"
+2013,África,3,6036.4375,49,,,"Ind. de maquinaria, equipo y transporte"
+2013,África,4,27019.7225,224,0.02624645546575275,0.08500819337014227,Construcción
+2013,África,5,111705.8025,884,0.026729308752325442,0.3514435967833098,"Comercio, reparación y hostelería"
+2013,África,6,12449.33,117,0.00919097684908454,0.03916750262585833,"Transporte, almacenamiento e información"
+2013,África,7,22630.775,209,0.009988924954590597,0.07119989101724422,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2013,África,8,18627.8225,229,0.004893542709805459,0.05860598816826068,"AAPP, educación y sanidad"
+2013,África,9,28171.5575,261,0.019956970100325676,0.08863204303812083,Otros servicios y hogares
+2014,América Latina,0,42391.7225,397,0.05760930924804421,0.038917730329219004,Agricultura y pesca
+2014,América Latina,1,29252.5875,321,0.03713907700036625,0.026855344501674417,"Ind. alimentaria, textil, madera y papel"
+2014,América Latina,2,24105.4625,252,0.027324780570947282,0.02213002524339749,"Ind. extractiva, química, energía y agua"
+2014,América Latina,3,19103.18,195,0.026901787453645888,0.017537678674664138,"Ind. de maquinaria, equipo y transporte"
+2014,América Latina,4,50712.905,478,0.05104333492187512,0.046556993785786885,Construcción
+2014,América Latina,5,331657.3425,3001,0.07766184506600962,0.3044780975135046,"Comercio, reparación y hostelería"
+2014,América Latina,6,70212.9675,578,0.05130911067751998,0.06445903052840606,"Transporte, almacenamiento e información"
+2014,América Latina,7,105965.215,918,0.04601337201937062,0.09728138934783111,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2014,América Latina,8,124705.81,1323,0.03216411974342482,0.11448619678209165,"AAPP, educación y sanidad"
+2014,América Latina,9,291157.8325,2595,0.20564876715706398,0.2672975132934246,Otros servicios y hogares
+2014,Asia,0,2242.6725,20,,,Agricultura y pesca
+2014,Asia,1,2450.48,27,,,"Ind. alimentaria, textil, madera y papel"
+2014,Asia,2,832.8075,8,,,"Ind. extractiva, química, energía y agua"
+2014,Asia,3,539.7950000000001,8,,,"Ind. de maquinaria, equipo y transporte"
+2014,Asia,4,4263.075,24,,,Construcción
+2014,Asia,5,116713.7425,727,0.02733002839250918,0.6888183377498043,"Comercio, reparación y hostelería"
+2014,Asia,6,4475.6925,31,,,"Transporte, almacenamiento e información"
+2014,Asia,7,8421.8325,44,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2014,Asia,8,5803.3575,49,,,"AAPP, educación y sanidad"
+2014,Asia,9,23697.0725,148,0.016737567054310874,0.1398548083486107,Otros servicios y hogares
+2014,España,0,582583.16,10829,0.7917161994807552,0.03933312914802825,Agricultura y pesca
+2014,España,1,694394.5925,10645,0.8816031826071947,0.04688208321451473,"Ind. alimentaria, textil, madera y papel"
+2014,España,2,799164.3125,11702,0.905893818846846,0.05395561573399702,"Ind. extractiva, química, energía y agua"
+2014,España,3,655057.7725,8965,0.9224759943451153,0.04422625598234286,"Ind. de maquinaria, equipo y transporte"
+2014,España,4,829452.485,12295,0.834856946050253,0.056000523109281025,Construcción
+2014,España,5,3472361.6775,49723,0.8130982796232056,0.2344366601838809,"Comercio, reparación y hostelería"
+2014,España,6,1194963.495,14681,0.8732363323135588,0.08067801595228775,"Transporte, almacenamiento e información"
+2014,España,7,2040465.6675,26466,0.8860332690442887,0.13776213445973132,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2014,España,8,3619448.125,55740,0.9335279799522929,0.24436720852901703,"AAPP, educación y sanidad"
+2014,España,9,923621.8725,13319,0.6523667859731163,0.06235837368691911,Otros servicios y hogares
+2014,Resto,0,46.81,1,,,Agricultura y pesca
+2014,Resto,1,213.10250000000002,5,,,"Ind. alimentaria, textil, madera y papel"
+2014,Resto,2,762.79,11,,,"Ind. extractiva, química, energía y agua"
+2014,Resto,3,1399.575,15,,,"Ind. de maquinaria, equipo y transporte"
+2014,Resto,4,207.4775,4,,,Construcción
+2014,Resto,5,1997.4424999999999,19,,,"Comercio, reparación y hostelería"
+2014,Resto,6,2025.2075,12,,,"Transporte, almacenamiento e información"
+2014,Resto,7,4258.5,22,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2014,Resto,8,9441.9825,78,0.002435275916537663,0.44487714792793326,"AAPP, educación y sanidad"
+2014,Resto,9,870.91,10,,,Otros servicios y hogares
+2014,UE-13 y otros de Europa,0,49907.63,361,0.06782324286320209,0.0882978664304585,Agricultura y pesca
+2014,UE-13 y otros de Europa,1,26940.17,266,0.03420323238185192,0.047663243721928795,"Ind. alimentaria, textil, madera y papel"
+2014,UE-13 y otros de Europa,2,25196.704999999998,211,0.028561760025798723,0.044578660468903575,"Ind. extractiva, química, energía y agua"
+2014,UE-13 y otros de Europa,3,11824.985,119,0.016652370605969833,0.020921068503396686,"Ind. de maquinaria, equipo y transporte"
+2014,UE-13 y otros de Europa,4,67649.08499999999,469,0.068089865938727,0.11968650628115848,Construcción
+2014,UE-13 y otros de Europa,5,139963.2925,1116,0.032774210439992256,0.24762666763242808,"Comercio, reparación y hostelería"
+2014,UE-13 y otros de Europa,6,51517.06,338,0.03764681407776188,0.09114531150387059,"Transporte, almacenamiento e información"
+2014,UE-13 y otros de Europa,7,47256.3625,337,0.020520173417236356,0.08360717557644651,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2014,UE-13 y otros de Europa,8,24271.6275,259,0.00626013762532638,0.04294198949228492,"AAPP, educación y sanidad"
+2014,UE-13 y otros de Europa,9,120692.0625,867,0.0852464577224393,0.21353151038912388,Otros servicios y hogares
+2014,UE-14,0,5138.1875,75,0.006982670559374773,0.01358952703579466,Agricultura y pesca
+2014,UE-14,1,11134.755,142,0.014136681868747954,0.02944930563733802,"Ind. alimentaria, textil, madera y papel"
+2014,UE-14,2,17390.145,204,0.019712623071304107,0.045993620441817144,"Ind. extractiva, química, energía y agua"
+2014,UE-14,3,16809.4825,172,0.023671719861341412,0.04445787875422358,"Ind. de maquinaria, equipo y transporte"
+2014,UE-14,4,19595.8225,200,0.019723502941452795,0.05182721721470524,Construcción
+2014,UE-14,5,109677.3775,939,0.025682372759925402,0.2900757683037661,"Comercio, reparación y hostelería"
+2014,UE-14,6,32401.1625,269,0.023677603895502778,0.08569490190557003,"Transporte, almacenamiento e información"
+2014,UE-14,7,69023.5,540,0.02997213739979698,0.18255400748905576,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2014,UE-14,8,71361.4725,808,0.018405549401083375,0.18873749933276415,"AAPP, educación y sanidad"
+2014,UE-14,9,25567.1625,253,0.01805843724925146,0.06762027388496535,Otros servicios y hogares
+2014,África,0,53538.295,418,0.07275722738721029,0.17303182294402483,Agricultura y pesca
+2014,África,1,23264.1375,232,0.02953614253643743,0.0751879775186238,"Ind. alimentaria, textil, madera y papel"
+2014,África,2,14730.9825,124,0.016698325717955605,0.047609449567483024,"Ind. extractiva, química, energía y agua"
+2014,África,3,5373.415,50,0.007567036913761615,0.017366481186686412,"Ind. de maquinaria, equipo y transporte"
+2014,África,4,21645.6325,201,0.021786668882276122,0.06995708866431831,Construcción
+2014,África,5,98160.455,841,0.02298553679033658,0.3172473548077113,"Comercio, reparación y hostelería"
+2014,África,6,12835.2175,110,0.009379515191086908,0.04148247683098704,"Transporte, almacenamiento e información"
+2014,África,7,27531.1025,215,0.011954855765035013,0.0889784938656302,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2014,África,8,22139.175,266,0.005710135523923361,0.07155218164356525,"AAPP, educación y sanidad"
+2014,África,9,30194.585,272,0.02132684917576166,0.0975866729709698,Otros servicios y hogares
+2015,América Latina,0,36488.2725,350,0.0495253994413755,0.03338023009618129,Agricultura y pesca
+2015,América Latina,1,32996.4125,383,0.04123132045445479,0.030185803989446536,"Ind. alimentaria, textil, madera y papel"
+2015,América Latina,2,28386.8275,293,0.02990908452819137,0.025968859820661737,"Ind. extractiva, química, energía y agua"
+2015,América Latina,3,26025.4875,225,0.03550816666566329,0.023808656907922672,"Ind. de maquinaria, equipo y transporte"
+2015,América Latina,4,57274.0475,543,0.0533437937339503,0.05239548910104244,Construcción
+2015,América Latina,5,349356.6425,3153,0.07892328107191654,0.3195987179793,"Comercio, reparación y hostelería"
+2015,América Latina,6,67628.9425,646,0.04827936795172582,0.06186836227479429,"Transporte, almacenamiento e información"
+2015,América Latina,7,111074.30500000001,975,0.04673414713718009,0.10161308290693728,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2015,América Latina,8,116151.855,1210,0.02940919999665756,0.10625813118443152,"AAPP, educación y sanidad"
+2015,América Latina,9,267727.4825,2436,0.1885756001833426,0.24492266573928234,Otros servicios y hogares
+2015,Asia,0,2660.19,23,,,Agricultura y pesca
+2015,Asia,1,4775.3075,40,,,"Ind. alimentaria, textil, madera y papel"
+2015,Asia,2,2005.26,14,,,"Ind. extractiva, química, energía y agua"
+2015,Asia,4,2604.3375,23,,,Construcción
+2015,Asia,5,145069.2025,927,0.032772634182234785,0.7515360187868978,"Comercio, reparación y hostelería"
+2015,Asia,6,4183.7725,31,,,"Transporte, almacenamiento e información"
+2015,Asia,7,7674.0725,41,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2015,Asia,8,5616.3575,53,0.0014220399749123908,0.029095734193713058,"AAPP, educación y sanidad"
+2015,Asia,9,18441.7725,134,0.01298958285925003,0.09553823999290058,Otros servicios y hogares
+2015,España,0,560303.9025,9940,0.7604984472716272,0.036878100007592944,Agricultura y pesca
+2015,España,1,698614.12,10335,0.8729671037942968,0.04598140628527309,"Ind. alimentaria, textil, madera y papel"
+2015,España,2,865317.2125,12062,0.9117202566000528,0.05695347570931216,"Ind. extractiva, química, energía y agua"
+2015,España,3,666248.47,9027,0.9090035955523664,0.04385116290808949,"Ind. de maquinaria, equipo y transporte"
+2015,España,4,893594.5775,12605,0.83227442279047,0.05881463621483123,Construcción
+2015,España,5,3546059.595,49088,0.8010915610798829,0.23339466277819573,"Comercio, reparación y hostelería"
+2015,España,6,1224341.83,14740,0.8740407216815396,0.08058376935937792,"Transporte, almacenamiento e información"
+2015,España,7,2100800.715,26240,0.8839049654256502,0.13827056802231139,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2015,España,8,3685779.05,55508,0.9332249857304518,0.2425907222943016,"AAPP, educación y sanidad"
+2015,España,9,952345.35,13506,0.6707906647501736,0.0626814964207145,Otros servicios y hogares
+2015,Resto,0,95.505,2,,,Agricultura y pesca
+2015,Resto,1,329.7,5,,,"Ind. alimentaria, textil, madera y papel"
+2015,Resto,2,891.3275,6,,,"Ind. extractiva, química, energía y agua"
+2015,Resto,3,2123.3025,16,,,"Ind. de maquinaria, equipo y transporte"
+2015,Resto,4,37.205,1,,,Construcción
+2015,Resto,5,1418.85,13,,,"Comercio, reparación y hostelería"
+2015,Resto,6,2773.9700000000003,11,,,"Transporte, almacenamiento e información"
+2015,Resto,7,2616.4425,20,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2015,Resto,8,7187.1675,84,0.0018197629854209156,0.39296879997769196,"AAPP, educación y sanidad"
+2015,Resto,9,815.94,6,,,Otros servicios y hogares
+2015,UE-13 y otros de Europa,0,58028.3175,451,0.07876162411082795,0.0973115500403478,Agricultura y pesca
+2015,UE-13 y otros de Europa,1,29682.2375,268,0.03709002747397872,0.049776120767084764,"Ind. alimentaria, textil, madera y papel"
+2015,UE-13 y otros de Europa,2,22165.105,218,0.023353719221397222,0.037170140670665895,"Ind. extractiva, química, energía y agua"
+2015,UE-13 y otros de Europa,3,13707.965,116,0.018702616266730032,0.022987799397231126,"Ind. de maquinaria, equipo y transporte"
+2015,UE-13 y otros de Europa,4,70345.7625,512,0.06551850285868928,0.11796749384720955,Construcción
+2015,UE-13 y otros de Europa,5,153374.345,1197,0.03464885182383815,0.25720365317111027,"Comercio, reparación y hostelería"
+2015,UE-13 y otros de Europa,6,48457.4875,362,0.03459313102565007,0.08126158783917488,"Transporte, almacenamiento e información"
+2015,UE-13 y otros de Europa,7,48379.6125,349,0.020355562242903587,0.0811309940655506,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2015,UE-13 y otros de Europa,8,34844.04,344,0.008822376027068495,0.05843229113213356,"AAPP, educación y sanidad"
+2015,UE-13 y otros de Europa,9,117329.9275,896,0.0826421004342749,0.19675836906949148,Otros servicios y hogares
+2015,UE-14,0,5712.7725,74,0.0077539253188871945,0.014418086739981214,Agricultura y pesca
+2015,UE-14,1,11544.0575,134,0.01442510558161898,0.02913527930025757,"Ind. alimentaria, textil, madera y papel"
+2015,UE-14,2,17279.1375,191,0.018205739407186006,0.0436096664565344,"Ind. extractiva, química, energía y agua"
+2015,UE-14,3,16033.7525,182,0.021875830608206494,0.040466522045537544,"Ind. de maquinaria, equipo y transporte"
+2015,UE-14,4,18333.135,210,0.017075080505470908,0.04626978067930859,Construcción
+2015,UE-14,5,110454.4575,1021,0.024952805054847527,0.2787686625106406,"Comercio, reparación y hostelería"
+2015,UE-14,6,37555.89,274,0.026810631144565656,0.09478481413660234,"Transporte, almacenamiento e información"
+2015,UE-14,7,78989.2625,553,0.03323447142822403,0.19935574858829846,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2015,UE-14,8,72076.3225,773,0.01824944580890326,0.18190863887960873,"AAPP, educación y sanidad"
+2015,UE-14,9,28243.86,285,0.019893747183740478,0.07128280066323064,Otros servicios y hogares
+2015,África,0,73469.8125,507,0.09972030906493211,0.19556722866235507,Agricultura y pesca
+2015,África,1,22333.59,207,0.02790737951249721,0.05944915542531549,"Ind. alimentaria, textil, madera y papel"
+2015,África,2,13058.9875,117,0.013759281870793574,0.03476135173900623,"Ind. extractiva, química, energía y agua"
+2015,África,3,8804.735,62,0.012012839253328066,0.023437076596002488,"Ind. de maquinaria, equipo y transporte"
+2015,África,4,31488.7425,263,0.029327925267748443,0.08381899851435606,Construcción
+2015,África,5,120801.61,968,0.027290333888441935,0.32155840993402074,"Comercio, reparación y hostelería"
+2015,África,6,15841.6175,119,0.01130911192693866,0.042168356316467606,"Transporte, almacenamiento e información"
+2015,África,7,27192.4975,211,0.0114411535520515,0.07238294471600862,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2015,África,8,27852.675,270,0.007052189476585665,0.07414025264571433,"AAPP, educación y sanidad"
+2015,África,9,34831.2125,283,0.02453359192327611,0.0927162254507534,Otros servicios y hogares
+2016,América Latina,0,39693.115,367,0.05124760650643888,0.03306602968058887,Agricultura y pesca
+2016,América Latina,1,39459.2775,438,0.048119591618157535,0.03287123323502306,"Ind. alimentaria, textil, madera y papel"
+2016,América Latina,2,27567.01,269,0.029676570018440814,0.022964475598982095,"Ind. extractiva, química, energía y agua"
+2016,América Latina,3,24304.4125,235,0.03143025703889167,0.02024659503529202,"Ind. de maquinaria, equipo y transporte"
+2016,América Latina,4,76022.66,673,0.07079465589637203,0.0633300644698033,Construcción
+2016,América Latina,5,390428.04,3477,0.08537611906832053,0.32524293340984045,"Comercio, reparación y hostelería"
+2016,América Latina,6,74488.1,634,0.05041057820519905,0.06205171162431248,"Transporte, almacenamiento e información"
+2016,América Latina,7,138928.55,1145,0.05702089865656675,0.11573330936060762,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2016,América Latina,8,114769.2175,1238,0.028374010032844673,0.09560757205054225,"AAPP, educación y sanidad"
+2016,América Latina,9,274759.365,2446,0.19094299033977977,0.22888607553500778,Otros servicios y hogares
+2016,Asia,0,2535.7725,20,,,Agricultura y pesca
+2016,Asia,1,8364.5025,66,0.010200299394459461,0.042685699514147635,"Ind. alimentaria, textil, madera y papel"
+2016,Asia,2,905.9275,12,,,"Ind. extractiva, química, energía y agua"
+2016,Asia,3,832.97,5,,,"Ind. de maquinaria, equipo y transporte"
+2016,Asia,4,1022.5675,14,,,Construcción
+2016,Asia,5,137864.95,983,0.030147359258694786,0.7035519242457023,"Comercio, reparación y hostelería"
+2016,Asia,6,7010.2275,50,0.004744242659229957,0.03577456813370722,"Transporte, almacenamiento e información"
+2016,Asia,7,7747.505,54,0.003179833788276378,0.039537040058790864,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2016,Asia,8,6203.56,49,,,"AAPP, educación y sanidad"
+2016,Asia,9,23467.6325,169,0.016308743200600283,0.11975993900455469,Otros servicios y hogares
+2016,España,0,581891.9775,9973,0.7512781773910561,0.03751132328852683,Agricultura y pesca
+2016,España,1,709905.6625,10310,0.865712013275397,0.045763650024532795,"Ind. alimentaria, textil, madera y papel"
+2016,España,2,852489.0625,11605,0.917725620342439,0.05495520484877393,"Ind. extractiva, química, energía y agua"
+2016,España,3,709844.2925,9342,0.9179645289045848,0.04575969384366207,"Ind. de maquinaria, equipo y transporte"
+2016,España,4,859290.7625,12083,0.8001981757296921,0.05539367242948837,Construcción
+2016,España,5,3614514.575,48419,0.7903971926027138,0.23300755122357247,"Comercio, reparación y hostelería"
+2016,España,6,1295329.795,15162,0.876627594640915,0.083502671602834,"Transporte, almacenamiento e información"
+2016,España,7,2140178.1325,26298,0.8784003028915424,0.13796532161889632,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2016,España,8,3779210.645,55140,0.9343216159634737,0.2436245862833484,"AAPP, educación y sanidad"
+2016,España,9,969780.4475,13304,0.6739452852451446,0.06251632483636486,Otros servicios y hogares
+2016,Resto,1,243.5325,4,,,"Ind. alimentaria, textil, madera y papel"
+2016,Resto,2,659.2275,7,,,"Ind. extractiva, química, energía y agua"
+2016,Resto,3,2020.4275,13,,,"Ind. de maquinaria, equipo y transporte"
+2016,Resto,5,1555.5625,11,,,"Comercio, reparación y hostelería"
+2016,Resto,6,2610.04,15,,,"Transporte, almacenamiento e información"
+2016,Resto,7,5620.455,29,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2016,Resto,8,7956.13,67,0.001966967426981163,0.3586630058633411,"AAPP, educación y sanidad"
+2016,Resto,9,1517.37,14,,,Otros servicios y hogares
+2016,UE-13 y otros de Europa,0,58720.985,477,0.07581440592280299,0.09556550420648181,Agricultura y pesca
+2016,UE-13 y otros de Europa,1,24712.69,272,0.030136500866903244,0.04021868298272723,"Ind. alimentaria, textil, madera y papel"
+2016,UE-13 y otros de Europa,2,23188.92,220,0.024963447542262384,0.03773882253173665,"Ind. extractiva, química, energía y agua"
+2016,UE-13 y otros de Europa,3,12853.89,122,0.016622539905033262,0.020919071416541368,"Ind. de maquinaria, equipo y transporte"
+2016,UE-13 y otros de Europa,4,74744.1,557,0.06960402121925253,0.1216423328552765,Construcción
+2016,UE-13 y otros de Europa,5,166003.945,1364,0.03630060119178667,0.2701632253646644,"Comercio, reparación y hostelería"
+2016,UE-13 y otros de Europa,6,46193.6325,381,0.03126200995492534,0.07517785645100172,"Transporte, almacenamiento e información"
+2016,UE-13 y otros de Europa,7,51013.72,407,0.0209377277616046,0.08302231090381548,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2016,UE-13 y otros de Europa,8,41701.93,426,0.010309828767535043,0.06786783237429363,"AAPP, educación y sanidad"
+2016,UE-13 y otros de Europa,9,115324.15,914,0.08014408556881514,0.18768436091346116,Otros servicios y hogares
+2016,UE-14,0,4566.7725,59,0.005896139924629905,0.011844082073929726,Agricultura y pesca
+2016,UE-14,1,10139.09,131,0.012364363999815884,0.02629607980580599,"Ind. alimentaria, textil, madera y papel"
+2016,UE-14,2,12581.9925,153,0.01354482700146832,0.03263183174190706,"Ind. extractiva, química, energía y agua"
+2016,UE-14,3,17425.8825,183,0.022535001251502138,0.045194627615160535,"Ind. de maquinaria, equipo y transporte"
+2016,UE-14,4,22642.2475,236,0.021085162246138055,0.058723450254688656,Construcción
+2016,UE-14,5,122392.8775,1041,0.026764032835741948,0.31743015146351755,"Comercio, reparación y hostelería"
+2016,UE-14,6,35703.0125,298,0.02416237632309656,0.09259699499735073,"Transporte, almacenamiento e información"
+2016,UE-14,7,64502.7275,511,0.026474065178465057,0.16729004970191177,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2016,UE-14,8,71444.5125,747,0.017662988026094163,0.1852938086541202,"AAPP, educación y sanidad"
+2016,UE-14,9,24175.0875,257,0.01680038639984421,0.06269892369160772,Otros servicios y hogares
+2016,África,0,87127.355,547,0.11248974551346776,0.21223455731449095,Agricultura y pesca
+2016,África,1,27200.44,245,0.03317024911655306,0.06625787437434974,"Ind. alimentaria, textil, madera y papel"
+2016,África,2,11522.825,112,0.012404606916845183,0.02806858607021124,"Ind. extractiva, química, energía y agua"
+2016,África,3,5998.8675,62,0.007757683814297239,0.014612712485657198,"Ind. de maquinaria, equipo y transporte"
+2016,África,4,40125.1025,311,0.037365738377138566,0.09774121303563128,Construcción
+2016,África,5,140275.745,1145,0.030674535331830597,0.34169935081852787,"Comercio, reparación y hostelería"
+2016,África,6,16293.5525,128,0.011026827138049788,0.039689657764979985,"Transporte, almacenamiento e información"
+2016,África,7,28458.585,265,0.011680350015848369,0.06932260470057668,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2016,África,8,23585.2575,224,0.00583090437932301,0.0574516084490431,"AAPP, educación y sanidad"
+2016,África,9,29936.155,261,0.020804018654560327,0.0729218349865319,Otros servicios y hogares
+2017,América Latina,0,43992.56,402,0.053682001253979574,0.03429642562348359,Agricultura y pesca
+2017,América Latina,1,43890.1275,488,0.050498393912106664,0.034216569651981193,"Ind. alimentaria, textil, madera y papel"
+2017,América Latina,2,31768.255,318,0.03290750168429731,0.02476640583760892,"Ind. extractiva, química, energía y agua"
+2017,América Latina,3,23886.04,259,0.029385331759114154,0.018621462226784576,"Ind. de maquinaria, equipo y transporte"
+2017,América Latina,4,84102.8,661,0.07453816926813167,0.06556620994383404,Construcción
+2017,América Latina,5,410806.925,3651,0.08871245789602777,0.32026345247638466,"Comercio, reparación y hostelería"
+2017,América Latina,6,71881.7725,634,0.04724672816505762,0.0560387452839848,"Transporte, almacenamiento e información"
+2017,América Latina,7,152417.1025,1310,0.0612581340249458,0.11882376973829496,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2017,América Latina,8,129414.8825,1371,0.03144345298151659,0.10089133008474883,"AAPP, educación y sanidad"
+2017,América Latina,9,290555.13,2590,0.19718743339718403,0.22651562913289444,Otros servicios y hogares
+2017,Asia,0,2738.3575,22,,,Agricultura y pesca
+2017,Asia,1,10059.835,77,0.011574482450997606,0.05216006282953719,"Ind. alimentaria, textil, madera y papel"
+2017,Asia,2,1589.3425,17,,,"Ind. extractiva, química, energía y agua"
+2017,Asia,3,4245.6425,31,,,"Ind. de maquinaria, equipo y transporte"
+2017,Asia,4,3736.465,29,,,Construcción
+2017,Asia,5,124777.1275,911,0.026945226567763044,0.6469671530486507,"Comercio, reparación y hostelería"
+2017,Asia,6,7247.005,44,,,"Transporte, almacenamiento e información"
+2017,Asia,7,6190.1625,39,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2017,Asia,8,5553.685,43,,,"AAPP, educación y sanidad"
+2017,Asia,9,26727.08,192,0.018138534698737583,0.13857942720234148,Otros servicios y hogares
+2017,España,0,617832.5375,10395,0.7539112761981659,0.038972896938184905,Agricultura y pesca
+2017,España,1,742203.6725,10679,0.8539527121883436,0.04681823225518427,"Ind. alimentaria, textil, madera y papel"
+2017,España,2,874727.3225,11801,0.9060960647183682,0.05517782848852782,"Ind. extractiva, química, energía y agua"
+2017,España,3,743016.0325,9692,0.9140808864656194,0.04686947595090287,"Ind. de maquinaria, equipo y transporte"
+2017,España,4,906281.775,12578,0.8032144512379233,0.05716828439782566,Construcción
+2017,España,5,3661012.0475,48946,0.7905839881367487,0.23093676126869703,"Comercio, reparación y hostelería"
+2017,España,6,1330597.7725,15434,0.8745804265516501,0.08393415158038825,"Transporte, almacenamiento e información"
+2017,España,7,2163010.075,26826,0.8693378820244799,0.13644274720515284,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2017,España,8,3849166.6975,56184,0.9352177256032413,0.24280556282544616,"AAPP, educación y sanidad"
+2017,España,9,965028.965,13186,0.6549241954953297,0.06087405908969022,Otros servicios y hogares
+2017,Resto,2,602.66,5,,,"Ind. extractiva, química, energía y agua"
+2017,Resto,3,195.7,5,,,"Ind. de maquinaria, equipo y transporte"
+2017,Resto,4,28.1225,1,,,Construcción
+2017,Resto,5,1617.2825,15,,,"Comercio, reparación y hostelería"
+2017,Resto,6,2052.335,21,,,"Transporte, almacenamiento e información"
+2017,Resto,7,5037.1475,40,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2017,Resto,8,8710.2025,75,0.0021162855266529195,0.4092872447138974,"AAPP, educación y sanidad"
+2017,Resto,9,3037.9425,30,,,Otros servicios y hogares
+2017,UE-13 y otros de Europa,0,61136.902500000004,509,0.0746024163328851,0.09486685869722025,Agricultura y pesca
+2017,UE-13 y otros de Europa,1,34004.655,328,0.039124526649763944,0.05276542757351378,"Ind. alimentaria, textil, madera y papel"
+2017,UE-13 y otros de Europa,2,24312.025,221,0.025183882578258654,0.037725258330159696,"Ind. extractiva, química, energía y agua"
+2017,UE-13 y otros de Europa,3,15385.3075,135,0.018927472494540208,0.023873564621887458,"Ind. de maquinaria, equipo y transporte"
+2017,UE-13 y otros de Europa,4,75558.4575,549,0.06696553616257643,0.11724495710315748,Construcción
+2017,UE-13 y otros de Europa,5,170814.26,1420,0.036886799920159925,0.2650545186990826,"Comercio, reparación y hostelería"
+2017,UE-13 y otros de Europa,6,54974.1575,439,0.03613362588555483,0.08530405398852568,"Transporte, almacenamiento e información"
+2017,UE-13 y otros de Europa,7,56135.6925,425,0.022561561126305654,0.08710642166191043,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2017,UE-13 y otros de Europa,8,33003.11,349,0.008018642968120918,0.051211318285855525,"AAPP, educación y sanidad"
+2017,UE-13 y otros de Europa,9,119124.9625,942,0.08084505549398076,0.18484762103868707,Otros servicios y hogares
+2017,UE-14,0,3674.92,57,0.0044843278056170095,0.009033717375671081,Agricultura y pesca
+2017,UE-14,1,13378.2375,164,0.01539251639505301,0.03288648910985938,"Ind. alimentaria, textil, madera y papel"
+2017,UE-14,2,16559.8775,184,0.017153734025460544,0.04070762169264489,"Ind. extractiva, química, energía y agua"
+2017,UE-14,3,18021.98,170,0.022171187072286578,0.0443017736086763,"Ind. de maquinaria, equipo y transporte"
+2017,UE-14,4,21475.195,222,0.019032918285433242,0.05279049400188976,Construcción
+2017,UE-14,5,117712.2425,1036,0.02541958696686591,0.2893611644339082,"Comercio, reparación y hostelería"
+2017,UE-14,6,40368.23,332,0.02653338562727462,0.09923350189285389,"Transporte, almacenamiento e información"
+2017,UE-14,7,76378.21,596,0.030697254756994582,0.18775351920576633,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2017,UE-14,8,68091.1925,748,0.016543863954975542,0.16738230732027212,"AAPP, educación y sanidad"
+2017,UE-14,9,31140.3325,282,0.021133621839029018,0.07654941135845811,Otros servicios y hogares
+2017,África,0,90127.7025,633,0.10997849269565804,0.21266716804668084,Agricultura y pesca
+2017,África,1,25602.55,234,0.02945736840373513,0.06041230001700697,"Ind. alimentaria, textil, madera y papel"
+2017,África,2,15820.8525,161,0.01638820672683373,0.03733120676474862,"Ind. extractiva, química, energía y agua"
+2017,África,3,8105.1875,99,0.009971247793997039,0.019125166006671003,"Ind. de maquinaria, equipo y transporte"
+2017,África,4,37135.7475,321,0.032912467040973635,0.08762626845083073,Construcción
+2017,África,5,144029.3975,1152,0.031102693464841173,0.3398547087316987,"Comercio, reparación y hostelería"
+2017,África,6,14291.4325,116,0.009393527773911945,0.03372235608807732,"Transporte, almacenamiento e información"
+2017,África,7,28943.6775,256,0.01163278691424939,0.06829609272222861,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2017,África,8,21857.645,259,0.005310670763419973,0.051575745673975146,"AAPP, educación y sanidad"
+2017,África,9,37882.7825,331,0.025709436454000173,0.08938898749808208,Otros servicios y hogares
+2018,América Latina,0,44480.8125,451,0.05474221985104623,0.03152515056156019,Agricultura y pesca
+2018,América Latina,1,39272.9375,503,0.04582271481022212,0.02783414236604251,"Ind. alimentaria, textil, madera y papel"
+2018,América Latina,2,38165.0125,382,0.037513202045425714,0.027048916097167214,"Ind. extractiva, química, energía y agua"
+2018,América Latina,3,24857.2325,264,0.02980993972663934,0.017617214098915285,"Ind. de maquinaria, equipo y transporte"
+2018,América Latina,4,92356.9975,748,0.07559128975222033,0.06545672365137525,Construcción
+2018,América Latina,5,461124.1275,4106,0.09780633834313246,0.3268152430220464,"Comercio, reparación y hostelería"
+2018,América Latina,6,87805.265,791,0.056069916525968135,0.062230747228879675,"Transporte, almacenamiento e información"
+2018,América Latina,7,167371.0625,1433,0.06565877961030168,0.11862188769507753,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2018,América Latina,8,154022.7275,1649,0.035971829866328395,0.10916144291068554,"AAPP, educación y sanidad"
+2018,América Latina,9,301506.555,2709,0.20461422982951813,0.21368853236825044,Otros servicios y hogares
+2018,Asia,0,1894.4424999999999,24,,,Agricultura y pesca
+2018,Asia,1,7137.2325,68,0.008327550476247126,0.03361829883736971,"Ind. alimentaria, textil, madera y papel"
+2018,Asia,2,1554.0575,13,,,"Ind. extractiva, química, energía y agua"
+2018,Asia,3,3073.7175,28,,,"Ind. de maquinaria, equipo y transporte"
+2018,Asia,4,4931.825,37,,,Construcción
+2018,Asia,5,149919.625,1038,0.03179857373007562,0.70616205298572,"Comercio, reparación y hostelería"
+2018,Asia,6,8207.875,43,,,"Transporte, almacenamiento e información"
+2018,Asia,7,6038.8725,31,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2018,Asia,8,5052.2,39,,,"AAPP, educación y sanidad"
+2018,Asia,9,24492.165,165,0.016621348342932312,0.1153647330592309,Otros servicios y hogares
+2018,España,0,617519.4575,10250,0.7599768080846949,0.03828625438132307,Agricultura y pesca
+2018,España,1,736863.48,10824,0.8597545090205643,0.045685593056129674,"Ind. alimentaria, textil, madera y papel"
+2018,España,2,918184.0525,12582,0.9025026226919295,0.05692748265003309,"Ind. extractiva, química, energía y agua"
+2018,España,3,763105.755,10247,0.9151516188136233,0.047312616146644414,"Ind. de maquinaria, equipo y transporte"
+2018,España,4,962131.3475,13281,0.7874741647872073,0.05965221835723313,Construcción
+2018,España,5,3667464.0825,49960,0.7778843298852994,0.22738305828518873,"Comercio, reparación y hostelería"
+2018,España,6,1331628.9075,15875,0.8503399162577682,0.0825610958081727,"Transporte, almacenamiento e información"
+2018,España,7,2182592.055,27432,0.8562192805488132,0.13532087712132485,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2018,España,8,3990440.53,58991,0.9319627704739957,0.2474076231437965,"AAPP, educación y sanidad"
+2018,España,9,959082.3625,13459,0.6508710861891949,0.059463181050153885,Otros servicios y hogares
+2018,Resto,2,688.015,4,,,"Ind. extractiva, química, energía y agua"
+2018,Resto,3,347.91999999999996,4,,,"Ind. de maquinaria, equipo y transporte"
+2018,Resto,4,88.9925,2,,,Construcción
+2018,Resto,5,1999.965,21,,,"Comercio, reparación y hostelería"
+2018,Resto,6,3648.8475,26,,,"Transporte, almacenamiento e información"
+2018,Resto,7,4223.13,37,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2018,Resto,8,5715.555,54,0.0013348612596906686,0.3145464861717549,"AAPP, educación y sanidad"
+2018,Resto,9,1458.355,14,,,Otros servicios y hogares
+2018,UE-13 y otros de Europa,0,56461.4025,473,0.06948664682672806,0.08068658217184077,Agricultura y pesca
+2018,UE-13 y otros de Europa,1,35468.5925,364,0.041383896960788404,0.050686652767273806,"Ind. alimentaria, textil, madera y papel"
+2018,UE-13 y otros de Europa,2,24900.175,230,0.024474911301062937,0.035583778072652644,"Ind. extractiva, química, energía y agua"
+2018,UE-13 y otros de Europa,3,16675.9425,156,0.01999855940559366,0.023830878179463253,"Ind. de maquinaria, equipo y transporte"
+2018,UE-13 y otros de Europa,4,95409.3575,735,0.0780895501486574,0.13634544348922759,Construcción
+2018,UE-13 y otros de Europa,5,179460.46,1494,0.03806430725092386,0.256459289200022,"Comercio, reparación y hostelería"
+2018,UE-13 y otros de Europa,6,67068.8325,550,0.042828227211308335,0.09584520796628591,"Transporte, almacenamiento e información"
+2018,UE-13 y otros de Europa,7,65592.6825,525,0.025731661256054892,0.09373570496070678,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2018,UE-13 y otros de Europa,8,37295.295,359,0.008710273011848383,0.05329711539915329,"AAPP, educación y sanidad"
+2018,UE-13 y otros de Europa,9,121429.24,976,0.08240666748152031,0.17352934779337398,Otros servicios y hogares
+2018,UE-14,0,5618.935,60,0.006915183374825684,0.013402013623963937,Agricultura y pesca
+2018,UE-14,1,11279.2275,134,0.01316033018951319,0.026902671168609123,"Ind. alimentaria, textil, madera y papel"
+2018,UE-14,2,16479.285,196,0.016197839520402445,0.03930559831768556,"Ind. extractiva, química, energía y agua"
+2018,UE-14,3,16869.9275,183,0.02023119516493944,0.040237340028009556,"Ind. de maquinaria, equipo y transporte"
+2018,UE-14,4,27746.325,284,0.0227094919649621,0.06617920044722553,Construcción
+2018,UE-14,5,109663.6625,1016,0.023260117262942585,0.2615644955634445,"Comercio, reparación y hostelería"
+2018,UE-14,6,47071.72,380,0.030058646382238523,0.11227320350625443,"Transporte, almacenamiento e información"
+2018,UE-14,7,87439.1,653,0.03430189490625436,0.20855553756488465,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2018,UE-14,8,64299.8725,738,0.015017160853722757,0.1533649645821039,"AAPP, educación y sanidad"
+2018,UE-14,9,32792.45,265,0.022254248837054243,0.07821497519781882,Otros servicios y hogares
+2018,África,0,86575.3475,710,0.10654766494037683,0.19755632985510846,Agricultura y pesca
+2018,África,1,27041.1825,284,0.03155099854266488,0.06170528821316237,"Ind. alimentaria, textil, madera y papel"
+2018,África,2,17404.8975,174,0.01710764372204581,0.03971624453028447,"Ind. extractiva, química, energía y agua"
+2018,África,3,8926.6925,97,0.010705301379920047,0.02036982419325689,"Ind. de maquinaria, equipo y transporte"
+2018,África,4,39129.33,350,0.03202612256683905,0.08928923819207761,Construcción
+2018,África,5,145033.1525,1215,0.030762132663262404,0.3309512250611093,"Comercio, reparación y hostelería"
+2018,África,6,20564.5525,167,0.013131931690757832,0.0469262628950198,"Transporte, almacenamiento e información"
+2018,África,7,35847.17,291,0.014062654556447104,0.08179967560502309,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2018,África,8,24933.41,317,0.005823169067743012,0.05689556106457048,"AAPP, educación y sanidad"
+2018,África,9,32775.465,326,0.022242722146718588,0.07479035039038753,Otros servicios y hogares
+2019,América Latina,0,42096.6175,424,0.05280114752509634,0.027435445169633147,Agricultura y pesca
+2019,América Latina,1,51063.26,575,0.05706888355922966,0.033279236031558156,"Ind. alimentaria, textil, madera y papel"
+2019,América Latina,2,39846.98,421,0.03846540311481787,0.02596929872015177,"Ind. extractiva, química, energía y agua"
+2019,América Latina,3,34099.08,349,0.040962195252340274,0.022223244888379318,"Ind. de maquinaria, equipo y transporte"
+2019,América Latina,4,108885.74,929,0.0852073961786607,0.07096362907364068,Construcción
+2019,América Latina,5,490390.5475,4488,0.10240537124604161,0.3196000956048934,"Comercio, reparación y hostelería"
+2019,América Latina,6,114826.6,955,0.07028268043861975,0.07483543988576749,"Transporte, almacenamiento e información"
+2019,América Latina,7,181382.7025,1524,0.06879924418605715,0.11821175868010372,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2019,América Latina,8,169711.3925,1790,0.03856288401460637,0.11060526664870021,"AAPP, educación y sanidad"
+2019,América Latina,9,302085.0675,2785,0.20394445060343774,0.1968765852971721,Otros servicios y hogares
+2019,Asia,0,2885.83,36,,,Agricultura y pesca
+2019,Asia,1,6641.84,52,0.007422996369190567,0.028855644963964765,"Ind. alimentaria, textil, madera y papel"
+2019,Asia,2,1133.775,12,,,"Ind. extractiva, química, energía y agua"
+2019,Asia,3,3325.02,21,,,"Ind. de maquinaria, equipo y transporte"
+2019,Asia,4,4327.2825,29,,,Construcción
+2019,Asia,5,164214.1575,1008,0.03429187582911852,0.7134326371723185,"Comercio, reparación y hostelería"
+2019,Asia,6,14198.1925,74,0.008690382074218933,0.06168441304066754,"Transporte, almacenamiento e información"
+2019,Asia,7,6933.7375,38,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2019,Asia,8,6530.4725,63,0.0014838948043990419,0.02837180599155285,"AAPP, educación y sanidad"
+2019,Asia,9,19984.4125,117,0.01349192815677648,0.0868227948751279,Otros servicios y hogares
+2019,España,0,597181.415,10222,0.7490355725768415,0.03665307459018633,Agricultura y pesca
+2019,España,1,741610.1975,10962,0.828832041030377,0.04551764874633668,"Ind. alimentaria, textil, madera y papel"
+2019,España,2,928048.96,13035,0.8958715906873617,0.05696066036185143,"Ind. extractiva, química, energía y agua"
+2019,España,3,735182.07,10114,0.8831520233789207,0.045123110954612654,"Ind. de maquinaria, equipo y transporte"
+2019,España,4,998887.2225,13746,0.7816687410615889,0.06130848508317451,Construcción
+2019,España,5,3663448.7375,50229,0.7650164341810237,0.22485070107701097,"Comercio, reparación y hostelería"
+2019,España,6,1344407.7525,16247,0.8228805908052707,0.08251542394702163,"Transporte, almacenamiento e información"
+2019,España,7,2241255.795,28477,0.850118024477117,0.13756107234151344,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2019,España,8,4073371.94,60834,0.9255770479319599,0.25001046884620814,"AAPP, educación y sanidad"
+2019,España,9,969411.4025,13677,0.6544715285920928,0.05949935405208422,Otros servicios y hogares
+2019,Resto,0,103.32,2,,,Agricultura y pesca
+2019,Resto,2,773.5825,7,,,"Ind. extractiva, química, energía y agua"
+2019,Resto,3,609.1225000000001,6,,,"Ind. de maquinaria, equipo y transporte"
+2019,Resto,5,813.1025,8,,,"Comercio, reparación y hostelería"
+2019,Resto,6,4619.865,24,,,"Transporte, almacenamiento e información"
+2019,Resto,7,2470.695,23,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2019,Resto,8,7831.5925,68,0.0017795434282772806,0.4221826420375253,"AAPP, educación y sanidad"
+2019,Resto,9,1328.9675,13,,,Otros servicios y hogares
+2019,UE-13 y otros de Europa,0,61578.935,514,0.07723752226347684,0.07946318784801797,Agricultura y pesca
+2019,UE-13 y otros de Europa,1,42752.995,386,0.047781236322618804,0.055169665937716744,"Ind. alimentaria, textil, madera y papel"
+2019,UE-13 y otros de Europa,2,32481.425,283,0.0313552270804142,0.04191494341930901,"Ind. extractiva, química, energía y agua"
+2019,UE-13 y otros de Europa,3,20612.927499999998,188,0.024761687440756,0.02659950078756762,"Ind. de maquinaria, equipo y transporte"
+2019,UE-13 y otros de Europa,4,93429.1225,737,0.0731119819315378,0.120563564662055,Construcción
+2019,UE-13 y otros de Europa,5,211078.7175,1676,0.044078326015706576,0.2723819075373944,"Comercio, reparación y hostelería"
+2019,UE-13 y otros de Europa,6,77322.7975,588,0.047327478714101145,0.09977951035815665,"Transporte, almacenamiento e información"
+2019,UE-13 y otros de Europa,7,74798.8125,531,0.028371513353179882,0.09652248920018144,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2019,UE-13 y otros de Europa,8,46525.1775,460,0.010571741809799093,0.060037396219094714,"AAPP, educación y sanidad"
+2019,UE-13 y otros de Europa,9,114355.72,924,0.07720412889578052,0.14756783403050647,Otros servicios y hogares
+2019,UE-14,0,7243.04,80,0.009084834988706013,0.016035573315985874,Agricultura y pesca
+2019,UE-14,1,18627.9,173,0.020818754150302474,0.04124084033401076,"Ind. alimentaria, textil, madera y papel"
+2019,UE-14,2,14152.1175,162,0.013661434431562154,0.03133177750608815,"Ind. extractiva, química, energía y agua"
+2019,UE-14,3,25919.0975,268,0.03113582925285505,0.05738303091594637,"Ind. de maquinaria, equipo y transporte"
+2019,UE-14,4,19468.6775,209,0.015235009807685355,0.04310226167693877,Construcción
+2019,UE-14,5,119043.885,1035,0.024859233727371314,0.2635546601616574,"Comercio, reparación y hostelería"
+2019,UE-14,6,52183.335,411,0.03194020077252519,0.11553017714456247,"Transporte, almacenamiento e información"
+2019,UE-14,7,89091.4275,692,0.0337927640892709,0.19724205823826602,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2019,UE-14,8,71448.8925,803,0.016235064210256712,0.15818274564682003,"AAPP, educación y sanidad"
+2019,UE-14,9,34507.38,275,0.023296711466428425,0.07639687505972417,Otros servicios y hogares
+2019,África,0,86177.9375,688,0.1080916772314553,0.18075318443403698,Agricultura y pesca
+2019,África,1,34069.165,328,0.03807608856828143,0.07145808130716332,"Ind. alimentaria, textil, madera y papel"
+2019,África,2,19480.55,208,0.018805119199707614,0.040859314450714015,"Ind. extractiva, química, energía y agua"
+2019,África,3,12705.1375,115,0.0152622980732275,0.02664828294129573,"Ind. de maquinaria, equipo y transporte"
+2019,África,4,52892.665,478,0.04139060139188273,0.11093927180553298,Construcción
+2019,África,5,139729.8575,1205,0.02917896359216425,0.2930752050504714,"Comercio, reparación y hostelería"
+2019,África,6,26223.7675,212,0.016050955711474194,0.055002818830316116,"Transporte, almacenamiento e información"
+2019,África,7,40472.2825,324,0.01535131193937629,0.08488824582497055,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2019,África,8,25480.435,313,0.005789823800701635,0.05344372237980854,"AAPP, educación y sanidad"
+2019,África,9,39539.54,339,0.026694036316153396,0.08293187297569037,Otros servicios y hogares
+2020,América Latina,0,45432.8475,390,0.05936342498830576,0.029068472129843394,Agricultura y pesca
+2020,América Latina,1,56269.785,506,0.06519853363916973,0.036002072663941655,"Ind. alimentaria, textil, madera y papel"
+2020,América Latina,2,40318.3575,365,0.039358367076653744,0.02579616105527641,"Ind. extractiva, química, energía y agua"
+2020,América Latina,3,39708.18,348,0.04897450535687058,0.025405762288106745,"Ind. de maquinaria, equipo y transporte"
+2020,América Latina,4,121420.7025,915,0.09759900109744586,0.07768639873622836,Construcción
+2020,América Latina,5,468363.125,3608,0.1059496246929643,0.2996642560365352,"Comercio, reparación y hostelería"
+2020,América Latina,6,125934.7525,874,0.07845579143431149,0.08057454121106927,"Transporte, almacenamiento e información"
+2020,América Latina,7,186159.3375,1352,0.07066718996863673,0.11910694159834159,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2020,América Latina,8,201097.3625,1802,0.045209071243357046,0.1286644663250804,"AAPP, educación y sanidad"
+2020,América Latina,9,278255.1475,2250,0.2006891494627709,0.17803092795557693,Otros servicios y hogares
+2020,Asia,0,641.69,8,,,Agricultura y pesca
+2020,Asia,1,10432.5675,50,0.012087981197931695,0.04575394564376519,"Ind. alimentaria, textil, madera y papel"
+2020,Asia,2,2080.575,17,,,"Ind. extractiva, química, energía y agua"
+2020,Asia,3,4328.8925,25,,,"Ind. de maquinaria, equipo y transporte"
+2020,Asia,4,5707.115,29,,,Construcción
+2020,Asia,5,156636.3725,851,0.03543311587487242,0.6869576519108607,"Comercio, reparación y hostelería"
+2020,Asia,6,10031.789999999999,52,0.00624968095246633,0.04399626212527906,"Transporte, almacenamiento e información"
+2020,Asia,7,13223.48,60,0.005019711531829385,0.05799400628286529,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2020,Asia,8,5842.4025,63,0.001313441347868833,0.02562293188268352,"AAPP, educación y sanidad"
+2020,Asia,9,19089.7125,90,0.013768292157520018,0.0837214490181928,Otros servicios y hogares
+2020,España,0,577490.94,9374,0.7545606754697948,0.0365499242820839,Agricultura y pesca
+2020,España,1,709829.4525,9833,0.8224634133024444,0.04492574851835437,"Ind. alimentaria, textil, madera y papel"
+2020,España,2,917092.775,12044,0.895256561029229,0.05804363179428618,"Ind. extractiva, química, energía y agua"
+2020,España,3,708816.2175,9165,0.8742260068577934,0.0448616199581211,"Ind. de maquinaria, equipo y transporte"
+2020,España,4,963444.4375,12507,0.7744248944111537,0.060977270466996275,Construcción
+2020,España,5,3367696.5425,42814,0.7618152790266495,0.21314456229116036,"Comercio, reparación y hostelería"
+2020,España,6,1333068.35,15116,0.8304850754781271,0.08437110243728244,"Transporte, almacenamiento e información"
+2020,España,7,2227030.775,26229,0.8453941067711701,0.14095079344469133,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2020,España,8,4082975.39,56852,0.9179012742714789,0.25841520795133516,"AAPP, educación y sanidad"
+2020,España,9,912613.57,11606,0.6582147457001956,0.05776013885568885,Otros servicios y hogares
+2020,Resto,0,161.395,4,,,Agricultura y pesca
+2020,Resto,2,1802.2350000000001,13,,,"Ind. extractiva, química, energía y agua"
+2020,Resto,3,793.7674999999999,7,,,"Ind. de maquinaria, equipo y transporte"
+2020,Resto,5,1381.425,17,,,"Comercio, reparación y hostelería"
+2020,Resto,6,2918.8625,19,,,"Transporte, almacenamiento e información"
+2020,Resto,7,6037.545,44,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2020,Resto,8,6976.1,52,0.001568309986665206,0.3074390388877706,"AAPP, educación y sanidad"
+2020,Resto,9,2619.6725,23,,,Otros servicios y hogares
+2020,UE-13 y otros de Europa,0,41457.335,297,0.054168944539246915,0.059196346867984785,Agricultura y pesca
+2020,UE-13 y otros de Europa,1,43419.4575,368,0.05030914833614968,0.06199803405090374,"Ind. alimentaria, textil, madera y papel"
+2020,UE-13 y otros de Europa,2,29418.695,220,0.028718228333734035,0.04200654175246551,"Ind. extractiva, química, energía y agua"
+2020,UE-13 y otros de Europa,3,18122.8175,164,0.02235196936085557,0.025877316787371523,"Ind. de maquinaria, equipo y transporte"
+2020,UE-13 y otros de Europa,4,86666.23,575,0.06966305829832845,0.1237494936136283,Construcción
+2020,UE-13 y otros de Europa,5,189452.71,1298,0.04285658381317915,0.2705168659837814,"Comercio, reparación y hostelería"
+2020,UE-13 y otros de Europa,6,65990.6975,451,0.04111138741996369,0.09422719090048254,"Transporte, almacenamiento e información"
+2020,UE-13 y otros de Europa,7,79498.9375,531,0.030178268756555274,0.11351541723283089,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2020,UE-13 y otros de Europa,8,42576.5375,406,0.00957171040536627,0.060794440411757335,"AAPP, educación y sanidad"
+2020,UE-13 y otros de Europa,9,103732.62,719,0.0748162665323013,0.14811835239879398,Otros servicios y hogares
+2020,UE-14,0,9065.335,79,0.011844939595000352,0.02071774340987708,Agricultura y pesca
+2020,UE-14,1,10968.8,123,0.012709301728828802,0.025067885953939894,"Ind. alimentaria, textil, madera y papel"
+2020,UE-14,2,15377.9325,165,0.015011779986697218,0.035144433130094986,"Ind. extractiva, química, energía y agua"
+2020,UE-14,3,26366.065,233,0.03251886617775224,0.06025650121017488,"Ind. de maquinaria, equipo y transporte"
+2020,UE-14,4,20753.9475,211,0.016682200836622845,0.047430675098830866,Construcción
+2020,UE-14,5,119929.6,921,0.02712958264931154,0.274084816506968,"Comercio, reparación y hostelería"
+2020,UE-14,6,41670.8775,324,0.025960440697453575,0.09523382728927504,"Transporte, almacenamiento e información"
+2020,UE-14,7,79383.11,580,0.03013429994974701,0.18142064292803822,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2020,UE-14,8,85119.51,836,0.01913587500079541,0.1945305018903842,"AAPP, educación y sanidad"
+2020,UE-14,9,28928.645,243,0.020864538220844376,0.06611297258241682,Otros servicios y hogares
+2020,África,0,91084.4575,573,0.11901268923110694,0.20205662638237817,Agricultura y pesca
+2020,África,1,32132.86,257,0.0372316217954757,0.07128172539883948,"Ind. alimentaria, textil, madera y papel"
+2020,África,2,18300.4425,164,0.017864704274726344,0.0405966701053766,"Ind. extractiva, química, energía y agua"
+2020,África,3,12656.935,115,0.0156105651520433,0.028077431173601113,"Ind. de maquinaria, equipo y transporte"
+2020,África,4,46084.875,340,0.037043417416405204,0.10223208904497895,Construcción
+2020,África,5,117161.1225,851,0.02650331824795433,0.2599036301612988,"Comercio, reparación y hostelería"
+2020,África,6,25553.01,189,0.015919208822670897,0.056685357043655585,"Transporte, almacenamiento e información"
+2020,África,7,42977.555,286,0.016314535087838575,0.09533898550653506,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2020,África,8,23576.6825,265,0.005300317744468226,0.05230118351683056,"AAPP, educación y sanidad"
+2020,África,9,41258.847499999996,268,0.029757591501839764,0.09152630166650569,Otros servicios y hogares
+2021,América Latina,0,59744.7525,473,0.07443412636623536,0.03373378900194903,Agricultura y pesca
+2021,América Latina,1,57288.9925,507,0.0683988372912494,0.0323471887364374,"Ind. alimentaria, textil, madera y papel"
+2021,América Latina,2,52526.125,395,0.05020005476061175,0.029657922138684897,"Ind. extractiva, química, energía y agua"
+2021,América Latina,3,42077.4175,312,0.05155066770726672,0.02375824929046141,"Ind. de maquinaria, equipo y transporte"
+2021,América Latina,4,152211.22,881,0.1178526006705729,0.08594329986067385,Construcción
+2021,América Latina,5,476908.615,3204,0.10779620396354363,0.26927778454888973,"Comercio, reparación y hostelería"
+2021,América Latina,6,142924.52,909,0.08440208104194274,0.08069973343491285,"Transporte, almacenamiento e información"
+2021,América Latina,7,227683.065,1448,0.08190797711207222,0.12855710589858158,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2021,América Latina,8,229866.6475,1786,0.049135695360188164,0.12979002608388734,"AAPP, educación y sanidad"
+2021,América Latina,9,329834.2225,2284,0.23496319620740075,0.18623490100552192,Otros servicios y hogares
+2021,Asia,0,4059.14,31,,,Agricultura y pesca
+2021,Asia,1,10317.9,55,0.012318812611120404,0.0465027250193936,"Ind. alimentaria, textil, madera y papel"
+2021,Asia,2,3330.7325,26,,,"Ind. extractiva, química, energía y agua"
+2021,Asia,3,2219.0025,16,,,"Ind. de maquinaria, equipo y transporte"
+2021,Asia,4,10559.795,37,,,Construcción
+2021,Asia,5,147696.9125,720,0.03338410337719661,0.665669264889264,"Comercio, reparación y hostelería"
+2021,Asia,6,7897.465,32,,,"Transporte, almacenamiento e información"
+2021,Asia,7,8592.17,42,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2021,Asia,8,6588.1875,51,0.0014082737861124445,0.029692928957317493,"AAPP, educación y sanidad"
+2021,Asia,9,20616.015,88,0.014686180047492546,0.09291627914020234,Otros servicios y hogares
+2021,España,0,579783.9175,8780,0.7223347252180177,0.035775321502027356,Agricultura y pesca
+2021,España,1,699241.2825,9011,0.8348425870649071,0.04314638770387665,"Ind. alimentaria, textil, madera y papel"
+2021,España,2,928805.4275,11049,0.8876741492438934,0.05731154621349162,"Ind. extractiva, química, energía y agua"
+2021,España,3,719963.5025,8272,0.8820550662059378,0.04442504352781254,"Ind. de maquinaria, equipo y transporte"
+2021,España,4,960852.615,11782,0.7439594764359074,0.059289004368922864,Construcción
+2021,España,5,3406009.09,39115,0.7698641605946323,0.21016635086911947,"Comercio, reparación y hostelería"
+2021,España,6,1394441.1075,14099,0.8234677392194942,0.08604339898140688,"Transporte, almacenamiento e información"
+2021,España,7,2325997.415,24506,0.8367672976932173,0.14352468708225172,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2021,España,8,4290358.855,53138,0.917095924867333,0.26473477922349403,"AAPP, educación y sanidad"
+2021,España,9,900799.9575,10535,0.6417006566311984,0.05558348052759687,Otros servicios y hogares
+2021,Resto,0,289.4825,5,,,Agricultura y pesca
+2021,Resto,1,487.5125,6,,,"Ind. alimentaria, textil, madera y papel"
+2021,Resto,2,571.0825,11,,,"Ind. extractiva, química, energía y agua"
+2021,Resto,3,278.075,2,,,"Ind. de maquinaria, equipo y transporte"
+2021,Resto,4,184.805,2,,,Construcción
+2021,Resto,5,4742.685,39,,,"Comercio, reparación y hostelería"
+2021,Resto,6,3014.8975,20,,,"Transporte, almacenamiento e información"
+2021,Resto,7,5305.6725,47,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2021,Resto,8,7823.4775,56,0.0016723261563959012,0.32398269823472714,"AAPP, educación y sanidad"
+2021,Resto,9,1450.135,12,,,Otros servicios y hogares
+2021,UE-13 y otros de Europa,0,42044.145,280,0.05238149077427884,0.05863437103416555,Agricultura y pesca
+2021,UE-13 y otros de Europa,1,34652.32,294,0.04137231768291802,0.048325801085374334,"Ind. alimentaria, textil, madera y papel"
+2021,UE-13 y otros de Europa,2,29453.0725,209,0.028148770775842838,0.04107497919296915,"Ind. extractiva, química, energía y agua"
+2021,UE-13 y otros de Europa,3,18409.0,139,0.022553576198517243,0.02567301907002637,"Ind. de maquinaria, equipo y transporte"
+2021,UE-13 y otros de Europa,4,87003.415,483,0.0673641451988305,0.12133414810431951,Construcción
+2021,UE-13 y otros de Europa,5,172597.4925,1073,0.03901241017658318,0.2407028473242019,"Comercio, reparación y hostelería"
+2021,UE-13 y otros de Europa,6,82912.1775,509,0.04896262953843709,0.11562854658563264,"Transporte, almacenamiento e información"
+2021,UE-13 y otros de Europa,7,101302.9125,661,0.03644327538561665,0.14127609345764097,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2021,UE-13 y otros de Europa,8,59046.6525,498,0.012621658517375352,0.08234590883012222,"AAPP, educación y sanidad"
+2021,UE-13 y otros de Europa,9,89635.11,582,0.06385314349241596,0.12500428531554736,Otros servicios y hogares
+2021,UE-14,0,5471.41,60,0.0068166593098110805,0.014985863953821416,Agricultura y pesca
+2021,UE-14,1,11154.735,131,0.0133179319620956,0.030552150387364526,"Ind. alimentaria, textil, madera y papel"
+2021,UE-14,2,17852.295,169,0.017061722839874352,0.048896365677857496,"Ind. extractiva, química, energía y agua"
+2021,UE-14,3,23226.6275,176,0.028455837533588248,0.06361634017942125,"Ind. de maquinaria, equipo y transporte"
+2021,UE-14,4,26019.435,189,0.020146071247106014,0.07126567248027463,Construcción
+2021,UE-14,5,104851.3225,743,0.023699665282954245,0.28718148600877186,"Comercio, reparación y hostelería"
+2021,UE-14,6,31240.4625,219,0.01844861922721709,0.08556575377817778,"Transporte, almacenamiento e información"
+2021,UE-14,7,66500.24,447,0.02392316765354204,0.18214017036494673,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2021,UE-14,8,54176.99,582,0.01158073215546401,0.14838752745042746,"AAPP, educación y sanidad"
+2021,UE-14,9,24611.225,188,0.017532237997467004,0.06740866971893689,Otros servicios y hogares
+2021,África,0,111259.8525,597,0.13861518499844327,0.23769009210738276,Agricultura y pesca
+2021,África,1,24429.865,189,0.029167459371574545,0.0521907654157723,"Ind. alimentaria, textil, madera y papel"
+2021,África,2,13797.275,131,0.013186275601849925,0.029475821618412532,"Ind. extractiva, química, energía y agua"
+2021,África,3,10060.565,71,0.012325586361433844,0.021492897642501473,"Ind. de maquinaria, equipo y transporte"
+2021,África,4,54707.63,365,0.04235848363887665,0.11687469757949406,Construcción
+2021,África,5,111362.8,743,0.025171462047820874,0.23791002409729103,"Comercio, reparación y hostelería"
+2021,África,6,30946.1,175,0.018274787560119594,0.06611173027902655,"Transporte, almacenamiento e información"
+2021,África,7,44360.78,235,0.015958594693521323,0.09477019470392829,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2021,África,8,30339.9525,241,0.006485389157131111,0.06481678648871675,"AAPP, educación y sanidad"
+2021,África,9,36823.065,237,0.0262315565103402,0.07866699006747419,Otros servicios y hogares
+2022,América Latina,0,50242.705,427,0.06484591866577104,0.02566968809809797,Agricultura y pesca
+2022,América Latina,1,68028.16,586,0.07688244042157469,0.03475652135145798,"Ind. alimentaria, textil, madera y papel"
+2022,América Latina,2,54094.13,373,0.05066148413685172,0.02763743403222347,"Ind. extractiva, química, energía y agua"
+2022,América Latina,3,43532.534999999996,336,0.05317044679445029,0.022241370076900382,"Ind. de maquinaria, equipo y transporte"
+2022,América Latina,4,159321.655,976,0.12060432844680685,0.0813996219177047,Construcción
+2022,América Latina,5,551067.385,3790,0.11912009167446383,0.2815478962365675,"Comercio, reparación y hostelería"
+2022,América Latina,6,182056.25,1110,0.0989731507577421,0.09301503877646215,"Transporte, almacenamiento e información"
+2022,América Latina,7,262395.8175,1613,0.0938661334398631,0.13406162732421428,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2022,América Latina,8,238073.8325,1799,0.0495738431324758,0.1216351911107059,"AAPP, educación y sanidad"
+2022,América Latina,9,348465.11,2380,0.2386757484747174,0.1780356110756656,Otros servicios y hogares
+2022,Asia,0,4072.6925,29,,,Agricultura y pesca
+2022,Asia,1,10359.475,56,0.011707823928889043,0.04441047423530377,"Ind. alimentaria, textil, madera y papel"
+2022,Asia,2,3119.495,19,,,"Ind. extractiva, química, energía y agua"
+2022,Asia,3,3047.1025,23,,,"Ind. de maquinaria, equipo y transporte"
+2022,Asia,4,9485.227499999999,66,0.007180188360475445,0.04066262542307836,Construcción
+2022,Asia,5,149776.0525,779,0.032375962704523524,0.6420813333317329,"Comercio, reparación y hostelería"
+2022,Asia,6,11007.6225,47,,,"Transporte, almacenamiento e información"
+2022,Asia,7,15005.9625,62,0.0053680416549268415,0.06432969923496938,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2022,Asia,8,7348.4775,47,,,"AAPP, educación y sanidad"
+2022,Asia,9,20044.3725,103,0.013729080679392961,0.08592907347853838,Otros servicios y hogares
+2022,España,0,556071.695,8034,0.717695830793892,0.033728109726210626,Agricultura y pesca
+2022,España,1,730300.95,8848,0.8253540780493606,0.04429585392717365,"Ind. alimentaria, textil, madera y papel"
+2022,España,2,945034.0225,10369,0.8850650918994154,0.057320326663780646,"Ind. extractiva, química, energía y agua"
+2022,España,3,716252.2925,7823,0.8748274000072429,0.04344374319050695,"Ind. de maquinaria, equipo y transporte"
+2022,España,4,960980.7425,11079,0.7274493671279421,0.05828756295142007,Construcción
+2022,España,5,3481311.835,38389,0.7525289941312638,0.21115634659670218,"Comercio, reparación y hostelería"
+2022,España,6,1475837.0525,14197,0.8023247929743925,0.08951578455135586,"Transporte, almacenamiento e información"
+2022,España,7,2292864.755,23052,0.8202201967353728,0.1390719843131038,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2022,España,8,4401697.74,51251,0.9165605097709899,0.26698166026295106,"AAPP, educación y sanidad"
+2022,España,9,926540.695,10265,0.6346196147769567,0.05619862781679519,Otros servicios y hogares
+2022,Resto,0,850.64,9,,,Agricultura y pesca
+2022,Resto,1,381.07000000000005,4,,,"Ind. alimentaria, textil, madera y papel"
+2022,Resto,2,123.4975,2,,,"Ind. extractiva, química, energía y agua"
+2022,Resto,3,174.5375,4,,,"Ind. de maquinaria, equipo y transporte"
+2022,Resto,5,5539.43,45,,,"Comercio, reparación y hostelería"
+2022,Resto,6,4046.43,19,,,"Transporte, almacenamiento e información"
+2022,Resto,7,4830.6,30,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2022,Resto,8,14572.4,89,0.003034394263652182,0.45357574837010417,"AAPP, educación y sanidad"
+2022,Resto,9,1609.2150000000001,12,,,Otros servicios y hogares
+2022,UE-13 y otros de Europa,0,44777.235,342,0.05779189115888796,0.05960650905067348,Agricultura y pesca
+2022,UE-13 y otros de Europa,1,31298.9425,260,0.03537269098582913,0.041664490882537944,"Ind. alimentaria, textil, madera y papel"
+2022,UE-13 y otros de Europa,2,24745.815,191,0.023175522262322498,0.03294110602773466,"Ind. extractiva, química, energía y agua"
+2022,UE-13 y otros de Europa,3,18475.0225,156,0.022565311229004285,0.02459355955895102,"Ind. de maquinaria, equipo y transporte"
+2022,UE-13 y otros de Europa,4,107783.115,574,0.08159035381900819,0.14347860513846558,Construcción
+2022,UE-13 y otros de Europa,5,184482.58,1273,0.039878211703531695,0.24557931222107826,"Comercio, reparación y hostelería"
+2022,UE-13 y otros de Europa,6,89424.9875,581,0.04861504490698179,0.1190406537334231,"Transporte, almacenamiento e información"
+2022,UE-13 y otros de Europa,7,96034.9525,585,0.034354319181386775,0.1278396994672013,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2022,UE-13 y otros de Europa,8,63717.347499999996,531,0.013267790737910892,0.08481918658987446,"AAPP, educación y sanidad"
+2022,UE-13 y otros de Europa,9,90473.85,554,0.06196865409607095,0.12043687733006013,Otros servicios y hogares
+2022,UE-14,0,4216.3775,55,0.0054418820091232546,0.01106191972384931,Agricultura y pesca
+2022,UE-14,1,8602.765,105,0.009722467395462524,0.022569870898215473,"Ind. alimentaria, textil, madera y papel"
+2022,UE-14,2,18238.9575,145,0.017081569775851145,0.04785100093900495,"Ind. extractiva, química, energía y agua"
+2022,UE-14,3,22878.6475,168,0.02794387943701724,0.060023506442496134,"Ind. de maquinaria, equipo y transporte"
+2022,UE-14,4,24768.9975,169,0.018749794620123286,0.06498295325435739,Construcción
+2022,UE-14,5,105677.4275,738,0.02284349463309556,0.2772510809641465,"Comercio, reparación y hostelería"
+2022,UE-14,6,40902.09,273,0.022236032654065627,0.10730909082919156,"Transporte, almacenamiento e información"
+2022,UE-14,7,76628.2625,525,0.02741201739273095,0.20103885108794278,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2022,UE-14,8,50624.0625,556,0.010541390906972738,0.13281526985430747,"AAPP, educación y sanidad"
+2022,UE-14,9,28623.875,222,0.019605477259607863,0.07509645600648832,Otros servicios y hogares
+2022,África,0,114570.0,715,0.1478701614799081,0.20882386832208807,Agricultura y pesca
+2022,África,1,35862.1525,279,0.040529830631471954,0.0653650467959033,"Ind. alimentaria, textil, madera y papel"
+2022,África,2,22400.6025,165,0.020979129680238337,0.040829016904909116,"Ind. extractiva, química, energía y agua"
+2022,África,3,14375.4125,79,0.017558065604944113,0.026201704171909743,"Ind. de maquinaria, equipo y transporte"
+2022,África,4,58687.9325,411,0.044425967625644054,0.10696902407677047,Construcción
+2022,África,5,148295.0625,1015,0.03205582823572537,0.2702936947221421,"Comercio, reparación y hostelería"
+2022,África,6,36176.455,224,0.01966698608037721,0.06593791808745697,"Transporte, almacenamiento e información"
+2022,África,7,47665.5175,274,0.01705125435596979,0.08687874443505442,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2022,África,8,26374.375,237,0.005491906083240339,0.04807191247339942,"AAPP, educación y sanidad"
+2022,África,9,44236.67,291,0.030299217968418925,0.08062907001036627,Otros servicios y hogares
+2023,América Latina,0,51203.47,450,0.0673259322165586,0.02239757187931248,Agricultura y pesca
+2023,América Latina,1,73669.7225,627,0.08318183059442077,0.032224825876503174,"Ind. alimentaria, textil, madera y papel"
+2023,América Latina,2,56469.605,397,0.05352051072648173,0.024701100081378925,"Ind. extractiva, química, energía y agua"
+2023,América Latina,3,58674.4825,405,0.06743621423189865,0.0256655640579674,"Ind. de maquinaria, equipo y transporte"
+2023,América Latina,4,217474.415,1244,0.1566108832646773,0.09512829583373807,Construcción
+2023,América Latina,5,665789.15,4411,0.136479336133438,0.2912314408299156,"Comercio, reparación y hostelería"
+2023,América Latina,6,213688.9125,1241,0.11084679165727496,0.09347243023824098,"Transporte, almacenamiento e información"
+2023,América Latina,7,290296.605,1692,0.09878089021620547,0.1269823915607259,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2023,América Latina,8,249162.1325,1888,0.05074931206269227,0.10898923007115592,"AAPP, educación y sanidad"
+2023,América Latina,9,409688.5125,2604,0.26912438522268295,0.17920714957106146,Otros servicios y hogares
+2023,Asia,0,3811.99,24,,,Agricultura y pesca
+2023,Asia,1,13489.96,53,0.015231760475893096,0.04654340247685642,"Ind. alimentaria, textil, madera y papel"
+2023,Asia,2,1688.7450000000001,8,,,"Ind. extractiva, química, energía y agua"
+2023,Asia,3,3057.3725,22,,,"Ind. de maquinaria, equipo y transporte"
+2023,Asia,4,10039.24,56,0.007229605577769131,0.03463764072552892,Construcción
+2023,Asia,5,180528.305,845,0.037006285277696116,0.6228633411870526,"Comercio, reparación y hostelería"
+2023,Asia,6,16216.125,61,0.00841178612560597,0.05594928617208749,"Transporte, almacenamiento e información"
+2023,Asia,7,20612.61,88,0.007013970988325747,0.07111815033761965,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2023,Asia,8,10847.84,64,0.002209486697847859,0.03742749297437073,"AAPP, educación y sanidad"
+2023,Asia,9,29543.95,127,0.019407420853177287,0.10193328635563949,Otros servicios y hogares
+2023,España,0,551135.5025,7775,0.724671813911322,0.03305635187432001,Agricultura y pesca
+2023,España,1,705581.3925,8649,0.7966848505708775,0.04231980462273467,"Ind. alimentaria, textil, madera y papel"
+2023,España,2,921568.685,9946,0.8734402638504761,0.05527442632443077,"Ind. extractiva, química, energía y agua"
+2023,España,3,747838.3150000001,7874,0.8595113697195729,0.04485431690319854,"Ind. de maquinaria, equipo y transporte"
+2023,España,4,951779.0725,10698,0.6854091834989432,0.0570864039504948,Construcción
+2023,España,5,3512997.2125,37164,0.7201251738641553,0.21070475674882758,"Comercio, reparación y hostelería"
+2023,España,6,1513880.565,14299,0.7852948551205374,0.09080048087146117,"Transporte, almacenamiento e información"
+2023,España,7,2403164.0775,22957,0.8177384193351355,0.14413848680990327,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2023,España,8,4457091.855,49993,0.9078199129696364,0.26733025912270225,"AAPP, educación y sanidad"
+2023,España,9,907568.4725,9702,0.5961817326011843,0.05443471277192695,Otros servicios y hogares
+2023,Resto,1,567.3050000000001,4,,,"Ind. alimentaria, textil, madera y papel"
+2023,Resto,2,658.9175,4,,,"Ind. extractiva, química, energía y agua"
+2023,Resto,3,237.1325,5,,,"Ind. de maquinaria, equipo y transporte"
+2023,Resto,4,174.67499999999998,3,,,Construcción
+2023,Resto,5,2444.5,25,,,"Comercio, reparación y hostelería"
+2023,Resto,6,3099.1525,21,,,"Transporte, almacenamiento e información"
+2023,Resto,7,3502.3975,18,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2023,Resto,8,11677.34,87,0.0023784391543613032,0.4528181457022209,"AAPP, educación y sanidad"
+2023,Resto,9,3426.725,21,,,Otros servicios y hogares
+2023,UE-13 y otros de Europa,0,44709.325,320,0.058786972531316505,0.052703571354475114,Agricultura y pesca
+2023,UE-13 y otros de Europa,1,40212.5275,341,0.045404700014697166,0.04740272443030716,"Ind. alimentaria, textil, madera y papel"
+2023,UE-13 y otros de Europa,2,33300.3725,231,0.03156127873715581,0.039254642251573935,"Ind. extractiva, química, energía y agua"
+2023,UE-13 y otros de Europa,3,24373.0925,170,0.028012672925132015,0.02873112085013523,"Ind. de maquinaria, equipo y transporte"
+2023,UE-13 y otros de Europa,4,107261.96,615,0.07724306464418118,0.1264409239567105,Construcción
+2023,UE-13 y otros de Europa,5,218910.3175,1420,0.04487416895448076,0.2580525547767061,"Comercio, reparación y hostelería"
+2023,UE-13 y otros de Europa,6,98068.2325,620,0.05087090766173795,0.11560331293686509,"Transporte, almacenamiento e información"
+2023,UE-13 y otros de Europa,7,97448.22,573,0.033159264544566885,0.11487243916423676,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2023,UE-13 y otros de Europa,8,81987.88,573,0.01669928116977634,0.09664771462736563,"AAPP, educación y sanidad"
+2023,UE-13 y otros de Europa,9,102044.8725,570,0.06703327708435458,0.12029099565162447,Otros servicios y hogares
+2023,UE-14,0,6525.17,57,0.00857975354251424,0.0165127971349816,Agricultura y pesca
+2023,UE-14,1,10642.182499999999,103,0.012016282834103376,0.026931436375749802,"Ind. alimentaria, textil, madera y papel"
+2023,UE-14,2,16990.9075,149,0.016103566637422184,0.04299771633332732,"Ind. extractiva, química, energía y agua"
+2023,UE-14,3,20477.7425,148,0.02353563885656181,0.05182160889063289,"Ind. de maquinaria, equipo y transporte"
+2023,UE-14,4,19351.5,189,0.01393568759569443,0.04897150476655727,Construcción
+2023,UE-14,5,110480.0275,822,0.02264717111897058,0.2795841765922863,"Comercio, reparación y hostelería"
+2023,UE-14,6,46835.8425,311,0.024295143884409273,0.11852423244887866,"Transporte, almacenamiento e información"
+2023,UE-14,7,72860.8525,498,0.02479278003220754,0.18438392814506244,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2023,UE-14,8,61319.49,616,0.012489546073118226,0.1551769990345896,"AAPP, educación y sanidad"
+2023,UE-14,9,29674.655,251,0.019493280968111634,0.07509560027793413,Otros servicios y hogares
+2023,África,0,103145.7125,685,0.1356232545998082,0.16662682426498543,Agricultura y pesca
+2023,África,1,41483.715,304,0.04684002106234663,0.06701490078090971,"Ind. alimentaria, textil, madera y papel"
+2023,África,2,24424.9,170,0.023149322940070924,0.039457224361020754,"Ind. extractiva, química, energía y agua"
+2023,África,3,15415.6525,78,0.017717638063778476,0.024903228236923404,"Ind. de maquinaria, equipo y transporte"
+2023,África,4,82548.1425,508,0.0594457858814493,0.13335246323252142,Construcción
+2023,África,5,187165.175,1158,0.03836676946642754,0.30235613257555655,"Comercio, reparación y hostelería"
+2023,África,6,35997.345,268,0.01867289301418504,0.05815193994923495,"Transporte, almacenamiento e información"
+2023,África,7,50908.4025,286,0.01732289400502944,0.0822400197873338,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2023,África,8,37578.685,283,0.007654021872567707,0.06070651692482364,"AAPP, educación y sanidad"
+2023,África,9,40354.525,255,0.026508887606601833,0.06519074988669027,Otros servicios y hogares
+2024,América Latina,0,54175.385,488,0.0720331337828047,0.02058863695662972,Agricultura y pesca
+2024,América Latina,1,90002.79,691,0.10108140668364246,0.034204367322793985,"Ind. alimentaria, textil, madera y papel"
+2024,América Latina,2,67661.21,452,0.06205532394123787,0.02571374598881548,"Ind. extractiva, química, energía y agua"
+2024,América Latina,3,74952.32,476,0.08272051437345714,0.02848463569824445,"Ind. de maquinaria, equipo y transporte"
+2024,América Latina,4,247121.61,1295,0.1688163150450969,0.0939152922019444,Construcción
+2024,América Latina,5,780689.5475,4843,0.15675095802945088,0.29669071422959026,"Comercio, reparación y hostelería"
+2024,América Latina,6,273016.0675,1513,0.13394791110088305,0.10375613753523329,"Transporte, almacenamiento e información"
+2024,América Latina,7,333774.0275,1806,0.11206586575077376,0.1268463948664074,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2024,América Latina,8,301356.9825,2103,0.060076478545588265,0.114526726612795,"AAPP, educación y sanidad"
+2024,América Latina,9,408574.5675,2489,0.26567748476520575,0.15527334858754588,Otros servicios y hogares
+2024,Asia,0,3819.8224999999998,23,,,Agricultura y pesca
+2024,Asia,1,7178.73,36,,,"Ind. alimentaria, textil, madera y papel"
+2024,Asia,2,3339.52,12,,,"Ind. extractiva, química, energía y agua"
+2024,Asia,3,5550.6825,23,,,"Ind. de maquinaria, equipo y transporte"
+2024,Asia,4,6906.9,28,,,Construcción
+2024,Asia,5,199893.475,821,0.040135664439757454,0.6752330037372023,"Comercio, reparación y hostelería"
+2024,Asia,6,15960.575,56,0.007830622207680053,0.05391425107109123,"Transporte, almacenamiento e información"
+2024,Asia,7,15667.6025,53,0.005260455558967923,0.05292460045249351,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2024,Asia,8,13928.775,73,0.00277674585639915,0.04705090339556931,"AAPP, educación y sanidad"
+2024,Asia,9,23790.21,98,0.015469693068538938,0.0803624778539611,Otros servicios y hogares
+2024,España,0,531681.555,7235,0.7069389277282411,0.031681700348166406,Agricultura y pesca
+2024,España,1,697263.63,8116,0.783091152504748,0.041548361385857685,"Ind. alimentaria, textil, madera y papel"
+2024,España,2,923716.715,9839,0.8471846716791067,0.055042188121840384,"Ind. extractiva, química, energía y agua"
+2024,España,3,759054.7525,7878,0.8377245636214755,0.04523035450525759,"Ind. de maquinaria, equipo y transporte"
+2024,España,4,991325.765,10639,0.6772048897567546,0.059070858371505525,Construcción
+2024,España,5,3501803.5625,35480,0.7031105578531126,0.20866454760738615,"Comercio, reparación y hostelería"
+2024,España,6,1549174.125,13866,0.760060167430579,0.09231177939844629,"Transporte, almacenamiento e información"
+2024,España,7,2390718.495,22250,0.8026925879023403,0.14245750348704378,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2024,España,8,4497187.71,48581,0.896528757137055,0.2679772358055127,"AAPP, educación y sanidad"
+2024,España,9,940050.325,9540,0.6112720315091912,0.05601547096898338,Otros servicios y hogares
+2024,Resto,0,81.24000000000001,2,,,Agricultura y pesca
+2024,Resto,1,624.9575,5,,,"Ind. alimentaria, textil, madera y papel"
+2024,Resto,2,831.61,4,,,"Ind. extractiva, química, energía y agua"
+2024,Resto,3,244.4475,5,,,"Ind. de maquinaria, equipo y transporte"
+2024,Resto,4,329.93,3,,,Construcción
+2024,Resto,5,3789.4775,25,,,"Comercio, reparación y hostelería"
+2024,Resto,6,3748.465,18,,,"Transporte, almacenamiento e información"
+2024,Resto,7,3335.2,17,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2024,Resto,8,13397.1075,91,0.002670756239393556,0.4720050275865471,"AAPP, educación y sanidad"
+2024,Resto,9,2000.965,11,,,Otros servicios y hogares
+2024,UE-13 y otros de Europa,0,50311.4075,367,0.06689547932605747,0.05665906585333845,Agricultura y pesca
+2024,UE-13 y otros de Europa,1,45760.3625,342,0.05139309361246915,0.05153382743983339,"Ind. alimentaria, textil, madera y papel"
+2024,UE-13 y otros de Europa,2,35063.2325,255,0.032158163461966455,0.0394870685986755,"Ind. extractiva, química, energía y agua"
+2024,UE-13 y otros de Europa,3,33520.8575,212,0.03699501996254897,0.037750096189475,"Ind. de maquinaria, equipo y transporte"
+2024,UE-13 y otros de Europa,4,107969.435,603,0.07375721675737348,0.12159165548713272,Construcción
+2024,UE-13 y otros de Europa,5,216224.285,1356,0.043414650460634,0.24350473603637549,"Comercio, reparación y hostelería"
+2024,UE-13 y otros de Europa,6,108319.0375,658,0.05314379090740957,0.12198536641779972,"Transporte, almacenamiento e información"
+2024,UE-13 y otros de Europa,7,105488.045,623,0.03541800174754934,0.1187971950177488,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2024,UE-13 y otros de Europa,8,83208.735,616,0.016587927518928618,0.0937069628977879,"AAPP, educación y sanidad"
+2024,UE-13 y otros de Europa,9,102102.075,553,0.06639234214035701,0.11498402606183301,Otros servicios y hogares
+2024,UE-14,0,8733.6025,73,0.011612446451249725,0.02156700910358613,Agricultura y pesca
+2024,UE-14,1,13859.8,141,0.015565829463219393,0.034225788587685664,"Ind. alimentaria, textil, madera y papel"
+2024,UE-14,2,23964.12,193,0.021978637827592754,0.0591776868937452,"Ind. extractiva, química, energía y agua"
+2024,UE-14,3,18570.1075,145,0.020494747118840268,0.04585755734899464,"Ind. de maquinaria, equipo y transporte"
+2024,UE-14,4,23640.3725,201,0.016149460064392773,0.05837821550954113,Construcción
+2024,UE-14,5,102451.39,742,0.02057072953695323,0.252996407931899,"Comercio, reparación y hostelería"
+2024,UE-14,6,50070.36,327,0.024565660883930248,0.12364518650119864,"Transporte, almacenamiento e información"
+2024,UE-14,7,79614.5725,518,0.0267308875421418,0.1966025142414734,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2024,UE-14,8,60562.8575,561,0.012073399391893199,0.14955566148581748,"AAPP, educación y sanidad"
+2024,UE-14,9,23484.7725,175,0.015271080934529955,0.057993972396058684,Otros servicios y hogares
+2024,África,0,103286.785,763,0.13733304898342275,0.16572238349530496,Agricultura y pesca
+2024,África,1,35708.795,237,0.04010425931882577,0.057294324914317234,"Ind. alimentaria, textil, madera y papel"
+2024,África,2,35760.5,208,0.03279766075422885,0.05737728495454528,"Ind. extractiva, química, energía y agua"
+2024,África,3,14197.91,91,0.01566940714080699,0.022780372976579966,"Ind. de maquinaria, equipo y transporte"
+2024,África,4,86555.0825,534,0.05912841890304274,0.13887657143682766,Construcción
+2024,África,5,175593.405,1069,0.03525656843433448,0.2817374710874813,"Comercio, reparación y hostelería"
+2024,África,6,37937.015,254,0.018612765025827156,0.06086947665664234,"Transporte, almacenamiento e información"
+2024,África,7,49775.76,280,0.016712395747457417,0.07986459823965147,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2024,África,8,46580.3175,318,0.009285935310742103,0.07473754982370749,"AAPP, educación y sanidad"
+2024,África,9,37856.2975,263,0.0246162309217236,0.060739966414942184,Otros servicios y hogares
+2025,América Latina,0,59896.465,471,0.07843270294620243,0.021247591105075226,Agricultura y pesca
+2025,América Latina,1,111918.6075,840,0.12047881656896713,0.039701855680621644,"Ind. alimentaria, textil, madera y papel"
+2025,América Latina,2,84688.7075,527,0.07434072534340604,0.03004235772807824,"Ind. extractiva, química, energía y agua"
+2025,América Latina,3,78996.665,484,0.08427231321829377,0.028023170258622228,"Ind. de maquinaria, equipo y transporte"
+2025,América Latina,4,274584.695,1403,0.17946685669993812,0.09740580388294691,Construcción
+2025,América Latina,5,790140.5075,4770,0.1564807683369918,0.2802933765609811,"Comercio, reparación y hostelería"
+2025,América Latina,6,283008.4275,1517,0.13455995318423014,0.10039402737390807,"Transporte, almacenamiento e información"
+2025,América Latina,7,380820.9225,1982,0.121538673097522,0.13509189975631353,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2025,América Latina,8,323289.995,2215,0.06348742817942232,0.11468345622937538,"AAPP, educación y sanidad"
+2025,América Latina,9,431631.7425,2507,0.2796042560184872,0.1531164614240777,Otros servicios y hogares
+2025,Asia,0,7016.695,37,,,Agricultura y pesca
+2025,Asia,1,2147.2875,15,,,"Ind. alimentaria, textil, madera y papel"
+2025,Asia,2,3018.975,23,,,"Ind. extractiva, química, energía y agua"
+2025,Asia,3,4000.3875,13,,,"Ind. de maquinaria, equipo y transporte"
+2025,Asia,4,8391.0125,37,,,Construcción
+2025,Asia,5,205776.63,771,0.04075235336317304,0.6781431314416188,"Comercio, reparación y hostelería"
+2025,Asia,6,21432.26,76,0.010190240367425978,0.07063066350280373,"Transporte, almacenamiento e información"
+2025,Asia,7,18612.2175,63,0.0059400733644104815,0.06133712782895947,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2025,Asia,8,15590.575,91,0.0030616645299784088,0.051379213234639017,"AAPP, educación y sanidad"
+2025,Asia,9,17455.255,75,0.011307239730840645,0.05752432278540072,Otros servicios y hogares
+2025,España,0,516576.4875,6491,0.6764420937542834,0.03042826005610529,Agricultura y pesca
+2025,España,1,703142.06,7762,0.7569225990295285,0.04141766026094169,"Ind. alimentaria, textil, madera y papel"
+2025,España,2,965091.365,9698,0.8471683441001602,0.056847440297254394,"Ind. extractiva, química, energía y agua"
+2025,España,3,788879.445,7519,0.8415633201795767,0.04646790840509559,"Ind. de maquinaria, equipo y transporte"
+2025,España,4,1010571.34,10075,0.6605031713834029,0.059526378538022014,Construcción
+2025,España,5,3537689.555,33734,0.7006100490350453,0.20838296047554314,"Comercio, reparación y hostelería"
+2025,España,6,1552815.145,13131,0.738305693087403,0.09146653824641766,"Transporte, almacenamiento e información"
+2025,España,7,2449128.9175,21689,0.7816374082695534,0.14426272471918813,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2025,España,8,4516572.6325,46380,0.8869608866893272,0.26604278349776433,"AAPP, educación y sanidad"
+2025,España,9,936398.8525,9054,0.6065844531576072,0.0551573455036677,Otros servicios y hogares
+2025,Resto,0,551.9175,9,,,Agricultura y pesca
+2025,Resto,1,515.91,3,,,"Ind. alimentaria, textil, madera y papel"
+2025,Resto,2,151.2725,1,,,"Ind. extractiva, química, energía y agua"
+2025,Resto,3,483.31750000000005,4,,,"Ind. de maquinaria, equipo y transporte"
+2025,Resto,4,604.2525,4,,,Construcción
+2025,Resto,5,7179.6475,45,,,"Comercio, reparación y hostelería"
+2025,Resto,6,3496.5425,26,,,"Transporte, almacenamiento e información"
+2025,Resto,7,7904.8975,35,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2025,Resto,8,10174.115,81,0.001997984488668396,0.3101757942753488,"AAPP, educación y sanidad"
+2025,Resto,9,1739.2525,12,,,Otros servicios y hogares
+2025,UE-13 y otros de Europa,0,52388.3525,357,0.06860104497775356,0.0565119447654579,Agricultura y pesca
+2025,UE-13 y otros de Europa,1,46914.155,357,0.05050243208872208,0.050606862204306394,"Ind. alimentaria, textil, madera y papel"
+2025,UE-13 y otros de Europa,2,36586.3025,236,0.03211587879627598,0.0394660837263843,"Ind. extractiva, química, energía y agua"
+2025,UE-13 y otros de Europa,3,29211.232500000002,194,0.031162051394605116,0.031510507179452696,"Ind. de maquinaria, equipo y transporte"
+2025,UE-13 y otros de Europa,4,103380.0,554,0.06756852797509198,0.11151724707993131,Construcción
+2025,UE-13 y otros de Europa,5,192843.5975,1191,0.03819107363720318,0.20802270371629256,"Comercio, reparación y hostelería"
+2025,UE-13 y otros de Europa,6,136367.8525,719,0.0648378283654963,0.14710163959181785,"Transporte, almacenamiento e información"
+2025,UE-13 y otros de Europa,7,127957.4625,666,0.04083751518451807,0.1380292509318393,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2025,UE-13 y otros de Europa,8,109997.84,750,0.021601287002066323,0.11865599053529456,"AAPP, educación y sanidad"
+2025,UE-13 y otros de Europa,9,91384.6975,497,0.059197570150814394,0.09857777026922307,Otros servicios y hogares
+2025,UE-14,0,5789.61,59,0.0075813282353868975,0.01364472239524279,Agricultura y pesca
+2025,UE-14,1,12339.805,116,0.013283627595990447,0.029081961243750263,"Ind. alimentaria, textil, madera y papel"
+2025,UE-14,2,16153.055,145,0.014179338198211745,0.03806887705909181,"Ind. extractiva, química, energía y agua"
+2025,UE-14,3,19838.2575,137,0.021163119351243067,0.04675401562330506,"Ind. de maquinaria, equipo y transporte"
+2025,UE-14,4,24510.515,207,0.016019920859560957,0.05776540612224905,Construcción
+2025,UE-14,5,118319.4475,731,0.023432184375142117,0.27885056421693405,"Comercio, reparación y hostelería"
+2025,UE-14,6,53648.5575,310,0.02550788840237445,0.12643678485989912,"Transporte, almacenamiento e información"
+2025,UE-14,7,83318.9325,496,0.02659116635050954,0.1963627436442994,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2025,UE-14,8,69815.435,571,0.013710298753221939,0.16453823823679267,"AAPP, educación y sanidad"
+2025,UE-14,9,20577.6925,146,0.013329905647612801,0.04849668659843575,Otros servicios y hogares
+2025,África,0,121447.4475,818,0.15903194910320692,0.16463333447338724,Agricultura y pesca
+2025,África,1,51970.605,309,0.055945629834370895,0.07045099894544339,"Ind. alimentaria, textil, madera y papel"
+2025,África,2,33507.0025,231,0.029412833699620687,0.04542186487520145,"Ind. extractiva, química, energía y agua"
+2025,África,3,15988.305,106,0.01705605479408039,0.021673637601379227,"Ind. de maquinaria, equipo y transporte"
+2025,África,4,107960.4375,605,0.0705622735676332,0.14635043537519155,Construcción
+2025,África,5,197492.255,1140,0.03911170166529541,0.2677191587193999,"Comercio, reparación y hostelería"
+2025,África,6,52445.5875,284,0.02493592102913418,0.07109488199445935,"Transporte, almacenamiento e información"
+2025,África,7,65587.9,342,0.02093232242840587,0.0889105115042214,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2025,África,8,46748.59,337,0.00918045035731545,0.06337207090028998,"AAPP, educación y sanidad"
+2025,África,9,44536.3,262,0.028849914872320012,0.06037310561102666,Otros servicios y hogares
+2026,América Latina,0,62895.90333333333,372,0.08170453658069815,0.019836857095877868,Agricultura y pesca
+2026,América Latina,1,122946.34000000001,685,0.12824004547561804,0.03877627711483509,"Ind. alimentaria, textil, madera y papel"
+2026,América Latina,2,117215.41333333333,516,0.10072583269767584,0.03696878938847036,"Ind. extractiva, química, energía y agua"
+2026,América Latina,3,76385.77666666666,398,0.0804322395237946,0.024091453585837287,"Ind. de maquinaria, equipo y transporte"
+2026,América Latina,4,304339.01333333337,1175,0.1930544790185172,0.09598605308518192,Construcción
+2026,América Latina,5,927592.6666666666,4105,0.1897971072526015,0.29255519352878273,"Comercio, reparación y hostelería"
+2026,América Latina,6,297472.98000000004,1173,0.14366134322108498,0.09382056193503441,"Transporte, almacenamiento e información"
+2026,América Latina,7,428786.28,1614,0.13097907289434904,0.1352357102807556,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2026,América Latina,8,357617.30666666664,1818,0.06851568147466465,0.11278959409745444,"AAPP, educación y sanidad"
+2026,América Latina,9,475407.01,2017,0.26828911820671714,0.14993950988777036,Otros servicios y hogares
+2026,Asia,0,10263.786666666667,40,,,Agricultura y pesca
+2026,Asia,1,2961.3466666666664,18,,,"Ind. alimentaria, textil, madera y papel"
+2026,Asia,2,1341.1466666666668,7,,,"Ind. extractiva, química, energía y agua"
+2026,Asia,3,5081.46,19,,,"Ind. de maquinaria, equipo y transporte"
+2026,Asia,4,8743.183333333332,42,,,Construcción
+2026,Asia,5,182411.47999999998,554,0.03732367932368206,0.6270717188079356,"Comercio, reparación y hostelería"
+2026,Asia,6,28466.846666666665,71,0.01374775426461253,0.09785981928499576,"Transporte, almacenamiento e información"
+2026,Asia,7,21188.280000000002,69,0.006472271618919053,0.07283845927999602,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2026,Asia,8,14624.083333333334,63,0.0028018191984750854,0.05027287247394637,"AAPP, educación y sanidad"
+2026,Asia,9,15812.513333333334,46,,,Otros servicios y hogares
+2026,España,0,516315.87666666665,4688,0.6707169655984522,0.03038864779850076,Agricultura y pesca
+2026,España,1,707450.7166666667,5786,0.7379114504514076,0.04163821341767433,"Ind. alimentaria, textil, madera y papel"
+2026,España,2,954619.11,7207,0.8203256041969698,0.05618572898202166,"Ind. extractiva, química, energía y agua"
+2026,España,3,798924.67,5486,0.8412469339589778,0.047022068294517064,"Ind. de maquinaria, equipo y transporte"
+2026,España,4,1008932.7966666667,7395,0.6400066599803401,0.05938245325361914,Construcción
+2026,España,5,3279844.6466666665,23186,0.6710973992628203,0.1930408269542686,"Comercio, reparación y hostelería"
+2026,España,6,1500323.7266666666,9692,0.7245650406278824,0.08830410098514586,"Transporte, almacenamiento e información"
+2026,España,7,2507607.82,16424,0.7659856734367053,0.14758951700403122,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2026,España,8,4615289.703333333,35180,0.8842405368307106,0.2716407137973614,"AAPP, educación y sanidad"
+2026,España,9,1101110.5166666666,7950,0.6213959057201169,0.06480772951286003,Otros servicios y hogares
+2026,Resto,0,186.63666666666668,2,,,Agricultura y pesca
+2026,Resto,1,1750.49,6,,,"Ind. alimentaria, textil, madera y papel"
+2026,Resto,2,328.58666666666664,2,,,"Ind. extractiva, química, energía y agua"
+2026,Resto,3,2033.4199999999998,10,,,"Ind. de maquinaria, equipo y transporte"
+2026,Resto,4,757.0733333333334,3,,,Construcción
+2026,Resto,5,3400.65,17,,,"Comercio, reparación y hostelería"
+2026,Resto,6,4262.95,18,,,"Transporte, almacenamiento e información"
+2026,Resto,7,10561.58,37,,,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2026,Resto,8,12214.763333333334,55,0.0023402190504587432,0.3191529536525541,"AAPP, educación y sanidad"
+2026,Resto,9,2776.293333333333,15,,,Otros servicios y hogares
+2026,UE-13 y otros de Europa,0,50089.986666666664,253,0.06506908925758889,0.0537627831319053,Agricultura y pesca
+2026,UE-13 y otros de Europa,1,49305.03333333333,317,0.051427962124318057,0.0529202739072672,"Ind. alimentaria, textil, madera y papel"
+2026,UE-13 y otros de Europa,2,36606.206666666665,164,0.03145653411567727,0.039290318909415554,"Ind. extractiva, química, energía y agua"
+2026,UE-13 y otros de Europa,3,31715.06,136,0.03339513471942858,0.034040533972233,"Ind. de maquinaria, equipo y transporte"
+2026,UE-13 y otros de Europa,4,110725.64666666667,456,0.07023773191972982,0.1188444901871267,Construcción
+2026,UE-13 y otros de Europa,5,186657.25,862,0.03819241717922772,0.2003436998003027,"Comercio, reparación y hostelería"
+2026,UE-13 y otros de Europa,6,135013.03333333333,528,0.06520307733838476,0.14491272436115712,"Transporte, almacenamiento e información"
+2026,UE-13 y otros de Europa,7,139869.73,546,0.04272526527990336,0.15012553328772066,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2026,UE-13 y otros de Europa,8,94933.71,510,0.018188291546054707,0.1018946260976683,"AAPP, educación y sanidad"
+2026,UE-13 y otros de Europa,9,96769.49333333333,392,0.05461047374061815,0.10386501634520345,Otros servicios y hogares
+2026,UE-14,0,6231.063333333333,50,0.008094424518507013,0.01330911473571302,Agricultura y pesca
+2026,UE-14,1,13273.153333333334,83,0.013844656026942468,0.028350525611419736,"Ind. alimentaria, textil, madera y papel"
+2026,UE-14,2,17888.313333333335,95,0.015371828711067159,0.03820818403628034,"Ind. extractiva, química, energía y agua"
+2026,UE-14,3,18578.513333333332,81,0.01956269216118042,0.03968240288131253,"Ind. de maquinaria, equipo y transporte"
+2026,UE-14,4,29198.75333333333,161,0.01852194383827773,0.06236649147413304,Construcción
+2026,UE-14,5,121613.01000000001,540,0.024883548923717632,0.2597568692307865,"Comercio, reparación y hostelería"
+2026,UE-14,6,52966.68666666667,220,0.025579685766766665,0.11313313190802016,"Transporte, almacenamiento e información"
+2026,UE-14,7,95578.25666666667,391,0.029195783612894835,0.20414846008884968,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2026,UE-14,8,79352.46333333333,460,0.015203090008852312,0.1694913022974881,"AAPP, educación y sanidad"
+2026,UE-14,9,33499.93666666667,162,0.018905208125309027,0.07155351773599686,Otros servicios y hogares
+2026,África,0,123813.7,605,0.16083942585621905,0.16478211434035747,Agricultura y pesca
+2026,África,1,61033.26,259,0.06366117151535555,0.08122840709779909,"Ind. alimentaria, textil, madera y papel"
+2026,África,2,35708.78666666667,183,0.030685360989132125,0.047524380318673135,"Ind. extractiva, química, energía y agua"
+2026,África,3,16972.133333333335,76,0.017871215729775417,0.02258800129172399,"Ind. de maquinaria, equipo y transporte"
+2026,África,4,113744.62333333334,474,0.0721527902659105,0.15138130536212252,Construcción
+2026,África,5,185765.88333333333,780,0.03801003236645998,0.24723350508038158,"Comercio, reparación y hostelería"
+2026,África,6,52148.09,222,0.025184353401825028,0.06940324478641097,"Transporte, almacenamiento e información"
+2026,África,7,70108.73333333334,272,0.02141574327843966,0.09330684175007262,"Finanzas, inmobiliarias, serv. profesionales y administrativos"
+2026,África,8,45463.69666666666,237,0.008710361890783882,0.06050706878529594,"AAPP, educación y sanidad"
+2026,África,9,46619.363333333335,214,0.026308968140916895,0.06204513118716267,Otros servicios y hogares
