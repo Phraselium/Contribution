@@ -1,0 +1,41 @@
+sector,etiqueta,theta,epsilon,aumento_oferta_nativa,subida_salario_relativo_pct,extrapolacion
+9,Otros servicios y hogares,0.100,1.000,0.065,6.486,False
+9,Otros servicios y hogares,0.100,2.000,0.065,3.192,False
+9,Otros servicios y hogares,0.250,1.000,0.162,16.214,False
+9,Otros servicios y hogares,0.250,2.000,0.162,7.803,False
+9,Otros servicios y hogares,0.500,1.000,0.324,32.429,True
+9,Otros servicios y hogares,0.500,2.000,0.324,15.078,True
+9,Otros servicios y hogares,1.000,1.000,0.649,64.858,True
+9,Otros servicios y hogares,1.000,2.000,0.649,28.397,True
+4,Construcción,0.100,1.000,0.051,5.140,False
+4,Construcción,0.100,2.000,0.051,2.538,False
+4,Construcción,0.250,1.000,0.128,12.850,False
+4,Construcción,0.250,2.000,0.128,6.231,False
+4,Construcción,0.500,1.000,0.257,25.700,True
+4,Construcción,0.500,2.000,0.257,12.116,True
+4,Construcción,1.000,1.000,0.514,51.400,True
+4,Construcción,1.000,2.000,0.514,23.045,True
+0,Agricultura y pesca,0.100,1.000,0.048,4.783,False
+0,Agricultura y pesca,0.100,2.000,0.048,2.364,False
+0,Agricultura y pesca,0.250,1.000,0.120,11.958,False
+0,Agricultura y pesca,0.250,2.000,0.120,5.810,False
+0,Agricultura y pesca,0.500,1.000,0.239,23.916,False
+0,Agricultura y pesca,0.500,2.000,0.239,11.318,False
+0,Agricultura y pesca,1.000,1.000,0.478,47.832,True
+0,Agricultura y pesca,1.000,2.000,0.478,21.586,True
+5,"Comercio, reparación y hostelería",0.100,1.000,0.043,4.273,False
+5,"Comercio, reparación y hostelería",0.100,2.000,0.043,2.114,False
+5,"Comercio, reparación y hostelería",0.250,1.000,0.107,10.683,False
+5,"Comercio, reparación y hostelería",0.250,2.000,0.107,5.206,False
+5,"Comercio, reparación y hostelería",0.500,1.000,0.214,21.366,False
+5,"Comercio, reparación y hostelería",0.500,2.000,0.214,10.166,False
+5,"Comercio, reparación y hostelería",1.000,1.000,0.427,42.733,True
+5,"Comercio, reparación y hostelería",1.000,2.000,0.427,19.471,True
+6,"Transporte, almacenamiento e información",0.100,1.000,0.035,3.545,False
+6,"Transporte, almacenamiento e información",0.100,2.000,0.035,1.757,False
+6,"Transporte, almacenamiento e información",0.250,1.000,0.089,8.861,False
+6,"Transporte, almacenamiento e información",0.250,2.000,0.089,4.337,False
+6,"Transporte, almacenamiento e información",0.500,1.000,0.177,17.723,False
+6,"Transporte, almacenamiento e información",0.500,2.000,0.177,8.500,False
+6,"Transporte, almacenamiento e información",1.000,1.000,0.354,35.445,True
+6,"Transporte, almacenamiento e información",1.000,2.000,0.354,16.381,True

@@ -1,0 +1,321 @@
+calibrar,sanidad,bienes,educ_hijos,indirectos,capital,grupo,medida,valor,encuesta
+True,observado,medio,hijo,epf,rentas,Resto UE,dif_nat,4589.18,EESE 2020
+True,observado,medio,hijo,epf,rentas,Resto UE,dif_nat_est,181.16,EESE 2020
+True,observado,medio,hijo,epf,rentas,Resto del mundo,dif_nat,1040.41,EESE 2020
+True,observado,medio,hijo,epf,rentas,Resto del mundo,dif_nat_est,-1761.50,EESE 2020
+True,observado,medio,hijo,epf,rentas,nacidos fuera,dif_nat,1716.90,EESE 2020
+True,observado,medio,hijo,epf,rentas,Resto UE,dif_nat,4614.87,ENSE 2017
+True,observado,medio,hijo,epf,rentas,Resto UE,dif_nat_est,107.79,ENSE 2017
+True,observado,medio,hijo,epf,rentas,Resto del mundo,dif_nat,1153.19,ENSE 2017
+True,observado,medio,hijo,epf,rentas,Resto del mundo,dif_nat_est,-1835.17,ENSE 2017
+True,observado,medio,hijo,epf,rentas,nacidos fuera,dif_nat,1813.08,ENSE 2017
+True,observado,medio,hijo,epf,persona,Resto UE,dif_nat,4231.88,EESE 2020
+True,observado,medio,hijo,epf,persona,Resto UE,dif_nat_est,202.29,EESE 2020
+True,observado,medio,hijo,epf,persona,Resto del mundo,dif_nat,1544.77,EESE 2020
+True,observado,medio,hijo,epf,persona,Resto del mundo,dif_nat_est,-1199.23,EESE 2020
+True,observado,medio,hijo,epf,persona,nacidos fuera,dif_nat,2057.01,EESE 2020
+True,observado,medio,hijo,epf,persona,Resto UE,dif_nat,4257.57,ENSE 2017
+True,observado,medio,hijo,epf,persona,Resto UE,dif_nat_est,128.92,ENSE 2017
+True,observado,medio,hijo,epf,persona,Resto del mundo,dif_nat,1657.55,ENSE 2017
+True,observado,medio,hijo,epf,persona,Resto del mundo,dif_nat_est,-1272.90,ENSE 2017
+True,observado,medio,hijo,epf,persona,nacidos fuera,dif_nat,2153.19,ENSE 2017
+True,observado,medio,hijo,uniforme,rentas,Resto UE,dif_nat,4682.67,EESE 2020
+True,observado,medio,hijo,uniforme,rentas,Resto UE,dif_nat_est,239.68,EESE 2020
+True,observado,medio,hijo,uniforme,rentas,Resto del mundo,dif_nat,1190.24,EESE 2020
+True,observado,medio,hijo,uniforme,rentas,Resto del mundo,dif_nat_est,-1638.56,EESE 2020
+True,observado,medio,hijo,uniforme,rentas,nacidos fuera,dif_nat,1855.99,EESE 2020
+True,observado,medio,hijo,uniforme,rentas,Resto UE,dif_nat,4708.36,ENSE 2017
+True,observado,medio,hijo,uniforme,rentas,Resto UE,dif_nat_est,166.30,ENSE 2017
+True,observado,medio,hijo,uniforme,rentas,Resto del mundo,dif_nat,1303.02,ENSE 2017
+True,observado,medio,hijo,uniforme,rentas,Resto del mundo,dif_nat_est,-1712.22,ENSE 2017
+True,observado,medio,hijo,uniforme,rentas,nacidos fuera,dif_nat,1952.17,ENSE 2017
+True,observado,medio,hijo,uniforme,persona,Resto UE,dif_nat,4325.37,EESE 2020
+True,observado,medio,hijo,uniforme,persona,Resto UE,dif_nat_est,260.81,EESE 2020
+True,observado,medio,hijo,uniforme,persona,Resto del mundo,dif_nat,1694.60,EESE 2020
+True,observado,medio,hijo,uniforme,persona,Resto del mundo,dif_nat_est,-1076.29,EESE 2020
+True,observado,medio,hijo,uniforme,persona,nacidos fuera,dif_nat,2196.10,EESE 2020
+True,observado,medio,hijo,uniforme,persona,Resto UE,dif_nat,4351.06,ENSE 2017
+True,observado,medio,hijo,uniforme,persona,Resto UE,dif_nat_est,187.44,ENSE 2017
+True,observado,medio,hijo,uniforme,persona,Resto del mundo,dif_nat,1807.38,ENSE 2017
+True,observado,medio,hijo,uniforme,persona,Resto del mundo,dif_nat_est,-1149.95,ENSE 2017
+True,observado,medio,hijo,uniforme,persona,nacidos fuera,dif_nat,2292.28,ENSE 2017
+True,observado,medio,padres,epf,rentas,Resto UE,dif_nat,1762.71,EESE 2020
+True,observado,medio,padres,epf,rentas,Resto UE,dif_nat_est,159.65,EESE 2020
+True,observado,medio,padres,epf,rentas,Resto del mundo,dif_nat,-1302.09,EESE 2020
+True,observado,medio,padres,epf,rentas,Resto del mundo,dif_nat_est,-1887.12,EESE 2020
+True,observado,medio,padres,epf,rentas,nacidos fuera,dif_nat,-717.35,EESE 2020
+True,observado,medio,padres,epf,rentas,Resto UE,dif_nat,1784.37,ENSE 2017
+True,observado,medio,padres,epf,rentas,Resto UE,dif_nat_est,78.32,ENSE 2017
+True,observado,medio,padres,epf,rentas,Resto del mundo,dif_nat,-1209.34,ENSE 2017
+True,observado,medio,padres,epf,rentas,Resto del mundo,dif_nat_est,-1967.25,ENSE 2017
+True,observado,medio,padres,epf,rentas,nacidos fuera,dif_nat,-638.16,ENSE 2017
+True,observado,medio,padres,epf,persona,Resto UE,dif_nat,1744.38,EESE 2020
+True,observado,medio,padres,epf,persona,Resto UE,dif_nat_est,171.40,EESE 2020
+True,observado,medio,padres,epf,persona,Resto del mundo,dif_nat,-579.44,EESE 2020
+True,observado,medio,padres,epf,persona,Resto del mundo,dif_nat_est,-1295.75,EESE 2020
+True,observado,medio,padres,epf,persona,nacidos fuera,dif_nat,-136.07,EESE 2020
+True,observado,medio,padres,epf,persona,Resto UE,dif_nat,1766.04,ENSE 2017
+True,observado,medio,padres,epf,persona,Resto UE,dif_nat_est,90.06,ENSE 2017
+True,observado,medio,padres,epf,persona,Resto del mundo,dif_nat,-486.69,ENSE 2017
+True,observado,medio,padres,epf,persona,Resto del mundo,dif_nat_est,-1375.88,ENSE 2017
+True,observado,medio,padres,epf,persona,nacidos fuera,dif_nat,-56.88,ENSE 2017
+True,observado,medio,padres,uniforme,rentas,Resto UE,dif_nat,1856.67,EESE 2020
+True,observado,medio,padres,uniforme,rentas,Resto UE,dif_nat_est,218.74,EESE 2020
+True,observado,medio,padres,uniforme,rentas,Resto del mundo,dif_nat,-1174.21,EESE 2020
+True,observado,medio,padres,uniforme,rentas,Resto del mundo,dif_nat_est,-1751.35,EESE 2020
+True,observado,medio,padres,uniforme,rentas,nacidos fuera,dif_nat,-595.94,EESE 2020
+True,observado,medio,padres,uniforme,rentas,Resto UE,dif_nat,1878.33,ENSE 2017
+True,observado,medio,padres,uniforme,rentas,Resto UE,dif_nat_est,137.40,ENSE 2017
+True,observado,medio,padres,uniforme,rentas,Resto del mundo,dif_nat,-1081.46,ENSE 2017
+True,observado,medio,padres,uniforme,rentas,Resto del mundo,dif_nat_est,-1831.48,ENSE 2017
+True,observado,medio,padres,uniforme,rentas,nacidos fuera,dif_nat,-516.75,ENSE 2017
+True,observado,medio,padres,uniforme,persona,Resto UE,dif_nat,1838.33,EESE 2020
+True,observado,medio,padres,uniforme,persona,Resto UE,dif_nat_est,230.48,EESE 2020
+True,observado,medio,padres,uniforme,persona,Resto del mundo,dif_nat,-451.56,EESE 2020
+True,observado,medio,padres,uniforme,persona,Resto del mundo,dif_nat_est,-1159.99,EESE 2020
+True,observado,medio,padres,uniforme,persona,nacidos fuera,dif_nat,-14.66,EESE 2020
+True,observado,medio,padres,uniforme,persona,Resto UE,dif_nat,1859.99,ENSE 2017
+True,observado,medio,padres,uniforme,persona,Resto UE,dif_nat_est,149.15,ENSE 2017
+True,observado,medio,padres,uniforme,persona,Resto del mundo,dif_nat,-358.81,ENSE 2017
+True,observado,medio,padres,uniforme,persona,Resto del mundo,dif_nat_est,-1240.12,ENSE 2017
+True,observado,medio,padres,uniforme,persona,nacidos fuera,dif_nat,64.53,ENSE 2017
+True,observado,marginal,hijo,epf,rentas,Resto UE,dif_nat,7279.50,EESE 2020
+True,observado,marginal,hijo,epf,rentas,Resto UE,dif_nat_est,2871.49,EESE 2020
+True,observado,marginal,hijo,epf,rentas,Resto del mundo,dif_nat,3730.73,EESE 2020
+True,observado,marginal,hijo,epf,rentas,Resto del mundo,dif_nat_est,928.82,EESE 2020
+True,observado,marginal,hijo,epf,rentas,nacidos fuera,dif_nat,4407.23,EESE 2020
+True,observado,marginal,hijo,epf,rentas,Resto UE,dif_nat,7305.20,ENSE 2017
+True,observado,marginal,hijo,epf,rentas,Resto UE,dif_nat_est,2798.12,ENSE 2017
+True,observado,marginal,hijo,epf,rentas,Resto del mundo,dif_nat,3843.52,ENSE 2017
+True,observado,marginal,hijo,epf,rentas,Resto del mundo,dif_nat_est,855.16,ENSE 2017
+True,observado,marginal,hijo,epf,rentas,nacidos fuera,dif_nat,4503.41,ENSE 2017
+True,observado,marginal,hijo,epf,persona,Resto UE,dif_nat,6922.20,EESE 2020
+True,observado,marginal,hijo,epf,persona,Resto UE,dif_nat_est,2892.62,EESE 2020
+True,observado,marginal,hijo,epf,persona,Resto del mundo,dif_nat,4235.09,EESE 2020
+True,observado,marginal,hijo,epf,persona,Resto del mundo,dif_nat_est,1491.09,EESE 2020
+True,observado,marginal,hijo,epf,persona,nacidos fuera,dif_nat,4747.33,EESE 2020
+True,observado,marginal,hijo,epf,persona,Resto UE,dif_nat,6947.90,ENSE 2017
+True,observado,marginal,hijo,epf,persona,Resto UE,dif_nat_est,2819.25,ENSE 2017
+True,observado,marginal,hijo,epf,persona,Resto del mundo,dif_nat,4347.88,ENSE 2017
+True,observado,marginal,hijo,epf,persona,Resto del mundo,dif_nat_est,1417.43,ENSE 2017
+True,observado,marginal,hijo,epf,persona,nacidos fuera,dif_nat,4843.51,ENSE 2017
+True,observado,marginal,hijo,uniforme,rentas,Resto UE,dif_nat,7372.99,EESE 2020
+True,observado,marginal,hijo,uniforme,rentas,Resto UE,dif_nat_est,2930.00,EESE 2020
+True,observado,marginal,hijo,uniforme,rentas,Resto del mundo,dif_nat,3880.56,EESE 2020
+True,observado,marginal,hijo,uniforme,rentas,Resto del mundo,dif_nat_est,1051.77,EESE 2020
+True,observado,marginal,hijo,uniforme,rentas,nacidos fuera,dif_nat,4546.32,EESE 2020
+True,observado,marginal,hijo,uniforme,rentas,Resto UE,dif_nat,7398.68,ENSE 2017
+True,observado,marginal,hijo,uniforme,rentas,Resto UE,dif_nat_est,2856.63,ENSE 2017
+True,observado,marginal,hijo,uniforme,rentas,Resto del mundo,dif_nat,3993.35,ENSE 2017
+True,observado,marginal,hijo,uniforme,rentas,Resto del mundo,dif_nat_est,978.10,ENSE 2017
+True,observado,marginal,hijo,uniforme,rentas,nacidos fuera,dif_nat,4642.50,ENSE 2017
+True,observado,marginal,hijo,uniforme,persona,Resto UE,dif_nat,7015.69,EESE 2020
+True,observado,marginal,hijo,uniforme,persona,Resto UE,dif_nat_est,2951.13,EESE 2020
+True,observado,marginal,hijo,uniforme,persona,Resto del mundo,dif_nat,4384.92,EESE 2020
+True,observado,marginal,hijo,uniforme,persona,Resto del mundo,dif_nat_est,1614.04,EESE 2020
+True,observado,marginal,hijo,uniforme,persona,nacidos fuera,dif_nat,4886.42,EESE 2020
+True,observado,marginal,hijo,uniforme,persona,Resto UE,dif_nat,7041.39,ENSE 2017
+True,observado,marginal,hijo,uniforme,persona,Resto UE,dif_nat_est,2877.76,ENSE 2017
+True,observado,marginal,hijo,uniforme,persona,Resto del mundo,dif_nat,4497.71,ENSE 2017
+True,observado,marginal,hijo,uniforme,persona,Resto del mundo,dif_nat_est,1540.37,ENSE 2017
+True,observado,marginal,hijo,uniforme,persona,nacidos fuera,dif_nat,4982.60,ENSE 2017
+True,observado,marginal,padres,epf,rentas,Resto UE,dif_nat,3960.01,EESE 2020
+True,observado,marginal,padres,epf,rentas,Resto UE,dif_nat_est,2513.93,EESE 2020
+True,observado,marginal,padres,epf,rentas,Resto del mundo,dif_nat,897.57,EESE 2020
+True,observado,marginal,padres,epf,rentas,Resto del mundo,dif_nat_est,543.36,EESE 2020
+True,observado,marginal,padres,epf,rentas,nacidos fuera,dif_nat,1481.87,EESE 2020
+True,observado,marginal,padres,epf,rentas,Resto UE,dif_nat,3981.67,ENSE 2017
+True,observado,marginal,padres,epf,rentas,Resto UE,dif_nat_est,2432.60,ENSE 2017
+True,observado,marginal,padres,epf,rentas,Resto del mundo,dif_nat,990.32,ENSE 2017
+True,observado,marginal,padres,epf,rentas,Resto del mundo,dif_nat_est,463.22,ENSE 2017
+True,observado,marginal,padres,epf,rentas,nacidos fuera,dif_nat,1561.05,ENSE 2017
+True,observado,marginal,padres,epf,persona,Resto UE,dif_nat,3941.67,EESE 2020
+True,observado,marginal,padres,epf,persona,Resto UE,dif_nat_est,2525.68,EESE 2020
+True,observado,marginal,padres,epf,persona,Resto del mundo,dif_nat,1620.22,EESE 2020
+True,observado,marginal,padres,epf,persona,Resto del mundo,dif_nat_est,1134.72,EESE 2020
+True,observado,marginal,padres,epf,persona,nacidos fuera,dif_nat,2063.14,EESE 2020
+True,observado,marginal,padres,epf,persona,Resto UE,dif_nat,3963.33,ENSE 2017
+True,observado,marginal,padres,epf,persona,Resto UE,dif_nat_est,2444.34,ENSE 2017
+True,observado,marginal,padres,epf,persona,Resto del mundo,dif_nat,1712.98,ENSE 2017
+True,observado,marginal,padres,epf,persona,Resto del mundo,dif_nat_est,1054.59,ENSE 2017
+True,observado,marginal,padres,epf,persona,nacidos fuera,dif_nat,2142.33,ENSE 2017
+True,observado,marginal,padres,uniforme,rentas,Resto UE,dif_nat,4053.96,EESE 2020
+True,observado,marginal,padres,uniforme,rentas,Resto UE,dif_nat_est,2573.02,EESE 2020
+True,observado,marginal,padres,uniforme,rentas,Resto del mundo,dif_nat,1025.45,EESE 2020
+True,observado,marginal,padres,uniforme,rentas,Resto del mundo,dif_nat_est,679.12,EESE 2020
+True,observado,marginal,padres,uniforme,rentas,nacidos fuera,dif_nat,1603.27,EESE 2020
+True,observado,marginal,padres,uniforme,rentas,Resto UE,dif_nat,4075.62,ENSE 2017
+True,observado,marginal,padres,uniforme,rentas,Resto UE,dif_nat_est,2491.68,ENSE 2017
+True,observado,marginal,padres,uniforme,rentas,Resto del mundo,dif_nat,1118.21,ENSE 2017
+True,observado,marginal,padres,uniforme,rentas,Resto del mundo,dif_nat_est,598.99,ENSE 2017
+True,observado,marginal,padres,uniforme,rentas,nacidos fuera,dif_nat,1682.46,ENSE 2017
+True,observado,marginal,padres,uniforme,persona,Resto UE,dif_nat,4035.63,EESE 2020
+True,observado,marginal,padres,uniforme,persona,Resto UE,dif_nat_est,2584.76,EESE 2020
+True,observado,marginal,padres,uniforme,persona,Resto del mundo,dif_nat,1748.10,EESE 2020
+True,observado,marginal,padres,uniforme,persona,Resto del mundo,dif_nat_est,1270.48,EESE 2020
+True,observado,marginal,padres,uniforme,persona,nacidos fuera,dif_nat,2184.55,EESE 2020
+True,observado,marginal,padres,uniforme,persona,Resto UE,dif_nat,4057.29,ENSE 2017
+True,observado,marginal,padres,uniforme,persona,Resto UE,dif_nat_est,2503.43,ENSE 2017
+True,observado,marginal,padres,uniforme,persona,Resto del mundo,dif_nat,1840.86,ENSE 2017
+True,observado,marginal,padres,uniforme,persona,Resto del mundo,dif_nat_est,1190.35,ENSE 2017
+True,observado,marginal,padres,uniforme,persona,nacidos fuera,dif_nat,2263.74,ENSE 2017
+False,observado,medio,hijo,epf,rentas,Resto UE,dif_nat,4607.35,EESE 2020
+False,observado,medio,hijo,epf,rentas,Resto UE,dif_nat_est,87.52,EESE 2020
+False,observado,medio,hijo,epf,rentas,Resto del mundo,dif_nat,1025.98,EESE 2020
+False,observado,medio,hijo,epf,rentas,Resto del mundo,dif_nat_est,-1807.93,EESE 2020
+False,observado,medio,hijo,epf,rentas,nacidos fuera,dif_nat,1708.69,EESE 2020
+False,observado,medio,hijo,epf,rentas,Resto UE,dif_nat,4633.05,ENSE 2017
+False,observado,medio,hijo,epf,rentas,Resto UE,dif_nat_est,14.15,ENSE 2017
+False,observado,medio,hijo,epf,rentas,Resto del mundo,dif_nat,1138.76,ENSE 2017
+False,observado,medio,hijo,epf,rentas,Resto del mundo,dif_nat_est,-1881.59,ENSE 2017
+False,observado,medio,hijo,epf,rentas,nacidos fuera,dif_nat,1804.87,ENSE 2017
+False,observado,medio,hijo,epf,persona,Resto UE,dif_nat,4250.05,EESE 2020
+False,observado,medio,hijo,epf,persona,Resto UE,dif_nat_est,108.65,EESE 2020
+False,observado,medio,hijo,epf,persona,Resto del mundo,dif_nat,1530.34,EESE 2020
+False,observado,medio,hijo,epf,persona,Resto del mundo,dif_nat_est,-1245.66,EESE 2020
+False,observado,medio,hijo,epf,persona,nacidos fuera,dif_nat,2048.79,EESE 2020
+False,observado,medio,hijo,epf,persona,Resto UE,dif_nat,4275.75,ENSE 2017
+False,observado,medio,hijo,epf,persona,Resto UE,dif_nat_est,35.28,ENSE 2017
+False,observado,medio,hijo,epf,persona,Resto del mundo,dif_nat,1643.12,ENSE 2017
+False,observado,medio,hijo,epf,persona,Resto del mundo,dif_nat_est,-1319.32,ENSE 2017
+False,observado,medio,hijo,epf,persona,nacidos fuera,dif_nat,2144.97,ENSE 2017
+False,observado,medio,hijo,uniforme,rentas,Resto UE,dif_nat,4700.84,EESE 2020
+False,observado,medio,hijo,uniforme,rentas,Resto UE,dif_nat_est,146.03,EESE 2020
+False,observado,medio,hijo,uniforme,rentas,Resto del mundo,dif_nat,1175.81,EESE 2020
+False,observado,medio,hijo,uniforme,rentas,Resto del mundo,dif_nat_est,-1684.98,EESE 2020
+False,observado,medio,hijo,uniforme,rentas,nacidos fuera,dif_nat,1847.78,EESE 2020
+False,observado,medio,hijo,uniforme,rentas,Resto UE,dif_nat,4726.54,ENSE 2017
+False,observado,medio,hijo,uniforme,rentas,Resto UE,dif_nat_est,72.66,ENSE 2017
+False,observado,medio,hijo,uniforme,rentas,Resto del mundo,dif_nat,1288.59,ENSE 2017
+False,observado,medio,hijo,uniforme,rentas,Resto del mundo,dif_nat_est,-1758.65,ENSE 2017
+False,observado,medio,hijo,uniforme,rentas,nacidos fuera,dif_nat,1943.96,ENSE 2017
+False,observado,medio,hijo,uniforme,persona,Resto UE,dif_nat,4343.54,EESE 2020
+False,observado,medio,hijo,uniforme,persona,Resto UE,dif_nat_est,167.16,EESE 2020
+False,observado,medio,hijo,uniforme,persona,Resto del mundo,dif_nat,1680.17,EESE 2020
+False,observado,medio,hijo,uniforme,persona,Resto del mundo,dif_nat_est,-1122.71,EESE 2020
+False,observado,medio,hijo,uniforme,persona,nacidos fuera,dif_nat,2187.88,EESE 2020
+False,observado,medio,hijo,uniforme,persona,Resto UE,dif_nat,4369.24,ENSE 2017
+False,observado,medio,hijo,uniforme,persona,Resto UE,dif_nat_est,93.79,ENSE 2017
+False,observado,medio,hijo,uniforme,persona,Resto del mundo,dif_nat,1792.95,ENSE 2017
+False,observado,medio,hijo,uniforme,persona,Resto del mundo,dif_nat_est,-1196.38,ENSE 2017
+False,observado,medio,hijo,uniforme,persona,nacidos fuera,dif_nat,2284.06,ENSE 2017
+False,observado,medio,padres,epf,rentas,Resto UE,dif_nat,1798.66,EESE 2020
+False,observado,medio,padres,epf,rentas,Resto UE,dif_nat_est,120.23,EESE 2020
+False,observado,medio,padres,epf,rentas,Resto del mundo,dif_nat,-1296.24,EESE 2020
+False,observado,medio,padres,epf,rentas,Resto del mundo,dif_nat_est,-1895.72,EESE 2020
+False,observado,medio,padres,epf,rentas,nacidos fuera,dif_nat,-705.76,EESE 2020
+False,observado,medio,padres,epf,rentas,Resto UE,dif_nat,1820.32,ENSE 2017
+False,observado,medio,padres,epf,rentas,Resto UE,dif_nat_est,38.90,ENSE 2017
+False,observado,medio,padres,epf,rentas,Resto del mundo,dif_nat,-1203.49,ENSE 2017
+False,observado,medio,padres,epf,rentas,Resto del mundo,dif_nat_est,-1975.85,ENSE 2017
+False,observado,medio,padres,epf,rentas,nacidos fuera,dif_nat,-626.57,ENSE 2017
+False,observado,medio,padres,epf,persona,Resto UE,dif_nat,1780.32,EESE 2020
+False,observado,medio,padres,epf,persona,Resto UE,dif_nat_est,131.97,EESE 2020
+False,observado,medio,padres,epf,persona,Resto del mundo,dif_nat,-573.59,EESE 2020
+False,observado,medio,padres,epf,persona,Resto del mundo,dif_nat_est,-1304.35,EESE 2020
+False,observado,medio,padres,epf,persona,nacidos fuera,dif_nat,-124.48,EESE 2020
+False,observado,medio,padres,epf,persona,Resto UE,dif_nat,1801.98,ENSE 2017
+False,observado,medio,padres,epf,persona,Resto UE,dif_nat_est,50.64,ENSE 2017
+False,observado,medio,padres,epf,persona,Resto del mundo,dif_nat,-480.84,ENSE 2017
+False,observado,medio,padres,epf,persona,Resto del mundo,dif_nat_est,-1384.48,ENSE 2017
+False,observado,medio,padres,epf,persona,nacidos fuera,dif_nat,-45.29,ENSE 2017
+False,observado,medio,padres,uniforme,rentas,Resto UE,dif_nat,1892.61,EESE 2020
+False,observado,medio,padres,uniforme,rentas,Resto UE,dif_nat_est,179.32,EESE 2020
+False,observado,medio,padres,uniforme,rentas,Resto del mundo,dif_nat,-1168.36,EESE 2020
+False,observado,medio,padres,uniforme,rentas,Resto del mundo,dif_nat_est,-1759.95,EESE 2020
+False,observado,medio,padres,uniforme,rentas,nacidos fuera,dif_nat,-584.35,EESE 2020
+False,observado,medio,padres,uniforme,rentas,Resto UE,dif_nat,1914.27,ENSE 2017
+False,observado,medio,padres,uniforme,rentas,Resto UE,dif_nat_est,97.98,ENSE 2017
+False,observado,medio,padres,uniforme,rentas,Resto del mundo,dif_nat,-1075.61,ENSE 2017
+False,observado,medio,padres,uniforme,rentas,Resto del mundo,dif_nat_est,-1840.08,ENSE 2017
+False,observado,medio,padres,uniforme,rentas,nacidos fuera,dif_nat,-505.16,ENSE 2017
+False,observado,medio,padres,uniforme,persona,Resto UE,dif_nat,1874.28,EESE 2020
+False,observado,medio,padres,uniforme,persona,Resto UE,dif_nat_est,191.06,EESE 2020
+False,observado,medio,padres,uniforme,persona,Resto del mundo,dif_nat,-445.71,EESE 2020
+False,observado,medio,padres,uniforme,persona,Resto del mundo,dif_nat_est,-1168.59,EESE 2020
+False,observado,medio,padres,uniforme,persona,nacidos fuera,dif_nat,-3.07,EESE 2020
+False,observado,medio,padres,uniforme,persona,Resto UE,dif_nat,1895.94,ENSE 2017
+False,observado,medio,padres,uniforme,persona,Resto UE,dif_nat_est,109.73,ENSE 2017
+False,observado,medio,padres,uniforme,persona,Resto del mundo,dif_nat,-352.96,ENSE 2017
+False,observado,medio,padres,uniforme,persona,Resto del mundo,dif_nat_est,-1248.72,ENSE 2017
+False,observado,medio,padres,uniforme,persona,nacidos fuera,dif_nat,76.12,ENSE 2017
+False,observado,marginal,hijo,epf,rentas,Resto UE,dif_nat,7297.68,EESE 2020
+False,observado,marginal,hijo,epf,rentas,Resto UE,dif_nat_est,2777.84,EESE 2020
+False,observado,marginal,hijo,epf,rentas,Resto del mundo,dif_nat,3716.30,EESE 2020
+False,observado,marginal,hijo,epf,rentas,Resto del mundo,dif_nat_est,882.40,EESE 2020
+False,observado,marginal,hijo,epf,rentas,nacidos fuera,dif_nat,4399.01,EESE 2020
+False,observado,marginal,hijo,epf,rentas,Resto UE,dif_nat,7323.37,ENSE 2017
+False,observado,marginal,hijo,epf,rentas,Resto UE,dif_nat_est,2704.47,ENSE 2017
+False,observado,marginal,hijo,epf,rentas,Resto del mundo,dif_nat,3829.08,ENSE 2017
+False,observado,marginal,hijo,epf,rentas,Resto del mundo,dif_nat_est,808.73,ENSE 2017
+False,observado,marginal,hijo,epf,rentas,nacidos fuera,dif_nat,4495.19,ENSE 2017
+False,observado,marginal,hijo,epf,persona,Resto UE,dif_nat,6940.38,EESE 2020
+False,observado,marginal,hijo,epf,persona,Resto UE,dif_nat_est,2798.97,EESE 2020
+False,observado,marginal,hijo,epf,persona,Resto del mundo,dif_nat,4220.66,EESE 2020
+False,observado,marginal,hijo,epf,persona,Resto del mundo,dif_nat_est,1444.67,EESE 2020
+False,observado,marginal,hijo,epf,persona,nacidos fuera,dif_nat,4739.11,EESE 2020
+False,observado,marginal,hijo,epf,persona,Resto UE,dif_nat,6966.07,ENSE 2017
+False,observado,marginal,hijo,epf,persona,Resto UE,dif_nat_est,2725.60,ENSE 2017
+False,observado,marginal,hijo,epf,persona,Resto del mundo,dif_nat,4333.44,ENSE 2017
+False,observado,marginal,hijo,epf,persona,Resto del mundo,dif_nat_est,1371.00,ENSE 2017
+False,observado,marginal,hijo,epf,persona,nacidos fuera,dif_nat,4835.29,ENSE 2017
+False,observado,marginal,hijo,uniforme,rentas,Resto UE,dif_nat,7391.17,EESE 2020
+False,observado,marginal,hijo,uniforme,rentas,Resto UE,dif_nat_est,2836.36,EESE 2020
+False,observado,marginal,hijo,uniforme,rentas,Resto del mundo,dif_nat,3866.13,EESE 2020
+False,observado,marginal,hijo,uniforme,rentas,Resto del mundo,dif_nat_est,1005.34,EESE 2020
+False,observado,marginal,hijo,uniforme,rentas,nacidos fuera,dif_nat,4538.10,EESE 2020
+False,observado,marginal,hijo,uniforme,rentas,Resto UE,dif_nat,7416.86,ENSE 2017
+False,observado,marginal,hijo,uniforme,rentas,Resto UE,dif_nat_est,2762.99,ENSE 2017
+False,observado,marginal,hijo,uniforme,rentas,Resto del mundo,dif_nat,3978.91,ENSE 2017
+False,observado,marginal,hijo,uniforme,rentas,Resto del mundo,dif_nat_est,931.68,ENSE 2017
+False,observado,marginal,hijo,uniforme,rentas,nacidos fuera,dif_nat,4634.28,ENSE 2017
+False,observado,marginal,hijo,uniforme,persona,Resto UE,dif_nat,7033.87,EESE 2020
+False,observado,marginal,hijo,uniforme,persona,Resto UE,dif_nat_est,2857.49,EESE 2020
+False,observado,marginal,hijo,uniforme,persona,Resto del mundo,dif_nat,4370.49,EESE 2020
+False,observado,marginal,hijo,uniforme,persona,Resto del mundo,dif_nat_est,1567.61,EESE 2020
+False,observado,marginal,hijo,uniforme,persona,nacidos fuera,dif_nat,4878.20,EESE 2020
+False,observado,marginal,hijo,uniforme,persona,Resto UE,dif_nat,7059.56,ENSE 2017
+False,observado,marginal,hijo,uniforme,persona,Resto UE,dif_nat_est,2784.12,ENSE 2017
+False,observado,marginal,hijo,uniforme,persona,Resto del mundo,dif_nat,4483.27,ENSE 2017
+False,observado,marginal,hijo,uniforme,persona,Resto del mundo,dif_nat_est,1493.95,ENSE 2017
+False,observado,marginal,hijo,uniforme,persona,nacidos fuera,dif_nat,4974.38,ENSE 2017
+False,observado,marginal,padres,epf,rentas,Resto UE,dif_nat,3995.96,EESE 2020
+False,observado,marginal,padres,epf,rentas,Resto UE,dif_nat_est,2474.51,EESE 2020
+False,observado,marginal,padres,epf,rentas,Resto del mundo,dif_nat,903.42,EESE 2020
+False,observado,marginal,padres,epf,rentas,Resto del mundo,dif_nat_est,534.76,EESE 2020
+False,observado,marginal,padres,epf,rentas,nacidos fuera,dif_nat,1493.46,EESE 2020
+False,observado,marginal,padres,epf,rentas,Resto UE,dif_nat,4017.62,ENSE 2017
+False,observado,marginal,padres,epf,rentas,Resto UE,dif_nat_est,2393.18,ENSE 2017
+False,observado,marginal,padres,epf,rentas,Resto del mundo,dif_nat,996.17,ENSE 2017
+False,observado,marginal,padres,epf,rentas,Resto del mundo,dif_nat_est,454.63,ENSE 2017
+False,observado,marginal,padres,epf,rentas,nacidos fuera,dif_nat,1572.64,ENSE 2017
+False,observado,marginal,padres,epf,persona,Resto UE,dif_nat,3977.62,EESE 2020
+False,observado,marginal,padres,epf,persona,Resto UE,dif_nat_est,2486.26,EESE 2020
+False,observado,marginal,padres,epf,persona,Resto del mundo,dif_nat,1626.07,EESE 2020
+False,observado,marginal,padres,epf,persona,Resto del mundo,dif_nat_est,1126.12,EESE 2020
+False,observado,marginal,padres,epf,persona,nacidos fuera,dif_nat,2074.73,EESE 2020
+False,observado,marginal,padres,epf,persona,Resto UE,dif_nat,3999.28,ENSE 2017
+False,observado,marginal,padres,epf,persona,Resto UE,dif_nat_est,2404.92,ENSE 2017
+False,observado,marginal,padres,epf,persona,Resto del mundo,dif_nat,1718.82,ENSE 2017
+False,observado,marginal,padres,epf,persona,Resto del mundo,dif_nat_est,1045.99,ENSE 2017
+False,observado,marginal,padres,epf,persona,nacidos fuera,dif_nat,2153.92,ENSE 2017
+False,observado,marginal,padres,uniforme,rentas,Resto UE,dif_nat,4089.91,EESE 2020
+False,observado,marginal,padres,uniforme,rentas,Resto UE,dif_nat_est,2533.60,EESE 2020
+False,observado,marginal,padres,uniforme,rentas,Resto del mundo,dif_nat,1031.30,EESE 2020
+False,observado,marginal,padres,uniforme,rentas,Resto del mundo,dif_nat_est,670.52,EESE 2020
+False,observado,marginal,padres,uniforme,rentas,nacidos fuera,dif_nat,1614.86,EESE 2020
+False,observado,marginal,padres,uniforme,rentas,Resto UE,dif_nat,4111.57,ENSE 2017
+False,observado,marginal,padres,uniforme,rentas,Resto UE,dif_nat_est,2452.26,ENSE 2017
+False,observado,marginal,padres,uniforme,rentas,Resto del mundo,dif_nat,1124.05,ENSE 2017
+False,observado,marginal,padres,uniforme,rentas,Resto del mundo,dif_nat_est,590.39,ENSE 2017
+False,observado,marginal,padres,uniforme,rentas,nacidos fuera,dif_nat,1694.05,ENSE 2017
+False,observado,marginal,padres,uniforme,persona,Resto UE,dif_nat,4071.57,EESE 2020
+False,observado,marginal,padres,uniforme,persona,Resto UE,dif_nat_est,2545.34,EESE 2020
+False,observado,marginal,padres,uniforme,persona,Resto del mundo,dif_nat,1753.95,EESE 2020
+False,observado,marginal,padres,uniforme,persona,Resto del mundo,dif_nat_est,1261.88,EESE 2020
+False,observado,marginal,padres,uniforme,persona,nacidos fuera,dif_nat,2196.14,EESE 2020
+False,observado,marginal,padres,uniforme,persona,Resto UE,dif_nat,4093.23,ENSE 2017
+False,observado,marginal,padres,uniforme,persona,Resto UE,dif_nat_est,2464.01,ENSE 2017
+False,observado,marginal,padres,uniforme,persona,Resto del mundo,dif_nat,1846.70,ENSE 2017
+False,observado,marginal,padres,uniforme,persona,Resto del mundo,dif_nat_est,1181.75,ENSE 2017
+False,observado,marginal,padres,uniforme,persona,nacidos fuera,dif_nat,2275.33,ENSE 2017

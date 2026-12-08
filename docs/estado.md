@@ -208,3 +208,15 @@ de cifras (1.874 marcadores correctos), abogados del diablo fiscal (15) y no fis
 ninguna cifra publicada, veredicto, clasificación, capa ni frase de conclusión cambia (valores e intervalos idénticos a la copia congelada;
 solo cambia el metadato nivel_ajuste de 110 ids «_EST_»). **Pendiente de decisión del autor:** sección 1, MENSAJE (R6-M1 a R6-M13),
 con los rótulos de capa (M12) y los veredictos de delincuencia (M5).
+
+## Ronda 6 · correcciones de mensaje (08-12-2026)
+Decisión del autor: aplicar las 13 correcciones de mensaje con tabla antes/después (D23). Scripts nuevos sin red src/m1/r6_*.py (fase
+`make m1_r6`, que ejecuta también la síntesis de A4); cifras nuevas R6_* (las anteriores se conservan); Parte V del documento; frases
+reescritas marcadas «corregido a posteriori (ronda 6)»; tabla en docs/rondas/ronda_6_antes_despues.md; tests en tests/test_r6.py.
+Cambios de conclusión: (1) a igual edad y sexo el signo depende de la convención de bienes públicos (parada D declarada; con coste medio,
+resto del mundo con intervalo por debajo de cero en todas sus combinaciones); (2) se suprime «con inclinación positiva»; (3) el resto de
+la UE a igual edad y sexo es frágil (dos estimandos); (4) ciclo vital como valor fiscal futuro, con el nivel [−163, −0] de fuera de la UE
+a los 50; (5) pretendencia y ciclo de la construcción como pruebas no limpias aplicadas a los indicios en las dos direcciones;
+(6) segunda generación con progenitor extranjero como principal; (7) veredictos de delincuencia D3 y D7 «no se puede saber», D6
+«engañosa»; (8) resumen con un párrafo por cada ampliación. NO ESTIMABLE: placebo con los Censos 1991-2001.
+**Pendiente del autor:** la parada D (R6-M2).

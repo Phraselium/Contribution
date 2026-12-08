@@ -263,7 +263,12 @@ def contribuciones(d: pd.DataFrame, ctas: dict, perf: pd.DataFrame, rat: pd.Data
     puros = te["GF01"] + te["GF02"]
     base = pd.Series(1.0, index=d.index) if s["bienes"] == "medio" else (d.nacimiento3 == "España").astype(float)
     out["gas_bienes_publicos_puros"] = reparto(base, puros)
-    out["gas_resto_servicios"] = reparto(pd.Series(1.0, index=d.index), sum(te[f] for f in ("GF03", "GF04", "GF05", "GF06", "GF08")))
+    # ronda 6, R6-M2 (a posteriori): variante simétrica de «coste marginal cero» (peso 0 de los nacidos fuera en los bienes públicos
+    # puros): servicios congestionables (GF03-GF06, GF08) con un coste marginal de los nacidos fuera igual al doble del medio (peso 2).
+    # Por defecto («persona») no cambia nada del principal ni de la rejilla.
+    peso_resto = (np.where(d.nacimiento3 != "España", 2.0, 1.0) if s.get("resto", "persona") == "congestion" else 1.0)
+    out["gas_resto_servicios"] = reparto(pd.Series(peso_resto, index=d.index) * 1.0,
+                                         sum(te[f] for f in ("GF03", "GF04", "GF05", "GF06", "GF08")))
     ing = [c for c in out if c.startswith("ing_")]
     gas = [c for c in out if c.startswith("gas_")]
     out["ingresos"], out["gastos"] = out[ing].sum(1), out[gas].sum(1)

@@ -26,13 +26,20 @@ def main() -> int:
     # orden alfabético salvo dependencias declaradas (verificación a posteriori: en la fase 4 el ciclo vital corría antes que la
     # contabilidad fiscal de la que lee sus perfiles, así que `make m1_f4` dejaba el ciclo vital con los perfiles anteriores)
     primero = {"f4_fiscal": 0, "f4_pensiones": 1, "f4_ciclo_vital": 2, "f4_convenciones": 3, "f4_infradeclaracion": 4, "f4_x_escenarios": 5}
-    pref = f"{n}_" if n in ("a2", "a3", "a4") else f"f{n}_"   # ampliaciones A2-A4 (a posteriori): src/m1/a2_*.py… salvo *_comun
+    pref = f"{n}_" if n in ("a2", "a3", "a4", "r6") else f"f{n}_"   # ampliaciones A2-A4 y ronda 6 (a posteriori): src/m1/a2_*.py… salvo *_comun
+    # ronda 6 (a posteriori, D23): el bootstrap de congestión (r6_2) va antes que r6_1, que lo lee, y la síntesis de A4 (a4_12), que cita
+    # cifras R6_*, se ejecuta al final de la fase r6 y no en la a4
+    primero.update({"r6_2_bootstrap_congestion": 0})
 
     def bloque(p: Path) -> int:   # A4 por número de bloque (a4_10-a4_12 leen salidas de a4_1 y a4_9; el orden alfabético las ponía antes)
         m = re.match(r"a4_(\d+)_", p.stem)
         return int(m.group(1)) if m else 0
     scripts = sorted((p for p in SRC.glob(f"{pref}{patron}.py") if red == p.stem.endswith("_descarga") and not p.stem.endswith("_comun")),
                      key=lambda p: (primero.get(p.stem, 9), bloque(p), p.name))
+    if n == "a4":
+        scripts = [s for s in scripts if s.stem != "a4_12_sintesis"]
+    elif n == "r6" and not red and patron == "*":
+        scripts.append(SRC / "a4_12_sintesis.py")
     if n != "0" and not red:      # aviso (no bloquea) si faltan crudos descargables o no coinciden con su sha256 (a posteriori)
         sys.path.insert(0, str(SRC))
         import fuentes

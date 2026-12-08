@@ -1,0 +1,17 @@
+hipotesis,especificacion,b,se_bhj,akm0_p,akm0_inf,akm0_sup,F_shock,n,akm0_conjunto,akm0_contiene_cero
+P1-H1,publicada,0.05868,0.40994,0.89207,-inf,inf,13.48551,150,"[-inf, inf]",True
+P1-H1,con Δ construcción 1999-2004,0.18648,0.37354,0.62815,-inf,inf,14.45755,150,"[-inf, inf]",True
+P1-H1,con Δ y cuota de 1999,0.20694,0.37966,0.58246,-inf,inf,14.50236,150,"[-inf, inf]",True
+P1-H1,solo cuota de 1999,0.08319,0.40208,0.84543,-inf,inf,13.78448,150,"[-inf, inf]",True
+P1-H2,publicada,-0.55363,0.35238,0.18313,-inf,inf,13.48551,150,"[-inf, inf]",True
+P1-H2,con Δ construcción 1999-2004,-0.66599,0.35837,0.09246,-inf,inf,14.45755,150,"[-inf, 0.388] ∪ [4.487, inf]",True
+P1-H2,con Δ y cuota de 1999,-0.73505,0.37720,0.09181,-inf,0.46813,14.50236,150,"[-inf, 0.468]",True
+P1-H2,solo cuota de 1999,-0.59069,0.34879,0.16584,-inf,inf,13.78448,150,"[-inf, inf]",True
+P1-E3c,publicada,0.59978,0.40050,0.20085,-inf,inf,13.48551,150,"[-inf, inf]",True
+P1-E3c,con Δ construcción 1999-2004,0.56728,0.41863,0.18439,-inf,inf,14.45755,150,"[-inf, -3.272] ∪ [-1.279, inf]",True
+P1-E3c,con Δ y cuota de 1999,0.60604,0.41972,0.15082,-0.66147,inf,14.50236,150,"[-0.661, inf]",True
+P1-E3c,solo cuota de 1999,0.57154,0.37768,0.20070,-inf,inf,13.78448,150,"[-inf, inf]",True
+P1-E3a,publicada,-0.60680,0.27276,0.04090,-inf,-0.06128,13.48551,150,"[-inf, -0.061]",False
+P1-E3a,con Δ construcción 1999-2004,-0.43102,0.22026,0.04745,-inf,inf,14.45755,150,"[-inf, -0.019] ∪ [2.690, inf]",False
+P1-E3a,con Δ y cuota de 1999,-0.42252,0.22951,0.05088,-inf,0.00437,14.50236,150,"[-inf, 0.004]",True
+P1-E3a,solo cuota de 1999,-0.53884,0.24426,0.03683,-inf,-0.07718,13.78448,150,"[-inf, -0.077]",False

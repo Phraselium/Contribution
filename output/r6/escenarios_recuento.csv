@@ -1,0 +1,6 @@
+medida,grupo,esc_pos,esc_neg,esc_cero,plaus_pos,plaus_neg,plaus_cero,n_plaus,min,max
+dif_fuera,nacidos fuera,2,0,6,0,0,4,4,-926.3,7132.5
+dif_nat,Resto UE,8,0,0,4,0,0,4,1418.6,10629.6
+dif_nat,Resto del mundo,1,0,7,0,0,4,4,-1483.5,6503.5
+dif_nat_est,Resto UE,5,0,3,3,0,1,4,-243.0,5348.9
+dif_nat_est,Resto del mundo,0,0,8,0,0,4,4,-2267.0,3343.5
