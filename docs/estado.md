@@ -199,3 +199,5 @@ docs/ampliacion_a4.md. Rama claude/m1-contribucion-origen, un commit por bloque 
 - **Conclusiones publicadas en duda (decide el autor):** dos, en docs/ampliacion_a4.md, sección 14, y Parte IV, A4.11.
 - **NO ESTIMABLE:** docs/ampliacion_a4.md, sección 13.
 - **Subagentes:** ninguno.
+- **Notas en el resumen ejecutivo (D21, 08-12-2026).** Por decisión de Borja, las dos conclusiones en duda de A4 figuran como notas a
+  posteriori junto a la diferencia del resto de la UE a igual edad y sexo y junto al indicio de P1-E3a; nada original cambia.
