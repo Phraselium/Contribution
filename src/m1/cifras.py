@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comun import CAPAS, CIFRAS_COLS, CLASIFICACIONES, OUT  # noqa: E402
+from comun import CAPAS, CIFRAS_COLS, CLASIFICACIONES, OUT, nivel_por_id  # noqa: E402
 
 DESTINO = OUT / "cifras_clave.csv"
 
@@ -23,6 +23,7 @@ def consolidar() -> pd.DataFrame:
         return pd.DataFrame(columns=CIFRAS_COLS)
     df = pd.concat(partes, ignore_index=True)[CIFRAS_COLS]
     df["clasificacion"] = df["clasificacion"].fillna("")
+    df["nivel_ajuste"] = [nivel_por_id(i, n) for i, n in zip(df["id"], df["nivel_ajuste"])]   # ronda 6, F4 (solo metadato)
     return df.sort_values("id").reset_index(drop=True)
 
 

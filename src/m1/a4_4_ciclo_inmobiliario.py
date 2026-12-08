@@ -94,7 +94,10 @@ def main() -> int:
             p1.W_de = W_con(cols)
             r = p1.estimar(d, S, g, grupos, p1.PRINCIPAL, Y)
             filas.append({"especificacion": nombre, "b": r["b"], "se_bhj": r["se_bhj"], "akm0_p": r["akm0_p"], "akm0_inf": r["akm0_inf"],
-                          "akm0_sup": r["akm0_sup"], "acotado": r["akm0_acotado"], "F_shock": r["F_shock"], "n": r["n"]})
+                          "akm0_sup": r["akm0_sup"], "acotado": r["akm0_acotado"], "F_shock": r["F_shock"], "n": r["n"],
+                          # ronda 6, F6 (a posteriori; descriptivo): el conjunto AKM0 como unión de intervalos, no solo su envolvente
+                          "akm0_conjunto": " ∪ ".join(f"[{lo:.3f}, {hi:.3f}]" for lo, hi in r.get("akm0_conjunto", [])),
+                          "akm0_contiene_cero": any(lo <= 0 <= hi for lo, hi in r.get("akm0_conjunto", []))})
             if nombre == "con Δ construcción 1999-2004":
                 for k in sorted(ccaa.unique()):
                     m = (ccaa != k).to_numpy()

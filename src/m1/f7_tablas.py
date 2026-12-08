@@ -4,7 +4,9 @@ inmovilizados. Sin red. Salida: output/f7/tablas_m1.xlsx (publicar.py la copia a
 """
 from __future__ import annotations
 
+import re
 import sys
+import zipfile
 from pathlib import Path
 
 import pandas as pd
@@ -15,6 +17,7 @@ from openpyxl.utils import get_column_letter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comun import OUT  # noqa: E402
+from f6_afirmaciones import render  # noqa: E402
 
 AZUL, NEGRO, VERDE = Font(color="1F4E9A"), Font(color="000000"), Font(color="2E7D32")
 CAB = Font(bold=True)
@@ -39,6 +42,91 @@ def dato(ws, f, c, v, fuente):
 def anchos(ws, w):
     for j, x in enumerate(w, 1):
         ws.column_dimensions[get_column_letter(j)].width = x
+
+
+FORMATOS = [("Tasa de empleo", "0.0%"), ("Tasa de paro", "0.0%"), ("Temporalidad", "0.0%"), ("Cuota", "0.0%"),
+            ("Brecha (pp)", "0.0"), ("Cociente", "0.00"), ("por 1.000", "0.00"), ("ICF", "0.00"), ("Variación", "0.00"),
+            ("€", "#,##0"), ("Neta total (M€)", "#,##0"), ("Población", "#,##0"), ("Condenados", "#,##0"), ("Residentes", "#,##0"),
+            ("Ocupados", "#,##0")]
+
+
+def formatos(wb) -> None:
+    """Formato numérico por columna según la cabecera (porcentajes, cocientes, euros); no cambia ningún valor."""
+    for ws in wb.worksheets:
+        if ws.title in ("Leyenda", "Cifras"):
+            continue
+        if ws.title in ("Fiscal_2024", "A4_Servicios"):        # euros por persona en todas las columnas numéricas
+            for fila in ws.iter_rows(min_row=2, min_col=2):
+                for c in fila:
+                    if isinstance(c.value, (int, float)) or (isinstance(c.value, str) and c.value.startswith("=")):
+                        c.number_format = "#,##0"
+            continue
+        for celda in ws[1]:
+            cab = str(celda.value or "")
+            fmt = next((f for k, f in FORMATOS if k in cab), None)
+            if not fmt:
+                continue
+            for fila in ws.iter_rows(min_row=2, min_col=celda.column, max_col=celda.column):
+                c = fila[0]
+                if isinstance(c.value, (int, float)) or (isinstance(c.value, str) and c.value.startswith("=")):
+                    c.number_format = fmt
+
+
+def _evaluar(wb, hoja: str, ref: str, cache: dict):
+    """Valor de una celda, evaluando el subconjunto de fórmulas que usa este fichero (+ − × ÷ ^, referencias, SUM, IF)."""
+    clave = (hoja, ref.replace("$", ""))
+    if clave in cache:
+        return cache[clave]
+    v = wb[hoja][clave[1]].value
+    if isinstance(v, str) and v.startswith("="):
+        expr = v[1:]
+
+        def rango(m):
+            h = m.group(1) or hoja
+            celdas = wb[h][m.group(2).replace("$", ""):m.group(3).replace("$", "")]
+            return "(" + "+".join(repr(_evaluar(wb, h, c.coordinate, cache) or 0) for fila in celdas for c in fila) + ")"
+        expr = re.sub(r"SUM\((?:(\w+)!)?(\$?[A-Z]+\$?\d+):(\$?[A-Z]+\$?\d+)\)", rango, expr)
+        expr = re.sub(r"(?:(\w+)!)?(\$?[A-Z]+\$?\d+)", lambda m: repr(_evaluar(wb, m.group(1) or hoja, m.group(2), cache)), expr)
+        expr = re.sub(r'IF\((.+?)>(.+?),"(.*?)","(.*?)"\)', r'("\3" if (\1)>(\2) else "\4")', expr).replace("^", "**")
+        try:
+            v = eval(expr, {"__builtins__": {}})   # noqa: S307 (expresiones generadas por este script)
+        except (ZeroDivisionError, TypeError):
+            v = None
+    cache[clave] = v
+    return v
+
+
+def cachear_valores(wb, ruta: Path) -> None:
+    """Escribe en el .xlsx el valor calculado de cada fórmula (como haría Excel al guardar), para que los lectores que no
+    recalculan no vean columnas vacías. Las celdas siguen siendo fórmulas (negro o verde)."""
+    cache: dict = {}
+    valores = {}
+    for i, ws in enumerate(wb.worksheets, 1):
+        for fila in ws.iter_rows():
+            for c in fila:
+                if isinstance(c.value, str) and c.value.startswith("="):
+                    valores[(i, c.coordinate)] = _evaluar(wb, ws.title, c.coordinate, cache)
+    tmp = ruta.with_suffix(".tmp")
+    with zipfile.ZipFile(ruta) as zin, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zout:
+        for item in zin.infolist():
+            data = zin.read(item.filename)
+            m = re.fullmatch(r"xl/worksheets/sheet(\d+)\.xml", item.filename)
+            if m:
+                n = int(m.group(1))
+                xml = data.decode("utf-8")
+
+                def poner(mm, n=n):
+                    v = valores.get((n, mm.group(1)))
+                    if v is None:
+                        return mm.group(0)
+                    if isinstance(v, str):
+                        attrs = re.sub(r'\s+t="\w+"', "", mm.group(2))
+                        return f'<c r="{mm.group(1)}"{attrs} t="str"><f>{mm.group(3)}</f><v>{v}</v></c>'
+                    return f'<c r="{mm.group(1)}"{mm.group(2)}><f>{mm.group(3)}</f><v>{float(v)!r}</v></c>'
+                xml = re.sub(r'<c r="([A-Z]+\d+)"([^>]*)><f>(.*?)</f><v\s*/?>(?:</v>)?</c>', poner, xml)
+                data = xml.encode("utf-8")
+            zout.writestr(item, data)
+    tmp.replace(ruta)
 
 
 def hojas_a2(wb) -> None:
@@ -131,7 +219,8 @@ def hojas_a3(wb) -> None:
         dato(ws, i, 2, round(float(e.loc[s, "España"]), 5), f)
         dato(ws, i, 3, round(float(e.loc[s, "FUERA"]), 5), f)
         ws.cell(i, 4, f"=100*(C{i}-B{i})").font = NEGRO
-    ws.cell(len(e) + 3, 1, "Brechas a igual edad y sexo y su intervalo: pestaña «Cifras», identificadores A3_B2_EMP_BRECHA_*.")
+    ws.cell(len(e) + 3, 1, "Estas tasas son de 25-54 años; las brechas de 16-64 años a igual edad y sexo, con su intervalo, están en la "
+                           "pestaña «Cifras» (identificadores A3_B2_EMP_BRECHA_*).")
     anchos(ws, [32, 20, 20, 12])
 
 
@@ -191,19 +280,20 @@ def hojas_a4(wb) -> None:
     ws.cell(k + 2, 1, "A igual edad y sexo y con el ajuste completo: pestaña «Cifras», A4_B7_COSTE_*.")
     anchos(ws, [40, 16, 16, 16, 18, 18])
     s = pd.read_csv(A4 / "sintesis_multidimensional.csv")
+    cifras = pd.read_csv(OUT / "cifras_clave.csv")   # los textos de la síntesis llevan marcadores {{id}}: se sustituyen aquí
     ws = wb.create_sheet("A4_Sintesis")
     cab = ["Dimensión", "Indicador", "Bruto", "Edad y sexo", "Completo", "Capa", "Dirección", "Veredicto", "Bienestar de los residentes previos",
            "Externalidades", "Distribución", "Corto frente a largo plazo"]
     cabecera(ws, 1, cab)
     for i, (_, r) in enumerate(s.iterrows(), 2):
         for j, k2 in enumerate(["dimension", "indicador"], 1):
-            ws.cell(i, j, r[k2])
+            ws.cell(i, j, render(str(r[k2]), cifras))
         for j, (v, idc) in enumerate((("valor_bruto", "id_bruto"), ("valor_edad_sexo", "id_edad_sexo"), ("valor_completo", "id_completo")), 3):
             if not pd.isna(r[v]):
-                dato(ws, i, j, float(r[v]), f"output/cifras_clave.csv, id {r[idc]} (A4, bloque 12)")
+                dato(ws, i, j, float(r[v]), f"output/cifras_clave.csv, id {r[idc]} (A4.10 del documento)")
         for j, k2 in enumerate(["capa", "direccion", "veredicto", "bienestar_residentes_previos", "externalidades", "distribucion",
                                 "corto_largo_plazo"], 6):
-            ws.cell(i, j, r[k2])
+            ws.cell(i, j, render(str(r[k2]), cifras) if isinstance(r[k2], str) else r[k2])
     ws.cell(len(s) + 3, 1, "Sin índice compuesto: las dimensiones no se suman ni se cuentan (docs/ampliacion_a4.md, 12.1).")
     anchos(ws, [26, 50, 12, 12, 12, 8, 50, 40, 50, 40, 40, 40])
 
@@ -274,7 +364,8 @@ def main() -> int:
     # Cifras clave
     c = pd.read_csv(OUT / "cifras_clave.csv")
     ws4 = wb.create_sheet("Cifras")
-    cols = ["id", "valor", "ic_inf", "ic_sup", "unidad", "capa", "clasificacion", "periodo", "ambito", "grupo_origen", "fuente", "descripcion"]
+    cols = ["id", "valor", "ic_inf", "ic_sup", "unidad", "capa", "clasificacion", "nivel_ajuste", "periodo", "ambito", "grupo_origen", "fuente",
+            "script", "descripcion"]
     cabecera(ws4, 1, cols)
     for i, (_, x) in enumerate(c.iterrows(), 2):
         for j, k in enumerate(cols, 1):
@@ -283,9 +374,11 @@ def main() -> int:
             if k in ("valor", "ic_inf", "ic_sup"):
                 cel.font = AZUL
                 cel.comment = Comment(f"Fuente: {x['fuente']} ({x['script']})", "M1")
-    anchos(ws4, [44, 10, 10, 10, 16, 6, 14, 12, 14, 18, 40, 80])
+    anchos(ws4, [44, 10, 10, 10, 16, 6, 14, 14, 12, 14, 18, 40, 30, 80])
     (OUT / "f7").mkdir(parents=True, exist_ok=True)
+    formatos(wb)
     wb.save(OUT / "f7" / "tablas_m1.xlsx")
+    cachear_valores(wb, OUT / "f7" / "tablas_m1.xlsx")
     print("f7_tablas: output/f7/tablas_m1.xlsx")
     return 0
 

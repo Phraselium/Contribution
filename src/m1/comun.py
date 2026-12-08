@@ -164,6 +164,12 @@ CAPAS = {"C1", "C2", "C3", "C4"}
 CLASIFICACIONES = {"", "IDENTIFICADO", "SUGESTIVO", "ASOCIACIÓN", "NO ESTIMABLE"}
 
 
+def nivel_por_id(id_: str, nivel: str) -> str:
+    """Ronda 6, F4 (a posteriori; solo metadato): los ids con «_EST_» son estimaciones estandarizadas por edad y sexo; si se
+    registraron con el nivel por defecto («bruto»), se rotulan «edad y sexo». No cambia ningún valor."""
+    return "edad y sexo" if "_EST_" in str(id_) and nivel == "bruto" else nivel
+
+
 class Cifras:
     """Acumula cifras difundibles de una fase y las escribe en output/cifras/<fase>.csv (cifras_clave.csv se consolida con
     src/m1/cifras.py)."""
@@ -181,7 +187,7 @@ class Cifras:
             raise ValueError("C3 exige IDENTIFICADO")
         self.filas.append(dict(id=id, valor=valor, ic_inf=ic_inf, ic_sup=ic_sup, unidad=unidad, descripcion=descripcion, capa=capa,
                                clasificacion=clasificacion, fuente=fuente, periodo=periodo, ambito=ambito,
-                               grupo_origen=grupo_origen, nivel_ajuste=nivel_ajuste, script=self.script))
+                               grupo_origen=grupo_origen, nivel_ajuste=nivel_por_id(id, nivel_ajuste), script=self.script))
 
     def escribir(self) -> Path:
         p = OUT / "cifras" / f"{self.fase}.csv"

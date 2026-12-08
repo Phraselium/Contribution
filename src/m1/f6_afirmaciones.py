@@ -185,7 +185,7 @@ FICHAS = [
 
 
 def render(texto: str, cifras: pd.DataFrame) -> str:
-    """Sustituye {{id}}, {{id:inf}}, {{id:sup}} y {{id:abs}} (valor absoluto, para «un 18 % menos»). Recuentos y posiciones sin
+    """Sustituye {{id}}, {{id:inf}}, {{id:sup}} y {{id:abs}} (valor absoluto, para «un 18 % menos»), con «:dN» opcional (N decimales). Recuentos y posiciones sin
     decimales; euros y miles de euros sin decimales; el resto con un decimal si |v| < 100."""
     c = cifras.set_index("id")
 
@@ -207,15 +207,17 @@ def render(texto: str, cifras: pd.DataFrame) -> str:
         return s.replace(",", "X").replace(".", ",").replace("X", ".")
 
     def rep(m):
-        k, parte = m.group(1), m.group(2)
+        k, parte, dec = m.group(1), m.group(2), m.group(3)
         if k not in c.index:
             return f"[FALTA CIFRA: {k}]"
         col = {"inf": "ic_inf", "sup": "ic_sup"}.get(parte, "valor")
         v = c.loc[k, col]
         if parte == "abs" and pd.notna(v):
             v = abs(float(v))
+        if dec is not None and pd.notna(v):   # {{id:d2}}: n decimales cuando el redondeo general ocultaría lo que se describe
+            return f"{float(v):,.{int(dec)}f}".replace(",", "X").replace(".", ",").replace("X", ".")
         return fmt(v, c.loc[k, "unidad"])
-    return re.sub(r"\{\{([^}:]+)(?::(inf|sup|abs))?\}\}", rep, texto)
+    return re.sub(r"\{\{([^}:]+)(?::(inf|sup|abs))?(?::d(\d))?\}\}", rep, texto)
 
 
 def main() -> int:

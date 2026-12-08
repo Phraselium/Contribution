@@ -201,3 +201,10 @@ docs/ampliacion_a4.md. Rama claude/m1-contribucion-origen, un commit por bloque 
 - **Subagentes:** ninguno.
 - **Notas en el resumen ejecutivo (D21, 08-12-2026).** Por decisión de Borja, las dos conclusiones en duda de A4 figuran como notas a
   posteriori junto a la diferencia del resto de la UE a igual edad y sexo y junto al indicio de P1-E3a; nada original cambia.
+
+## Ronda 6 · revisión independiente (forma) (08-12-2026)
+Cuatro revisores sin participación previa sobre d9a7871 (docs/rondas/ronda_6_revision_independiente.md): árbitro REVISAR (30), verificador
+de cifras (1.874 marcadores correctos), abogados del diablo fiscal (15) y no fiscal (15). Aplicada solo la sección 2, FORMA (F1-F14; D22);
+ninguna cifra publicada, veredicto, clasificación, capa ni frase de conclusión cambia (valores e intervalos idénticos a la copia congelada;
+solo cambia el metadato nivel_ajuste de 110 ids «_EST_»). **Pendiente de decisión del autor:** sección 1, MENSAJE (R6-M1 a R6-M13),
+con los rótulos de capa (M12) y los veredictos de delincuencia (M5).

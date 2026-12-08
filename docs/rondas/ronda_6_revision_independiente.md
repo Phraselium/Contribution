@@ -42,3 +42,15 @@ corrige solo con la aprobación del autor y con tabla antes/después. Ningún ha
 - F12. A4.2 «tasa única común»; A3.1 «desde el mes número 6» → «desde junio» y calendario de la regularización (abre el 16-04); A4.5 dice «a todos los grupos por igual» cuando el 10 % de renta informal se aplica solo a los nacidos fuera; A4.6 definición del 0,68 y de la asignación de los hijos; A4.1 unidades de la tabla.
 - F13. Sección 5: reconocer que en P1-E3a AKM0 excluye el cero y AR agrupado no.
 - F14. Bootstrap de A4.3 solo remuestrea la ECV (EPF y ENSE fijas, sin diseño): declararlo.
+
+## 3. Aplicación de la forma (08-12-2026, D22)
+
+Aplicados F1-F14 sin cambiar cifras, veredictos, clasificaciones, capas ni frases de conclusión. Puntos que quedan sin aplicar o aplicados en
+parte, porque tocan el mensaje y esperan la sección 1:
+- F2: las cifras de las tablas de la Parte I y las tecleadas que citaba el revisor (17,9; 23,1; −0,431; −0,607; −88; −45) ya eran marcadores
+  en la fuente (solo aparecen tecleadas en la publicación generada); las citas de la literatura (Ageing Report, OCDE, Fiorio y otras) siguen
+  como citas externas. Las tres cifras de las cuentas de las AAPP se declaran como dato externo en lugar de pasarlas al CSV.
+- F5: el cociente de delincuencia se da con dos decimales (2,03 en 2013), pero «descendente desde 2013» de la síntesis y el veredicto de D3
+  son R6-M5 y no se tocan.
+- F9: los cocientes por tipo se dan frente al total; el veredicto «engañosa» de D5 no cambia (R6-M5).
+- F3: el valor de las fórmulas lo calcula f7_tablas.py con un evaluador propio (no hay LibreOffice); Excel lo recalcula al abrir.
