@@ -46,6 +46,7 @@ FUENTES_GF = ("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;7
 # Tokens del sistema de diseño común (diseno_web_comun.md)
 AZUL, CIAN, MARINO, CLARO, CLARISIMO = "#2251FF", "#00A9F4", "#051C2C", "#9CC3FF", "#DCE8FF"
 GRIS, TINTA, TINTA2, REGLA, ROJO = "#A0AEC0", "#0B1A2E", "#4A5568", "#D9DEE5", "#D7263D"
+REJILLA = "#E9ECF1"  # rejilla de los gráficos, más tenue que los filetes
 
 # Bloques MECE del documento (ronda 7) → página
 BLOQUES = {
@@ -103,7 +104,10 @@ def plantilla(c: pd.DataFrame) -> dict:
             actual["argumentos"].append(linea[2:].strip())
         else:
             k, _, v = linea.partition(":")
-            actual[k.strip()] = v.strip()
+            if k.strip() == "hallazgo":
+                actual.setdefault("hallazgo", []).append(v.strip())
+            else:
+                actual[k.strip()] = v.strip()
     return paginas
 
 
@@ -128,8 +132,8 @@ def ticks(lo: float, hi: float, n: int = 5) -> list[float]:
     return out
 
 
-def svg_abre(w: int, h: int, titulo: str, desc: str, minw: int = 560) -> str:
-    minw = max(minw, int(w * 0.78))
+def svg_abre(w: int, h: int, titulo: str, desc: str, minw: int = 560, fijo: bool = False) -> str:
+    minw = minw if fijo else max(minw, int(w * 0.78))
     return (f'<svg viewBox="0 0 {w} {h}" role="img" aria-labelledby="t d" style="min-width:{minw}px" '
             f'xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">'
             f"<title>{esc(titulo)}</title><desc>{esc(desc)}</desc>")
@@ -143,7 +147,7 @@ def txt(x, y, s, size=13, fill=TINTA2, anchor="start", weight=400, extra="") -> 
 def leyenda(items, x, y) -> str:
     out = []
     for etiqueta, color in items:
-        out.append(f'<rect x="{x}" y="{y - 10}" width="12" height="12" rx="2" fill="{color}"/>')
+        out.append(f'<rect x="{x}" y="{y - 9}" width="10" height="10" rx="1" fill="{color}"/>')
         out.append(txt(x + 18, y, etiqueta, 13, TINTA))
         x += 30 + 7.4 * len(etiqueta)
     return "".join(out)
@@ -154,8 +158,8 @@ def eje_x(esc_x, valores, y0, y1, fmt=lambda v: num(v), unidad="") -> str:
     for v in valores:
         x = esc_x(v)
         grueso = abs(v) < 1e-9
-        out.append(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{y0}" y2="{y1}" stroke="{TINTA if grueso else REGLA}" '
-                   f'stroke-width="{1.5 if grueso else 1}"/>')
+        out.append(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{y0}" y2="{y1}" stroke="{TINTA if grueso else REJILLA}" '
+                   f'stroke-width="{1.2 if grueso else 1}"/>')
         out.append(txt(x, y1 + 18, fmt(v), 13, TINTA2, "middle"))
     if unidad:
         out.append(txt(esc_x(valores[-1]), y1 + 36, unidad, 13, TINTA2, "end"))
@@ -195,7 +199,7 @@ def g_rangos(filas, series, lo, hi, unidad, titulo, desc, etiqueta_rango=True, a
                                f"<title>{esc(tip)}</title></circle>")
             y += alto_serie
         y += hueco
-        out.append(f'<line x1="{izq - 190}" x2="{ancho}" y1="{y - hueco / 2:.1f}" y2="{y - hueco / 2:.1f}" stroke="{REGLA}" stroke-dasharray="2 3"/>')
+        out.append(f'<line x1="{izq - 190}" x2="{ancho}" y1="{y - hueco / 2:.1f}" y2="{y - hueco / 2:.1f}" stroke="{REJILLA}"/>')
     out.append("</svg>")
     return "".join(out)
 
@@ -344,7 +348,7 @@ def g_lineas(series, titulo, desc, unidad, ymin=0, ymax=None, ancho=760, alto=32
     Y = Escala(ymin, ymax, base, top)
     out = [svg_abre(ancho, alto, titulo, desc, 520)]
     for t in ticks(ymin, ymax, 5):
-        out.append(f'<line x1="{izq}" x2="{der}" y1="{Y(t):.1f}" y2="{Y(t):.1f}" stroke="{TINTA if abs(t) < 1e-9 else REGLA}"/>')
+        out.append(f'<line x1="{izq}" x2="{der}" y1="{Y(t):.1f}" y2="{Y(t):.1f}" stroke="{TINTA if abs(t) < 1e-9 else REJILLA}"/>')
         out.append(txt(izq - 8, Y(t) + 4, fmt_y(t), 13, TINTA2, "end"))
     años = sorted(set(xs))
     paso = max(1, len(años) // 7)
@@ -412,7 +416,7 @@ def graf_salarios_dfl(c):
                     "Descomposición DFL de la brecha del salario por hora de los extranjeros frente a los españoles, EES 2022", 520),
            leyenda([("Composición", GRIS), ("Resto", AZUL)], izq, 16)]
     for t in ticks(-25, 0, 5):
-        out.append(f'<line x1="{izq}" x2="{der}" y1="{Y(t):.1f}" y2="{Y(t):.1f}" stroke="{TINTA if t == 0 else REGLA}"/>')
+        out.append(f'<line x1="{izq}" x2="{der}" y1="{Y(t):.1f}" y2="{Y(t):.1f}" stroke="{TINTA if t == 0 else REJILLA}"/>')
         out.append(txt(izq - 8, Y(t) + 4, num(t), 13, TINTA2, "end"))
     for r in d.itertuples():
         comp, resto = 100 * (math.exp(r.composicion) - 1), 100 * (math.exp(r.resto) - 1)
@@ -472,7 +476,7 @@ def g_mapa(valores: dict, clases, colores, titulo, desc, unidad, nombres: dict, 
     k = math.cos(math.radians(40))
     sx = (ancho - 20) / ((lon1 - lon0) * k)
     proy = lambda lon, lat: (10 + (lon - lon0) * k * sx, 10 + (lat1 - lat) * sx)  # noqa: E731
-    out = [svg_abre(ancho, alto + 60, titulo, desc, 420)]
+    out = [svg_abre(ancho, alto + 60, titulo, desc, 320, fijo=True)]
     for f in _geo():
         p = f["properties"]
         if p["LEVL_CODE"] != 3 or p["NUTS_ID"] not in valores:
@@ -549,44 +553,52 @@ def graf_mapa_empleo(c):
     return svg, ["F3_EMP_BRECHA_PROV_MIN_2025", "F3_EMP_BRECHA_PROV_MAX_2025", "F3_EMP_BRECHA_PROV_POSITIVAS_2025"]
 
 
-# Catálogo: clave → (función, título-acción, fuente y periodo, capa, enlace de método)
+# Catálogo: clave → (función, titular-conclusión, fuente y periodo, capa, enlace de método, subtítulo con unidad y periodo)
 GRAFICOS = {
-    "convenciones": (graf_convenciones, "El signo de la diferencia fiscal con los nativos cambia con la convención de bienes públicos: cada resultado "
-                     "sólido, el favorable (resto de la UE, bruto) y el desfavorable (resto del mundo, a igual edad y sexo), se mantiene con dos de las tres",
+    "convenciones": (graf_convenciones, "El signo de la diferencia fiscal frente a los nativos cambia con la convención de bienes públicos; el resultado "
+                     "favorable (resto de la UE, en bruto) y el desfavorable (resto del mundo, a igual edad y sexo) se mantienen, cada uno, con dos de las tres",
                      "ECV 2025, EPF, ENSE (INE) y cuentas de las AAPP (Eurostat); 2024; 32 combinaciones de supuestos por convención y bootstrap de hogares "
                      "recalibrado (200 réplicas). Ninguna convención tiene una estimación empírica para España (parada D).", "C2 · C4",
-                     "metodologia.html#convenciones"),
-    "fiscal_niveles": (graf_fiscal_niveles, "En niveles, los nacidos en España salen negativos en todas las combinaciones porque los niveles "
-                       "incluyen el déficit y las pensiones; lo que tiene lectura económica son las diferencias",
-                       "ECV, EPF, ENSE (INE) y cuentas de las AAPP; 2024; 64 combinaciones de supuestos. El principal es solo una referencia: se afirma el intervalo.",
-                       "C2", "metodologia.html#capas"),
-    "empleo_niveles": (graf_empleo_niveles, "La brecha de empleo de los nacidos fuera se amplía al compararlos con la misma estructura de edad y sexo, "
-                       "con gran variación entre grupos", "EPA (INE), microdatos 2025; grupo por región de nacimiento (la EPA no separa Magreb y resto de África); "
-                       "intervalos del 95 %.", "C1 (bruto) · C4 (ajustados)", "metodologia.html#niveles"),
-    "empleo_sexo": (graf_empleo_sexo, "A igual edad, la menor tasa de empleo se concentra en las mujeres nacidas fuera; en los hombres la brecha "
-                    "no se distingue de cero", "EPA (INE), 2025; intervalos del 95 % (A3.2).", "C1 · C4", "metodologia.html#niveles"),
-    "salarios_niveles": (graf_salarios_niveles, "La brecha del salario por hora baja del 18 % en bruto al 6 % con el ajuste completo: buena parte "
+                     "metodologia.html#convenciones", "Rango de las 32 combinaciones de supuestos por convención; € por persona y año, 2024"),
+    "fiscal_niveles": (graf_fiscal_niveles, "En niveles, el saldo de los nacidos en España es negativo en todas las combinaciones porque incorpora "
+                       "el déficit y las pensiones; la lectura económica corresponde a las diferencias",
+                       "ECV, EPF, ENSE (INE) y cuentas de las AAPP; 2024; 64 combinaciones de supuestos. El escenario principal es solo una referencia: se afirma el intervalo.",
+                       "C2", "metodologia.html#capas", "Contribución neta estática por persona: escenario de referencia e intervalo de supuestos; € por persona y año, 2024"),
+    "empleo_niveles": (graf_empleo_niveles, "La brecha de empleo de los nacidos en el extranjero se amplía al homogeneizar la estructura por edad y sexo, "
+                       "con una dispersión elevada entre grupos de origen", "EPA (INE), microdatos de 2025; grupo por región de nacimiento (la EPA no separa el Magreb del resto de África); "
+                       "intervalos del 95 %.", "C1 (bruto) · C4 (ajustados)", "metodologia.html#niveles",
+                       "Brecha de la tasa de empleo de 16 a 64 años frente a los nacidos en España, por nivel de ajuste; puntos porcentuales, 2025"),
+    "empleo_sexo": (graf_empleo_sexo, "A igual edad, la brecha de empleo se concentra en las mujeres nacidas en el extranjero; en los hombres no es "
+                    "distinguible de cero", "EPA (INE), 2025; intervalos del 95 % (A3.2).", "C1 · C4", "metodologia.html#niveles",
+                    "Brecha de la tasa de empleo frente a los nacidos en España del mismo sexo; puntos porcentuales, 2025"),
+    "salarios_niveles": (graf_salarios_niveles, "La brecha del salario por hora se reduce del 18 % en bruto al 6 % con el ajuste completo: buena parte "
                          "es composición", "Encuesta de Estructura Salarial (INE), octubre de 2022; solo nacionalidad y asalariados en situación regular; "
-                         "intervalos del 95 %.", "C1 · C4", "metodologia.html#niveles"),
-    "salarios_dfl": (graf_salarios_dfl, "La brecha salarial crece hacia la parte alta de la distribución, en composición y en resto",
-                     "EES 2022 (INE); descomposición DFL por percentiles, 100·(exp(x)−1).", "C4", "metodologia.html#niveles"),
-    "vivienda": (graf_vivienda, "Los nacidos fuera viven mucho menos en vivienda en propiedad y con más sobrecarga del gasto en vivienda",
-                 "Encuesta de Condiciones de Vida (INE), 2021-2025; solo distingue España, resto de la UE y resto del mundo.", "C1", "metodologia.html#capas"),
-    "fecundidad": (graf_fecundidad, "La fecundidad de las madres nacidas fuera es algo mayor que la de las nacidas en España y baja desde 2009",
-                   "INE, Indicadores Demográficos Básicos (tabla 1407), 2009-2024; por país de nacimiento de la madre.", "C1", "metodologia.html#capas"),
-    "delincuencia": (graf_delincuencia, "A igual edad y sexo, la tasa de condenados de nacionalidad extranjera es mayor que la española, y su "
-                     "cociente es más bajo desde 2020", "INE, Estadística de la Población Condenada (tabla 25645) y ECP (tabla 56947), 2013-2025; por "
-                     "nacionalidad; condenas firmes inscritas en el año, no delitos.", "C1 · C4", "metodologia.html#niveles"),
+                         "intervalos del 95 %.", "C1 · C4", "metodologia.html#niveles",
+                         "Brecha del salario por hora de los extranjeros frente a los españoles, por nivel de ajuste; %, octubre de 2022"),
+    "salarios_dfl": (graf_salarios_dfl, "La brecha salarial aumenta hacia la parte alta de la distribución, tanto en composición como en resto",
+                     "EES 2022 (INE); descomposición DFL por percentiles, 100·(exp(x)−1).", "C4", "metodologia.html#niveles",
+                     "Descomposición de la brecha del salario por hora por percentil; %, 2022"),
+    "vivienda": (graf_vivienda, "La población nacida fuera de la UE reside mucho menos en vivienda en propiedad y soporta más sobrecarga del gasto en vivienda",
+                 "Encuesta de Condiciones de Vida (INE), 2021-2025; solo distingue España, resto de la UE y resto del mundo.", "C1", "metodologia.html#capas",
+                 "Porcentaje de personas por lugar de nacimiento, 2021-2025"),
+    "fecundidad": (graf_fecundidad, "La fecundidad de las madres nacidas en el extranjero es algo superior a la de las nacidas en España y desciende desde 2009",
+                   "INE, Indicadores Demográficos Básicos (tabla 1407), 2009-2024; por país de nacimiento de la madre.", "C1", "metodologia.html#capas",
+                   "Indicador coyuntural de fecundidad; hijos por mujer, 2009-2024"),
+    "delincuencia": (graf_delincuencia, "A igual edad y sexo, la tasa de condenados de nacionalidad extranjera supera a la española, con un "
+                     "cociente más bajo desde 2020", "INE, Estadística de la Población Condenada (tabla 25645) y ECP (tabla 56947), 2013-2025; por "
+                     "nacionalidad; condenas firmes inscritas en el año, no delitos.", "C1 · C4", "metodologia.html#niveles",
+                     "Condenados por 1.000 residentes de 18 y más años, tasa estandarizada por edad y sexo, 2013-2025"),
     "dependencia": (graf_dependencia, "En las proyecciones de EUROPOP2023, la tasa de dependencia es mayor cuanto menor es la migración supuesta",
                     "Eurostat, EUROPOP2023 (proj_23np), España, 2022-2070. Son escenarios de proyección; el efecto en el gasto en pensiones es NO ESTIMABLE.",
-                    "C2", "metodologia.html#capas"),
-    "balance": (graf_balance, "La mayoría de las afirmaciones del debate no se puede saber con datos públicos, en las dos direcciones",
-                "Elaboración del estudio, output/r7/afirmaciones_29.csv: las 12 de la sección 7, las 9 de A2.6 y las 8 de A4.9.", "Veredictos",
-                "afirmaciones.html#criterio"),
-    "mapa_poblacion": (graf_mapa_poblacion, "La población nacida fuera va del 3,9 % al 24,7 % según la provincia", "Padrón (INE), 2022.", "C1",
-                       "metodologia.html#capas"),
-    "mapa_empleo": (graf_mapa_empleo, "La brecha bruta de empleo de los nacidos fuera es negativa en la mayoría de las provincias y positiva en algunas",
-                    "EPA (INE), 2025; provincias con menos de 50 observaciones suprimidas (en gris claro).", "C4", "metodologia.html#supresion"),
+                    "C2", "metodologia.html#capas", "Personas de 65 y más años por cada 100 de 20 a 64; escenarios de Eurostat, 2022-2070"),
+    "balance": (graf_balance, "La mayoría de las afirmaciones del debate no es verificable con datos públicos, en las dos direcciones",
+                "Elaboración del estudio, output/r7/afirmaciones_29.csv: las 12 de la sección 7, las 9 de A2.6 y las 8 de A4.9.", "C4 (veredictos)",
+                "afirmaciones.html#criterio", "Número de afirmaciones por dirección y veredicto"),
+    "mapa_poblacion": (graf_mapa_poblacion, "La proporción de población nacida en el extranjero oscila entre el 3,9 % y el 24,7 % según la provincia",
+                       "Padrón (INE), 2022.", "C1", "metodologia.html#capas", "Porcentaje de la población empadronada nacida fuera de España, 2022"),
+    "mapa_empleo": (graf_mapa_empleo, "La brecha bruta de empleo de los nacidos en el extranjero es negativa en la mayoría de las provincias y positiva en algunas",
+                    "EPA (INE), 2025; provincias con menos de 50 observaciones suprimidas (en gris claro).", "C4", "metodologia.html#supresion",
+                    "Tasa de empleo de 16 a 64 años, nacidos fuera menos nacidos en España; puntos porcentuales, 2025"),
 }
 
 
@@ -609,7 +621,7 @@ def enlace_ruta(r: str) -> str:
     return f'<a class="repo" href="{destino}{esc(r2)}">{esc(r)}</a>'
 
 
-REF = re.compile(r"\b(?:(?P<sec>[Ss]ecci[oó]n (?P<secn>\d+(?:\.\d+)?)(?![\d,]))|(?P<anx>[Aa]nexo (?P<anxl>[A-K])\b)|(?P<blq>[Bb]loque (?P<blqn>\d{1,2})\b)|"
+REF = re.compile(r"\b(?:(?P<sec>[Ss]ecci[oó]n (?P<secn>\d+(?:\.\d+)?)(?![\d,]))|(?P<anx>[Aa]nexo (?P<anxl>[A-K])\b)|(?P<blq>(?:[Bb]loques?|[Cc]ap[ií]tulos?) (?P<blqn>\d{1,2})\b)|"
                  r"(?P<amp>\bA[234]\.\d{1,2}\b)|(?P<r6>\bR6-M\d{1,2}\b))")
 
 
@@ -789,19 +801,27 @@ def glosario_patrones(entradas: list[tuple[str, str]]):
 
 
 # ───────────────────────────── maqueta ─────────────────────────────
-NAV = [("index", "Inicio"), ("resumen", "Resumen"), ("afirmaciones", "Afirmaciones"), ("metodologia", "Metodología"), ("fuentes", "Fuentes"),
-       ("datos", "Datos y reproducibilidad"), ("glosario", "Glosario")]
+NAV = [("resumen", "Resumen"), ("afirmaciones", "Afirmaciones"), ("metodologia", "Metodología"), ("fuentes", "Fuentes"),
+       ("datos", "Datos"), ("glosario", "Glosario")]
+TITULO_ESTUDIO = "Contribución e impacto económico de la población según su origen"
+SUBTITULO_ESTUDIO = "España por provincia y Europa por país y región, solo con información pública"
+CITA = (f"Romero, B. (2026). <em>{TITULO_ESTUDIO}: {SUBTITULO_ESTUDIO}</em>. Documento de trabajo, versión de {FECHA}. "
+        f'Repositorio: <a href="{REPO}">{REPO.split("//")[1]}</a>.')
+PAG_A_BLOQUE = {v[0]: k for k, v in BLOQUES.items()}
+
+
+def _cur(si: bool) -> str:
+    return ' aria-current="page"' if si else ""
 
 
 def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str, migas: list[tuple[str, str]] | None = None, bloque_activo: int | None = None) -> str:
-    nav = "".join(f'<a href="{k}.html"{" aria-current=\"page\"" if k == nombre else ""}>{esc(v)}</a>' for k, v in NAV)
-    sub = "".join(f'<a href="{BLOQUES[n][0]}.html"{" aria-current=\"page\"" if n == bloque_activo else ""}><span>{n}</span>{esc(CORTO[n])}</a>'
-                  for n in range(1, 11))
-    sub += f'<a href="historial.html"{" aria-current=\"page\"" if bloque_activo == 11 else ""}><span>11</span>Historial</a>'
+    nav = "".join(f'<a href="{k}.html"{_cur(k == nombre)}>{esc(v)}</a>' for k, v in NAV)
+    caps = "".join(f'<a href="{BLOQUES[n][0]}.html"{_cur(n == bloque_activo)}><span>{n}</span> {esc(CORTO[n])}</a>' for n in range(1, 11))
     miga = ""
     if migas:
-        miga = ('<nav class="migas" aria-label="Migas de pan"><a href="index.html">Inicio</a>' +
-                "".join(' <span aria-hidden="true">›</span> ' + (f'<a href="{h}">{esc(t)}</a>' if h else f"<span>{esc(t)}</span>") for t, h in migas) + "</nav>")
+        miga = ('<div class="marco"><nav class="migas" aria-label="Migas de pan"><a href="index.html">Inicio</a>' +
+                "".join('<span aria-hidden="true">/</span>' + (f'<a href="{h}">{esc(t)}</a>' if h else f"<span>{esc(t)}</span>") for t, h in migas)
+                + "</nav></div>")
     return f"""<!doctype html>
 <html lang="es">
 <head>
@@ -816,22 +836,24 @@ def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str, migas: list[
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="progreso" aria-hidden="true"></div>
 <header class="cabecera">
  <div class="marco cab">
-  <a class="marca" href="index.html"><strong>Estudio M1</strong><span>Contribución e impacto económico de la población según su origen</span></a>
+  <a class="marca" href="index.html"><span class="marca-n">Estudio M1</span><span class="marca-t">{esc(TITULO_ESTUDIO)}</span></a>
   <nav class="nav" aria-label="Principal">{nav}</nav>
  </div>
- <nav class="subnav" aria-label="Bloques del documento"><div class="marco">{sub}</div></nav>
+ <nav class="caps" aria-label="Capítulos"><div class="marco">{caps}</div></nav>
 </header>
 <main id="contenido">
-{('<div class="marco">' + miga + '</div>') if miga else ''}
+{miga}
 {cuerpo}
 </main>
 <footer class="pie">
  <div class="marco pie-g">
-  <div><strong>Estudio M1 · Documento de trabajo</strong><br>Contribución e impacto económico de la población según su origen: España por provincia y Europa por país y región, solo con información pública.</div>
-  <div>Autor: {esc(AUTOR)}.<br>Versión de trabajo del {FECHA}, sin DOI. Formato de la serie Documentos de Trabajo del Banco de España; no es una publicación del Banco de España.</div>
-  <div>Repositorio: <a href="{REPO}/tree/{RAMA}">{esc(REPO.split("//")[1])}</a> (rama {esc(RAMA)}).<br>Licencia: el repositorio no declara licencia; los datos de terceros conservan la suya (data/fuentes.csv). Web generada con src/m1/sitio.py.</div>
+  <div><p class="pie-n">Estudio M1</p><p>{esc(TITULO_ESTUDIO)}: {esc(SUBTITULO_ESTUDIO)}.</p><p>Documento de trabajo. Versión de {FECHA}, sin DOI.</p></div>
+  <div><p class="pie-r">Cita sugerida</p><p>{CITA}</p></div>
+  <div><p class="pie-r">Autoría y licencia</p><p>{esc(AUTOR)}.</p><p>El repositorio no declara licencia; los datos de terceros conservan la suya (<a href="{GITHUB_BLOB}data/fuentes.csv">registro de fuentes</a>).</p>
+  <p><a href="{REPO}/tree/{RAMA}">Repositorio</a> · <a href="datos.html">Reproducibilidad</a> · <a href="historial.html">Historial</a></p></div>
  </div>
 </footer>
 {'<script src="assets/filtro.js" defer></script>' if nombre == 'afirmaciones' else ''}
@@ -840,37 +862,57 @@ def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str, migas: list[
 """
 
 
-def capas_html(capas: str) -> str:
-    return "".join(f'<span class="capa">{esc(x.strip())}</span>' for x in capas.split("·") if x.strip()) if capas else ""
+def meta_capas(capas: str) -> str:
+    """Capas y clases como metadato discreto (texto pequeño en gris), no como etiquetas."""
+    partes = [x.strip() for x in (capas or "").split("·") if x.strip()]
+    if not partes:
+        return ""
+    cap = [p for p in partes if re.fullmatch(r"C\d", p)]
+    otras = [p for p in partes if p not in cap]
+    s = (["Capas de evidencia: " + ", ".join(cap)] if cap else []) + otras
+    return f'<p class="meta">{esc(" · ".join(s))}</p>'
+
+
+def cabecera(titulo_html: str, entradilla_html: str = "", meta: str = "", num: str = "") -> str:
+    return ('<header class="cap-cab"><div class="marco">' + (f'<p class="cap-num">{num}</p>' if num else "")
+            + f"<h1>{titulo_html}</h1>" + (f'<p class="entradilla">{entradilla_html}</p>' if entradilla_html else "") + meta + "</div></header>")
 
 
 class Figuras:
-    """Numeración de gráficos por página; cada gráfico se dibuja una sola vez por página."""
+    """Gráficos numerados en todo el sitio (el mismo gráfico conserva su número); cada uno se dibuja una sola vez por página."""
+    registro: dict = {}
 
     def __init__(self, c):
-        self.c, self.n, self.vistos = c, 0, {}
+        self.c, self.vistos = c, set()
 
     def __call__(self, clave: str) -> str:
+        reg = Figuras.registro
         if clave in self.vistos:
-            return f'<p class="remite">Véase el <a href="#g-{clave}">gráfico {self.vistos[clave]}</a>, arriba.</p>'
-        fn, titulo, fuente, capa, metodo = GRAFICOS[clave]
+            return f'<p class="remite">Véase el <a href="#g-{clave}">gráfico {reg[clave]}</a>.</p>'
+        fn, titulo, fuente, capa, metodo, sub = GRAFICOS[clave]
         svg, ids = fn(self.c)
-        self.n += 1
-        self.vistos[clave] = self.n
-        cls = "grafico mapa" if clave.startswith("mapa") else "grafico"
+        reg.setdefault(clave, len(reg) + 1)
+        self.vistos.add(clave)
+        cls = "exhibit mapa" if clave.startswith("mapa") else "exhibit"
         return (f'<figure class="{cls}" id="g-{clave}" data-cifra="{esc(" ".join(ids))}">'
-                f'<figcaption><span class="gnum">Gráfico {self.n}.</span> {esc(titulo)}</figcaption>'
+                f'<figcaption><span class="ex-num">Gráfico {reg[clave]}</span><span class="ex-tit">{esc(titulo)}</span>'
+                f'<span class="ex-sub">{esc(sub)}</span></figcaption>'
                 f'<div class="lienzo">{svg}</div>'
-                f'<p class="fuente"><span class="capa">{esc(capa)}</span> Fuente: {inline(fuente, None)} '
+                f'<p class="ex-nota">Fuente: {inline(fuente, None)} Capa de evidencia: {esc(capa)}. '
                 f'<a href="{metodo}">Método</a> · <a href="datos.html#cifras">Cifras</a></p></figure>')
 
 
-def kpi(c, i, etiqueta, unidad, fuente, signo=False) -> str:
+def kpi(c, i, etiqueta, unidad, fuente) -> str:
     r = c.loc[i]
     v = float(r.valor)
     dec = 0 if abs(v) >= 100 else 1
-    return (f'<div class="kpi" data-cifra="{esc(i)}"><div class="kpi-v">{num(v, dec)}<small>{esc(unidad)}</small></div>'
-            f'<div class="kpi-e">{esc(etiqueta)}</div><div class="kpi-f"><span class="capa">{esc(r.capa)}</span> {esc(fuente)}</div></div>')
+    return (f'<div class="kpi" data-cifra="{esc(i)}"><p class="kpi-v">{num(v, dec)}<span>{esc(unidad)}</span></p>'
+            f'<p class="kpi-e">{etiqueta}</p><p class="kpi-f">{esc(fuente)} · Capa {esc(r.capa)}</p></div>')
+
+
+def _partes(s: str, n: int) -> list[str]:
+    p = [x.strip() for x in s.split("|")]
+    return p + [""] * (n - len(p))
 
 
 def pagina_bloque(n: int, b: dict, ej: dict, ctx: Contexto, c) -> str:
@@ -880,84 +922,107 @@ def pagina_bloque(n: int, b: dict, ej: dict, ctx: Contexto, c) -> str:
     desc_m = re.match(r"^\*(.+?)\*\s*\n", md)
     descripcion = desc_m.group(1) if desc_m else ""
     md_cuerpo = md[desc_m.end():] if desc_m else md
-    toc = "".join(f'<li><a href="#{ancla_de(t.strip())}">{inline(t.strip(), None)}</a></li>' for t in re.findall(r"(?m)^### (.*)$", md_cuerpo))
-    arg = "".join(f"<li>{inline(a, ctx)}</li>" for a in ej.get("argumentos", []))
-    graficos = "".join(fig(g.strip()) for g in ej.get("graficos", "").split(",") if g.strip())
+    toc_doc = "".join(f'<li><a href="#{ancla_de(t.strip())}">{inline(t.strip(), None)}</a></li>' for t in re.findall(r"(?m)^### (.*)$", md_cuerpo))
+    args, toc_ej = [], []
+    for k, a in enumerate(ej.get("argumentos", []), 1):
+        tit, texto, graf, nota = _partes(a, 4)
+        toc_ej.append(f'<li><a href="#a{k}">{inline(tit, None)}</a></li>')
+        lado = f'<aside class="nota-margen"><span class="nm-n">Nota {n}.{k}.</span> {inline(nota, ctx)}</aside>' if nota else ""
+        figs = "".join(fig(g.strip()) for g in graf.split(",") if g.strip())
+        args.append(f'<section class="arg" id="a{k}"><h2><span class="arg-n">{n}.{k}</span>{inline(tit, None)}</h2>{lado}'
+                    f"<p>{inline(texto, ctx)}</p>{figs}</section>")
+    extra = "".join(fig(g.strip()) for g in ej.get("graficos", "").split(",") if g.strip())
     cuerpo_doc = md_a_html(md_cuerpo, ctx, 0, fig)
-    prev_n, next_n = (n - 1 if n > 1 else None), (n + 1 if n < 11 else None)
     pn = ""
-    if prev_n:
-        pn += f'<a class="prev" href="{BLOQUES[prev_n][0]}.html">← Bloque {prev_n}. {esc(BLOQUES[prev_n][1])}</a>'
-    if next_n:
-        pn += f'<a class="next" href="{BLOQUES[next_n][0]}.html">Bloque {next_n}. {esc(BLOQUES[next_n][1])} →</a>'
-    ejecutivo = ""
-    if ej:
-        ejecutivo = f"""
-<section class="banda-clara"><div class="marco ejec">
- <h2 class="h-sec">Argumentos</h2>
- <ol class="argumentos">{arg}</ol>
- <aside class="importa"><h2>Por qué importa</h2><p>{inline(ej.get("importa", ""), ctx)}</p></aside>
-</div></section>
-{('<section class="marco graficos">' + graficos + '</section>') if graficos else ''}"""
+    if n > 1:
+        pn += f'<a class="prev" href="{BLOQUES[n - 1][0]}.html"><span>Capítulo anterior</span>{n - 1}. {esc(BLOQUES[n - 1][1])}</a>'
+    if n < 11:
+        rot = "Anexo" if n == 10 else "Capítulo siguiente"
+        pn += f'<a class="next" href="{BLOQUES[n + 1][0]}.html"><span>{rot}</span>{(str(n + 1) + ". ") if n < 10 else ""}{esc(BLOQUES[n + 1][1])}</a>'
+    sintesis = ""
+    if args:
+        sintesis = "".join(args) + extra + (f'<aside class="implicaciones" id="implicaciones"><h2>Implicaciones</h2>'
+                                           f'<p>{inline(ej.get("implicaciones", ""), ctx)}</p></aside>')
+    indice = (f'<nav class="indice" aria-label="Índice del capítulo"><p class="indice-t">{esc(nombre)}</p>'
+              + (f'<ol>{"".join(toc_ej)}<li><a href="#implicaciones">Implicaciones</a></li></ol><p class="indice-t indice-t2">Texto íntegro</p>' if args else "")
+              + f"<ol>{toc_doc}</ol></nav>")
     titulo = ej.get("titulo", nombre)
-    return pagina(pag, f"Bloque {n}. {nombre}", titulo, f"""
-<section class="cab-pagina"><div class="marco">
- <p class="antetitulo">Bloque {n} · {esc(nombre)}</p>
- <h1>{inline(titulo, None)}</h1>
- <div class="capas">{capas_html(ej.get("capas", ""))}</div>
- <p class="entradilla">{inline(descripcion, ctx)}</p>
-</div></section>
-{ejecutivo}
-<section class="marco doc-g">
- <aside class="toc" aria-label="En este bloque"><p>En este bloque</p><ol>{toc}</ol><p class="toc-pie"><a href="metodologia.html">Metodología</a> · <a href="fuentes.html">Fuentes</a></p></aside>
- <article class="doc"><h2 class="h-doc" id="desarrollo">Desarrollo completo del bloque {n}</h2>
- <p class="aviso">Texto íntegro del bloque {n} del documento publicado (publicacion/documento_m1/documento.md), con sus notas «a posteriori». Las cifras salen de output/cifras_clave.csv.</p>
+    num_cap = f"Capítulo {n}" if n <= 10 else "Anexo"
+    aviso = ((inline(descripcion, ctx) + " ") if ej.get("entradilla") and descripcion else "") + (f"Reproduce el bloque {n} del documento de trabajo, incluidas las notas «a posteriori». Todas las cifras proceden de "
+             f'<a class="repo" href="{GITHUB_BLOB}output/cifras_clave.csv">output/cifras_clave.csv</a>.')
+    return pagina(pag, f"{num_cap}. {nombre}", re.sub(r"<[^>]+>", "", titulo), f"""
+{cabecera(inline(titulo, None), inline(ej.get("entradilla") or descripcion, ctx), meta_capas(ej.get("capas", "")), num_cap)}
+<div class="marco cap-g">
+ {indice}
+ <article class="cuerpo">
+ {sintesis}
+ <section class="integro" id="desarrollo"><h2 class="h-integro">{"Texto íntegro del capítulo" if args else esc(nombre)}</h2>
+ <p class="aviso">{aviso}</p>
  {cuerpo_doc}
+ </section>
  </article>
-</section>
-<nav class="marco prevnext" aria-label="Bloques">{pn}</nav>
-""", [(f"Bloque {n}. {nombre}", None)], n)
+</div>
+<nav class="marco prevnext" aria-label="Capítulos">{pn}</nav>
+""", [(f"{num_cap}. {nombre}", None)], n)
 
 
 def pagina_portada(ej: dict, bloques_ej: dict, c, ctx) -> str:
     fig = Figuras(c)
-    fav, des = ej["favorable"].split("|"), ej["desfavorable"].split("|")
-    tarjetas = "".join(
-        f'<a class="tarjeta" href="{BLOQUES[n][0]}.html"><span class="t-num">Bloque {n} · {esc(BLOQUES[n][1])}</span>'
-        f'<span class="t-tit">{inline(bloques_ej.get(f"bloque-{n}", {}).get("tarjeta", BLOQUES[n][1]), None)}</span>'
-        f'<span class="t-capas">{capas_html(bloques_ej.get(f"bloque-{n}", {}).get("capas", ""))}</span><span class="t-mas">Leer el bloque →</span></a>'
-        for n in range(1, 11))
-    kpis = (kpi(c, "F3_POB_FUERA_ECP_2026", "de la población nació fuera de España (1-1-2026)", " %", "INE, ECP")
-            + kpi(c, "F3_EMP_BRECHA_FUERA_edad_y_sexo_2025", "brecha de tasa de empleo 16-64 a igual edad y sexo", " pp", "INE, EPA 2025")
-            + kpi(c, "F3_SAL_BRECHA_bruto_2022", "salario por hora de los extranjeros frente a españoles (bruto)", " %", "INE, EES 2022")
-            + kpi(c, "F3_VIV_propietario_Resto_del_mundo_2021_2025", "de los nacidos fuera de la UE vive en propiedad (81,9 % nativos)", " %", "INE, ECV 2021-2025"))
+    fav, des = _partes(ej["favorable"], 3), _partes(ej["desfavorable"], 3)
 
-    def solido(x, cls, rot):
-        return (f'<article class="solido {cls}"><p class="s-rot">{rot}</p><h3>{esc(x[0])}</h3><p>{inline(x[1], ctx)}</p>'
-                f'<p><span class="capa">{esc(x[2])}</span> <a href="cuentas-publicas.html#r6-m2">R6-M2</a></p></article>')
+    def lado(x, rot):
+        return (f'<div class="par-c"><p class="par-r">{rot}</p><p class="par-t">{esc(x[0])}</p><p>{inline(x[1], ctx)}</p>'
+                f'<p class="meta">Capa {esc(x[2])} · <a href="cuentas-publicas.html#r6-m2">R6-M2</a></p></div>')
+    items = []
+    for k, h in enumerate(ej.get("hallazgo", []), 1):
+        par = ""
+        if h.startswith("@fiscal|"):
+            h = h[len("@fiscal|"):]
+            par = f'<div class="par">{lado(fav, "Resultado más sólido en la dirección favorable")}{lado(des, "Resultado más sólido en la dirección desfavorable")}</div>'
+        tit, sop, pg = _partes(h, 3)
+        nb = PAG_A_BLOQUE.get(pg)
+        ref = f' <a class="h-ref" href="{pg}.html">Capítulo {nb}</a>' if nb else ""
+        items.append(f'<li class="hallazgo"><span class="h-n">{k}</span><div class="h-c"><p class="h-tit">{inline(tit, None)}</p>'
+                     f'<p class="h-sop">{inline(sop, ctx)}{ref}</p>{par}</div></li>')
+    capitulos = "".join(
+        f'<li><a href="{BLOQUES[n][0]}.html"><span class="c-n">{n}</span><span class="c-nom">{esc(BLOQUES[n][1])}</span>'
+        f'<span class="c-sin">{inline(bloques_ej.get(f"bloque-{n}", {}).get("sintesis", BLOQUES[n][1]), None)}</span>'
+        f'<span class="c-meta">{esc(re.sub(r"<[^>]+>", "", meta_capas(bloques_ej.get(f"bloque-{n}", {}).get("capas", ""))))}</span></a></li>'
+        for n in range(1, 11))
+    prop_es = num(float(c.loc["F3_VIV_propietario_España_2021_2025", "valor"]), 1)
+    kpis = (kpi(c, "F3_POB_FUERA_ECP_2026", "de la población residente nació en el extranjero (1 de enero de 2026)", " %", "INE, Estadística Continua de Población")
+            + kpi(c, "F3_EMP_BRECHA_FUERA_edad_y_sexo_2025", "brecha de la tasa de empleo de 16 a 64 años frente a los nacidos en España, a igual edad y sexo", " pp", "INE, EPA 2025")
+            + kpi(c, "F3_SAL_BRECHA_bruto_2022", "diferencia del salario por hora de los extranjeros frente a los españoles, en bruto", " %", "INE, EES 2022")
+            + kpi(c, "F3_VIV_propietario_Resto_del_mundo_2021_2025", f"tasa de propiedad de la vivienda de los nacidos fuera de la UE, frente al {prop_es} % de los nacidos en España", " %", "INE, ECV 2021-2025"))
+    n_af = f'{c.loc["R7_BM7_N_TOTAL", "valor"]:.0f}'
+    documentacion = [("resumen.html", "Resumen ejecutivo y resumen no técnico", "Respuesta principal, argumentos y resúmenes de las tres ampliaciones, en el texto del documento."),
+                     ("afirmaciones.html", "Afirmaciones del debate", f"Las {n_af} afirmaciones evaluadas, filtrables por dirección y veredicto, con su ficha."),
+                     ("metodologia.html", "Metodología", "Niveles de ajuste, capas de evidencia, clases de efectos, inferencia, plan de análisis interno, convenciones fiscales y supresión de celdas."),
+                     ("fuentes.html", "Fuentes por autoridad y nivel", "Datos oficiales primarios y literatura, ordenados por autoridad y por nivel de evidencia, con su verificación."),
+                     ("datos.html", "Datos y reproducibilidad", "Documento, tablas en Excel, cifras clave en CSV y procedimiento de reproducción sin red."),
+                     ("glosario.html", "Glosario", "Términos, siglas y convenciones del estudio.")]
+    docum = "".join(f'<div><dt><a href="{h}">{esc(t)}</a></dt><dd>{esc(d)}</dd></div>' for h, t, d in documentacion)
     cuerpo = f"""
-<section class="hero"><div class="marco">
- <p class="antetitulo">Documento de trabajo M1 · solo información pública · versión del {FECHA}</p>
- <h1>{inline(ej["titulo"], None)}</h1>
- <p class="hero-sub">{inline(ej["importa"], None)}</p>
- <p class="hero-links"><a class="boton" href="resumen.html">Resumen ejecutivo</a> <a class="boton b2" href="afirmaciones.html">Las {c.loc["R7_BM7_N_TOTAL", "valor"]:.0f} afirmaciones</a> <a class="boton b2" href="metodologia.html">Metodología</a></p>
+<header class="portada"><div class="marco">
+ <p class="port-serie">Documento de trabajo · Versión de {FECHA}</p>
+ <h1 class="tesis">{inline(ej["titulo"], None)}</h1>
+ <p class="port-ent">{inline(ej["entradilla"], None)}</p>
+ <p class="port-autor">{esc(AUTOR.split(" (")[0])} · Solo información pública</p>
+</div></header>
+<section class="franja" aria-label="Cifras clave"><div class="marco franja-g">{kpis}</div></section>
+<section class="marco seccion" id="resumen-ejecutivo"><div class="sec-g">
+ <h2 class="sec-t">Resumen ejecutivo</h2>
+ <div><ol class="hallazgos">{"".join(items)}</ol>{fig("convenciones")}</div>
 </div></section>
-<section class="marco kpis" aria-label="Cifras clave">{kpis}</section>
-<section class="marco"><h2 class="h-sec">Lo más sólido en cada dirección, con la misma regla</h2>
- <div class="dos">{solido(fav, "fav", "A favor de los nacidos fuera")}{solido(des, "des", "En contra de los nacidos fuera")}</div>
- <p class="nota-pie">Cada uno se mantiene con dos de las tres convenciones de bienes públicos y no con la tercera; ninguna de las tres tiene una estimación empírica para España. Se publica condicionado a cada convención (parada D).</p>
-</section>
-<section class="marco graficos">{fig("convenciones")}</section>
-<section class="banda-clara"><div class="marco"><h2 class="h-sec">La respuesta, bloque a bloque</h2>
- <p class="entradilla">Cada tarjeta lleva como título la conclusión del bloque. Los bloques no se solapan (MECE) y cada uno remite al texto íntegro del documento.</p>
- <div class="rejilla">{tarjetas}</div>
+<section class="marco seccion" id="capitulos"><div class="sec-g">
+ <h2 class="sec-t">Capítulos</h2>
+ <ol class="capitulos">{capitulos}</ol>
 </div></section>
-<section class="marco tres">
- <a class="caja" href="afirmaciones.html"><h3>Afirmaciones del debate</h3><p>Las {c.loc["R7_BM7_N_TOTAL", "valor"]:.0f} afirmaciones, filtrables por dirección y veredicto, con su ficha.</p></a>
- <a class="caja" href="metodologia.html"><h3>Metodología</h3><p>Tres niveles de ajuste, capas, clases de efectos, inferencia, plan de análisis interno, convenciones y supresión de celdas.</p></a>
- <a class="caja" href="datos.html"><h3>Datos y reproducibilidad</h3><p>Documento, Excel, cifras clave en CSV y cómo reproducir todo sin red.</p></a>
-</section>"""
-    return pagina("index", "Inicio", ej["titulo"], cuerpo)
+<section class="marco seccion" id="documentacion"><div class="sec-g">
+ <h2 class="sec-t">Documentación</h2>
+ <dl class="docum">{docum}</dl>
+</div></section>"""
+    return pagina("index", "Inicio", re.sub(r"<[^>]+>", "", ej["titulo"]), cuerpo)
 
 
 def pagina_resumen(intro: str, b0: dict, ctx, c) -> str:
@@ -966,13 +1031,11 @@ def pagina_resumen(intro: str, b0: dict, ctx, c) -> str:
     toc = "".join(f'<li><a href="#{ancla_de(t.strip())}">{inline(t.strip(), None)}</a></li>' for t in re.findall(r"(?m)^### (.*)$", md))
     guia = re.search(r"\*\*Guía de lectura.*", intro)
     cuerpo = f"""
-<section class="cab-pagina"><div class="marco"><p class="antetitulo">Bloque 0 · Resúmenes</p>
-<h1>Resumen ejecutivo y resumen no técnico</h1>
-<p class="entradilla">La respuesta en pirámide y los resúmenes de las tres ampliaciones, tal como figuran en el documento publicado.</p></div></section>
-<section class="marco doc-g">
- <aside class="toc" aria-label="En esta página"><p>En esta página</p><ol>{toc}</ol></aside>
- <article class="doc">{md_a_html(guia.group(0) if guia else "", ctx)}{md_a_html(md, ctx, 0, fig)}</article>
-</section>"""
+{cabecera("Resumen ejecutivo y resumen no técnico", "Bloque 0 del documento de trabajo: la respuesta principal con sus argumentos y los resúmenes de las tres ampliaciones, en su redacción publicada.")}
+<div class="marco cap-g">
+ <nav class="indice" aria-label="Índice"><p class="indice-t">Resumen</p><ol>{toc}</ol></nav>
+ <article class="cuerpo"><section class="integro sin-filete">{md_a_html(guia.group(0) if guia else "", ctx)}{md_a_html(md, ctx, 0, fig)}</section></article>
+</div>"""
     return pagina("resumen", "Resumen ejecutivo", "Resumen ejecutivo y resumen no técnico del estudio M1", cuerpo, [("Resumen", None)], 0)
 
 
@@ -983,43 +1046,40 @@ def pagina_afirmaciones(afirm_md: str, ctx, c) -> str:
     lugar = {"sección 7": ("debate", "seccion-7"), "A2.6": ("trabajo", "a2-6"), "A4.9": ("seguridad", "a4-9")}
     filas = []
     for r in t.itertuples():
-        conf = f" ({f6.loc[r.id, 'confianza']})" if r.id in f6.index else ""
+        conf = f'<span class="conf">confianza {esc(f6.loc[r.id, "confianza"])}</span>' if r.id in f6.index else ""
         pg, an = lugar.get(r.origen, ("debate", ""))
         filas.append(f'<tr data-sentido="{esc(r.sentido)}" data-veredicto="{esc(r.veredicto)}"><th scope="row"><a href="#{slug("f-" + r.id)}">{esc(r.id)}</a></th>'
-                     f"<td>«{esc(r.afirmacion.rstrip('.'))}»</td><td>{esc(r.sentido)}</td><td><span class=\"ver v-{slug(r.veredicto)}\">{esc(r.veredicto)}</span>{esc(conf)}</td>"
+                     f"<td class=\"af\">«{esc(r.afirmacion.rstrip('.'))}»</td><td>{esc(r.sentido)}</td><td><span class=\"ver v-{slug(r.veredicto)}\">{esc(r.veredicto)}</span>{conf}</td>"
                      f'<td><a href="{pg}.html#{an}">{esc(r.origen)}</a></td></tr>')
     sentidos = "".join(f'<option value="{esc(s)}">{esc(s)}</option>' for s in ("desfavorable", "favorable", "sin dirección"))
     veredictos = "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in ("no se puede saber", "engañosa", "se sostiene con matices", "se sostiene", "incorrecta")
                          if v in set(t.veredicto))
-    # fichas: encabezados «## X · «...»» con ancla f-x
     fichas = re.sub(r"(?m)^## ([A-Z][\w-]*) · ", lambda m: f"### {m.group(1)} · ", afirm_md)
     fichas = re.sub(r"(?m)^# ", "## ", fichas)
     fichas_html = md_a_html(fichas, ctx)
     fichas_html = re.sub(r'<h3 id="[^"]*">([A-Z][\w-]*) · ', lambda m: f'<h3 id="{slug("f-" + m.group(1))}">{m.group(1)} · ', fichas_html)
-    criterio = ("Criterio común: cuando la contabilidad apoya una parte de la afirmación pero su núcleo es contrafactual o sobre preferencias y no está "
-                "identificado, el veredicto es «no se puede saber», en los dos sentidos. El veredicto es sobre la afirmación, nunca sobre quién la dice.")
+    criterio = ("Cuando la contabilidad respalda una parte de la afirmación pero su núcleo es contrafactual o relativo a preferencias y no está "
+                "identificado, el veredicto es «no se puede saber», con independencia de su dirección. El veredicto se refiere a la afirmación, nunca a quien la formula.")
     cuerpo = f"""
-<section class="cab-pagina"><div class="marco"><p class="antetitulo">Afirmaciones del debate · bloque 8, A2.6 y A4.9</p>
-<h1>{inline(pagina_afirmaciones.titulo, None)}</h1>
-<div class="capas"><span class="capa">Veredictos</span><span class="capa">mismo estándar en las dos direcciones</span></div></div></section>
-<section class="marco graficos">{fig("balance")}</section>
-<section class="marco"><h2 class="h-sec" id="criterio">Criterio</h2><p>{inline(criterio, ctx)}</p>
-<h2 class="h-sec" id="tabla">Las {len(t)} afirmaciones</h2>
+{cabecera(inline(pagina_afirmaciones.titulo, None), "", '<p class="meta">Capa C4 · Veredictos con el mismo estándar en las dos direcciones · Bloque 8, A2.6 y A4.9</p>')}
+<div class="marco ancho">
+<section class="sec-g seccion" id="criterio"><h2 class="sec-t">Criterio</h2><div><p class="lead">{inline(criterio, ctx)}</p>{fig("balance")}</div></section>
+<section class="sec-g seccion" id="tabla"><h2 class="sec-t">Las {len(t)} afirmaciones</h2><div>
 <form class="filtros" aria-label="Filtrar afirmaciones">
- <label>Dirección <select id="f-sentido"><option value="">todas</option>{sentidos}</select></label>
- <label>Veredicto <select id="f-veredicto"><option value="">todos</option>{veredictos}</select></label>
+ <label>Dirección <select id="f-sentido"><option value="">Todas</option>{sentidos}</select></label>
+ <label>Veredicto <select id="f-veredicto"><option value="">Todos</option>{veredictos}</select></label>
  <output id="f-n" aria-live="polite">{len(t)} de {len(t)}</output>
 </form>
-<div class="tabla" tabindex="0" role="region" aria-label="Tabla de afirmaciones"><table id="t-afirmaciones"><thead><tr><th scope="col">Id</th><th scope="col">Afirmación</th><th scope="col">Dirección</th><th scope="col">Veredicto (confianza)</th><th scope="col">Dónde</th></tr></thead>
+<div class="tabla" tabindex="0" role="region" aria-label="Tabla de afirmaciones"><table id="t-afirmaciones"><thead><tr><th scope="col">Id</th><th scope="col">Afirmación</th><th scope="col">Dirección</th><th scope="col">Veredicto</th><th scope="col">Desarrollo</th></tr></thead>
 <tbody>{"".join(filas)}</tbody></table></div>
-<p class="nota-pie">Dirección respecto a la inmigración; las de A2.6 se rotulan respecto a su propia pregunta (correspondencia en output/r7/afirmaciones_29.csv). Confianza solo en las doce de la sección 7.</p>
-</section>
-<section class="marco doc" id="fichas"><h2 class="h-sec">Fichas</h2>{fichas_html}</section>"""
-    return pagina("afirmaciones", "Afirmaciones del debate", pagina_afirmaciones.titulo, cuerpo, [("Afirmaciones", None)])
+<p class="nota-tabla">Dirección respecto a la inmigración; las de A2.6 se rotulan respecto a su propia pregunta (correspondencia en output/r7/afirmaciones_29.csv). La confianza solo se asigna en las doce de la sección 7.</p>
+</div></section>
+<section class="sec-g seccion" id="fichas"><h2 class="sec-t">Fichas</h2><div class="integro sin-filete">{fichas_html}</div></section>
+</div>"""
+    return pagina("afirmaciones", "Afirmaciones del debate", re.sub(r"<[^>]+>", "", pagina_afirmaciones.titulo), cuerpo, [("Afirmaciones", None)])
 
 
 def pagina_metodologia(ej: dict, bloques: dict, ctx, c) -> str:
-    fig = Figuras(c)
     b1 = bloques[1]["md"]
     sec1 = re.search(r"(?ms)^### Sección 1\. .*?(?=^### )", b1).group(0)
     nivel = re.search(r"(?ms)^\*\*Qué incluye el «nivel completo».*?(?=^El inventario)", b1)
@@ -1030,34 +1090,33 @@ def pagina_metodologia(ej: dict, bloques: dict, ctx, c) -> str:
         ("niveles", "Tres niveles de ajuste", md_a_html(re.search(r"(?m)^- Las comparaciones se dan en tres niveles.*$", sec1).group(0), ctx)
          + md_a_html(nivel.group(0) if nivel else "", ctx)),
         ("capas", "Capas de evidencia", md_a_html("\n".join(x for x in sec1.splitlines() if x.startswith("- **C")), ctx)
-         + "<p>Nunca se promueve una cifra de capa: una brecha exploratoria (C4) no se convierte en hecho (C1) ni una cota (C2) en efecto (C3).</p>"),
+         + "<p>Ninguna cifra se promueve de capa: una brecha exploratoria (C4) no se convierte en hecho (C1) ni una cota (C2) en efecto (C3).</p>"),
         ("efectos", "Clases de efectos", md_a_html("\n".join(f"- **{t}**: {d}" for t, d in ej["_glosario"] if t in ("IDENTIFICADO", "SUGESTIVO", "ASOCIACIÓN", "NO ESTIMABLE")), ctx)
-         + "<p>Sin lenguaje causal fuera de IDENTIFICADO. Ningún resultado de M1 queda IDENTIFICADO ni SUGESTIVO (<a href=\"trabajo.html#seccion-5\">sección 5</a>).</p>"),
+         + "<p>El lenguaje causal se reserva a la clase IDENTIFICADO. Ningún resultado de M1 queda IDENTIFICADO ni SUGESTIVO (<a href=\"trabajo.html#seccion-5\">sección 5</a>).</p>"),
         ("inferencia", "Inferencia", md_a_html(
             "- Errores agrupados al nivel del tratamiento; wild cluster bootstrap con pesos de Webb cuando hay menos de 40 grupos.\n"
             "- Shift-share: AKM0 (Adão, Kolesár y Morales) y BHJ (Borusyak, Hull y Jaravel); Conley en datos espaciales.\n"
             "- Instrumentos: F efectivo de Montiel Olea y Pflueger e intervalos de Anderson-Rubin.\n"
-            "- Multiplicidad: Holm en las confirmatorias y BH en las exploratorias.\n"
-            "- Encuestas: pesos muestrales; las encuestas públicas no traen estratos ni conglomerados (salvo la EES), y se dice (sección 8).", ctx)),
+            "- Multiplicidad: Holm en las hipótesis confirmatorias y BH en las exploratorias.\n"
+            "- Encuestas: pesos muestrales; las encuestas públicas no incluyen estratos ni conglomerados (salvo la EES), y se declara (sección 8).", ctx)),
         ("prereg", "Plan de análisis interno (pre-registro sin sello externo)", md_a_html(re.search(r"(?m)^\*\*Alcance del plan.*$", sec1).group(0), ctx)
          + md_a_html(re.search(r"(?m)^- \*\*F\. Plan de análisis interno.*$", anexos).group(0), ctx)),
         ("convenciones", "Convenciones de bienes públicos y parada D", md_a_html(r6m2.split("\n", 1)[1], ctx)),
         ("supresion", "Protección de datos y supresión de celdas", md_a_html(prot, ctx)),
         ("neutralidad", "Neutralidad en las dos direcciones", md_a_html(
             "- Se evalúan afirmaciones y políticas, nunca personas, partidos ni grupos como tales.\n"
-            "- Lo favorable y lo desfavorable se miden con el mismo estándar y se publican con la misma difusión.\n"
+            "- Los resultados favorables y los desfavorables se miden con el mismo estándar y se publican con la misma difusión.\n"
             "- Se describen agregados y su variación interna; nunca se atribuyen rasgos a un grupo.\n"
-            "- Solo información pública; lo que no es público queda NO ESTIMABLE o se imputa con supuestos explícitos, y se dice.", ctx)),
+            "- Solo información pública; lo que no es público queda NO ESTIMABLE o se imputa con supuestos explícitos, y se declara.", ctx)),
         ("anexos", "Anexos de métodos", md_a_html(anexos.split("\n", 1)[1], ctx)),
     ]
     toc = "".join(f'<li><a href="#{a}">{esc(t)}</a></li>' for a, t, _ in secciones)
-    cuerpo_s = "".join(f'<section class="met" id="{a}"><h2>{esc(t)}</h2>{h}</section>' for a, t, h in secciones)
+    cuerpo_s = "".join(f'<section class="met" id="{a}"><h2><span class="arg-n">{k}</span>{esc(t)}</h2>{h}</section>' for k, (a, t, h) in enumerate(secciones, 1))
     cuerpo = f"""
-<section class="cab-pagina"><div class="marco"><p class="antetitulo">Metodología</p><h1>{inline(ej["titulo"], None)}</h1>
-<p class="entradilla">{inline(ej["importa"], ctx)}</p></div></section>
-<section class="marco doc-g"><aside class="toc" aria-label="Metodología"><p>Metodología</p><ol>{toc}</ol></aside>
-<article class="doc">{cuerpo_s}{fig("convenciones") if False else ""}</article></section>"""
-    return pagina("metodologia", "Metodología", ej["titulo"], cuerpo, [("Metodología", None)])
+{cabecera(inline(ej["titulo"], None), inline(ej["entradilla"], ctx))}
+<div class="marco cap-g"><nav class="indice" aria-label="Metodología"><p class="indice-t">Metodología</p><ol>{toc}</ol></nav>
+<article class="cuerpo integro sin-filete">{cuerpo_s}</article></div>"""
+    return pagina("metodologia", "Metodología", re.sub(r"<[^>]+>", "", ej["titulo"]), cuerpo, [("Metodología", None)])
 
 
 def organismo(url: str) -> str:
@@ -1077,12 +1136,12 @@ def pagina_fuentes(ctx) -> str:
     f["org"] = f.url.map(organismo)
     g = f.groupby("org").agg(n=("ruta", "size"), desde=("fecha_descarga", "min"), hasta=("fecha_descarga", "max"), url=("url", "first"),
                              lic=("licencia", "first")).sort_values("n", ascending=False)
-    filas = "".join(f'<tr><th scope="row" id="{slug("org-" + o)}">{esc(o)}</th><td>{r.n}</td><td>{esc(r.desde)} a {esc(r.hasta)}</td>'
-                    f'<td>{esc(str(r.lic)[:110])}</td><td><a href="{esc(r.url)}">ejemplo</a></td></tr>' for o, r in g.iterrows())
+    filas = "".join(f'<tr><th scope="row" id="{slug("org-" + o)}">{esc(o)}</th><td class="num">{r.n}</td><td>{esc(r.desde)} a {esc(r.hasta)}</td>'
+                    f'<td>{esc(str(r.lic)[:110])}</td><td><a href="{esc(r.url)}">Ejemplo</a></td></tr>' for o, r in g.iterrows())
     bib = (DOCS / "bibliografia_autoridad.md").read_text(encoding="utf-8")
     bib = re.sub(r"(?m)^# .*$", "", bib, count=1)
     bib_html = md_a_html(bib, ctx, 0)
-    # ancla por entrada «**Autor (año)...**»
+
     def ancla_entrada(m):
         aut = re.match(r"([^,(]+)", m.group(1)).group(1)
         anio = re.search(r"\((\d{4})", m.group(1))
@@ -1095,21 +1154,20 @@ def pagina_fuentes(ctx) -> str:
                       + f'</td><td><span class="ver {"v-ok" if str(x.estado).startswith("VERIFICADA") else "v-no"}">{esc(x.estado)}</span></td></tr>'
                       for x in r.itertuples())
     cuerpo = f"""
-<section class="cab-pagina"><div class="marco"><p class="antetitulo">Fuentes por autoridad y nivel</p>
-<h1>Las fuentes se ordenan por quién publica (autoridad) y por el tipo de resultado que dan (nivel de evidencia); la autoridad no sustituye al nivel</h1>
-<p class="entradilla">Primero los datos oficiales que usa el estudio; después la literatura y las publicaciones de organismos, de A (organismos oficiales e internacionales) a D (servicios de estudios), y de E1 (síntesis) a E5 (opinión). La prensa solo sirve para localizar originales y no figura.</p></div></section>
-<section class="marco doc-g"><aside class="toc" aria-label="Fuentes"><p>Fuentes</p><ol><li><a href="#datos-oficiales">Datos oficiales primarios</a></li>
+{cabecera("Las fuentes se ordenan por la autoridad de quien publica y por el nivel de evidencia del resultado; la autoridad no sustituye al nivel",
+          "Primero, los datos oficiales que utiliza el estudio; después, la literatura y las publicaciones de organismos, de A (organismos oficiales e internacionales) a D (servicios de estudios) y de E1 (síntesis) a E5 (opinión). La prensa solo se utiliza para localizar originales y no figura.")}
+<div class="marco cap-g"><nav class="indice" aria-label="Fuentes"><p class="indice-t">Fuentes</p><ol><li><a href="#datos-oficiales">Datos oficiales primarios</a></li>
 <li><a href="#como-se-ordena">Cómo se ordena</a></li><li><a href="#1-publicaciones-nuevas-verificadas-el-05-12-2026">Publicaciones por autoridad</a></li>
-<li><a href="#2-referencias-ya-incorporadas-por-autoridad-y-nivel">Referencias por autoridad y nivel</a></li><li><a href="#referencias">Todas las referencias y su verificación</a></li></ol></aside>
-<article class="doc">
+<li><a href="#2-referencias-ya-incorporadas-por-autoridad-y-nivel">Referencias por autoridad y nivel</a></li><li><a href="#referencias">Referencias y verificación</a></li></ol></nav>
+<article class="cuerpo integro sin-filete">
 <h2 id="datos-oficiales">Datos oficiales primarios</h2>
-<p>{len(f)} ficheros públicos registrados con URL, licencia, edición, fecha de descarga y sha256 (<a class="repo" href="{GITHUB_BLOB}data/fuentes.csv">data/fuentes.csv</a>; inventario en <a class="repo" href="{GITHUB_BLOB}docs/fuentes_publicas.md">docs/fuentes_publicas.md</a>). Solo datos descargables sin solicitud; excluidos la MCVL y los microdatos de investigación de EU-LFS y EU-SILC.</p>
-<div class="tabla" tabindex="0" role="region" aria-label="Datos por organismo"><table><thead><tr><th scope="col">Organismo</th><th scope="col">Ficheros</th><th scope="col">Descarga</th><th scope="col">Licencia (primer fichero)</th><th scope="col">Enlace</th></tr></thead><tbody>{filas}</tbody></table></div>
+<p>{len(f)} ficheros públicos registrados con URL, licencia, edición, fecha de descarga y sha256 (<a class="repo" href="{GITHUB_BLOB}data/fuentes.csv">data/fuentes.csv</a>; inventario en <a class="repo" href="{GITHUB_BLOB}docs/fuentes_publicas.md">docs/fuentes_publicas.md</a>). Solo datos descargables sin solicitud; quedan excluidos la MCVL y los microdatos de investigación de EU-LFS y EU-SILC.</p>
+<div class="tabla" tabindex="0" role="region" aria-label="Datos por organismo"><table><thead><tr><th scope="col">Organismo</th><th scope="col" class="num">Ficheros</th><th scope="col">Descarga</th><th scope="col">Licencia (primer fichero)</th><th scope="col">Enlace</th></tr></thead><tbody>{filas}</tbody></table></div>
 {bib_html}
-<h2 id="referencias">Todas las referencias y su verificación</h2>
-<p>{len(r)} referencias de output/f1/referencias.csv; {ver} VERIFICADA (DOI en Crossref o DataCite). El estado lo da solo el verificador sin red (src/m1/verificar_referencias.py), nunca a mano.</p>
+<h2 id="referencias">Referencias y verificación</h2>
+<p>{len(r)} referencias de output/f1/referencias.csv; {ver} VERIFICADA (DOI en Crossref o DataCite). El estado lo asigna exclusivamente el verificador sin red (src/m1/verificar_referencias.py), nunca a mano.</p>
 <div class="tabla" tabindex="0" role="region" aria-label="Referencias"><table><thead><tr><th scope="col">Pregunta</th><th scope="col">Referencia</th><th scope="col">DOI</th><th scope="col">Estado</th></tr></thead><tbody>{filas_r}</tbody></table></div>
-</article></section>"""
+</article></div>"""
     return pagina("fuentes", "Fuentes por autoridad y nivel", "Fuentes de datos y bibliografía del estudio M1 ordenadas por autoridad y por nivel de evidencia", cuerpo, [("Fuentes", None)])
 
 
@@ -1120,139 +1178,210 @@ def pagina_datos(c) -> str:
                  ("Tablas (Excel)", "tablas_m1.xlsx", "Azul: dato introducido con su fuente; negro: calculado en la hoja; verde: de otra pestaña."),
                  ("Cifras clave (CSV)", "cifras_clave.csv", f"{n_ids} cifras con capa, clasificación, fuente, periodo, ámbito, grupo de origen y nivel de ajuste. "
                   "Es la única fuente de cifras difundibles.")]
-    lista = "".join(f'<li><a class="descarga" href="descargas/{f}">{esc(t)}</a><br><span>{esc(d)}</span></li>' for t, f, d in descargas)
+    lista = "".join(f'<div><dt><a class="descarga" href="descargas/{f}">{esc(t)}</a></dt><dd>{esc(d)}</dd></div>' for t, f, d in descargas)
     capas = c.capa.value_counts().sort_index()
-    filas = "".join(f"<tr><th scope=\"row\">{esc(k)}</th><td>{v}</td></tr>" for k, v in capas.items())
+    filas = "".join(f"<tr><th scope=\"row\">{esc(k)}</th><td class=\"num\">{v}</td></tr>" for k, v in capas.items())
     cuerpo = f"""
-<section class="cab-pagina"><div class="marco"><p class="antetitulo">Datos y reproducibilidad</p>
-<h1>Todo se reproduce sin red desde los datos versionados o con checksum, y cada cifra publicada sale de un único fichero</h1></div></section>
-<section class="marco doc"><h2 id="descargas">Descargas</h2><ul class="descargas">{lista}</ul>
-<p>Las figuras PNG del documento están en <a href="descargas/figuras/">descargas/figuras/</a>.</p>
+{cabecera("El estudio se reproduce sin red a partir de datos versionados o con checksum, y cada cifra publicada procede de un único fichero")}
+<div class="marco cap-g"><nav class="indice" aria-label="Datos"><p class="indice-t">Datos y reproducibilidad</p><ol><li><a href="#descargas">Descargas</a></li><li><a href="#cifras">Cifras clave por capa</a></li><li><a href="#reproducir">Reproducción</a></li></ol></nav>
+<article class="cuerpo integro sin-filete">
+<h2 id="descargas">Descargas</h2><dl class="docum una">{lista}</dl>
+<p>Las figuras PNG del documento se encuentran en <a href="descargas/figuras/">descargas/figuras/</a>.</p>
 <h2 id="cifras">Cifras clave por capa</h2>
-<div class="tabla" tabindex="0" role="region" aria-label="Cifras por capa"><table><thead><tr><th scope="col">Capa</th><th scope="col">Cifras</th></tr></thead><tbody>{filas}</tbody></table></div>
-<p>Cada gráfico de esta web lleva en el atributo <code>data-cifra</code> los identificadores de output/cifras_clave.csv que usa; los mapas y las series salen de los CSV versionados de output/ que alimentan las figuras publicadas.</p>
-<h2 id="reproducir">Cómo reproducir</h2>
+<div class="tabla estrecha" tabindex="0" role="region" aria-label="Cifras por capa"><table><thead><tr><th scope="col">Capa</th><th scope="col" class="num">Cifras</th></tr></thead><tbody>{filas}</tbody></table></div>
+<p>Cada gráfico lleva en el atributo <code>data-cifra</code> los identificadores de output/cifras_clave.csv que utiliza; los mapas y las series proceden de los CSV versionados de output/ que alimentan las figuras publicadas.</p>
+<h2 id="reproducir">Reproducción</h2>
 <ol><li>Clonar el repositorio: <a href="{REPO}/tree/{RAMA}">{esc(REPO)}</a>, rama {esc(RAMA)}.</li>
-<li>Crear el entorno con requirements.lock (Python de .python-version).</li>
-<li>Descargar los crudos con los scripts versionados y comprobar sus sha256 (data/fuentes.csv); los ficheros de más de 50 MB no se versionan y se descargan con su script.</li>
+<li>Crear el entorno con requirements.lock (versión de Python en .python-version).</li>
+<li>Descargar los datos brutos con los scripts versionados y comprobar sus sha256 (data/fuentes.csv); los ficheros de más de 50 MB no se versionan y se descargan con su script.</li>
 <li>Ejecutar por fases (<code>make m1_f0</code> … <code>make m1_f7</code>, y las ampliaciones) y después <code>make check</code>, <code>make publicacion</code> y <code>make web</code>. SEED=20261019 en todo lo aleatorio.</li>
-<li>Esta web se regenera sola con <code>make sitio</code> (python src/m1/sitio.py), que solo lee publicacion/documento_m1, output/ y docs/documento/sitio.md.</li></ol>
-<p>El despliegue en GitHub Pages (.github/workflows/pages.yml) solo copia publicacion/web y las descargas: no calcula nada en la nube.</p>
-</section>"""
-    return pagina("datos", "Datos y reproducibilidad", "Descargas, cifras clave y cómo reproducir el estudio M1", cuerpo, [("Datos y reproducibilidad", None)])
+<li>La web se regenera con <code>make sitio</code>, que solo lee publicacion/documento_m1, output/ y docs/documento/sitio.md.</li></ol>
+<p>El despliegue en GitHub Pages (.github/workflows/pages.yml) se limita a copiar publicacion/web y las descargas: no realiza ningún cálculo.</p>
+</article></div>"""
+    return pagina("datos", "Datos y reproducibilidad", "Descargas, cifras clave y reproducción del estudio M1", cuerpo, [("Datos y reproducibilidad", None)])
 
 
 def pagina_glosario(entradas, ctx) -> str:
     items = "".join(f'<div class="glos-e" id="{slug(t)}"><dt>{esc(t)}</dt><dd>{inline(d, None)}</dd></div>' for t, d in sorted(entradas, key=lambda x: slug(x[0])))
     cuerpo = f"""
-<section class="cab-pagina"><div class="marco"><p class="antetitulo">Glosario</p><h1>Términos, siglas y convenciones del estudio</h1>
-<p class="entradilla">La primera aparición de cada término en una página enlaza aquí.</p></div></section>
+{cabecera("Términos, siglas y convenciones del estudio", "La primera aparición de cada término en una página remite a su entrada.")}
 <section class="marco"><dl class="glosario">{items}</dl></section>"""
     return pagina("glosario", "Glosario", "Glosario de términos y siglas del estudio M1", cuerpo, [("Glosario", None)])
 
 
 ESTILO = """
-:root{--blanco:#FFFFFF;--banda:#F4F6F9;--regla:#D9DEE5;--tinta:#0B1A2E;--tinta2:#4A5568;--marino:#051C2C;--azul:#2251FF;--cian:#00A9F4;
---claro:#9CC3FF;--clarisimo:#DCE8FF;--gris:#A0AEC0;--rojo:#D7263D;color-scheme:light}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--blanco);color:var(--tinta);font:17px/1.6 Inter,system-ui,sans-serif;overflow-wrap:break-word}
-h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:var(--tinta);line-height:1.25}
-h1{font-size:clamp(28px,4vw,44px);margin:.2em 0 .4em}h2{font-size:clamp(24px,2.6vw,32px);margin:1.6em 0 .5em}h3{font-size:21px;margin:1.4em 0 .4em}h4{font-size:17px}
-a{color:var(--azul);text-underline-offset:2px}a:hover{color:var(--marino)}
-:focus-visible{outline:3px solid var(--cian);outline-offset:2px}
-.marco{max-width:1200px;margin:0 auto;padding:0 24px}
-.saltar{position:absolute;left:-999px}.saltar:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
-.cabecera{background:var(--marino);color:#fff;position:sticky;top:0;z-index:5}
-.cab{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:12px;padding-bottom:12px}
-.marca{color:#fff;text-decoration:none;display:flex;flex-direction:column;line-height:1.2;min-width:0}
-.marca strong{font-family:"Source Serif 4",Georgia,serif;font-size:20px}.marca span{font-size:13px;color:#C9D4E3}
-.nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
-.nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:500;padding:6px 10px;border-radius:3px}
-.nav a:hover,.nav a[aria-current]{background:rgba(255,255,255,.12)}.nav a[aria-current]{box-shadow:inset 0 -2px 0 var(--cian)}
-.subnav{background:#0A2A40;border-top:1px solid rgba(255,255,255,.08)}
-.subnav .marco{display:flex;gap:2px;overflow-x:auto;scrollbar-width:thin;white-space:nowrap}
-.subnav a{color:#DCE8FF;text-decoration:none;font-size:13px;padding:8px 10px;display:inline-flex;gap:6px;align-items:center}
-.subnav a span{display:inline-block;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background:rgba(255,255,255,.1);font-size:12px}
-.subnav a[aria-current]{color:#fff;box-shadow:inset 0 -3px 0 var(--cian)}.subnav a:hover{color:#fff}
-.migas{font-size:13px;color:var(--tinta2);padding:14px 0 0}.migas a{color:var(--tinta2)}
-.hero{background:var(--marino);color:#fff;padding:56px 0 48px}
-.hero h1{color:#fff;font-size:clamp(28px,3.6vw,46px);max-width:980px}.hero .antetitulo{color:var(--claro)}
-.hero-sub{font-size:19px;max-width:900px;color:#E2E8F0}.hero-sub a{color:#fff}
-.boton{display:inline-block;background:var(--azul);color:#fff;text-decoration:none;padding:10px 18px;border-radius:3px;font-weight:600;font-size:15px;margin:6px 8px 0 0}
-.boton.b2{background:transparent;border:1px solid #9CC3FF;color:#fff}.boton:hover{color:#fff;filter:brightness(1.1)}
-.antetitulo{font-size:14px;font-weight:600;color:var(--azul);margin:0}
-.cab-pagina{padding:28px 0 20px;border-bottom:1px solid var(--regla)}
-.cab-pagina h1{max-width:1000px}.entradilla{font-size:18px;color:var(--tinta2);max-width:900px}
-.capas{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
-.capa{display:inline-block;font-size:13px;font-weight:600;color:var(--marino);background:var(--clarisimo);border-radius:3px;padding:1px 8px;white-space:nowrap}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:-1px;border-bottom:1px solid var(--regla)}
-.kpi{padding:28px 20px 24px;border-right:1px solid var(--regla)}.kpi:last-child{border-right:0}
-.kpi-v{font-family:"Source Serif 4",Georgia,serif;font-size:48px;font-weight:600;color:var(--marino);line-height:1}
-.kpi-v small{font-size:22px;margin-left:2px}.kpi-e{margin:8px 0 6px;font-size:15px}.kpi-f{font-size:13px;color:var(--tinta2)}
-.h-sec{font-size:28px;border-top:3px solid var(--marino);padding-top:14px;margin-top:48px}
-.dos{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.solido{border:1px solid var(--regla);border-top:6px solid var(--marino);padding:20px 24px;background:#fff}
-.solido h3{margin-top:4px}.s-rot{font-size:13px;font-weight:700;color:var(--tinta2);margin:0;text-transform:none}
-.nota-pie{font-size:15px;color:var(--tinta2)}
-.graficos{padding-top:8px}
-.grafico{margin:40px 0;padding:0}
-.grafico figcaption{font-family:"Source Serif 4",Georgia,serif;font-size:21px;font-weight:600;line-height:1.3;margin-bottom:12px;max-width:980px}
-.gnum{color:var(--azul)}
-.lienzo{overflow-x:auto;border-top:1px solid var(--regla);border-bottom:1px solid var(--regla);padding:10px 0}
-.lienzo svg{width:100%;height:auto;display:block}.mapa .lienzo svg{max-width:680px}
-.fuente{font-size:13px;color:var(--tinta2);margin:8px 0 0}
-.banda-clara{background:var(--banda);padding:8px 0 40px;margin-top:32px}
-.argumentos{counter-reset:a;list-style:none;padding:0;display:grid;gap:14px}
-.argumentos li{counter-increment:a;background:#fff;border-left:4px solid var(--azul);padding:14px 18px 14px 56px;position:relative}
-.argumentos li::before{content:counter(a);position:absolute;left:16px;top:12px;font-family:"Source Serif 4",Georgia,serif;font-size:26px;font-weight:600;color:var(--azul)}
-.importa{background:var(--marino);color:#fff;padding:18px 24px;margin-top:20px}
-.importa h2{color:#fff;font-size:18px;margin:0 0 6px;font-family:Inter,system-ui,sans-serif}.importa p{margin:0}.importa a{color:#fff}
-.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-.tarjeta{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--regla);border-top:4px solid var(--azul);padding:18px;text-decoration:none;color:var(--tinta)}
-.tarjeta:hover{border-color:var(--azul)}.t-num{font-size:13px;font-weight:600;color:var(--tinta2)}
-.t-tit{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600;line-height:1.3}.t-mas{color:var(--azul);font-size:14px;font-weight:600;margin-top:auto}
-.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-top:32px;padding-bottom:48px}
-.caja{border:1px solid var(--regla);padding:18px;text-decoration:none;color:var(--tinta)}.caja:hover{border-color:var(--azul)}.caja h3{margin:0 0 6px;color:var(--azul)}
-.doc-g{display:grid;grid-template-columns:250px minmax(0,1fr);gap:40px;padding-top:24px;padding-bottom:40px}
-.toc{position:sticky;top:120px;align-self:start;max-height:calc(100vh - 140px);overflow:auto;font-size:14px;border-left:2px solid var(--regla);padding-left:14px}
-.toc p{font-weight:700;margin:0 0 6px}.toc ol{list-style:none;padding:0;margin:0}.toc li{margin:0 0 6px}.toc a{color:var(--tinta2);text-decoration:none}.toc a:hover{color:var(--azul)}
-.toc-pie{font-weight:400!important;margin-top:12px!important}
-.doc{min-width:0;max-width:860px}.doc h2{border-bottom:1px solid var(--regla);padding-bottom:6px}
-.doc h3{scroll-margin-top:120px}.doc h2,[id]{scroll-margin-top:120px}
-.h-doc{font-size:26px}.aviso{font-size:14px;color:var(--tinta2);background:var(--banda);padding:8px 12px}
-.nota{font-size:15px;color:var(--tinta2);border-left:3px solid var(--claro);padding-left:12px}
-.tabla{overflow-x:auto;margin:16px 0;max-width:100%}
-table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
+:root{--blanco:#FFFFFF;--banda:#F4F6F9;--regla:#D9DEE5;--tinta:#0B1A2E;--tinta2:#4A5568;--tinta3:#6B7686;--marino:#051C2C;--azul:#2251FF;--cian:#00A9F4;
+--claro:#9CC3FF;--clarisimo:#DCE8FF;--gris:#A0AEC0;--rojo:#D7263D;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:112px}
+body{margin:0;background:var(--blanco);color:var(--tinta);font:17px/1.65 var(--sans);font-kerning:normal;text-rendering:optimizeLegibility;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;color:var(--tinta);line-height:1.22;letter-spacing:-.005em}
+h1{font-size:clamp(30px,3.4vw,44px);margin:0 0 .5em;color:var(--marino)}
+h2{font-size:clamp(22px,2vw,26px);margin:2em 0 .55em}h3{font-size:20px;margin:1.7em 0 .45em}h4{font-size:17px;margin:1.4em 0 .4em}
+p{margin:0 0 1em}ul,ol{padding-left:1.25em}li{margin-bottom:.35em}
+a{color:var(--azul);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:rgba(34,81,255,.35)}
+a:hover{text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--azul);outline-offset:3px}
+.marco{max-width:1240px;margin:0 auto;padding:0 40px}
+.saltar{position:absolute;left:-999px}.saltar:focus{left:8px;top:8px;background:#fff;padding:8px 12px;z-index:30}
+.progreso{position:fixed;top:0;left:0;right:0;height:2px;background:var(--azul);transform-origin:0 50%;transform:scaleX(0);z-index:20;pointer-events:none}
+@supports (animation-timeline:scroll()){.progreso{animation:progreso linear both;animation-timeline:scroll(root)}}
+@keyframes progreso{to{transform:scaleX(1)}}
+.cabecera{background:#fff;border-bottom:1px solid var(--regla);position:sticky;top:0;z-index:10}
+.cab{display:flex;align-items:center;justify-content:space-between;gap:32px;height:58px}
+.marca{display:flex;align-items:baseline;gap:14px;text-decoration:none;color:var(--tinta);min-width:0}
+.marca-n{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--marino);white-space:nowrap;letter-spacing:-.01em}
+.marca-t{font-size:13px;color:var(--tinta2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:1px solid var(--regla);padding-left:14px}
+.nav{display:flex;gap:28px}
+.nav a{font-size:14px;color:var(--tinta);text-decoration:none;padding:18px 0 17px;border-bottom:2px solid transparent;white-space:nowrap}
+.nav a:hover{color:var(--azul)}.nav a[aria-current]{border-bottom-color:var(--marino);font-weight:600}
+.caps{border-top:1px solid #EDF0F4}
+.caps .marco{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}.caps .marco::-webkit-scrollbar{display:none}
+.caps a{font-size:13px;color:var(--tinta2);text-decoration:none;padding:9px 0 8px;border-bottom:2px solid transparent}
+.caps a span{color:var(--gris);font-variant-numeric:tabular-nums}
+.caps a:hover{color:var(--tinta)}.caps a[aria-current]{color:var(--marino);border-bottom-color:var(--azul);font-weight:600}
+.migas{font-size:13px;color:var(--tinta3);padding-top:28px}.migas a{color:var(--tinta3);text-decoration:none}.migas a:hover{color:var(--azul)}
+.migas span[aria-hidden]{margin:0 8px;color:var(--regla)}
+.meta{font-size:13px;line-height:1.5;color:var(--tinta3);margin:0}
+.portada{padding:76px 0 60px;border-bottom:1px solid var(--regla)}
+.port-serie{font-size:13px;color:var(--tinta2);letter-spacing:.02em;margin-bottom:26px}
+.tesis{font-size:clamp(30px,3.6vw,50px);line-height:1.14;max-width:1040px;color:var(--marino);margin-bottom:30px;letter-spacing:-.012em}
+.port-ent{font-size:19px;line-height:1.62;color:var(--tinta2);max-width:780px;margin:0}
+.port-autor{font-size:14px;color:var(--tinta);margin:30px 0 0;font-weight:500}
+.franja{border-bottom:1px solid var(--regla)}
+.franja-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpi{padding:34px 28px 30px 0;margin-right:28px;border-right:1px solid var(--regla)}.kpi:last-child{border-right:0;margin-right:0}
+.kpi-v{font-family:var(--serif);font-size:54px;font-weight:600;color:var(--marino);line-height:1;margin:0 0 14px;font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.02em}
+.kpi-v span{font-size:24px;margin-left:4px;letter-spacing:0}
+.kpi-e{font-size:15px;line-height:1.45;margin:0 0 10px}.kpi-f{font-size:13px;color:var(--tinta3);margin:0}
+.seccion{padding-top:72px}
+.sec-g{display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px}
+.sec-t{margin:0;font-size:26px;border-top:2px solid var(--marino);padding-top:16px;align-self:start;position:sticky;top:120px}
+.hallazgos{list-style:none;margin:0;padding:0;border-top:2px solid var(--marino)}
+.hallazgo{display:grid;grid-template-columns:64px minmax(0,1fr);gap:8px;padding:28px 0 30px;border-bottom:1px solid var(--regla);margin:0}
+.h-n{font-family:var(--serif);font-size:40px;line-height:1;color:var(--marino);font-weight:600;font-variant-numeric:lining-nums}
+.h-tit{font-size:20px;line-height:1.42;font-weight:600;margin:0 0 10px;color:var(--tinta);max-width:780px;letter-spacing:-.005em}
+.h-sop{font-size:16px;line-height:1.6;color:var(--tinta2);max-width:780px;margin:0}
+.h-ref{white-space:nowrap;font-size:14px;font-weight:500;margin-left:4px}
+.par{display:grid;grid-template-columns:1fr 1fr;margin-top:22px;border-top:1px solid var(--regla)}
+.par-c{padding:18px 28px 0 0}.par-c+.par-c{padding:18px 0 0 28px;border-left:1px solid var(--regla)}
+.par-r{font-size:13px;color:var(--tinta3);margin:0 0 6px}.par-t{font-weight:600;margin:0 0 8px;font-size:16px;line-height:1.45}
+.par-c p{font-size:15px;line-height:1.6;color:var(--tinta2)}.par-c .par-t{color:var(--tinta)}
+.capitulos{list-style:none;margin:0;padding:0;border-top:2px solid var(--marino)}.capitulos li{margin:0}
+.capitulos a{display:grid;grid-template-columns:52px 230px minmax(0,1fr);gap:4px 24px;padding:22px 0;border-bottom:1px solid var(--regla);text-decoration:none;color:var(--tinta)}
+.capitulos a:hover .c-sin{color:var(--azul)}
+.c-n{font-family:var(--serif);font-size:26px;color:var(--marino);line-height:1.1;font-weight:600;font-variant-numeric:lining-nums}
+.c-nom{font-size:14px;font-weight:600;color:var(--tinta2);padding-top:5px;line-height:1.4}
+.c-sin{font-family:var(--serif);font-size:19px;line-height:1.42;font-weight:600;transition:color .15s}
+.c-meta{grid-column:3;font-size:13px;color:var(--tinta3)}
+.docum{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin:0;border-top:2px solid var(--marino)}
+.docum.una{grid-template-columns:1fr;border-top:1px solid var(--regla)}
+.docum div{border-bottom:1px solid var(--regla);padding:20px 0 22px}
+.docum dt a{font-family:var(--serif);font-size:19px;font-weight:600;text-decoration:none;color:var(--marino)}.docum dt a:hover{color:var(--azul)}
+.docum dd{margin:6px 0 0;font-size:15px;line-height:1.55;color:var(--tinta2)}
+.exhibit{margin:56px 0 8px;padding:0;clear:both}
+.exhibit figcaption{border-top:2px solid var(--marino);padding-top:14px;margin-bottom:18px}
+.ex-num{display:block;font-size:13px;font-weight:600;color:var(--azul);margin-bottom:6px;letter-spacing:.01em}
+.ex-tit{display:block;font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.32;color:var(--tinta);max-width:880px}
+.ex-sub{display:block;font-size:14px;color:var(--tinta2);margin-top:8px}
+.lienzo{overflow-x:auto;padding:4px 0}.lienzo svg{width:100%;height:auto;display:block}.mapa .lienzo svg{max-width:640px}
+.ex-nota{font-size:13px;line-height:1.55;color:var(--tinta3);border-top:1px solid var(--regla);padding-top:10px;margin:10px 0 0}
+.ex-nota a{color:var(--tinta2)}
+.cap-cab{padding:36px 0 44px;border-bottom:1px solid var(--regla)}
+.cap-cab .marco>*{max-width:1000px}
+.cap-num{font-size:13px;font-weight:600;color:var(--azul);margin:0 0 16px;letter-spacing:.02em}
+.entradilla{font-size:19px;line-height:1.6;color:var(--tinta2);max-width:800px!important;margin:0 0 20px}
+.cap-g{display:grid;grid-template-columns:210px minmax(0,1fr);gap:72px;padding-top:44px;padding-bottom:56px}
+.indice{position:sticky;top:124px;align-self:start;max-height:calc(100vh - 150px);overflow:auto;font-size:13.5px;line-height:1.45;scrollbar-width:thin}
+.indice-t{font-weight:600;color:var(--tinta);margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--regla)}
+.indice-t2{margin-top:26px}
+.indice ol{list-style:none;margin:0;padding:0}.indice li{margin:0 0 10px}
+.indice a{color:var(--tinta2);text-decoration:none}.indice a:hover{color:var(--azul)}
+.cuerpo{min-width:0;max-width:960px}
+.arg{clear:both}.arg+.arg{margin-top:8px}
+.arg h2{font-size:25px;margin:0 0 16px;padding-top:36px;max-width:700px;line-height:1.28}
+.arg:first-child h2{padding-top:0}
+.arg-n{display:block;font-family:var(--sans);font-size:13px;color:var(--tinta3);font-weight:600;margin-bottom:8px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.arg>p,.integro>p,.integro>ul,.integro>ol,.integro>h2,.integro>h3,.integro>h4,.met>p,.met>ul,.met>ol,.met>h3{max-width:700px}
+.nota-margen{float:right;clear:right;width:220px;font-size:13px;line-height:1.55;color:var(--tinta2);border-top:1px solid var(--marino);padding-top:8px;margin:4px 0 18px 24px}
+.nm-n{font-weight:600;color:var(--tinta)}
+.implicaciones{clear:both;margin:56px 0 0;padding:28px 34px 30px;background:var(--banda);border-top:2px solid var(--marino)}
+.implicaciones h2{margin:0 0 10px;font-size:21px}.implicaciones p{margin:0;max-width:740px}
+.integro{clear:both;margin-top:80px;border-top:2px solid var(--marino)}
+.integro.sin-filete{margin-top:0;border-top:0}.integro.sin-filete>h2:first-child,.integro.sin-filete>.met:first-child h2{margin-top:0}
+.h-integro{font-size:28px;margin:18px 0 8px}
+.aviso{font-size:14px;color:var(--tinta3)}
+.integro h2{border-top:1px solid var(--regla);padding-top:22px}
+.integro .h-integro{border-top:0;padding-top:0}
+.met{padding-top:4px}.met h2{margin-top:44px;border-top:1px solid var(--regla);padding-top:22px}
+.met:first-child h2{margin-top:0;border-top:0;padding-top:0}
+.nota{font-size:15px;color:var(--tinta2);border-left:2px solid var(--claro);padding-left:14px}
+.lead{font-size:19px;line-height:1.6;color:var(--tinta);max-width:780px}
+.ancho{padding-bottom:40px}
+.tabla{overflow-x:auto;margin:20px 0 26px;max-width:100%}.tabla.estrecha{max-width:360px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45;font-variant-numeric:tabular-nums lining-nums}
+th,td{text-align:left;vertical-align:top;padding:11px 16px 11px 0;border-bottom:1px solid var(--regla)}
+th:last-child,td:last-child{padding-right:0}
+thead th{font-size:13px;font-weight:600;color:var(--tinta2);border-bottom:1px solid var(--tinta);padding-bottom:9px;vertical-align:bottom}
+tbody th{font-weight:600}tbody tr:hover{background:#F8F9FB}
+.num{text-align:right}
 #t-afirmaciones th,#t-afirmaciones td:last-child,#t-afirmaciones td:nth-child(3){white-space:nowrap}
-th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--regla)}
-thead th{border-bottom:2px solid var(--marino);font-weight:600;background:#fff}
-tbody tr:nth-child(even){background:#FAFBFC}
-code{font-size:14px;background:var(--banda);padding:1px 4px;border-radius:2px}
-a.repo{font-size:.92em;word-break:break-all}a.glos{color:inherit;text-decoration:underline dotted var(--azul)}a.ref{font-weight:500}
-figure.png{margin:24px 0}figure.png img{max-width:100%;height:auto;border:1px solid var(--regla)}figure.png figcaption{font-size:13px;color:var(--tinta2)}
-.remite{font-size:14px;color:var(--tinta2)}
-.prevnext{display:flex;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:48px;border-top:1px solid var(--regla)}
-.prevnext a{font-weight:600;text-decoration:none}.prevnext .next{margin-left:auto;text-align:right}
-.filtros{display:flex;flex-wrap:wrap;gap:16px;align-items:end;margin:12px 0}.filtros label{display:flex;flex-direction:column;font-size:14px;font-weight:600}
-.filtros select{font:inherit;font-weight:400;padding:6px 8px;border:1px solid var(--gris);border-radius:3px;min-width:200px;background:#fff}
-.filtros output{font-size:14px;color:var(--tinta2)}
-.ver{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:3px;background:var(--banda);white-space:nowrap}
-.v-no-se-puede-saber{background:#EDF0F4}.v-enganosa{background:#D6F0FD}.v-se-sostiene-con-matices{background:var(--clarisimo)}
-.v-se-sostiene{background:var(--azul);color:#fff}.v-incorrecta{background:var(--marino);color:#fff}.v-ok{background:var(--clarisimo)}.v-no{background:#EDF0F4}
-.marco.doc{max-width:1200px}.marco.doc>*{max-width:860px}
-.met{border-top:1px solid var(--regla)}
-.glosario{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px 32px;margin:24px 0 48px}
-.glos-e{border-top:1px solid var(--regla);padding-top:8px}.glosario dt{font-weight:700;color:var(--marino)}.glosario dd{margin:2px 0 0;font-size:15px;color:var(--tinta2)}
-.descargas li{margin-bottom:12px}.descargas span{font-size:15px;color:var(--tinta2)}.descarga{font-weight:600}
-.pie{background:var(--marino);color:#C9D4E3;font-size:14px;padding:32px 0;margin-top:48px}.pie a{color:#fff}.pie strong{color:#fff}
-.pie-g{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-@media (max-width:980px){.cab{flex-direction:column;align-items:flex-start;gap:8px}.nav{justify-content:flex-start}
- .doc-g{grid-template-columns:1fr}.toc{position:static;max-height:none;border-left:0;padding-left:0;border-bottom:1px solid var(--regla);padding-bottom:12px}
- .kpis{grid-template-columns:1fr 1fr}.kpi:nth-child(2){border-right:0}.kpi{border-bottom:1px solid var(--regla)}.tres,.pie-g{grid-template-columns:1fr}}
-@media (max-width:640px){body{font-size:16px}.marco{padding:0 16px}.nav{flex-wrap:nowrap;overflow-x:auto;max-width:100%;width:100%}
- .nav a{white-space:nowrap;padding:6px 8px}.cabecera{position:static}.dos,.kpis{grid-template-columns:1fr}.kpi{border-right:0}
- .kpi-v{font-size:40px}.hero{padding:32px 0}.argumentos li{padding-left:44px}.grafico figcaption{font-size:18px}.prevnext{flex-direction:column}}
-@media print{.cabecera,.subnav,.toc,.pie{display:none}}
+#t-afirmaciones td.af{min-width:340px;font-family:var(--serif);font-size:16px;line-height:1.45}
+.ver{font-size:14px;font-weight:600;white-space:nowrap;color:var(--tinta)}
+.ver::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:1px;background:var(--gris)}
+.v-enganosa::before{background:var(--cian)}.v-se-sostiene-con-matices::before{background:var(--claro)}.v-se-sostiene::before{background:var(--azul)}
+.v-incorrecta::before{background:var(--marino)}.v-ok::before{background:var(--azul)}.v-no::before{background:var(--gris)}
+.conf{display:block;font-size:13px;color:var(--tinta3);margin-top:2px}
+.nota-tabla{font-size:13px;color:var(--tinta3);max-width:780px}
+.filtros{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;margin:0 0 8px;padding:0 0 18px;border-bottom:1px solid var(--regla)}
+.filtros label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--tinta2)}
+.filtros select{font:15px var(--sans);padding:8px 10px;border:1px solid #C3CAD5;border-radius:2px;min-width:220px;background:#fff;color:var(--tinta)}
+.filtros output{font-size:13px;color:var(--tinta3);margin-left:auto}
+code{font-size:14px;background:var(--banda);padding:1px 5px;border-radius:2px}
+a.repo{font-size:.92em;word-break:break-all}a.glos{color:inherit;text-decoration:underline dotted;text-decoration-color:var(--azul)}a.ref{font-weight:500}
+figure.png{margin:28px 0}figure.png img{max-width:100%;height:auto;border:1px solid var(--regla)}figure.png figcaption{font-size:13px;color:var(--tinta3)}
+.remite{font-size:14px;color:var(--tinta2)}.nw{white-space:nowrap}
+hr{border:0;border-top:1px solid var(--regla);margin:32px 0}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid var(--regla);padding-top:26px;padding-bottom:8px}
+.prevnext a{text-decoration:none;color:var(--marino);font-family:var(--serif);font-weight:600;font-size:18px;line-height:1.35}
+.prevnext a:hover{color:var(--azul)}
+.prevnext a span{display:block;font-family:var(--sans);font-size:13px;font-weight:500;color:var(--tinta3);margin-bottom:4px}
+.prevnext .next{grid-column:2;text-align:right}
+.glosario{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin:40px 0 24px;border-top:2px solid var(--marino)}
+.glos-e{border-bottom:1px solid var(--regla);padding:16px 0 18px}.glosario dt{font-weight:600;color:var(--marino)}
+.glosario dd{margin:4px 0 0;font-size:15px;line-height:1.55;color:var(--tinta2)}
+.pie{background:var(--marino);color:#B8C4D3;font-size:14px;line-height:1.6;padding:52px 0 60px;margin-top:88px}
+.pie a{color:#fff;text-decoration-color:rgba(255,255,255,.4)}.pie-g{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:56px}
+.pie p{margin:0 0 10px}.pie-n{font-family:var(--serif);font-size:21px;color:#fff;margin-bottom:12px!important}
+.pie-r{font-size:13px;font-weight:600;color:#fff}
+@media (max-width:1180px){.marca-t{display:none}.cap-g{gap:48px}}
+@media (max-width:980px){
+ .marco{padding:0 24px}.cabecera{position:static}
+ .cab{height:auto;flex-direction:column;align-items:flex-start;gap:0;padding-top:12px}
+ .nav{gap:22px;overflow-x:auto;max-width:100%;width:100%;scrollbar-width:none}.nav a{padding:10px 0 9px}
+ .cap-g,.sec-g{grid-template-columns:minmax(0,1fr);gap:24px}.indice{display:none}.sec-t{position:static}
+ .franja-g{grid-template-columns:1fr 1fr}.kpi:nth-child(2){border-right:0;margin-right:0}.kpi{border-bottom:1px solid var(--regla)}
+ .kpi:nth-child(n+3){border-bottom:0}
+ .nota-margen{float:none;width:auto;max-width:700px;margin:0 0 16px}
+ .pie-g,.docum{grid-template-columns:1fr;gap:0}.pie-g{gap:28px}
+ .capitulos a{grid-template-columns:44px minmax(0,1fr)}.c-nom,.c-sin,.c-meta{grid-column:2}.c-nom{padding-top:0}
+ .glosario{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+ body{font-size:16px}.marco{padding:0 18px}
+ .portada{padding:40px 0 36px}.port-ent,.entradilla,.lead{font-size:17px}
+ .franja-g{grid-template-columns:1fr}.kpi,.kpi:nth-child(n+3){border-right:0;margin-right:0;padding:22px 0;border-bottom:1px solid var(--regla)}.kpi:last-child{border-bottom:0}
+ .kpi-v{font-size:44px}.seccion{padding-top:48px}
+ .hallazgo{grid-template-columns:38px minmax(0,1fr)}.h-n{font-size:30px}.h-tit{font-size:18px}
+ .par{grid-template-columns:1fr}.par-c{padding-right:0}.par-c+.par-c{padding:18px 0 0;border-left:0;border-top:1px solid var(--regla);margin-top:6px}
+ .ex-tit{font-size:19px}.arg h2{font-size:22px}.h-integro{font-size:24px}
+ .prevnext{grid-template-columns:1fr}.prevnext .next{grid-column:1;text-align:left}
+ .implicaciones{padding:22px 20px}
+ .filtros label{flex:1 1 100%}.filtros select{min-width:0;width:100%}.filtros output{margin-left:0}
+ #t-afirmaciones td.af{min-width:260px}
+}
+@media print{.cabecera,.caps,.indice,.pie,.progreso,.filtros,.prevnext,.saltar,.migas{display:none!important}
+ body{font-size:11pt}.cap-g,.sec-g{display:block}.lienzo{overflow:visible}.lienzo svg{min-width:0!important}a{color:inherit;text-decoration:none}
+ .exhibit,.hallazgo,tr{break-inside:avoid}.nota-margen{float:none;width:auto;margin:0 0 12px}.portada{padding:0 0 24px}}
 """
 
 FILTRO_JS = """// Filtro de la tabla de afirmaciones (mejora progresiva: sin JS se ven todas).
@@ -1277,7 +1406,7 @@ def puertas(ej: dict) -> list[str]:
                 textos += v
             else:
                 textos.append(str(v))
-    textos += [g[1] + " " + g[2] for g in GRAFICOS.values()]
+    textos += [g[1] + " " + g[2] + " " + g[5] for g in GRAFICOS.values()]
     for t in textos:
         if check.CAUSAL.search(t) and not check.EXENTO.search(t):
             e.append(f"lenguaje causal fuera de IDENTIFICADO en la capa ejecutiva de la web: «{t[:90]}»")
@@ -1326,11 +1455,12 @@ def construir(destino: Path, texto: str, afirm_md: str, c: pd.DataFrame | None =
     (destino / "assets" / "filtro.js").write_text(FILTRO_JS, encoding="utf-8")
     (destino / ".nojekyll").write_text("", encoding="utf-8")
     ctxf = lambda p: Contexto(anclas, pat, p)  # noqa: E731
-    salida = {"index.html": pagina_portada(ej["portada"], ej, ci, ctxf("index")),
-              "resumen.html": pagina_resumen(intro, bloques[0], ctxf("resumen"), ci)}
+    Figuras.registro = {}
+    salida = {"index.html": pagina_portada(ej["portada"], ej, ci, ctxf("index"))}
     for n in range(1, 12):
         pag = BLOQUES[n][0]
         salida[f"{pag}.html"] = pagina_bloque(n, bloques[n], ej.get(f"bloque-{n}", {}), ctxf(pag), ci)
+    salida["resumen.html"] = pagina_resumen(intro, bloques[0], ctxf("resumen"), ci)
     salida["afirmaciones.html"] = pagina_afirmaciones(afirm_md, ctxf("afirmaciones"), ci)
     salida["metodologia.html"] = pagina_metodologia(ej["metodologia"], bloques, ctxf("metodologia"), ci)
     salida["fuentes.html"] = pagina_fuentes(ctxf("fuentes"))
@@ -1339,9 +1469,27 @@ def construir(destino: Path, texto: str, afirm_md: str, c: pd.DataFrame | None =
     for nombre, h in salida.items():
         if "[FALTA CIFRA" in h or "{{" in h:
             errores.append(f"{nombre}: marcador sin sustituir")
-        (destino / nombre).write_text(h, encoding="utf-8")
+        (destino / nombre).write_text(acabado(h), encoding="utf-8")
     errores += enlaces_rotos(destino)
     return errores
+
+
+TEXTO_NODO = re.compile(r">([^<]+)<")
+
+
+def acabado(h: str) -> str:
+    """Acabado tipográfico solo en el texto (nunca en atributos): espacio fino antes de %, espacio duro antes de pp y €,
+    y guion de rango (–) entre años y en los tramos de edad."""
+    def f(m):
+        t = m.group(1)
+        t = re.sub(r"(\d) %", "\\1\u202f%", t)
+        t = re.sub(r"(\d) (pp|€)(?!\w)", "\\1\u00a0\\2", t)
+        t = re.sub(r"\b((?:19|20)\d\d)-((?:19|20)\d\d)\b", "\\1\u2013\\2", t)
+        t = re.sub(r"\b(16|18|20|25)-(64|65)\b", "\\1\u2013\\2", t)
+        t = re.sub(r"\b(\d{1,2}-\d{1,2}-\d{4})\b", '<span class="nw">\\1</span>', t)
+        return ">" + t + "<"
+    cab, sep, resto = h.partition("<body>")
+    return cab + sep + TEXTO_NODO.sub(f, resto) if sep else h
 
 
 def manifiesto() -> int:

@@ -270,3 +270,17 @@ Encargo de Borja: «una web por estudio en GitHub», estilo ejecutivo (sistema d
 - **Pendiente del autor.** Activar Pages con origen «GitHub Actions» y permitir la rama claude/m1-contribucion-origen en el entorno
   github-pages; en su PC, `make web` para regenerar la web con la publicación oficial (debe dar el mismo resultado).
 - **Tokens de subagentes.** Ninguno.
+
+## Web, iteración 2: acabado editorial (19-12-2026)
+Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no hace falta lenguaje tan llano» (diseno_web_comun.md, iteración 2).
+- **Hecho.** src/m1/sitio.py: maqueta nueva (barra superior blanca con índice de capítulos y barra de progreso, portada con titular-tesis,
+  entradilla, franja de cifras clave y resumen ejecutivo de seis hallazgos numerados, con el resultado más sólido en cada dirección con el
+  mismo peso; capítulos con titulares-acción, argumentos numerados, notas al margen, índice lateral fijo, «Implicaciones» y texto íntegro;
+  gráficos numerados en todo el sitio con titular, subtítulo con unidad y periodo y nota de fuente; tabla editorial de afirmaciones; pie con
+  cita sugerida). Fuera tarjetas, chips, botones, antetítulos «Bloque N ·» y metatexto; capas y clases como texto gris. Acabado tipográfico
+  (espacio fino antes de %, guiones de rango, cifras tabulares) e impresión. docs/documento/sitio.md reescrito en registro técnico e
+  institucional con entradillas por capítulo: mismas cifras ({{id}}), salvedades y veredictos.
+- **Cifras.** Ninguna nueva ni cambiada; publicacion/documento_m1 no se ha tocado.
+- **Comprobado.** make sitio sin errores (puertas de lenguaje causal y partidos, marcadores, enlaces internos); sin desplazamiento lateral
+  a 360 y 390 px; check.py limpio salvo pytest (crudos ausentes en la nube, linearmodels no instalado y test_a4 que ya fallaba).
+- **Tokens de subagentes.** Ninguno.
