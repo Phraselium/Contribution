@@ -1,0 +1,6 @@
+medida,grupo,plaus_pos,plaus_neg,plaus_cero,n_plaus
+dif_fuera,nacidos fuera,0,0,6,6
+dif_nat,Resto UE,6,0,0,6
+dif_nat,Resto del mundo,0,0,6,6
+dif_nat_est,Resto UE,3,0,3,6
+dif_nat_est,Resto del mundo,0,0,6,6

@@ -31,6 +31,13 @@ _R612 = ("A igual edad y sexo, la diferencia del resto de la UE con los nativos 
          "{{R6_M2_MEDIO_DIF_NAT_EST_Resto_del_mundo_IC_NEG}} de 32 combinaciones; con coste marginal cero, por encima en "
          "{{R6_M2_MARGINAL_DIF_NAT_EST_Resto_del_mundo_IC_POS}}; con servicios congestionables, por debajo en "
          "{{R6_M2_CONGESTION_DIF_NAT_EST_Resto_del_mundo_IC_NEG}} (R6-M2; regla de parada del plan: se publica condicionado a cada convención).")
+# Ronda 7 (mensaje, aprobado por el autor el 19-12-2026, D25): mismas condiciones para el resultado favorable más sólido (A-M4 = B-M6) y escenarios
+# de prestaciones plausibles (B-M4). Se AÑADEN al final de las fichas A5 y F3; texto, veredicto y razón no cambian.
+_R7 = "Corregido a posteriori (ronda 7, 19-12-2026): "
+_R7M4 = ("la diferencia bruta del resto de la UE con los nativos es positiva con bienes públicos a coste medio y a coste marginal cero; con la variante "
+         "desfavorable de servicios congestionables, su intervalo de muestreo solo queda por encima de cero en {{R6_M2_CONGESTION_DIF_NAT_Resto_UE_IC_POS}} "
+         "de 32 combinaciones (R6-M2; A-M4). Los escenarios de prestaciones infradeclaradas ya no se descartan: en los {{R7_BM4_N_PLAUSIBLES}} escenarios "
+         "plausibles la diferencia del conjunto de nacidos fuera contiene el cero en {{R7_BM4_DIF_FUERA_nacidos_fuera_PLAUS_0}} (R6-M4; B-M4).")
 NOTAS = {
     "A1": ["A posteriori (A3, 07-12-2026): la razón del veredicto («cierta para las prestaciones no contributivas, también a igualdad de "
            "características») vale para la definición estricta ({{A3_B5_NOCONTRIB_ESTRICTA_EST_DIF_Resto_del_mundo}} € por persona a igual edad y sexo, "
@@ -40,9 +47,9 @@ NOTAS = {
            "2020: el uso por persona de los nacidos fuera supera al de los nativos de su tramo de edad en {{A3_B6_EESE_CELDAS_MAYOR1}} de 12 celdas, "
            "frente a {{A3_B6_ENSE_CELDAS_MAYOR1}} con la ENSE 2017; a igual edad y sexo ningún servicio tiene un intervalo por encima de 1. El veredicto "
            "no cambia (documento, A3.6 y A3.8)."],
-    "A5": [_R6 + _R612, _R6 + _R63],
+    "A5": [_R6 + _R612, _R6 + _R63, _R7 + _R7M4],
     "F1": [_R6 + _R63],
-    "F3": [_R6 + _R612, _R6 + _R63],
+    "F3": [_R6 + _R612, _R6 + _R63, _R7 + _R7M4],
     "F4": ["A posteriori (A3, 07-12-2026): «a igual edad y sexo trabajan menos» solo se sostiene para las mujeres ({{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025}} "
            "pp); en los hombres la brecha a igual edad es de {{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025}} pp, con un intervalo que contiene el cero, y es "
            "positiva en bruto y con el ajuste completo. El veredicto no cambia (documento, A3.2 y A3.8)."],
@@ -225,8 +232,8 @@ def render(texto: str, cifras: pd.DataFrame) -> str:
         v = float(v)
         u = str(unidad)
         entero = any(k in u for k in ("posición", "provincias", "€", "miles de hogares", "especificaciones", "combinaciones", "escenarios",
-                                       "celdas de", "grupos de", "comunidades y", "mes de", "países", "% de salario relativo")) or abs(v) >= 100
-        # «celdas de» … «mes de»: A3; «países» y «% de salario relativo»: ronda 7
+                                       "celdas de", "grupos de", "comunidades y", "mes de", "países", "% de salario relativo", "afirmaciones")) or abs(v) >= 100
+        # «celdas de» … «mes de»: A3; «países» y «% de salario relativo»: ronda 7 (forma); «afirmaciones»: ronda 7 (B-M7)
         if entero:
             s = f"{v:,.0f}"
         elif u in ("p", "p ajustado"):

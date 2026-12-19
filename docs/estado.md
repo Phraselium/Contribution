@@ -242,3 +242,17 @@ Encargo de Borja: «Añade revisión y resuelve lo que necesites; si consideras 
 - **Pendiente del autor.** (1) Decidir la sección 3 de la síntesis (16 hallazgos de mensaje nuevo) y la reescritura del resumen en
   pirámide. (2) En su ordenador: A-F3, A-F8 y A-F16 (requieren volver a ejecutar scripts con crudos), A-F11 (registrar la metodología de la
   ECV), A-F18 (EESE 2023), `make check`, `make publicacion` y `make web`. (3) Push de la rama.
+
+## Ronda 7 · mensaje aprobado (19-12-2026, D25)
+Borja aprobó «todas las recomendadas» de la sección 3 de la síntesis de la ronda 7 y el resumen en pirámide.
+- **Hecho.** 16 hallazgos de mensaje y bloque 0 en pirámide en docs/documento/documento.md (notas «Corregido a posteriori (ronda 7)» con
+  lo que decía antes), fichas A5 y F3 (src/m1/f6_afirmaciones.py), síntesis A4.10 (plantilla y src/m1/a4_12_sintesis.py), balance único de
+  29 afirmaciones (src/m1/publicar.py: {{TEXTO_BALANCE}}, {{TABLA_BALANCE}} y afirmaciones.md con las fichas de A2.6 y A4.9). Cifras nuevas:
+  55 ids R7_* de src/m1/r7_1_mensaje.py (fase `make m1_r7`); ninguna cifra existente cambia. Regenerados output/cifras_clave.csv (+55),
+  output/r7/, output/f6/afirmaciones.md, output/a4/sintesis_multidimensional.* y output/f7/tablas_m1.xlsx. tests/test_r7.py. Tabla en
+  docs/rondas/ronda_7_antes_despues.md, sección 6.
+- **Comprobado.** 2.350 marcadores (1.363 ids) sin «{{…}}» ni «[FALTA CIFRA»; puertas de lenguaje causal y neutralidad limpias en el
+  renderizado; check.py OK salvo pytest (crudos ausentes en la nube, linearmodels no instalado y el test_a4 que ya fallaba).
+- **Siguiente (ordenador del autor).** `make check`, `make publicacion` y `make web` (publicacion/ no se ha tocado en la nube); comprobar
+  en la metodología del INE si 2016 es una ruptura de serie en condenados (A-M7); pendientes de forma de D24 (A-F3, A-F8, A-F11, A-F16, A-F18).
+- **Tokens de subagentes.** Ninguno en esta tarea.

@@ -71,8 +71,9 @@ FILAS: list[tuple[str, ...]] = [
     ("Dinastías", "Diferencia del valor dinástico (inmigrante, hijos y nietos) con la dinastía de un nativo de la misma edad, llegada a los 30, con déficit, perfil de la "
          "segunda generación con progenitor extranjero, miles de €",
      "R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_SEGGEN_EXT", NA, NA, "C4",
-     "por debajo de la dinastía nativa ({{R6_M9_VA_DIN_NATIVO_30_DEF}} miles de €) en todos los perfiles; el nivel sin comparación lo mueve el signo mecánico del recién "
-          "nacido (corregido a posteriori, ronda 6)",
+     "por debajo de la dinastía nativa ({{R6_M9_VA_DIN_NATIVO_30_DEF}} miles de €) en todos los perfiles y supuestos en el resto del mundo; en el resto de la UE, "
+          "con descuento del 2 % y déficit, el intervalo contiene el cero en dos perfiles (hasta {{R6_M9_DIF_DIN_Resto_UE_30_DEF_NATIVO:sup}} miles de €); el nivel sin "
+          "comparación lo mueve el signo mecánico del recién nacido (corregido a posteriori, ronda 6; ronda 7: antes «en todos los perfiles» para los dos grupos)",
      "escenarios (C4)", "Extiende el horizonte a los descendientes nacidos en España.", "—",
      "Entre generaciones; depende del reparto del déficit ({{A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF}} miles de € para un recién nacido nativo con déficit; A4.8).",
      "Muy largo plazo; supuestos de fecundidad y perfiles."),
@@ -86,7 +87,8 @@ FILAS: list[tuple[str, ...]] = [
      "A4_B8_ING_INGRESOS_Resto_del_mundo_BRUTO", "A4_B8_ING_INGRESOS_Resto_del_mundo_EDADSEXO",
      "A4_B8_ING_INGRESOS_Resto_del_mundo_COMPLETO", "C2/C4",
      "menor aporte por persona; alta presencia en el trabajo de cuidados (otros servicios, incluido el empleo doméstico)", "contabilidad (C2) y exploratorio (C4)",
-     "Aporte en impuestos y como trabajadores de los servicios (el {{A4_B8_EPA_RAMA8_PESO_FUERA_2025}} % de los ocupados en sanidad y educación).",
+     ("Aporte en impuestos y como trabajadores de los servicios (el {{A4_B8_EPA_RAMA8_PESO_FUERA_2025}} % de los ocupados en Administración pública, educación, "
+      "sanidad y servicios sociales, rama 8 de la EPA; rótulo corregido a posteriori, ronda 7)."),
      "Oferta de cuidados que libera trabajo de los hogares (no medida).", "—", "Corto plazo (un año)."),
     ("Vivienda", "Personas en vivienda en propiedad, nacidos fuera de la UE, % (ECV 2021-2025; nacidos en España: {{F3_VIV_propietario_España_2021_2025}} %)",
      "F3_VIV_propietario_Resto_del_mundo_2021_2025", NA, NA, "C1",
@@ -95,9 +97,10 @@ FILAS: list[tuple[str, ...]] = [
      "no medido.",
      "Precios y alquileres locales: fuera del alcance de este documento.", "Entre propietarios e inquilinos.",
      "Corto plazo: precios; largo: oferta de vivienda."),
-    ("Familias y fecundidad", "Indicador coyuntural de fecundidad, madres extranjeras (2024)", "A4_B9_ICF_EXTRANJERO_2024",
+    ("Familias y fecundidad", "Indicador coyuntural de fecundidad, madres nacidas fuera de España (2024)", "A4_B9_ICF_EXTRANJERO_2024",
      NA, NA, "C1/C4",
-     "fecundidad algo mayor que la de las españolas ({{A4_B9_ICF_ESPANA_2024}}) y en descenso desde 2009; a igual edad, la diferencia "
+     "fecundidad algo mayor que la de las madres nacidas en España ({{A4_B9_ICF_ESPANA_2024:d2}}) y en descenso desde 2009 (rótulo corregido a "
+     "posteriori, ronda 7: antes «extranjeras» y «españolas»; por país de nacimiento); a igual edad, la diferencia "
      "varía con los años de residencia (A4.7)", "hecho (C1) y exploratorio (C4)",
      ("Más nacimientos: más gasto en educación hoy y más contribuyentes mañana; corregido a posteriori (ronda 6; nota de la ronda 7): "
      "con los perfiles de 2024, el valor actual de un recién nacido es negativo ({{A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF}} miles de € con déficit; A4.8)."), "—",
@@ -114,7 +117,8 @@ FILAS: list[tuple[str, ...]] = [
      "A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025", "A4_B11_COCIENTE_EST_EXTRANJERA_2025", "A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025",
      "C1/C4", "mayor que 1 en los tres niveles y reducido a la mitad del exceso por edad y sexo; a igual edad y sexo, estable en "
      "2013-2019 ({{R6_M5_COCIENTE_EST_2013_2019}}), más bajo en 2020-2022 ({{R6_M5_COCIENTE_EST_2020_2022}}); la tasa total de "
-     "condenados sube ({{R6_M5_TASA_TOTAL_2013}} a {{R6_M5_TASA_TOTAL_2025}} por 1.000) (corregido a posteriori, ronda 6)",
+     "condenados pasa de {{R6_M5_TASA_TOTAL_2013}} a {{R6_M5_TASA_TOTAL_2025}} por 1.000, con toda la subida en el salto de 2016 (reforma "
+     "penal de 2015), y no sube en 2019-2025, cuando baja el cociente (corregido a posteriori, ronda 6; ronda 7: antes «la tasa total de condenados sube»)",
      "hecho (C1) y exploratorio (C4); efecto causal NO ESTIMABLE",
      "Coste del delito para las víctimas y gasto en seguridad y justicia (no imputado por origen: NO ESTIMABLE).",
      "Externalidad negativa si el efecto causal existe; la literatura con diseño la liga al acceso al empleo legal.",
