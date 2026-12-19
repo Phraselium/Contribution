@@ -10,7 +10,13 @@ fecha: "octubre de 2026; ampliado y revisado a posteriori hasta el 19-12-2026"
 
 Documento de trabajo M1 · octubre de 2026; ampliado y revisado a posteriori hasta el 19-12-2026 · Formato de la serie Documentos de Trabajo del Banco de España; no es una publicación del Banco de España ni ha pasado por su revisión.
 
-## Resumen ejecutivo
+**Guía de lectura (reorganización de la ronda 7, 19-12-2026).** El documento se ordena por temas en doce bloques que no se solapan (bloques 0 a 11). Cada sección conserva su etiqueta original (secciones 1 a 8 y anexos A-K de la parte original, A2.x, A3.x y A4.x de las ampliaciones y R6-Mx de la ronda 6), de modo que las remisiones del texto siguen valiendo: «Parte I» designa las secciones 1 a 8 y los anexos; «Parte II», «Parte III» y «Parte IV», las secciones A2, A3 y A4; «Parte V», las secciones R6. Ninguna cifra, identificador, veredicto ni frase de conclusión cambia con la reorganización, y cada nota a posteriori sigue junto a su conclusión. La procedencia y la fecha de cada texto están en el bloque 11; la correspondencia completa, en docs/documento/correspondencia_mece.md del repositorio.
+
+## Bloque 0. Resumen ejecutivo y resumen no técnico
+
+*Los dos resúmenes y los resúmenes de las tres ampliaciones (antes al principio de las Partes II, III y IV).*
+
+### Resumen ejecutivo
 
 **Pregunta.** El estudio separa dos preguntas que no se mezclan. La primera es la **contribución**, una pregunta de contabilidad: cuánto aporta y recibe cada grupo de origen en empleo, salarios, vivienda y cuentas públicas. La segunda es el **impacto**, una pregunta de identificación: qué efecto tiene la inmigración sobre la población local. Solo se usan datos públicos descargables sin solicitud.
 
@@ -99,7 +105,7 @@ Por las reglas fijadas antes de estimar, **ningún efecto queda IDENTIFICADO ni 
 
 *A posteriori (A3, 07-12-2026): la razón del veredicto de A4 («no es mayor en la mayoría de los tramos y partidas») no se sostiene con la EESE 2020: el uso por persona de los nacidos fuera supera al de los nativos de su tramo de edad en {{A3_B6_EESE_CELDAS_MAYOR1}} de 12 celdas tramo × servicio, frente a {{A3_B6_ENSE_CELDAS_MAYOR1}} con la ENSE 2017; a igual edad y sexo ningún servicio tiene un intervalo por encima de 1. El veredicto no cambia (A3.6 y A3.8).*
 
-## Resumen no técnico
+### Resumen no técnico
 
 Casi una de cada cinco personas que viven en España nació fuera (corregido a posteriori, ronda 7: algo más de una de cada cinco, el {{F3_POB_FUERA_ECP_2026}} % a 1-1-2026). Entre los 16 y los 64 años su tasa de empleo se parece a la de los nacidos en España, porque hay entre ellos más personas en las edades en que más se trabaja; pero en las edades centrales (25-54 años) y a igual edad y sexo trabajan menos, con más paro y empleos más temporales, y con grandes diferencias entre grupos. Cobran menos por hora; unos dos tercios de esa diferencia se corresponden con diferencias de edad, sexo, estudios y región, y el resto no se explica con esas variables. Viven mucho más de alquiler y dedican más parte de su renta a la vivienda.
 
@@ -121,7 +127,58 @@ Que la inmigración cambie el empleo o los salarios de los nacidos en España es
 
 *Corregido a posteriori (ronda 6; nota de la ronda 7, 19-12-2026):* lo que añaden las ampliaciones (Partes II a IV), con lo favorable y lo desfavorable con la misma difusión que en el resumen ejecutivo (R6-M11). Todo es descriptivo o exploratorio, salvo los hechos con dato oficial, y nada dice qué efecto tiene la inmigración. En una dirección: los nacidos fuera aportan la mayor parte del empleo creado desde 2019, trabajan menos en ocupaciones expuestas a la inteligencia artificial generativa, reciben menos gasto público por persona (también a igual edad y sexo) y, a igual edad y sexo, no muestran un uso de la sanidad mayor que el de los nativos. En la otra: trabajan más en ocupaciones expuestas a los robots, pagan menos impuestos por persona (también a igual edad y sexo), el paro registrado de extranjeros ha subido con fuerza desde el verano de 2026 sin que se pueda saber por qué y, por nacionalidad, la proporción de condenados es mayor entre los extranjeros que entre los españoles, también a igual edad y sexo.
 
-## 1. Introducción
+### Resumen de la ampliación A2 (antes al principio de la Parte II)
+
+- **Datos nuevos (C1).**
+  - EPA, tercer trimestre de 2026. En la media de enero a septiembre de 2026, la tasa de empleo de 16 a 64 años es del {{A2_EPA_TASA_EMPLEO_ESP_2026T1T3}} % para los nacidos en España y del {{A2_EPA_TASA_EMPLEO_FUERA_2026T1T3}} % para los nacidos fuera. La tasa de paro es del {{A2_EPA_TASA_PARO_ESP_2026T1T3}} % y del {{A2_EPA_TASA_PARO_FUERA_2026T1T3}} %.
+  - Paro registrado de extranjeros (SEPE, datos de avance de noviembre de 2026): {{A2_SEPE_PARO_EXT_2026_11}} personas, un {{A2_SEPE_PARO_EXT_VAR_2026_11}} % más que un año antes. El salto aparece en julio de 2026; A2 no analiza a qué se debe.
+  - Ingreso mínimo vital (octubre de 2026): los extranjeros son el {{A2_IMV_TITULARES_EXT_2026_10}} % de los titulares.
+- **Sectores (C1 y C4).**
+  - La cuota de nacidos fuera entre los ocupados pasó del {{A2_EPA_CUOTA_FUERA_TOTAL_2008}} % en 2008 al {{A2_EPA_CUOTA_FUERA_TOTAL_2025}} % en 2025.
+  - Esa cuota es mayor en otros servicios y hogares ({{A2_EPA_CUOTA_FUERA_RAMA9_2025}} %), construcción ({{A2_EPA_CUOTA_FUERA_RAMA4_2025}} %), agricultura ({{A2_EPA_CUOTA_FUERA_RAMA0_2025}} %) y comercio y hostelería ({{A2_EPA_CUOTA_FUERA_RAMA5_2025}} %).
+  - Entre 2019 y 2025, el {{A2_EPA_CONTRIB_FUERA_2019_2025}} % del aumento del empleo corresponde a nacidos fuera.
+- **Concentración (C1; rótulo corregido a posteriori, ronda 6).** La distribución por ramas de los nacidos fuera se parece hoy algo más a la de los nacidos en España que en 2008 (índice de Duncan {{A2_DUNCAN_RAMA_FUERA_2025}} frente a {{A2_DUNCAN_RAMA_FUERA_2008}}). La variación interna es grande: el índice es mucho mayor para Asia y África que para la UE-14, y baja con los años de residencia.
+- **Automatización e IA (C4).**
+  - Los nacidos fuera trabajan más a menudo en ocupaciones muy expuestas a robots: {{A2_AUT_ROBOT_ALTO_FUERA_2025}} % frente a {{A2_AUT_ROBOT_ALTO_ESP_2025}} %.
+  - Trabajan menos a menudo en ocupaciones expuestas a la IA generativa: {{A2_AUT_OIT_EXPUESTA_FUERA_2025}} % frente a {{A2_AUT_OIT_EXPUESTA_ESP_2025}} %.
+  - Las dos diferencias se reducen, pero no desaparecen, con el ajuste completo.
+  - **Riesgo o exposición técnica no equivale a automatización efectiva.**
+- **«¿Volverían los nativos?» (C4).** Los nacidos en España son mayoría en cada una de las cinco ramas con mayor cuota de nacidos fuera. La reserva nativa que desea trabajar es menor que el empleo de nacidos fuera en esas ramas, y la reserva amplia es mayor. Cubrir todo ese empleo con nativos exige, con los supuestos declarados (elasticidades de 0,1 a 0,5), subidas salariales fuera del rango en el que el modelo es defendible; con elasticidades de 1 o 2 las subidas son mucho menores, y no hay estimación pública que permita elegir (corregido a posteriori, ronda 6, R6-M13). Si aportaría más valor a largo plazo es una pregunta que no se puede responder con datos públicos.
+
+### Resumen de la ampliación A3 (antes al principio de la Parte III)
+
+- **Paro registrado de extranjeros (C1).**
+  - En noviembre de 2026 (datos de avance del SEPE) hay {{A3_B1_PARO_EXT_VAR_ABS_2026_11}} parados extranjeros más que un año antes; el paro de los españoles varía en {{A3_B1_PARO_ESP_VAR_ABS_2026_11}} personas ({{A3_B1_PARO_ESP_VAR_2026_11}} %).
+  - El {{A3_B1_PARO_EXT_SEA_CONTRIB_2026_11}} % del aumento son parados sin empleo anterior, y casi todo corresponde a nacionales de fuera de la UE.
+  - Coincide en el tiempo con la regularización extraordinaria de 2026; con datos públicos no se puede saber a qué se debe.
+- **Empleo por sexo (C1 y C4).** A igual edad, la brecha de empleo de los nacidos fuera es de {{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025}} pp en las mujeres y de {{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025}} pp en los hombres, con un intervalo que contiene el cero. En bruto y con el ajuste completo, la de los hombres es positiva ({{A3_B2_EMP_BRECHA_FUERA_H_bruto_2025}} y {{A3_B2_EMP_BRECHA_FUERA_H_completo_2025}} pp) y la de las mujeres negativa ({{A3_B2_EMP_BRECHA_FUERA_M_bruto_2025}} y {{A3_B2_EMP_BRECHA_FUERA_M_completo_2025}} pp) (corregido a posteriori, ronda 6).
+- **Prestaciones, contraste administrativo (C1 y C4).**
+  - Por cada 100 parados registrados hay {{A3_B3_DESEMPLEO_BENEF_POR100_EXT_2026_10}} beneficiarios de prestaciones por desempleo extranjeros y {{A3_B3_DESEMPLEO_BENEF_POR100_ESP_2026_10}} españoles.
+  - Por cada 100 hogares hay {{A3_B3_IMV_TITULARES_POR100_HOGARES_EXT}} titulares del IMV extranjeros y {{A3_B3_IMV_TITULARES_POR100_HOGARES_ESP}} españoles; con los hogares extranjeros escalados a la población de la ECP, {{R6_M13_IMV_POR100_HOGARES_EXT_ESCALADO}} (corregido a posteriori, ronda 6, R6-M13).
+- **Contabilidad fiscal (C2 y C4).**
+  - Recalibrar la ECV a la población de la ECP apenas mueve la diferencia del resto del mundo con los nativos: {{A3_B4_DIF_NAT_RAKING_Resto_del_mundo}} € con pesos ajustados y {{A3_B4_DIF_NAT_Q1_Resto_del_mundo}} € si la población no cubierta tiene la renta del quintil inferior. En la Parte I era {{F4_NETA_DIF_NAT_Resto_del_mundo_2024}} €.
+  - Con perfiles de empleo por años de residencia, la diferencia de quien llega del resto de la UE a los 50 años deja de ser positiva en todas las combinaciones.
+  - Con un presupuesto equilibrado proporcional a los impuestos, la de quien llega de fuera de la UE a los 30 años es negativa en todas.
+- **Sanidad (C4).** Con la EESE 2020, a igual edad y sexo, ningún servicio tiene un uso relativo de los nacidos fuera con intervalo por encima de 1. Por tramos de edad, la mitad de las celdas superan 1 en bruto, frente a una de cada cuatro con la ENSE 2017.
+- **Pretendencia de P1-E3a (C4, verificación no limpia; corregido a posteriori, ronda 6: véase R6-M7 y R6-M8).** Antes de 2005, la tasa de empleo de los nativos con estudios bajos ya evolucionaba peor en las provincias más expuestas: {{A3_B7_PRETEND_TASA_1999_2004_1DE}} pp por desviación típica del instrumento. Es significativo con errores robustos, pero no con el wild bootstrap por comunidad.
+
+### Resumen de la ampliación A4 (antes al principio de la Parte IV)
+
+- **Segunda generación (C4; corregido a posteriori, ronda 6).** Los nacidos en España con un progenitor de nacionalidad extranjera (principal) tienen una contribución directa de {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} % bruta, {{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO}} % a igual edad y sexo y {{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO}} % con el ajuste completo, con intervalos que contienen el cero, y una renta personal menor ({{A4_B1_RENTA_SEGGEN_EXT_BRUTO}} % bruta, intervalo por debajo de cero), frente a {{A4_B1_CONTRIB_PRIMGEN_BRUTO}} % de contribución de la primera generación (muestra pequeña: {{A4_B1_N_SEGGEN_EXT}} observaciones). Con al menos un progenitor nacido fuera, que incluye hijos de emigrantes españoles retornados ({{A4_B1_N_SEGGEN}} observaciones), la contribución es próxima a la de la referencia ({{A4_B1_CONTRIB_SEGGEN_BRUTO}} %). El rótulo anterior («con los dos padres nacidos fuera») era erróneo (R6-M6).
+- **Salidas por edad (C1 y C2; rótulo corregido a posteriori, ronda 6).** La tasa anual de salida es del {{A4_B2_TASA_SALIDA_Resto_UE}} % para el resto de la UE y del {{A4_B2_TASA_SALIDA_Resto_del_mundo}} % para el resto del mundo, mayor entre los jóvenes; con ellas, la diferencia de valor actual con un nativo de quien llega a los 30 es de {{A4_B2_VA_DIF_NAT_Resto_UE_LLEGADA_30}} y {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30}} miles de euros, con intervalos que contienen el cero; el valor de quien llega de fuera de la UE a los 50 años queda en [{{A4_B2_VA_Resto_del_mundo_LLEGADA_50:inf}}, {{A4_B2_VA_Resto_del_mundo_LLEGADA_50:sup}}] miles de euros (corregido a posteriori, ronda 6, R6-M10).
+- **Ciclo inmobiliario previo (C4, verificación).** Con el cambio del peso de la construcción en 1999-2004 como control, la estimación de P1-E3a pasa de {{F5_P1_E3a_beta}} a {{A4_B4_E3a_DCONS}} y sigue negativa en las 17 comunidades del jackknife. Ese control puede ser un mediador: con solo el nivel de 1999 es {{R6_M8_CICLO_P1_E3a_NIVEL1999}}, y los indicios favorables no cambian con ningún control (corregido a posteriori, ronda 6, R6-M8).
+- **IBI e IVA informal (C2).** Trasladar el IBI a los inquilinos e imputar IVA al consumo financiado con renta informal no cambia el signo de ninguna diferencia publicada.
+- **Servicios públicos (C2 y C4).** Los nacidos fuera reciben menos gasto por persona (resto del mundo: {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_BRUTO}} € bruto y {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_EDADSEXO}} € a igual edad y sexo, sobre todo por pensiones) y pagan menos ingresos públicos por persona ({{A4_B8_ING_INGRESOS_Resto_del_mundo_BRUTO}} € y {{A4_B8_ING_INGRESOS_Resto_del_mundo_EDADSEXO}} €). Son el {{A4_B8_EPA_RAMA8_PESO_FUERA_2025}} % de los ocupados en sanidad y educación y el {{A4_B8_EPA_RAMA9_PESO_FUERA_2025}} % en el resto de servicios.
+- **Familias (C1 y C4).** El indicador coyuntural de fecundidad de las madres extranjeras es {{A4_B9_ICF_EXTRANJERO_2024}} en 2024 (era {{A4_B9_ICF_EXTRANJERO_2009}} en 2009), frente a {{A4_B9_ICF_ESPANA_2024}} de las españolas, con mucha variación por origen.
+- **Dinastías (C4).** Contar a hijos y nietos nacidos en España reduce el valor actual de la llegada con los perfiles de 2024, porque el de un recién nacido nativo es negativo ({{A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF}} miles de euros con déficit; {{A4_B10_VA_RECIEN_NACIDO_NATIVO_EQ}} con presupuesto equilibrado). Frente a la dinastía de un nativo de la misma edad, construida igual ({{R6_M9_VA_DIN_NATIVO_30_DEF}} miles de euros a los 30 años con déficit), la del inmigrante queda por debajo en todos los perfiles (resto del mundo: {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_SEGGEN_EXT}}; resto de la UE: {{R6_M9_DIF_DIN_Resto_UE_30_DEF_SEGGEN_EXT}}) (corregido a posteriori, ronda 6, R6-M9).
+- **Delincuencia registrada (C1 y C4).** Por nacionalidad, el cociente de condenados extranjeros/españoles por 1.000 adultos es {{A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025}} bruto, {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}} a igual edad y sexo y {{A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025}} con provincia; a igual edad y sexo fue estable en 2013-2019 ({{R6_M5_COCIENTE_EST_2013_2019}}) y más bajo desde 2020 ({{R6_M5_COCIENTE_EST_2020_2022}} en 2020-2022), mientras la tasa total de condenados subía de {{R6_M5_TASA_TOTAL_2013}} a {{R6_M5_TASA_TOTAL_2025}} por 1.000 (corregido a posteriori, ronda 6, R6-M5). El efecto causal es NO ESTIMABLE con un diseño propio.
+- **Síntesis (A4.10).** Catorce dimensiones, sin índice compuesto.
+
+## Bloque 1. Marco, datos y definiciones
+
+*Preguntas, capas, reglas comunes, fuentes y lo que permite cada una, datos revisados por la fuente y lista de anexos de métodos.*
+
+### Sección 1. Introducción
 
 Este documento mide la contribución de cada grupo de origen al empleo, a los salarios, a la vivienda y a las cuentas públicas en España (nacional, comunidad y provincia) y en Europa (país y NUTS2). Además prepara, con un plan de análisis interno fijado antes de estimar, la estimación del impacto de la inmigración sobre la población local (pregunta B).
 
@@ -139,7 +196,7 @@ Reglas comunes a todo el documento:
 - Se describen agregados y su variación interna; nunca se atribuyen rasgos a un grupo.
 - Las afirmaciones favorables y desfavorables se evalúan con el mismo estándar.
 
-## 2. Datos públicos y definiciones
+### Sección 2. Datos públicos y definiciones
 
 **Origen.** El criterio principal es el país de nacimiento; la nacionalidad es la sensibilidad. Hay ocho grupos: nacidos en España; UE-14; UE-13 y otros de Europa; América Latina; Magreb; resto de África; Asia; resto.
 
@@ -175,9 +232,52 @@ El inventario de fuentes, con URL, licencia, fecha y sha256, está en el anexo D
 
 **Protección de datos.** Solo se publican agregados y se suprimen las celdas con menos de 50 observaciones muestrales. Las encuestas públicas no traen estratos ni conglomerados, salvo la EES (establecimiento), y los errores se agrupan en consecuencia (D7).
 
-## 3. Hechos: población, empleo, salarios, vivienda y prestaciones
+### A2.1 Datos y lo que permite cada fuente
 
-### 3.1 Población
+- **EPA (INE, microdatos 2008-2026T3).**
+  - La rama de actividad (ACT1) solo se publica a 1 dígito, en 10 agrupaciones; la 5 junta comercio y hostelería.
+  - La ocupación (OCUP1) solo se publica a 1 dígito: CNO-11 desde 2011 y CNO-94 antes.
+  - Con un dígito se pierde la variación dentro de cada grupo, así que las diferencias por origen salen atenuadas.
+  - El origen es el país de nacimiento.
+- **EES 2022 (INE).**
+  - Tiene 27 agrupaciones de actividad y 17 grupos de ocupación.
+  - Solo da la nacionalidad, no el país de nacimiento ni los años de residencia, y solo cubre a los asalariados en situación regular.
+  - Su ajuste completo es por edad, sexo, estudios y NUTS1.
+- **Afiliación a la Seguridad Social (TGSS).**
+  - Da los extranjeros por sección CNAE y provincia desde 2012.
+  - No hay afiliación de extranjeros por división ni por país de nacimiento, así que esos dos desgloses son NO ESTIMABLE.
+- **Índices de automatización y exposición a la IA.**
+  - OIT 2025 (Working Paper 140, tabla A1), Eloundou et al. (2024) y, recopilados en el repositorio de replicación de este último, Webb (2019) y Frey y Osborne (2017).
+  - Se pasan a la CNO-11 con la pasarela O*NET-ESCO y la correspondencia CNO-11/CIUO-08 del INE.
+  - Cada ocupación ISCO pesa según el empleo de España en 2025 (Eurostat).
+  - No son estimables con datos públicos: el índice de Nedelkoska y Quintini por ocupación (la OCDE no publica el fichero), el anexo de 2023 de la OIT (solo en PDF) y los robots instalados por sector (la IFR es de pago). En su lugar se usa la encuesta de uso de TIC de Eurostat.
+- **Fuentes nuevas registradas:** paro registrado (SEPE), ingreso mínimo vital, pensionistas extranjeros y la estadística SISLE, con URL, licencia, fecha y sha256 en data/fuentes.csv.
+
+### Anexo K. Datos revisados por la fuente (a posteriori, 05-12-2026)
+
+Al reproducir el estudio desde cero el 05-12-2026, doce crudos públicos ya no coincidían con el sha256 registrado: diez tablas de Eurostat (migr_pop3ctb, migr_pop1ctz, migr_imm3ctb, migr_emi4ctb, lfsa_pgacws, lfst_r_lfsd2pwc, lfst_r_lfe2emprc, lfst_r_lfp2actrc, lfst_r_lfsd2pwn y gov_10a_exp) y las dos tablas de la Estadística Continua de Población del INE (t56947 y t56948), que ya llegan al 1-1-2026. Eurostat y el INE sustituyen sus ficheros y no conservan las ediciones anteriores, así que las cifras de la versión previa ya no se pueden reproducir desde la red. Por decisión del autor (05-12-2026; registrada en docs/decisiones.md) se adoptan las ediciones descargadas ese día; el registro conserva el sha256 de las anteriores. Datos revisados por la fuente, no corrección del análisis: el código de cálculo no cambia.
+
+Qué cambia: las cifras de población de la ECP pasan al 1-1-2026 (nacidos fuera, {{F3_POB_FUERA_ECP_2026}} %; 65 o más años, {{F3_POB_65MAS_nacidos fuera_2026}} % de los nacidos fuera y {{F3_POB_65MAS_España_2026}} % de los nacidos en España); con la tabla revisada de Eurostat, la UE-27 tiene un {{F3_POB_FUERA_UE27_2025}} % de nacidos fuera y España ocupa el puesto {{F3_POB_FUERA_ES_RANKING_2025}}; en P5 cambian la estimación de Anderson-Rubin ({{F5V_AR_P5:d4}}; en el cuarto decimal), el F efectivo ({{F5V_FMOP_P5}}; en el primer decimal) y la heterogeneidad por bloques de países. Ningún veredicto, clasificación ni signo cambia. La lista completa, con los valores anteriores, está en docs/reproduccion_20261205_cifras_cambiadas.csv y el procedimiento en docs/reproduccion_limpia.md.
+
+### Anexos de métodos (lista)
+
+- **A. Métodos:** docs/preregistro.md, docs/preregistro_adenda.md, src/m1/econ.py. **Los dos diagnósticos de primera etapa** (aclaración de la revisión de cierre, a posteriori). (1) F efectivo de Montiel Olea y Pflueger: F de Wald de la primera etapa de MC2E por provincia (x sobre z y los controles, ponderada, errores agrupados por provincia; econ.f_efectivo); con un instrumento coincide con el F efectivo; {{F5V_FMOP_P1_H1}} en la principal, con valor crítico {{F5V_MOP_CRIT_10}}; es el que se usa en el texto. (2) F al nivel del shock (BHJ): regresión, al nivel de los orígenes, de la exposición agregada x̄_o sobre el shock g_o, ponderada por la exposición total s_o, con error robusto (econ.bhj); {{F5_P1_F_SHOCK}} en la principal. Es el pertinente para la variación del shift-share, pero el valor crítico de Montiel Olea y Pflueger no está derivado para él. El plan exigía que los dos superasen 10 (adenda A5) y los dos lo hacen; ninguno basta para IDENTIFICADO, que exige además un conjunto AKM0 acotado. Valores del F al nivel del shock en las variantes: control «original» {{F5_P1_F_CTRL_ORIGINAL}}, «cuota_1998» {{F5_P1_F_CTRL_CUOTA_1998}}, por nacionalidad {{F5_P1_F_NACIONALIDAD}}, sin los tres orígenes de mayor peso {{F5_P1_F_SIN_TOP3}}, representación en tasas de crecimiento {{F5X_CREC_F}}.
+- **B. Pruebas por estimación y validación Monte Carlo:** docs/montecarlo.md.
+- **C. Supuestos fiscales:** docstrings de src/m1/f4_fiscal.py y src/m1/f4_ciclo_vital.py, docs/supuestos/impuestos_indirectos_coicop.csv y output/f4/rejilla.csv.
+- **D. Inventario de fuentes públicas:** docs/fuentes_publicas.md, docs/fuentes/*.md y data/fuentes.csv (URL, licencia, edición, fecha y sha256).
+- **E. Bibliografía con estado de verificación:** output/f1/referencias.csv (VERIFICADA en Crossref o DataCite, o NO VERIFICADA).
+- **F. Plan de análisis interno.** Cubre solo la fase 5; C1, C2 y el ciclo vital no estuvieron pre-especificados. El plan de la fase 5 (docs/preregistro.md y su adenda) se fijó en el commit c247555d37e8d0dee45b87c3b959f35a47b762fb, antes de construir el instrumento y de estimar cualquier efecto, y no ha cambiado después. Se llama «plan de análisis interno», y no pre-registro, porque lo fijó y lo custodia el mismo equipo que lo ejecuta. La única prueba de que es anterior a las estimaciones es el orden de los commits en el repositorio remoto (https://github.com/Phraselium/Contribution, rama claude/m1-contribucion-origen). **Corrección (23-10-2026, a posteriori):** versiones anteriores de este anexo decían que la etiqueta git prereg-m1 apuntaba a ese commit y que solo faltaba subirla; esa etiqueta la había creado una sesión automatizada en el contenedor, no el autor, y se ha borrado. No existe ninguna etiqueta prereg-m1: el autor la creará desde cero. *Corregido a posteriori (ronda 6; nota de la ronda 7, 19-12-2026):* el autor creó la etiqueta prereg-m1 sobre c247555 el 05-12-2026 en el repositorio remoto. Certifica que el plan es el de ese commit, no su fecha, que solo prueba el orden de los commits en el repositorio remoto. Un sello externo (OSF, AsPredicted, Zenodo u OpenTimestamps) o una Release de GitHub solo certificarían que el plan existía desde la fecha de subida, que ya es posterior a las estimaciones.
+- **G. Quitar una comunidad autónoma** (a posteriori; output/f5/x_verificacion_sin_ccaa.csv): ver la tabla siguiente.
+- **H. Comparación con estimaciones externas** (a posteriori; docs/literatura/comparacion_externa.md): ver el resumen siguiente.
+- **I. Cuadre contable** (a posteriori): docs/cuadre.md y tests/test_cuadre_fiscal.py.
+- **J. Regla mecánica de pensiones** (a posteriori): ver el anexo J más abajo.
+- **Tablas:** tablas_m1.xlsx (azul: dato introducido con su fuente; negro: calculado; verde: de otra pestaña).
+
+## Bloque 2. Población, generaciones y familias
+
+*Población por origen, segunda generación, salidas por grupo y edad, y familias.*
+
+### Sección 3.1 Población
 
 La población nacida fuera pasó del {{F3_POB_FUERA_PADRON_1998}} % en 1998 al {{F3_POB_FUERA_PADRON_2022}} % en 2022. Por grupos, en 2022: América Latina {{F3_POB_CUOTA_América Latina_2022}} %, UE-13 y otros de Europa {{F3_POB_CUOTA_UE-13 y otros de Europa_2022}} %, UE-14 {{F3_POB_CUOTA_UE-14_2022}} %, Magreb {{F3_POB_CUOTA_Magreb_2022}} %, Asia {{F3_POB_CUOTA_Asia_2022}} % y resto de África {{F3_POB_CUOTA_Resto de África_2022}} %.
 
@@ -191,7 +291,66 @@ En Europa, España ocupa el puesto {{F3_POB_FUERA_ES_RANKING_2025}} por cuota de
 
 ![Mapa 1](figuras/mapa1_provincias_nacidos_fuera.png)
 
-### 3.2 Empleo
+### A4.1 Segunda generación (C4)
+
+Con los módulos de transmisión intergeneracional de la ECV 2011 y 2019 (adultos de 25-59 años; país de nacimiento de los padres), se compara a los nacidos en España con al menos un progenitor nacido fuera (rótulo corregido a posteriori, ronda 6: antes decía «los dos padres»; R6-M6), a los nacidos fuera (primera generación) y a la referencia (nacidos en España con padres nacidos en España). Unidades: el empleo, en puntos porcentuales de diferencia con la tasa de la referencia; la renta personal (renta disponible equivalente) y la contribución directa, en porcentaje de diferencia con la media de la referencia:
+
+| Medida | Generación | Bruto | Edad y sexo | Completo |
+|---|---|---|---|---|
+| Empleo (pp) | Segunda | {{A4_B1_EMPLEO_SEGGEN_BRUTO}} | {{A4_B1_EMPLEO_SEGGEN_EDADSEXO}} | {{A4_B1_EMPLEO_SEGGEN_COMPLETO}} |
+| Empleo (pp) | Primera | {{A4_B1_EMPLEO_PRIMGEN_BRUTO}} | {{A4_B1_EMPLEO_PRIMGEN_EDADSEXO}} | {{A4_B1_EMPLEO_PRIMGEN_COMPLETO}} |
+| Renta personal (%) | Segunda | {{A4_B1_RENTA_SEGGEN_BRUTO}} | {{A4_B1_RENTA_SEGGEN_EDADSEXO}} | {{A4_B1_RENTA_SEGGEN_COMPLETO}} |
+| Renta personal (%) | Primera | {{A4_B1_RENTA_PRIMGEN_BRUTO}} | {{A4_B1_RENTA_PRIMGEN_EDADSEXO}} | {{A4_B1_RENTA_PRIMGEN_COMPLETO}} |
+| Contribución directa (%) | Segunda | {{A4_B1_CONTRIB_SEGGEN_BRUTO}} | {{A4_B1_CONTRIB_SEGGEN_EDADSEXO}} | {{A4_B1_CONTRIB_SEGGEN_COMPLETO}} |
+| Contribución directa (%) | Primera | {{A4_B1_CONTRIB_PRIMGEN_BRUTO}} | {{A4_B1_CONTRIB_PRIMGEN_EDADSEXO}} | {{A4_B1_CONTRIB_PRIMGEN_COMPLETO}} |
+| Contribución directa (%) | Con progenitor de nacionalidad extranjera (principal desde la ronda 6) | {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} | {{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO}} | {{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO}} |
+
+La segunda generación observada es pequeña y joven ({{A4_B1_N_SEGGEN}} observaciones; {{A4_B1_N_SEGGEN_EXT}} con un progenitor de nacionalidad extranjera; corregido a posteriori, ronda 6) y corresponde a quienes llegaron sus padres antes del periodo de mayor llegada (2000-2008): no representa a los hijos de la inmigración reciente. Los intervalos están en output/cifras_clave.csv.
+
+### R6-M6 Segunda generación: rótulo y subgrupo principal (C4)
+
+La ECV identifica el país de nacimiento y la nacionalidad de los padres. El código define la segunda generación como nacidos en España con **al menos un** progenitor nacido fuera (no «los dos»), y de esas {{A4_B1_N_SEGGEN}} observaciones, {{R6_M6_N_SEGGEN_SIN_EXT}} no tienen ningún progenitor de nacionalidad extranjera: pueden ser hijos de emigrantes españoles retornados. El subgrupo con progenitor de nacionalidad extranjera ({{A4_B1_N_SEGGEN_EXT}} observaciones) es el que se acerca a los hijos de la inmigración y pasa a ser el principal:
+
+| Medida (subgrupo con progenitor extranjero) | Bruto | Edad y sexo | Completo |
+|---|---|---|---|
+| Contribución directa (% de la referencia) | {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} [{{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO:inf}}, {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO:sup}}] | {{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO}} [{{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO:inf}}, {{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO:sup}}] | {{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO}} [{{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO:inf}}, {{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO:sup}}] |
+| Renta personal (%) | {{A4_B1_RENTA_SEGGEN_EXT_BRUTO}} [{{A4_B1_RENTA_SEGGEN_EXT_BRUTO:inf}}, {{A4_B1_RENTA_SEGGEN_EXT_BRUTO:sup}}] | {{A4_B1_RENTA_SEGGEN_EXT_EDADSEXO}} [{{A4_B1_RENTA_SEGGEN_EXT_EDADSEXO:inf}}, {{A4_B1_RENTA_SEGGEN_EXT_EDADSEXO:sup}}] | {{A4_B1_RENTA_SEGGEN_EXT_COMPLETO}} [{{A4_B1_RENTA_SEGGEN_EXT_COMPLETO:inf}}, {{A4_B1_RENTA_SEGGEN_EXT_COMPLETO:sup}}] |
+| Empleo (pp) | {{R6_M6_EMPLEO_SEGGEN_EXT_BRUTO}} [{{R6_M6_EMPLEO_SEGGEN_EXT_BRUTO:inf}}, {{R6_M6_EMPLEO_SEGGEN_EXT_BRUTO:sup}}] | {{A4_B1_EMPLEO_SEGGEN_EXT_EDADSEXO}} [{{A4_B1_EMPLEO_SEGGEN_EXT_EDADSEXO:inf}}, {{A4_B1_EMPLEO_SEGGEN_EXT_EDADSEXO:sup}}] | {{A4_B1_EMPLEO_SEGGEN_EXT_COMPLETO}} [{{A4_B1_EMPLEO_SEGGEN_EXT_COMPLETO:inf}}, {{A4_B1_EMPLEO_SEGGEN_EXT_COMPLETO:sup}}] |
+
+La contribución directa queda por debajo de la referencia en el punto, con intervalos que contienen el cero; la renta personal es menor con intervalos por debajo de cero en los tres niveles; el empleo no se distingue del de la referencia. Las brechas brutas de empleo de la segunda generación pasan de C1 a C4 ({{R6_M6_EMPLEO_SEGGEN_BRUTO}} pp con al menos un progenitor nacido fuera): son muestras pequeñas con una definición propia. Con la EPA (sección 3.2), la segunda generación identificable por el país de nacimiento de los padres del mismo hogar es otra población (jóvenes que viven con sus padres): las dos fuentes no miden lo mismo y no se concilian en una cifra.
+
+### A4.2 Tasas de salida por grupo de nacimiento y edad (C1 y C2; rótulo corregido a posteriori, ronda 6)
+
+Las salidas al extranjero de Eurostat (emigración por país de nacimiento) sobre la población media de la ECP, 2021-2024, dan una tasa anual de {{A4_B2_TASA_SALIDA_Resto_UE}} % para los nacidos en el resto de la UE ({{A4_B2_TASA_SALIDA_Resto_UE_20_34}} % a 20-34 años) y de {{A4_B2_TASA_SALIDA_Resto_del_mundo}} % para el resto del mundo ({{A4_B2_TASA_SALIDA_Resto_del_mundo_20_34}} %). Sustituyen en el ciclo vital a la tasa de la Parte I, única y común a todos los nacidos fuera (con un riesgo que decrece con los años de residencia). Diferencias de valor actual con un nativo de la misma edad (miles de euros, escenario principal):
+
+| Llegada | Resto de la UE | Resto del mundo |
+|---|---|---|
+| 20 años | {{A4_B2_VA_DIF_NAT_Resto_UE_LLEGADA_20}} | {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_20}} |
+| 30 años | {{A4_B2_VA_DIF_NAT_Resto_UE_LLEGADA_30}} | {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30}} |
+| 40 años | {{A4_B2_VA_DIF_NAT_Resto_UE_LLEGADA_40}} | {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_40}} |
+| 50 años | {{A4_B2_VA_DIF_NAT_Resto_UE_LLEGADA_50}} | {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_50}} |
+
+Los signos de la referencia y de los intervalos (24 combinaciones, en output/cifras_clave.csv) coinciden con los de la Parte I en las ocho celdas; por ejemplo, de fuera de la UE a los 30 años: {{F4_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30}} en la Parte I. Las salidas de Eurostat no distinguen retorno de traslado a un tercer país, y las bajas por caducidad del padrón pueden fecharse tarde.
+
+### A4.7 Familias (C1 y C4)
+
+![Gráfico A4.7](figuras/a4_fecundidad_icf.png)
+
+| Indicador | 2009 | 2024 |
+|---|---|---|
+| ICF, madres españolas | {{A4_B9_ICF_ESPANA_2009}} | {{A4_B9_ICF_ESPANA_2024}} |
+| ICF, madres extranjeras | {{A4_B9_ICF_EXTRANJERO_2009}} | {{A4_B9_ICF_EXTRANJERO_2024}} |
+| ICF, total | {{A4_B9_ICF_TOTAL_2009}} | {{A4_B9_ICF_TOTAL_2024}} |
+
+Por país de nacimiento de la madre (2024): Europa sin España {{A4_B9_ICF_GRUPO_EUROPA_SIN_ESPANA}}, Marruecos {{A4_B9_ICF_GRUPO_MARRUECOS}}, resto de África {{A4_B9_ICF_GRUPO_RESTO_DE_AFRICA}}, América salvo EE. UU. {{A4_B9_ICF_GRUPO_AMERICA_SALVO_EE_UU}}, Asia {{A4_B9_ICF_GRUPO_ASIA}}. Con la EPA 2025 (índice de hijos propios), la diferencia con las nacidas en España a igual edad varía con los años de residencia: {{A4_B9_HIJOS04_DIF_RESID_0_4_EDAD:d2}} con 0-4 años, {{A4_B9_HIJOS04_DIF_RESID_5_9_EDAD:d2}} con 5-9, {{A4_B9_HIJOS04_DIF_RESID_10_19_EDAD:d2}} con 10-19 y {{A4_B9_HIJOS04_DIF_RESID_20_EDAD:d2}} con 20 o más (hijos de 0-4 años por mujer; dos decimales). Hogares (EPA): tamaño medio {{A4_B9_TAM_HOGAR_ESPANA}} para los nacidos en España, {{A4_B9_TAM_HOGAR_AFRICA}} para África y {{A4_B9_TAM_HOGAR_AMERICA_LATINA}} para América Latina; parejas con un miembro nacido en España: {{A4_B9_PAREJA_MIXTA_AMERICA_LATINA}} % de las de América Latina y {{A4_B9_PAREJA_MIXTA_UE_14}} % de las de la UE-14. La reagrupación familiar y la fecundidad de la segunda generación son NO ESTIMABLE con datos públicos.
+
+## Bloque 3. Mercado de trabajo
+
+*Primero la contribución (empleo, salarios, sectores, concentración, automatización, paro registrado; contabilidad) y después el impacto sobre los nativos (sección 5 y sus pruebas de pretendencia, ciclo de la construcción y quitar una comunidad; identificación). La sección 5 incluye también P3 (servicios) y P4 (vivienda): se lee aquí y se cita desde los bloques 5 y 6.*
+
+**Contribución (contabilidad).**
+
+### Sección 3.2 Empleo
 
 Tasas de empleo de 16 a 64 años en 2025 (gráfico 1):
 - nacidos en España: {{F3_EMP_TASA_España_2025}} %;
@@ -223,7 +382,7 @@ Tasas de empleo de 16 a 64 años en 2025 (gráfico 1):
 
 ![Mapa 3](figuras/mapa3_europa_nuts2.png)
 
-### 3.3 Salarios
+### Sección 3.3 Salarios
 
 **Brecha de salario por hora** entre extranjeros y españoles (EES 2022, errores agrupados por establecimiento):
 - bruta: {{F3_SAL_BRECHA_bruto_2022}} %;
@@ -239,22 +398,372 @@ Tasas de empleo de 16 a 64 años en 2025 (gráfico 1):
 
 ![Gráfico 2](figuras/fig2_salarios_dfl.png)
 
-### 3.4 Vivienda
+### A2.2 Sectores y ocupaciones
 
-**Propiedad**, en la ECV 2021-2025:
-- nacidos en España: {{F3_VIV_propietario_España_2021_2025}} %;
-- resto de la UE: {{F3_VIV_propietario_Resto_UE_2021_2025}} %;
-- resto del mundo: {{F3_VIV_propietario_Resto_del_mundo_2021_2025}} %.
+![Gráfico A2.1](figuras/a2_cuota_ramas.png)
 
-Eurostat, como segunda fuente, da {{F3_VIV_EU_ilc_lvps16_NAT_ES_2025}} % para los nativos y {{F3_VIV_EU_ilc_lvps16_FOR_ES_2025}} % para los nacidos fuera. A igual edad, sexo, educación y región, la diferencia en propiedad de los nacidos fuera de la UE es de {{F3_VIV_propietario_BRECHA_COMPLETO_Resto_del_mundo}} pp (C4; vivienda tiene el nivel bruto y el completo, no el de edad y sexo: sección 8). Viven de alquiler a precio de mercado el {{F3_VIV_alquiler_mercado_España_2021_2025}} % de los nacidos en España, el {{F3_VIV_alquiler_mercado_Resto_UE_2021_2025}} % de los nacidos en el resto de la UE y el {{F3_VIV_alquiler_mercado_Resto_del_mundo_2021_2025}} % de los nacidos fuera de la UE.
+La cuota de nacidos fuera creció en todas las ramas entre 2008 y 2025. En otros servicios y hogares pasó del {{A2_EPA_CUOTA_FUERA_RAMA9_2008}} % al {{A2_EPA_CUOTA_FUERA_RAMA9_2025}} %, en construcción del {{A2_EPA_CUOTA_FUERA_RAMA4_2008}} % al {{A2_EPA_CUOTA_FUERA_RAMA4_2025}} % y en AAPP, educación y sanidad del {{A2_EPA_CUOTA_FUERA_RAMA8_2008}} % al {{A2_EPA_CUOTA_FUERA_RAMA8_2025}} %. Por ocupación, los nacidos fuera son el {{A2_EPA_CUOTA_FUERA_OCUP9_2025}} % de los ocupados en ocupaciones elementales y el {{A2_EPA_CUOTA_FUERA_OCUP2_2025}} % de los técnicos y profesionales científicos. En afiliación, los extranjeros son el {{A2_AFI_CUOTA_EXT_I_2025}} % de los afiliados de la hostelería y el {{A2_AFI_CUOTA_EXT_F_2025}} % de los de la construcción (total, {{A2_AFI_CUOTA_EXT_TOTAL_2025}} %).
 
-**Sobrecarga del gasto en vivienda** (ECV 2021-2025): {{F3_VIV_sobrecarga_Resto_del_mundo_2021_2025}} % de los nacidos fuera de la UE frente a {{F3_VIV_sobrecarga_España_2021_2025}} % de los nacidos en España.
+**Tres niveles.** La tabla da la diferencia entre nacidos fuera y nacidos en España en la probabilidad de trabajar en cada rama u ocupación (puntos porcentuales; EPA 2025).
 
-**Hacinamiento** (Eurostat, 18 o más años, 2025): {{F3_VIV_EU_ilc_lvho16_FOR_ES_2025}} % de los nacidos fuera frente a {{F3_VIV_EU_ilc_lvho16_NAT_ES_2025}} % de los nativos.
+| Rama u ocupación | Bruto | Edad y sexo | Completo |
+|---|---|---|---|
+| Comercio, reparación y hostelería | {{A2_EPA_DIF_RAMA5_bruto}} | {{A2_EPA_DIF_RAMA5_edad_y_sexo}} | {{A2_EPA_DIF_RAMA5_completo}} |
+| Otros servicios y hogares | {{A2_EPA_DIF_RAMA9_bruto}} | {{A2_EPA_DIF_RAMA9_edad_y_sexo}} | {{A2_EPA_DIF_RAMA9_completo}} |
+| Construcción | {{A2_EPA_DIF_RAMA4_bruto}} | {{A2_EPA_DIF_RAMA4_edad_y_sexo}} | {{A2_EPA_DIF_RAMA4_completo}} |
+| AAPP, educación y sanidad | {{A2_EPA_DIF_RAMA8_bruto}} | {{A2_EPA_DIF_RAMA8_edad_y_sexo}} | {{A2_EPA_DIF_RAMA8_completo}} |
+| Ocupaciones elementales | {{A2_EPA_DIF_OCUP9_bruto}} | {{A2_EPA_DIF_OCUP9_edad_y_sexo}} | {{A2_EPA_DIF_OCUP9_completo}} |
+| Técnicos y profesionales científicos | {{A2_EPA_DIF_OCUP2_bruto}} | {{A2_EPA_DIF_OCUP2_edad_y_sexo}} | {{A2_EPA_DIF_OCUP2_completo}} |
 
-**Demanda de hogares** (C2). A tasa de jefatura constante, el aumento de población de 2015-2022 implica {{F3_VIV_DEMANDA_FUERA_2015_2022}} mil hogares de nacidos fuera y {{F3_VIV_DEMANDA_ESPANA_2015_2022}} mil de nacidos en España. No incluye la formación de hogares por envejecimiento.
+El ajuste completo reduce casi todas las diferencias, sobre todo las de ocupación: una parte de la concentración se explica por la composición (educación, años de residencia, provincia), y otra parte no. La descomposición no dice por qué.
 
-### 3.5 Prestaciones
+**Contribución al empleo creado.** Entre 2014 y 2025, el {{A2_EPA_CONTRIB_FUERA_2014_2025}} % del aumento de la ocupación corresponde a nacidos fuera. Es contabilidad, no un contrafactual.
+
+**Salarios dentro de cada sector (EES 2022; asalariados extranjeros frente a españoles; diferencia en % del salario por hora).**
+
+| Sector (EES) | Bruto | Completo |
+|---|---|---|
+| Construcción (F0) | {{A2_EES_BRECHA_SECTOR_F0_bruto}} | {{A2_EES_BRECHA_SECTOR_F0_completo}} |
+| Hostelería (I0) | {{A2_EES_BRECHA_SECTOR_I0_bruto}} | {{A2_EES_BRECHA_SECTOR_I0_completo}} |
+| Comercio minorista (G2) | {{A2_EES_BRECHA_SECTOR_G2_bruto}} | {{A2_EES_BRECHA_SECTOR_G2_completo}} |
+| Sanidad y servicios sociales (Q0) | {{A2_EES_BRECHA_SECTOR_Q0_bruto}} | {{A2_EES_BRECHA_SECTOR_Q0_completo}} |
+| Información y comunicaciones (J0) | {{A2_EES_BRECHA_SECTOR_J0_bruto}} | {{A2_EES_BRECHA_SECTOR_J0_completo}} |
+| Actividades profesionales (M0) | {{A2_EES_BRECHA_SECTOR_M0_bruto}} | {{A2_EES_BRECHA_SECTOR_M0_completo}} |
+
+Dentro de cada sector, la brecha ajustada va de algo por encima de cero a valores claramente negativos. El nivel intermedio (edad y sexo) está en output/a2/salarios_sector_2022.csv. La EES no recoge los años de residencia, así que su nivel completo es más corto que el de la EPA.
+
+### A2.3 Concentración
+
+El índice de disimilitud de Duncan mide qué parte de los ocupados de un grupo tendría que cambiar de rama para tener la misma distribución que los nacidos en España (0 = la misma distribución; 1 = ninguna coincidencia). Por ramas, el índice es {{A2_DUNCAN_RAMA_FUERA_2025}} en 2025 y {{A2_DUNCAN_RAMA_FUERA_2008}} en 2008; por ocupaciones, {{A2_DUNCAN_OCUP_FUERA_2025}}. Con un reparto al azar, el índice esperado sería muy pequeño en muestras de este tamaño (output/a2/concentracion_*.csv).
+
+**Variación interna.** Por grupo de origen, el índice va de {{A2_DUNCAN_RAMA_UE-14_2025}} para la UE-14 a {{A2_DUNCAN_RAMA_Asia_2025}} para Asia. Baja con los años de residencia: {{A2_DUNCAN_RAMA_FUERA_2025_residencia_0_4}} con 0-4 años y {{A2_DUNCAN_RAMA_FUERA_2025_residencia_20mas}} con 20 o más. Dentro de un mismo nivel de estudios es menor que en el total ({{A2_DUNCAN_RAMA_FUERA_2025_educ_baja}} entre quienes tienen estudios bajos). Especialización frente al empleo total (Krugman): {{A2_KRUGMAN_RAMA_FUERA_2025}} para los nacidos fuera y {{A2_KRUGMAN_RAMA_ESP_2025}} para los nacidos en España.
+
+**Provincias (afiliación, 2025).** Por secciones, el índice de los extranjeros es {{A2_DUNCAN_AFI_SECCION_2025}} ({{A2_DUNCAN_AFI_SECCION_2012}} en 2012). Por provincias va de {{A2_DUNCAN_AFI_PROV_MIN_2025}} a {{A2_DUNCAN_AFI_PROV_MAX_2025}}, con mediana {{A2_DUNCAN_AFI_PROV_MEDIANA_2025}}.
+
+![Mapa A2.1](figuras/a2_mapa_duncan_provincias.png)
+
+![Mapa A2.2](figuras/a2_mapa_lq_A.png)
+
+### A2.4 Automatización, robots e IA
+
+![Gráfico A2.2](figuras/a2_automatizacion.png)
+
+Cada índice se asigna a la ocupación del ocupado. La tabla da la diferencia entre nacidos fuera y nacidos en España en tres niveles (EPA 2025; puntos porcentuales de ocupados, o unidades del índice).
+
+| Índice | Nacidos en España | Nacidos fuera | Dif. bruta | Edad y sexo | Completo |
+|---|---|---|---|---|---|
+| Ocupación expuesta a la IA generativa (OIT, %) | {{A2_AUT_OIT_EXPUESTA_ESP_2025}} | {{A2_AUT_OIT_EXPUESTA_FUERA_2025}} | {{A2_AUT_DIF_OIT_EXPUESTA_bruto_2025}} | {{A2_AUT_DIF_OIT_EXPUESTA_edad_y_sexo_2025}} | {{A2_AUT_DIF_OIT_EXPUESTA_completo_2025}} |
+| Exposición a los LLM (Eloundou, índice) | {{A2_AUT_ELOUNDOU_ESP_2025}} | {{A2_AUT_ELOUNDOU_FUERA_2025}} | {{A2_AUT_DIF_ELOUNDOU_bruto_2025}} | {{A2_AUT_DIF_ELOUNDOU_edad_y_sexo_2025}} | {{A2_AUT_DIF_ELOUNDOU_completo_2025}} |
+| Riesgo alto de automatización (Frey-Osborne, %) | {{A2_AUT_FO_ALTO_ESP_2025}} | {{A2_AUT_FO_ALTO_FUERA_2025}} | {{A2_AUT_DIF_FO_ALTO_bruto_2025}} | {{A2_AUT_DIF_FO_ALTO_edad_y_sexo_2025}} | {{A2_AUT_DIF_FO_ALTO_completo_2025}} |
+| Muy expuesta a robots (Webb, %) | {{A2_AUT_ROBOT_ALTO_ESP_2025}} | {{A2_AUT_ROBOT_ALTO_FUERA_2025}} | {{A2_AUT_DIF_ROBOT_ALTO_bruto_2025}} | {{A2_AUT_DIF_ROBOT_ALTO_edad_y_sexo_2025}} | {{A2_AUT_DIF_ROBOT_ALTO_completo_2025}} |
+| Exposición a robots (Webb, percentil) | {{A2_AUT_WEBB_ROBOT_ESP_2025}} | {{A2_AUT_WEBB_ROBOT_FUERA_2025}} | {{A2_AUT_DIF_WEBB_ROBOT_bruto_2025}} | {{A2_AUT_DIF_WEBB_ROBOT_edad_y_sexo_2025}} | {{A2_AUT_DIF_WEBB_ROBOT_completo_2025}} |
+
+**La misma comparación con 17 grupos de ocupación (EES 2022, asalariados, por nacionalidad; niveles bruto y completo, sin el de edad y sexo).**
+- Frey-Osborne: diferencia de {{A2_AUT_EES_DIF_FREY_OSBORNE_bruto_2022}} en bruto y {{A2_AUT_EES_DIF_FREY_OSBORNE_completo_2022}} con el ajuste completo.
+- Webb, robots: {{A2_AUT_EES_DIF_WEBB_ROBOT_bruto_2022}} y {{A2_AUT_EES_DIF_WEBB_ROBOT_completo_2022}} percentiles.
+- OIT: {{A2_AUT_EES_DIF_OIT_bruto_2022}} y {{A2_AUT_EES_DIF_OIT_completo_2022}}.
+
+La dirección coincide con la de la EPA. Con el ajuste, las diferencias se hacen más pequeñas.
+
+**Uso efectivo de robots e IA por sector.**
+- Robots (Eurostat, 2022): ponderado por la distribución sectorial de los afiliados extranjeros, el {{A2_SECT_ROBOTS_EXT}} % de las empresas usa robots; ponderado por la de los no extranjeros, el {{A2_SECT_ROBOTS_NOEXT}} %.
+- IA (2025): {{A2_SECT_IA_EXT}} % y {{A2_SECT_IA_NOEXT}} %.
+- La encuesta no cubre la agricultura. En las explotaciones agrarias, el {{A2_AGRO_ROBOTICA_2023}} % usaba robótica en 2023.
+
+**Lectura en las dos direcciones.** Desfavorable para el empleo de los nacidos fuera: trabajan más a menudo en ocupaciones con más riesgo técnico de automatización por robots y software. Favorable: están menos expuestos a la IA generativa, que hoy afecta sobre todo a tareas administrativas y profesionales. Ninguna de las dos es una previsión. Los índices miden lo que una tecnología podría hacer, no lo que se adopta (Arntz, Gregory y Zierahn, 2016, estiman con tareas un riesgo mucho menor que el que se obtiene con ocupaciones enteras). En las empresas españolas, la adopción de robots se asocia a más producción y a creación neta de empleo en las que los adoptan (Koch, Manuylov y Smolka, 2021). Fichas en docs/literatura/a2_automatizacion_politicas.md.
+
+### A2.5 Salarios y políticas (fichas; nada causal nuevo)
+
+docs/bibliografia_autoridad.md (sección 4) clasifica cada política por autoridad y por nivel de evidencia sobre su efecto.
+- **Regularización extraordinaria de 2005 en España.** Según Elias, Monras y Vázquez-Grenno (2025), elevó las cotizaciones por regularizado y no produjo un efecto llamada medible.
+- **Regularizaciones de otros países.** En Italia en 2002 (Devillanova, Fasani y Frattini, 2018) y en EE. UU. con la IRCA (Kossoudji y Cobb-Clark, 2002), la regularización se asocia a más empleo y a algo más de salario. Son otros procesos y otras épocas.
+- **Arraigo del Real Decreto 1155/2024**, en vigor desde mayo de 2025: dos años de permanencia y modalidades sociolaboral, socioformativa, social, familiar y de segunda oportunidad. No se ha leído ninguna evaluación, y con datos públicos su efecto es NO ESTIMABLE, porque los microdatos no recogen la situación administrativa.
+- **Catálogo de ocupaciones de difícil cobertura y migración laboral de la UE** (COM(2022) 657; informe EURES de escaseces). Miden la escasez que se declara, no cómo respondería la oferta de trabajo.
+
+### A2.6 «¿Sería deseable que los nativos volvieran a esos sectores? ¿Aporta valor a largo plazo?»
+
+A2 evalúa afirmaciones con el mismo formato que la sección 7, no a personas. Los supuestos se fijaron antes de calcular (docs/ampliacion_a2.md, sección 6). Todo es C4.
+
+![Gráfico A2.3](figuras/a2_reserva_nativa.png)
+
+**Cuentas (EPA 2025).**
+- **Las cinco ramas con mayor cuota de nacidos fuera** emplean a {{A2_ESC_FUERA_TOP5_2025}} miles de nacidos fuera y a {{A2_ESC_NATIVOS_TOP5_2025}} miles de nacidos en España.
+- **Reserva nativa de 16 a 64 años:**
+  - {{A2_ESC_RESERVA_PARADOS_TODOS_2025}} miles de parados, de los que {{A2_ESC_PARADOS_EXP_TOP5_2025}} miles dejaron hace menos de un año un empleo en esas ramas;
+  - {{A2_ESC_RESERVA_INACTIVOS_TODOS_2025}} miles de inactivos que no estudian ni están jubilados, sobre todo dedicados a las labores del hogar y con estudios bajos ({{A2_ESC_RESERVA_INACTIVOS_BAJA_2025}} miles);
+  - de esos inactivos, {{A2_ESC_RESERVA_INACT_DESEAN_TODOS_2025}} miles desean trabajar.
+- **Empleo de nacidos fuera frente a la reserva.** El empleo de nacidos fuera en las cinco ramas equivale al {{A2_ESC_RATIO_FUERA_RESERVA_ESTRECHA}} % de la reserva estrecha (parados más inactivos que desean trabajar) y al {{A2_ESC_RATIO_FUERA_RESERVA_AMPLIA}} % de la amplia.
+- **Proyección mecánica por cohortes (ECP), cota superior:** los nacidos en España de 15 a 64 años pasarían de {{A2_ESC_NATIVOS_15_64_2026}} millones en 2026 a {{A2_ESC_NATIVOS_15_64_2036}} millones en 2036 ({{A2_ESC_NATIVOS_15_64_VAR}} millones). No descuenta mortalidad ni emigración.
+
+**Escenarios salariales (supuestos, no estimaciones).** Se supone una oferta nativa de cada rama con elasticidad constante. La tabla da la subida del salario relativo, en %, necesaria para cubrir con nativos el 25 % del empleo de nacidos fuera de la rama.
+
+| Rama | ε = 0,1 | ε = 0,25 | ε = 0,5 |
+|---|---|---|---|
+| Otros servicios y hogares | {{A2_ESC_RAMA9_SUBIDA_T25_E10}} | {{A2_ESC_RAMA9_SUBIDA_T25_E25}} | {{A2_ESC_RAMA9_SUBIDA_T25_E50}} |
+| Construcción | {{A2_ESC_RAMA4_SUBIDA_T25_E10}} | {{A2_ESC_RAMA4_SUBIDA_T25_E25}} | {{A2_ESC_RAMA4_SUBIDA_T25_E50}} |
+| Agricultura y pesca | {{A2_ESC_RAMA0_SUBIDA_T25_E10}} | {{A2_ESC_RAMA0_SUBIDA_T25_E25}} | {{A2_ESC_RAMA0_SUBIDA_T25_E50}} |
+| Comercio, reparación y hostelería | {{A2_ESC_RAMA5_SUBIDA_T25_E10}} | {{A2_ESC_RAMA5_SUBIDA_T25_E25}} | {{A2_ESC_RAMA5_SUBIDA_T25_E50}} |
+| Transporte, almacenamiento e información | {{A2_ESC_RAMA6_SUBIDA_T25_E10}} | {{A2_ESC_RAMA6_SUBIDA_T25_E25}} | {{A2_ESC_RAMA6_SUBIDA_T25_E50}} |
+
+- **Cubrir el 100 %** exige, incluso con ε = 0,5, subidas del {{A2_ESC_RAMA6_SUBIDA_T100_E50}} % (transporte) al {{A2_ESC_RAMA9_SUBIDA_T100_E50}} % (otros servicios y hogares). Están fuera del rango en el que una elasticidad constante es defendible y se marcan como extrapolación; con ε = 1 o 2 serían de {{R6_M13_A2_SUBIDA_T100_E100_MAX:inf:d0}}-{{R6_M13_A2_SUBIDA_T100_E100_MAX:d0}} % y de {{R6_M13_A2_SUBIDA_T100_E200_MAX:inf:d0}}-{{R6_M13_A2_SUBIDA_T100_E200_MAX:d0}} %, y la marca de extrapolación, que se refiere al tamaño del aumento de la oferta, no cambia (corregido a posteriori, ronda 6, R6-M13) (output/a2/escenarios_salariales.csv; la hoja A2_Escenarios de tablas_m1.xlsx permite cambiar los supuestos).
+- **Lo que el escenario no recoge:**
+  - que la demanda reaccionaría (precios, producción, sustitución por capital);
+  - que los nativos pueden moverse entre ramas, lo que haría su oferta a una rama concreta más elástica y bajaría las subidas.
+- **Salario por hora de partida (EES 2022, % de la media):**
+  - otros servicios ({{A2_ESC_RAMA9_SALARIO_REL_2022}}), construcción ({{A2_ESC_RAMA4_SALARIO_REL_2022}}) y comercio y hostelería ({{A2_ESC_RAMA5_SALARIO_REL_2022}}) están por debajo de la media;
+  - transporte e información ({{A2_ESC_RAMA6_SALARIO_REL_2022}}) está por encima;
+  - la agricultura y los hogares no están en la EES.
+
+**Dos lecturas, publicadas con la misma difusión.**
+- **Favorable a la tesis de que hace falta menos inmigración.** La reserva amplia supera el empleo de nacidos fuera de esas ramas, y cubrir una parte (un cuarto) exige subidas moderadas si la oferta es elástica.
+- **Desfavorable a esa tesis.** La reserva que desea trabajar no alcanza, la población nativa en edad de trabajar baja, y cubrir todo el empleo exige subidas muy grandes.
+
+**Afirmaciones y veredicto.**
+- **A2-1 · «Los nativos no quieren esos trabajos, a ningún salario.»** Incorrecta (confianza media): a los salarios actuales, los nativos son mayoría en esas ramas y también en las ocupaciones elementales, así que la contabilidad contradice la forma universal de la afirmación.
+  - Contraria, «volverían si subieran los salarios»: no se puede saber, porque depende de una elasticidad que A2 no estima.
+- **A2-2 · «Los sectores intensivos en inmigración son de baja productividad y frenan la productividad agregada.»** No se puede saber (media). Los salarios son más bajos en tres de las cuatro ramas medibles, pero «frenan» exige un contrafactual. Una media más baja por composición no implica menos producción, y el Banco de España atribuye a la población extranjera una aportación positiva al PIB per cápita en 2022-2024 (Cuadrado y Regil, 2025).
+  - Contraria, «sostienen actividades que de otro modo no existirían»: no se puede saber.
+- **A2-3 · «La automatización puede sustituir a la mano de obra inmigrante en esos sectores.»** No se puede saber (media): la exposición técnica es mayor a los robots, pero la adopción es baja y el riesgo por tareas mucho menor.
+  - Contraria, «no hay sustituto técnico a medio plazo»: no se puede saber.
+- **A2-4 · «No hay nativos suficientes en edad de trabajar para cubrir esos puestos.»** No se puede saber (media): no alcanza la reserva que desea trabajar, sí la amplia, la población nativa en edad de trabajar baja, y depende de cuántos inactivos querrían trabajar, que no se observa.
+  - Contraria, «hay reserva suficiente»: no se puede saber, por la misma razón; además, solo se sostiene con la definición amplia y sin descontar que esa reserva debe cubrir también otras ramas.
+- **A2-5 · «Que los nativos vuelvan a esos sectores aportaría más valor a largo plazo.»** No se puede saber (baja). La evidencia de especialización por tareas (Peri y Sparber, 2009; Amuedo-Dorantes y De la Rica, 2011, para España; Foged y Peri, 2016) muestra que los nativos se desplazaron hacia tareas menos manuales y mejor pagadas. Un retorno las revertiría en parte, pero la magnitud para España no está estimada con datos públicos.
+
+Los veredictos siguen el criterio común de la fase 6 (sección 7), aplicado en los dos sentidos (registrado en docs/decisiones.md). Las razones completas de cada veredicto están en output/a2/afirmaciones_a2.csv.
+
+### A3.1 Paro registrado de extranjeros desde julio de 2026 (C1)
+
+![Gráfico A3.1](figuras/a3_paro_extranjeros.png)
+
+**Hechos.**
+- El paro registrado de extranjeros:
+  - bajaba en el primer trimestre de 2026 ({{A3_B1_PARO_EXT_VAR_2026T1}} % interanual);
+  - supera al del mismo mes del año anterior desde junio de 2026 (mes {{A3_B1_PARO_EXT_PRIMER_MES_SUBE_2026}}; {{A3_B1_PARO_EXT_VAR_PRIMER_MES_2026}} %), dos meses después de que se abriera la regularización extraordinaria (16-04-2026; plazo hasta el 30-06-2026);
+  - crece un {{A3_B1_PARO_EXT_VAR_2026_07}} % en julio;
+  - en noviembre suma {{A3_B1_PARO_EXT_VAR_ABS_2026_11}} personas más ({{A2_SEPE_PARO_EXT_VAR_2026_11}} %).
+- El paro de los españoles baja en todo el periodo: {{A3_B1_PARO_ESP_VAR_2026_07}} % en julio y {{A3_B1_PARO_ESP_VAR_2026_11}} % en noviembre.
+- **Composición.**
+  - Los parados extranjeros sin empleo anterior crecen un {{A3_B1_PARO_EXT_SEA_VAR_2026_11}} % y explican el {{A3_B1_PARO_EXT_SEA_CONTRIB_2026_11}} % del aumento. Los extranjeros son ya el {{A3_B1_SEA_EXT_CUOTA_2026_11}} % de todos los parados sin empleo anterior.
+  - Los parados extranjeros con empleo anterior crecen un {{A3_B1_PARO_EXT_CONEMP_VAR_2026_11}} %; los españoles con empleo anterior bajan un {{A3_B1_PARO_ESP_CONEMP_VAR_2026_11:abs}} %.
+  - Los nacionales de fuera de la UE explican el {{A3_B1_PARO_EXTRACOM_CONTRIB_2026_11}} % del aumento; el paro de los nacionales de otros países de la UE baja ({{A3_B1_PARO_COM_VAR_2026_11}} %).
+  - Sube más en los hombres ({{A3_B1_PARO_EXT_VAR_H_2026_11}} %) que en las mujeres ({{A3_B1_PARO_EXT_VAR_M_2026_11}} %); los menores de 25 años aportan el {{A3_B1_PARO_EXT_M25_CONTRIB_2026_11}} % del aumento.
+- **Territorio.** Sube en {{A3_B1_PARO_EXT_PROV_SUBEN_2026_11}} de 52 provincias y en {{A3_B1_PARO_EXT_CCAA_SUBEN_2026_11}} de 19 comunidades y ciudades autónomas; el de los españoles sube solo en {{A3_B1_PARO_ESP_CCAA_SUBEN_2026_11}}.
+- **Afiliación.** A la vez, los afiliados extranjeros a la Seguridad Social crecen un {{A3_B1_AFI_EXT_VAR_ULTIMO}} % ({{A3_B1_AFI_EXT_VAR_ABS_ULTIMO}} personas; no comunitarios, {{A3_B1_AFI_EXTRACOM_VAR_ULTIMO}} %) y los españoles un {{A3_B1_AFI_ESP_VAR_ULTIMO}} %.
+
+**Cronología (output/a3/cronologia.csv, con los textos del BOE).**
+- El 20-05-2025 entra en vigor el Reglamento de extranjería (Real Decreto 1155/2024). Su artículo 132.2.a condiciona la prórroga de los arraigos a estar inscrito en el servicio público de empleo y buscar empleo activamente.
+- El Real Decreto 316/2026 (en vigor el 16-04-2026) abre una regularización extraordinaria hasta el 30-06-2026. La solicitud habilita provisionalmente para trabajar.
+- Ninguno de los textos oficiales leídos exige la inscripción como demandante de empleo para la autorización extraordinaria.
+
+**Lectura.** La subida es casi toda de extranjeros de fuera de la UE sin empleo anterior, empieza cuando se abre la regularización, se da en casi todo el territorio y convive con un fuerte aumento de la afiliación. Eso es compatible con una entrada en los registros de personas que antes no constaban en ellos. También es compatible con un empeoramiento real del empleo de una parte de los extranjeros, porque el paro con empleo anterior también sube. Con datos públicos no se puede separar una explicación de la otra: la causa es NO ESTIMABLE.
+
+### A3.2 Brecha de empleo a igual edad, por sexo (C1 y C4)
+
+Mismos datos y año que la Parte I (EPA 2025, tasa de empleo de 16-64 años). Brecha de los nacidos fuera frente a los nacidos en España del mismo sexo, en puntos porcentuales:
+
+| Sexo | Bruta | Igual edad | Completa (edad, estudios, residencia, provincia) |
+|---|---|---|---|
+| Hombres | {{A3_B2_EMP_BRECHA_FUERA_H_bruto_2025}} [{{A3_B2_EMP_BRECHA_FUERA_H_bruto_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_H_bruto_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_H_completo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_H_completo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_H_completo_2025:sup}}] |
+| Mujeres | {{A3_B2_EMP_BRECHA_FUERA_M_bruto_2025}} [{{A3_B2_EMP_BRECHA_FUERA_M_bruto_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_M_bruto_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_M_completo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_M_completo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_M_completo_2025:sup}}] |
+
+- **Hombres.** Su brecha a igual edad es pequeña y su intervalo contiene el cero. Con el ajuste completo es positiva.
+- **Mujeres.** A 25-54 años trabaja el {{A3_B2_EMP_TASA_FUERA_M_25_54_2025}} % de las nacidas fuera frente al {{A3_B2_EMP_TASA_ESP_M_25_54_2025}} % de las nacidas en España; en los hombres, {{A3_B2_EMP_TASA_FUERA_H_25_54_2025}} % frente a {{A3_B2_EMP_TASA_ESP_H_25_54_2025}} %.
+- **Descomposición (Oaxaca-Blinder).** La parte de la brecha bruta no explicada por edad, estudios y provincia es de {{A3_B2_EMP_OAXACA_RESTO_FUERA_M_2025}} pp en las mujeres y de {{A3_B2_EMP_OAXACA_RESTO_FUERA_H_2025}} pp en los hombres.
+- **Variación interna.** A igual edad, tienen una brecha negativa con intervalo por debajo de cero {{A3_B2_EMP_GRUPOS_NEG_M_2025}} grupos de origen en las mujeres y {{A3_B2_EMP_GRUPOS_NEG_H_2025}} en los hombres (output/a3/empleo_sexo_tres_niveles.csv).
+
+**Impacto (identificación).**
+
+### Sección 5. Impacto sobre la población local
+
+**Diseño fijado en el plan de análisis interno** (docs/preregistro.md y su adenda, fijados en el commit c247555, que está en el historial remoto antes de cualquier estimación; lo fijó y lo custodia el mismo equipo, sin sello de tiempo externo; anexo F):
+- shift-share de Card por provincia, con cuotas de 1998 de los nacidos fuera con nacionalidad extranjera y shocks nacionales por país de nacimiento;
+- 50 provincias y tres periodos apilados (2005-2009, 2009-2015, 2015-2022), con controles de periodo, suma de cuotas, paro inicial, construcción y Bartik sectorial;
+- inferencia AKM0 agrupada por origen, validada por Monte Carlo;
+- ajuste dinámico de Jaeger, Ruist y Stuhler; pretendencia con la afiliación de 1999-2001; permutaciones; exclusión de los orígenes con mayor peso de Rotemberg; sensibilidad por nacionalidad; multiverso de 32 especificaciones por hipótesis, más 6 variantes de sensibilidad y las 2 lecturas alternativas del control de cuotas.
+
+**Corrección de un error que cambió los signos.** En la revisión de este documento se detectó que el control de cuotas incompletas del shift-share (la suma de las exposiciones del instrumento, por periodo) estaba mal construido en el código: no se dividía por la población inicial, como sí se hace en el instrumento. Con el control corregido, tal como lo define la adenda A1, cambian los signos de las dos confirmatorias y el diagnóstico de primera etapa al nivel del shock pasa a superar 10 (anexo A); el F efectivo de la tabla siguiente es, en cambio, mayor con el control erróneo. Las cifras que siguen son las corregidas y la corrección se documenta en docs/desviaciones.md (13). La corrección se hizo después de ver resultados y el texto del plan de análisis interno admite dos lecturas: la adenda A1, que prevalece, define la exposición como cuota de la provincia / población inicial con shocks en niveles (variante «bhj», la principal); el texto original habla de «cuota de nacidos fuera en 1998», que corresponde a escribir los shocks como tasas de crecimiento («cuota_1998», con la población de 2002, primer año de la ECP). Se publican las tres con el mismo rango:
+
+| Control de cuotas incompletas | F efectivo (Montiel Olea-Pflueger) | P1-H1 (empleo) | P1-H2 (paro) | P1-E3a (empleo, educación baja) |
+|---|---|---|---|---|
+| bhj (principal, adenda A1) | {{F5V_FMOP_CTRL_BHJ}} | {{F5_P1_H1_beta}} | {{F5_P1_H2_beta}} | {{F5_P1_E3a_beta}} |
+| original (con el error) | {{F5V_FMOP_CTRL_ORIGINAL}} | {{F5_P1_H1_CTRL_ORIGINAL}} | {{F5_P1_H2_CTRL_ORIGINAL}} | {{F5_P1_E3a_CTRL_ORIGINAL}} |
+| cuota_1998 (lectura literal) | {{F5V_FMOP_CTRL_CUOTA_1998}} | {{F5_P1_H1_CTRL_CUOTA_1998}} | {{F5_P1_H2_CTRL_CUOTA_1998}} | {{F5_P1_E3a_CTRL_CUOTA_1998}} |
+
+De las tres, la principal es la menos desfavorable para el empleo y el paro de los nativos y la menos negativa en P1-E3a; el signo positivo de P1-H1 solo aparece con ella. Ninguna de las tres rechaza el cero en las confirmatorias.
+
+**Primera etapa.** El F efectivo de Montiel Olea y Pflueger, que con un solo instrumento coincide con el F de Wald de la primera etapa agrupado por provincia, es {{F5V_FMOP_P1_H1}}; su valor crítico para un sesgo del 10 % del peor caso al 5 % es {{F5V_MOP_CRIT_10}} y no se supera: la primera etapa no es fuerte. El plan exigía además un segundo diagnóstico, el F al nivel del shock, que también supera 10; su definición y su valor están en el anexo A. Aun así, los conjuntos AKM0 no están acotados: en ocho de las diez hipótesis de P1 y P2 son la recta real entera; en P1-E1 excluyen un tramo positivo que no contiene el cero; en P1-E3a el conjunto es (−∞, {{F5_P1_E3a_beta:sup}}]. Con estos datos, ninguna hipótesis cumple la condición de IDENTIFICADO (conjunto acotado y convexo).
+
+**Qué se puede descartar (a posteriori; output/f5/x_verificacion_emd.csv).** El efecto mínimo detectable es 2,8 veces el error típico de la inferencia de cada pregunta (BHJ al nivel del shock en P1 y P2; agrupado por comunidad, por país o por celda en P3, P5 y P1-E4); con pocos grupos y primera etapa débil la potencia real es menor (docs/montecarlo.md), así que es una cota inferior de lo detectable. Los intervalos de Anderson-Rubin son robustos a un instrumento débil, pero se agrupan por provincia, comunidad o país. AKM0 es, en la práctica, el contraste de tipo Anderson-Rubin al nivel del shock: impone cada valor de β en y − βx y calcula la varianza con los residuos de los orígenes. Los errores típicos al nivel del shock (BHJ) y agrupados por provincia son parecidos (en P1-H1, 0,41 al nivel del shock y 0,42 agrupado por provincia; en P1-E1, P1-E2, P1-E6 y P2-E2 el del shock es incluso mayor; output/f5/x_verificacion_emd.csv), así que la falta de acotación de AKM0 no viene de un error típico mayor, sino de cómo se comporta el estadístico con la nula impuesta: cuando |β| crece, tiende a un estadístico de primera etapa al nivel del shock calculado con la varianza bajo π = 0 (sin primera etapa), y ese límite no supera el valor crítico de 3,84 (por eso el conjunto no tiene cota). No contradice el F al nivel del shock del anexo A, que usa la varianza sin imponer π = 0. La inferencia agrupada por provincia tiende a rechazar de más en diseños shift-share (Adão, Kolesár y Morales, 2019): sus intervalos son optimistas y lo que dejan fuera se lee como «quedaría fuera con inferencia agrupada», no como descartado.
+
+| Hipótesis | Resultado | β | Efecto mínimo detectable (80 %, 5 %) | Anderson-Rubin 95 % | F efectivo (MOP) | Conjunto AKM0 |
+|---|---|---|---|---|---|---|
+| P1-H1 | tasa de empleo (pp por pp) | {{F5V_AR_P1_H1}} | {{F5V_EMD_P1_H1}} | [{{F5V_AR_P1_H1:inf}}, {{F5V_AR_P1_H1:sup}}] | {{F5V_FMOP_P1_H1}} | no acotado |
+| P1-H2 | tasa de paro (pp por pp) | {{F5V_AR_P1_H2}} | {{F5V_EMD_P1_H2}} | [{{F5V_AR_P1_H2:inf}}, {{F5V_AR_P1_H2:sup}}] | {{F5V_FMOP_P1_H2}} | no acotado |
+| P1-E1 | tasa de actividad (pp por pp) | {{F5V_AR_P1_E1}} | {{F5V_EMD_P1_E1}} | [{{F5V_AR_P1_E1:inf}}, {{F5V_AR_P1_E1:sup}}] | {{F5V_FMOP_P1_E1}} | no acotado |
+| P1-E2 | log de ocupados (log por pp) | {{F5V_AR_P1_E2}} | {{F5V_EMD_P1_E2}} | [{{F5V_AR_P1_E2:inf}}, {{F5V_AR_P1_E2:sup}}] | {{F5V_FMOP_P1_E2}} | no acotado |
+| P1-E3a | empleo, educación baja (pp por pp) | {{F5V_AR_P1_E3a}} | {{F5V_EMD_P1_E3a}} | [{{F5V_AR_P1_E3a:inf}}, {{F5V_AR_P1_E3a:sup}}] | {{F5V_FMOP_P1_E3a}} | no acotado |
+| P1-E3b | empleo, educación media (pp por pp) | {{F5V_AR_P1_E3b}} | {{F5V_EMD_P1_E3b}} | [{{F5V_AR_P1_E3b:inf}}, {{F5V_AR_P1_E3b:sup}}] | {{F5V_FMOP_P1_E3b}} | no acotado |
+| P1-E3c | empleo, educación alta (pp por pp) | {{F5V_AR_P1_E3c}} | {{F5V_EMD_P1_E3c}} | [{{F5V_AR_P1_E3c:inf}}, {{F5V_AR_P1_E3c:sup}}] | {{F5V_FMOP_P1_E3c}} | no acotado |
+| P1-E6 | log de población nativa (log por pp) | {{F5V_AR_P1_E6}} | {{F5V_EMD_P1_E6}} | [{{F5V_AR_P1_E6:inf}}, {{F5V_AR_P1_E6:sup}}] | {{F5V_FMOP_P1_E6}} | no acotado |
+| P2-E1 | cuota no manual (pp por pp) | {{F5V_AR_P2_E1}} | {{F5V_EMD_P2_E1}} | [{{F5V_AR_P2_E1:inf}}, {{F5V_AR_P2_E1:sup}}] | {{F5V_FMOP_P2_E1}} | no acotado |
+| P2-E2 | cuota alta cualificación (pp por pp) | {{F5V_AR_P2_E2}} | {{F5V_EMD_P2_E2}} | [{{F5V_AR_P2_E2:inf}}, {{F5V_AR_P2_E2:sup}}] | {{F5V_FMOP_P2_E2}} | no acotado |
+| P3-educacion | alumnos por profesor (17 CCAA) (por pp) | {{F5V_AR_P3_educacion}} | {{F5V_EMD_P3_educacion}} | [{{F5V_AR_P3_educacion:inf}}, {{F5V_AR_P3_educacion:sup}}] | {{F5V_FMOP_P3_educacion}} | — |
+| P5 | empleo de los nativos, NUTS2 UE-27 (pp por pp) | {{F5V_AR_P5:d3}} | {{F5V_EMD_P5}} | [{{F5V_AR_P5:inf}}, {{F5V_AR_P5:sup}}] | {{F5V_FMOP_P5}} | — |
+| P1-E4 | log salario por hora, celdas (Borjas) | {{F5_P1_E4_beta}} | {{F5V_EMD_P1_E4}} | no aplica (sin instrumento; MCO [{{F5_P1_E4_beta:inf}}, {{F5_P1_E4_beta:sup}}]) | — | — |
+
+Lectura, con la misma regla para todas las filas de la tabla: **con la inferencia al nivel del shock (AKM0) no se descarta ningún efecto en P1 y P2.** Con la inferencia agrupada (Anderson-Rubin), quedarían fuera los valores fuera de cada intervalo y no se pueden descartar los de dentro; ningún intervalo excluye el cero. Por ejemplo, en la tasa de empleo de los nativos (P1-H1) no se pueden descartar valores entre {{F5V_AR_P1_H1:inf}} y {{F5V_AR_P1_H1:sup}} puntos por punto; en el paro (P1-H2), entre {{F5V_AR_P1_H2:inf}} y {{F5V_AR_P1_H2:sup}} (un aumento del paro de más de {{F5V_AR_P1_H2:sup}} quedaría fuera); en la actividad (P1-E1), entre {{F5V_AR_P1_E1:inf}} y {{F5V_AR_P1_E1:sup}}, con el extremo superior casi en cero (señal desfavorable); en el empleo de los nativos con educación baja (P1-E3a), entre {{F5V_AR_P1_E3a:inf}} y {{F5V_AR_P1_E3a:sup}} (aquí las dos inferencias discrepan: el intervalo agrupado contiene el cero y el conjunto AKM0, (−∞, {{F5_P1_E3a_beta:sup}}], lo excluye sin ajustar; tras la corrección BH no se rechaza); con educación alta (P1-E3c), entre {{F5V_AR_P1_E3c:inf}} y {{F5V_AR_P1_E3c:sup}} (señal favorable); en P1-E4, el salario, entre {{F5_P1_E4_beta:inf}} y {{F5_P1_E4_beta:sup}} en log por unidad de cuota (intervalo MCO); en P3, la ratio de alumnos por profesor, entre {{F5V_AR_P3_educacion:inf}} y {{F5V_AR_P3_educacion:sup}} por punto (P3 es la única con F efectivo por encima del valor crítico); en P5, entre {{F5V_AR_P5:inf}} y {{F5V_AR_P5:sup}}. Los efectos mínimos detectables con el error típico implícito de AKM0 (con la nula β = 0 impuesta; aproximación local, porque el conjunto AKM0 no está acotado) son parecidos o mayores: P1-H1 {{F5V_EMD_AKM0_P1_H1}}, P1-H2 {{F5V_EMD_AKM0_P1_H2}}, P1-E3a {{F5V_EMD_AKM0_P1_E3a}} (todos en output/f5/x_verificacion_emd.csv).
+
+**Curva de especificaciones con las tres lecturas del control de cuotas** (a posteriori; 32 especificaciones con cada lectura, que combinan año base, solo nacionalidad extranjera, pesos, controles y muestra; es una rejilla distinta de la del multiverso fijado de antemano, que varía también el diseño, el suelo, la UE-14, el tratamiento y el instrumento sin la propia provincia, por lo que sus recuentos no coinciden; mediana [mínimo, máximo] de β; recuentos de signo y de rechazos en output/f5/x_verificacion_curva.csv):
+
+| Hipótesis | bhj (principal) | original (con el error) | cuota_1998 (lectura literal) |
+|---|---|---|---|
+| P1-H1 | {{F5V_CURVA_P1_H1_BHJ}} [{{F5V_CURVA_P1_H1_BHJ:inf}}, {{F5V_CURVA_P1_H1_BHJ:sup}}] | {{F5V_CURVA_P1_H1_ORIGINAL}} [{{F5V_CURVA_P1_H1_ORIGINAL:inf}}, {{F5V_CURVA_P1_H1_ORIGINAL:sup}}] | {{F5V_CURVA_P1_H1_CUOTA_1998}} [{{F5V_CURVA_P1_H1_CUOTA_1998:inf}}, {{F5V_CURVA_P1_H1_CUOTA_1998:sup}}] |
+| P1-H2 | {{F5V_CURVA_P1_H2_BHJ}} [{{F5V_CURVA_P1_H2_BHJ:inf}}, {{F5V_CURVA_P1_H2_BHJ:sup}}] | {{F5V_CURVA_P1_H2_ORIGINAL}} [{{F5V_CURVA_P1_H2_ORIGINAL:inf}}, {{F5V_CURVA_P1_H2_ORIGINAL:sup}}] | {{F5V_CURVA_P1_H2_CUOTA_1998}} [{{F5V_CURVA_P1_H2_CUOTA_1998:inf}}, {{F5V_CURVA_P1_H2_CUOTA_1998:sup}}] |
+| P1-E3a | {{F5V_CURVA_P1_E3a_BHJ}} [{{F5V_CURVA_P1_E3a_BHJ:inf}}, {{F5V_CURVA_P1_E3a_BHJ:sup}}] | {{F5V_CURVA_P1_E3a_ORIGINAL}} [{{F5V_CURVA_P1_E3a_ORIGINAL:inf}}, {{F5V_CURVA_P1_E3a_ORIGINAL:sup}}] | {{F5V_CURVA_P1_E3a_CUOTA_1998}} [{{F5V_CURVA_P1_E3a_CUOTA_1998:inf}}, {{F5V_CURVA_P1_E3a_CUOTA_1998:sup}}] |
+
+Con la lectura principal, P1-H1 y P1-H2 cambian de signo dentro del multiverso; con las otras dos, P1-H1 es negativa en casi todas las especificaciones. P1-E3a es negativa en las tres lecturas salvo en dos especificaciones de la principal. Ninguna lectura da un rechazo de P1-H1 en el multiverso; P1-H2 rechaza en 2 especificaciones con la lectura original (más paro), y P1-E3a rechaza sin ajustar en 11, 20 y 13 de las 32 con las lecturas principal, original y literal (todas negativas; recuentos de output/f5/x_verificacion_curva.csv).
+
+**Resultados (estimación puntual de MC2E; clasificación según las reglas fijadas de antemano):**
+
+| Pregunta | Resultado de los nacidos en España | Estimación | p (Holm o BH) | Clasificación |
+|---|---|---|---|---|
+| P1-H1 | tasa de empleo (pp por pp) | {{F5_P1_H1_beta}} | {{F5_P1_H1_p}} | ASOCIACIÓN |
+| P1-H2 | tasa de paro (pp por pp) | {{F5_P1_H2_beta}} | {{F5_P1_H2_p}} | ASOCIACIÓN |
+| P1-E1 | tasa de actividad (pp por pp) | {{F5_P1_E1_beta}} | {{F5_P1_E1_p}} | ASOCIACIÓN |
+| P1-E2 | log de ocupados (log por pp) | {{F5_P1_E2_beta}} | {{F5_P1_E2_p}} | ASOCIACIÓN |
+| P1-E3a | tasa de empleo, educación baja (pp por pp) | {{F5_P1_E3a_beta}} | {{F5_P1_E3a_p}} | ASOCIACIÓN |
+| P1-E3b | tasa de empleo, educación media (pp por pp) | {{F5_P1_E3b_beta}} | {{F5_P1_E3b_p}} | ASOCIACIÓN |
+| P1-E3c | tasa de empleo, educación alta (pp por pp) | {{F5_P1_E3c_beta}} | {{F5_P1_E3c_p}} | ASOCIACIÓN |
+| P1-E4 | log salario por hora de los españoles, celdas educación × edad (Borjas) | {{F5_P1_E4_beta}} [{{F5_P1_E4_beta:inf}}, {{F5_P1_E4_beta:sup}}] | wild bootstrap | ASOCIACIÓN (techo) |
+| P1-E5 | salarios provinciales | — | — | NO ESTIMABLE (AEAT no accesible) |
+| P1-E6 | log de la población nacida en España de 15-64 (log por pp) | {{F5_P1_E6_beta}} | {{F5_P1_E6_p}} | ASOCIACIÓN |
+| P2-E1 | cuota en ocupaciones no manuales | {{F5_P2_E1_beta}} | {{F5_P2_E1_p}} | ASOCIACIÓN |
+| P2-E2 | cuota en ocupaciones de alta cualificación | {{F5_P2_E2_beta}} | {{F5_P2_E2_p}} | ASOCIACIÓN |
+| P3 | alumnos por profesor en la enseñanza pública (por pp, 17 CCAA) | {{F5_P3_EDUC_beta}} [{{F5_P3_EDUC_beta:inf}}, {{F5_P3_EDUC_beta:sup}}] | wild bootstrap | ASOCIACIÓN (techo) |
+| P3 | listas de espera quirúrgicas | — | — | NO ESTIMABLE (solo PDF) |
+| P4 | vivienda | — | — | no se duplica (Econometr-a) |
+| P5 | tasa de empleo 20-64 de los nativos, NUTS2 de la UE-27 (pp por pp) | {{F5_P5_beta:d3}} [{{F5_P5_beta:inf}}, {{F5_P5_beta:sup}}] | wild bootstrap | ASOCIACIÓN |
+
+«ASOCIACIÓN (techo)» indica que el plan de análisis interno fijó ASOCIACIÓN como clasificación máxima posible de esa pregunta, porque su diseño no tiene instrumento (forma, ronda 7). Los intervalos de P1-E4, P3 y P5 son orientativos (errores agrupados con pocos grupos); su inferencia es el wild bootstrap, que no rechaza el cero en ninguno. P1-E4 (15 celdas) y la heterogeneidad de P5 (de 3 a 9 países por grupo) quedan fuera de lo validado por Monte Carlo para el wild bootstrap, y sus p son poco informativos.
+
+**Todas las señales, con el mismo formato para lo favorable y lo desfavorable** (p de permutación recentrado; wild bootstrap de la forma reducida por comunidad; variante por nacionalidad con la envolvente de su conjunto AKM0; especificaciones del multiverso, de 32, con β negativo y que rechazan el cero sin ajustar):
+
+| Hipótesis | β | permutación | wild bootstrap | nacionalidad | multiverso β < 0 | rechazan |
+|---|---|---|---|---|---|---|
+| P1-H1 empleo | {{F5_P1_H1_beta}} | {{F5_P1_H1_PERMR_p}} | {{F5_P1_H1_WCBT_p}} | {{F5_P1_H1_NACT}} [{{F5_P1_H1_NACT:inf}}, {{F5_P1_H1_NACT:sup}}] | {{F5_P1_H1_MNEG}} | {{F5_P1_H1_MREJ}} |
+| P1-H2 paro | {{F5_P1_H2_beta}} | {{F5_P1_H2_PERMR_p}} | {{F5_P1_H2_WCBT_p}} | {{F5_P1_H2_NACT}} [{{F5_P1_H2_NACT:inf}}, {{F5_P1_H2_NACT:sup}}] | {{F5_P1_H2_MNEG}} | {{F5_P1_H2_MREJ}} |
+| P1-E1 actividad | {{F5_P1_E1_beta}} | {{F5_P1_E1_PERMR_p}} | {{F5_P1_E1_WCBT_p}} | {{F5_P1_E1_NACT}} [{{F5_P1_E1_NACT:inf}}, {{F5_P1_E1_NACT:sup}}] | {{F5_P1_E1_MNEG}} | {{F5_P1_E1_MREJ}} |
+| P1-E2 log ocupados | {{F5_P1_E2_beta}} | {{F5_P1_E2_PERMR_p}} | {{F5_P1_E2_WCBT_p}} | {{F5_P1_E2_NACT}} [{{F5_P1_E2_NACT:inf}}, {{F5_P1_E2_NACT:sup}}] | {{F5_P1_E2_MNEG}} | {{F5_P1_E2_MREJ}} |
+| P1-E3a empleo, educación baja | {{F5_P1_E3a_beta}} | {{F5_P1_E3a_PERMR_p}} | {{F5_P1_E3a_WCBT_p}} | {{F5_P1_E3a_NACT}} [{{F5_P1_E3a_NACT:inf}}, {{F5_P1_E3a_NACT:sup}}] | {{F5_P1_E3a_MNEG}} | {{F5_P1_E3a_MREJ}} |
+| P1-E3b empleo, educación media | {{F5_P1_E3b_beta}} | {{F5_P1_E3b_PERMR_p}} | {{F5_P1_E3b_WCBT_p}} | {{F5_P1_E3b_NACT}} [{{F5_P1_E3b_NACT:inf}}, {{F5_P1_E3b_NACT:sup}}] | {{F5_P1_E3b_MNEG}} | {{F5_P1_E3b_MREJ}} |
+| P1-E3c empleo, educación alta | {{F5_P1_E3c_beta}} | {{F5_P1_E3c_PERMR_p}} | {{F5_P1_E3c_WCBT_p}} | {{F5_P1_E3c_NACT}} [{{F5_P1_E3c_NACT:inf}}, {{F5_P1_E3c_NACT:sup}}] | {{F5_P1_E3c_MNEG}} | {{F5_P1_E3c_MREJ}} |
+| P1-E6 población nativa | {{F5_P1_E6_beta}} | {{F5_P1_E6_PERMR_p}} | {{F5_P1_E6_WCBT_p}} | {{F5_P1_E6_NACT}} [{{F5_P1_E6_NACT:inf}}, {{F5_P1_E6_NACT:sup}}] | {{F5_P1_E6_MNEG}} | {{F5_P1_E6_MREJ}} |
+| P2-E1 no manuales | {{F5_P2_E1_beta}} | {{F5_P2_E1_PERMR_p}} | {{F5_P2_E1_WCBT_p}} | {{F5_P2_E1_NACT}} [{{F5_P2_E1_NACT:inf}}, {{F5_P2_E1_NACT:sup}}] | {{F5_P2_E1_MNEG}} | {{F5_P2_E1_MREJ}} |
+| P2-E2 alta cualificación | {{F5_P2_E2_beta}} | {{F5_P2_E2_PERMR_p}} | {{F5_P2_E2_WCBT_p}} | {{F5_P2_E2_NACT}} [{{F5_P2_E2_NACT:inf}}, {{F5_P2_E2_NACT:sup}}] | {{F5_P2_E2_MNEG}} | {{F5_P2_E2_MREJ}} |
+
+Tres hipótesis tienen un t fuera del 95 % central de las permutaciones: P1-E3a (desfavorable), P1-H2 (menos paro, favorable) y P1-E3c (más empleo de los nativos con educación alta, favorable). Ninguna supera la corrección por multiplicidad ni el wild bootstrap. No tienen el mismo respaldo: en P1-E3a la variante por nacionalidad está acotada y es negativa, las {{F5_P1_E3a_MNEG}} especificaciones del multiverso tienen el mismo signo ({{F5_P1_E3a_MREJN}} rechazan el cero, todas negativas) y el jackknife por comunidad no cambia el signo (tampoco el de P1-H2); en P1-H2 la variante por nacionalidad tiene el signo contrario ({{F5_P1_H2_NACT}}), solo {{F5_P1_H2_MNEG}} de 32 especificaciones tienen el signo favorable y las que rechazan el cero ({{F5_P1_H2_MREJP}}) son de signo positivo (más paro); en P1-E3c, {{F5_P1_E3c_MNEG}} de 32 especificaciones tienen signo negativo y las {{F5_P1_E3c_MREJN}} que rechazan son negativas. En P1-H1, las {{F5_P1_H1_MREJN}} que rechazan son negativas. El signo favorable de P1-H1, P1-H2 y P1-E3c aparece sobre todo en las especificaciones ponderadas y apiladas. P1-E1 (actividad) tiene {{F5_P1_E1_MNEG}} de 32 especificaciones con β negativo y permutación p = {{F5_P1_E1_PERMR_p}}. Excluyendo cada comunidad, P1-H1 va de {{F5X_JK_P1_H1:inf}} a {{F5X_JK_P1_H1:sup}}, P1-H2 de {{F5X_JK_P1_H2:inf}} a {{F5X_JK_P1_H2:sup}} y P1-E3c de {{F5X_JK_P1_E3c:inf}} a {{F5X_JK_P1_E3c:sup}} (todas las preguntas de la fase 5 en el anexo G). Con 17 grupos, la potencia del wild bootstrap frente a β = 0,5 es baja en el Monte Carlo (docs/montecarlo.md), así que no rechazar con él informa poco en cualquier dirección. El wild bootstrap con 17 comunidades tiene una condición en el Monte Carlo: una comunidad concentra el {{F5_P1_APALANC_MAX}} % de la variación del instrumento, lo que con grupos asimétricos lo hace sobre-rechazar; sus p no favorecen el rechazo, pero tampoco son plenamente fiables. Los pesos de Rotemberg más altos son Rumanía en el periodo A ({{F5_P1_ROT_1}}), Venezuela en C ({{F5_P1_ROT_2}}), Marruecos en A ({{F5_P1_ROT_3}}) y en C ({{F5_P1_ROT_4}}) y el Reino Unido en A ({{F5_P1_ROT_5}}, negativo); el peso negativo es el {{F5_P1_ROT_NEG}} % del peso absoluto de los 15 mayores.
+
+**Lectura.** Ninguna hipótesis rechaza el cero con la corrección por multiplicidad fijada de antemano. Las dos confirmatorias tienen signos opuestos a los de la versión con el error y no son significativas: la tasa de empleo, {{F5_P1_H1_beta}} (p de Holm = {{F5_P1_H1_p}}), y la tasa de paro, {{F5_P1_H2_beta}} (p de Holm = {{F5_P1_H2_p}}). El wild bootstrap de la forma reducida por comunidad autónoma, fijado de antemano como control de dependencia espacial, tampoco rechaza (p = {{F5_P1_H1_WCB_p}} y {{F5_P1_H2_WCB_p}}). En la variante por nacionalidad, cuyos conjuntos sí están acotados (primera etapa en el anexo A), la tasa de empleo da {{F5_P1_H1_NACIONALIDAD}} [{{F5_P1_H1_NACIONALIDAD:inf}}, {{F5_P1_H1_NACIONALIDAD:sup}}] y la de paro {{F5_P1_H2_NACIONALIDAD}} [{{F5_P1_H2_NACIONALIDAD:inf}}, {{F5_P1_H2_NACIONALIDAD:sup}}]: no se detecta efecto, y esa variante es compatible con efectos de entre {{F5_P1_H1_NACIONALIDAD:inf}} y {{F5_P1_H1_NACIONALIDAD:sup}} puntos por punto en el empleo y de entre {{F5_P1_H2_NACIONALIDAD:inf}} y {{F5_P1_H2_NACIONALIDAD:sup}} en el paro. Esa variante usa como tratamiento la población de nacionalidad extranjera de todas las edades (padrón), por lo que su escala no es exactamente la de la principal.
+
+**P1-E3a: un indicio desfavorable, no un resultado.** La tasa de empleo de los nacidos en España con educación baja da {{F5_P1_E3a_beta}} puntos por punto. Con el p sin ajustar de AKM0 rechazaría el cero al 5 %, pero no tras la corrección BH fijada de antemano entre las seis exploratorias de P1 (p = {{F5_P1_E3a_p}}), ni con el wild bootstrap por comunidad (p = {{F5_P1_E3a_WCB_p}}). Señales que apuntan en la misma dirección, todas sin valor confirmatorio:
+- el t de la especificación principal ({{F5_P1_E3a_T}}) cae fuera del 95 % central de las 500 permutaciones de los shocks ([{{F5_P1_E3a_PERM_MED:inf}}, {{F5_P1_E3a_PERM_MED:sup}}]; p recentrado = {{F5_P1_E3a_PERM_p}});
+- en la variante por nacionalidad el conjunto está acotado y es negativo: {{F5_P1_E3a_NACIONALIDAD}} [{{F5_P1_E3a_NACIONALIDAD:inf}}, {{F5_P1_E3a_NACIONALIDAD:sup}}];
+- las {{F5_P1_E3a_MULT_NEG}} especificaciones del multiverso tienen β negativo (mediana {{F5_P1_E3a_MULT_MED}}); {{F5_P1_E3a_MULT_RECHAZA}} rechazan el cero sin ajustar, pero comparten datos y cuotas, así que no son pruebas independientes;
+- excluyendo cada comunidad autónoma por turno (exploratorio, a posteriori), β va de {{F5X_JK_P1_E3a:inf}} a {{F5X_JK_P1_E3a:sup}};
+- con la representación del instrumento en tasas de crecimiento (exploratoria, a posteriori; primera etapa en el anexo A), el conjunto AKM0 está acotado y es negativo: {{F5X_CREC_E3a}} [{{F5X_CREC_E3a:inf}}, {{F5X_CREC_E3a:sup}}]. En esa representación P1-H1 da {{F5X_CREC_H1}} y P1-H2 {{F5X_CREC_H2}}, sin rechazar el cero. La representación fijada de antemano es la de niveles, y esta variante no puede cambiar ninguna clasificación.
+En sentido contrario, cuatro indicios exploratorios (C4) lo debilitan (rótulo corregido a posteriori, ronda 6): (i) buena parte es composición por edad dentro del grupo: la proporción de jóvenes de 16-24 años entre los nativos con estudios bajos sube con el instrumento ({{F5X_E3a_CUOTA1624}}, p sin ajustar = {{F5X_E3a_CUOTA1624_p}}); con la tasa estandarizada por edad la estimación baja a {{F5X_E3a_ESTEDAD}} (p = {{F5X_E3a_ESTEDAD_p}}) y las señales de apoyo desaparecen: la variante por nacionalidad da {{F5X_E3a_ESTEDAD_NAC}} [{{F5X_E3a_ESTEDAD_NAC:inf}}, {{F5X_E3a_ESTEDAD_NAC:sup}}], la permutación p = {{F5X_E3a_ESTEDAD_PERM_p}} y el wild bootstrap p = {{F5X_E3a_ESTEDAD_WCB_p}} (sin la segunda generación identificable, en cambio, sigue rechazando sin ajustar, con un conjunto no convexo); con 25-64 años es {{F5X_E3a_2564}} (p = {{F5X_E3a_2564_p}}) y sin la segunda generación identificable, {{F5X_E3a_SINSG}}; (ii) depende mucho de una comunidad: sin la Comunitat Valenciana es {{F5X_JK_E3a_MAX}}, donde coinciden el ciclo de la construcción y las cuotas de rumanos y británicos; (iii) la exclusión de los tres orígenes de mayor peso de Rotemberg no es informativa (deja la primera etapa sin fuerza; anexo A); (iv) el conjunto AKM0 de la principal no tiene cota inferior y la pretendencia se contrasta con la afiliación total, no con la tasa de empleo de este grupo. Por la regla fijada de antemano queda en ASOCIACIÓN. Se trata con el mismo tono que los indicios favorables: es compatible con un efecto negativo moderado sobre los trabajadores nativos con estudios bajos, pero buena parte se explica por la composición por edad del grupo y se concentra en una comunidad, y no permite afirmarlo.
+
+**Lectura de P1-E3a (exploratorio, a posteriori; no cambia ninguna clasificación, docs/desviaciones.md, 12).**
+- *Magnitud frente a la literatura* (corregido en la revisión de cierre, a posteriori). Expresada como elasticidad de la tasa de empleo respecto a la cuota de nacidos fuera, con las medias de los años iniciales, P1-E3a equivale a {{F5X_E3a_ELAST}}. No hay una estimación española publicada y leída en la misma escala. El −0,17 de Carrasco, Jimeno y Ortega (versión de trabajo de 2004, tabla 6) es una elasticidad del empleo nativo del sector respecto a la ratio de permisos de trabajo sobre el empleo nativo, y no se puede comparar con P1-E3a; su estimación con los censos (tabla 7) es de unos −0,18 puntos de tasa de empleo nativa por punto de cuota de inmigrantes en el empleo, no significativa. González y Ortega (2011) estiman la absorción del empleo total, no la tasa de los nativos. La versión publicada de Carrasco, Jimeno y Ortega (2008) no se ha podido leer; las cifras son de la versión de trabajo (sin DOI). Dustmann, Schönberg y Stuhler (2016) advierten de que los efectos relativos por celdas no son comparables con los efectos totales por región.
+- *MCO.* Por MCO, con la misma especificación, la asociación es {{F5X_E3a_MCO}}. Con una primera etapa débil o moderada el MC2E tiende a sesgarse hacia el MCO; que el MC2E sea más negativo que el MCO indica que su magnitud no se explica por ese sesgo, aunque un MCO negativo es compatible con él.
+- *Empleo o población.* La estimación para el número de ocupados nativos con educación baja es negativa ({{F5X_E3a_OCU}} en log por punto, p sin ajustar = {{F5X_E3a_OCU_p}}) y también la de su población ({{F5X_E3a_POB}}, p = {{F5X_E3a_POB_p}}), y la de la población nativa con educación media o alta es positiva ({{F5X_E3a_POB_MA}}, p = {{F5X_E3a_POB_MA_p}}); ninguna es distinguible de cero. Una población menor sube la tasa, no la baja: la caída de la tasa es la diferencia entre las dos. Algo más de la mitad de la caída del número de ocupados se corresponde con una población del grupo más pequeña (salida geográfica, mejora educativa de los jóvenes o envejecimiento, que las encuestas transversales no distinguen), y la caída de la tasa queda íntegra después de descontarla. Ninguna de las tres estimaciones tiene un conjunto acotado, así que la descomposición es solo descriptiva.
+- *Agregación.* La educación baja pesa el {{F5X_PESO_BAJA}} % de los nativos de 16-64. En la variante por nacionalidad, la media ponderada de las estimaciones por nivel educativo (educación media {{F5X_E3b_NAC}}, alta {{F5X_E3c_NAC}}) es {{F5X_NAC_IMPLICITO}}, dentro del conjunto de la tasa total. La tasa total también cambia por la composición educativa (los pesos varían entre periodos), término que esta aritmética omite.
+
+**Multiverso y otras pruebas.** En el multiverso fijado de antemano (32 especificaciones por hipótesis, más 6 variantes de sensibilidad y 2 lecturas del control), P1-H1 tiene {{F5_P1_H1_MULT_NEG}} especificaciones con β negativo y mediana {{F5_P1_H1_MULT_MED}}; P1-H2, {{F5_P1_H2_MULT_NEG}} con β negativo y mediana {{F5_P1_H2_MULT_MED}}. Los valores extremos proceden de diferencias largas con primera etapa nula; en las especificaciones que superan el umbral de primera etapa del plan ({{F5_P1_H1_MULT_FUERTE_N}}; anexo A), las medianas son {{F5_P1_H1_MULT_FUERTE_MED}} (empleo) y {{F5_P1_H2_MULT_FUERTE_MED}} (paro). Con el control corregido, las permutaciones de los shocks se centran cerca de cero (mediana del t de P1-H1 = {{F5_P1_H1_PERM_MED}}). La pretendencia (afiliación 1999-2001) no es significativa (p = {{F5_P1_PRETEND_p}}), pero el instrumento del periodo previo está casi colineal con el del primer periodo (correlación {{F5_P1_PRETEND_CORR}}), lo que resta poder a esa prueba. En P5 ningún grupo institucional de países tiene un p del wild bootstrap por debajo de 0,3, y el anglosajón (un solo país) no es estimable. Con la potencia de este diseño, no detectar un efecto no equivale a ausencia de efecto (efectos mínimos detectables en esta sección). El detalle está en output/f5 (resultado.json por pregunta, con los conjuntos AKM0 como unión de intervalos, los pesos de Rotemberg, el multiverso y el jackknife).
+
+**Revisión.** El replicador ciego y el abogado del diablo solo actúan, según el plan de análisis interno, sobre lo que quede IDENTIFICADO o SUGESTIVO; no hay nada en esas categorías. Las desviaciones de implementación respecto al texto fijado de antemano se documentan en docs/desviaciones.md; ninguna cambia la clasificación.
+
+**Literatura verificada sobre España** (no es un resultado de M1): González y Ortega (2011) y el Banco de España (2026, Informe Anual 2025) no encuentran en general efectos negativos significativos sobre el empleo de los nativos; Carrasco, Jimeno y Ortega (2008) obtienen un efecto negativo cuando solo cuentan a los inmigrantes con permiso de trabajo.
+
+### A3.7 Pretendencia de P1-E3a con la EPA 1999-2004 (C4, verificación)
+
+**Datos.**
+- Microdatos trimestrales anonimizados de la EPA de 1999 a 2004, que el INE publica.
+- Los de 1996-1998 no están en su servidor: NO ESTIMABLE.
+
+**Medida.** Tasa de empleo de los nacidos en España de 16-64 años con estudios bajos por provincia, con medias anuales. Su variación entre 1999 o 2000 y 2004 se regresa sobre el instrumento del periodo A (z_A), controlando el del periodo previo y la suma de cuotas; es la regresión de la pretendencia publicada, que usaba la afiliación total de 1999-2001.
+
+| Ventana | Coeficiente | Por desviación típica de z_A (pp) | p (HC1) | p (wild bootstrap por comunidad) |
+|---|---|---|---|---|
+| 1999-2004 | {{A3_B7_PRETEND_TASA_1999_2004_COEF}} [{{A3_B7_PRETEND_TASA_1999_2004_COEF:inf}}, {{A3_B7_PRETEND_TASA_1999_2004_COEF:sup}}] | {{A3_B7_PRETEND_TASA_1999_2004_1DE}} | {{A3_B7_PRETEND_TASA_1999_2004_p}} | {{A3_B7_PRETEND_TASA_1999_2004_p_WCB}} |
+| 2000-2004 | {{A3_B7_PRETEND_TASA_2000_2004_COEF}} [{{A3_B7_PRETEND_TASA_2000_2004_COEF:inf}}, {{A3_B7_PRETEND_TASA_2000_2004_COEF:sup}}] | {{A3_B7_PRETEND_TASA_2000_2004_1DE}} | {{A3_B7_PRETEND_TASA_2000_2004_p}} | {{A3_B7_PRETEND_TASA_2000_2004_p_WCB}} |
+| 1999-2004, estandarizada por edad | {{A3_B7_PRETEND_ESTAND_1999_2004_COEF}} [{{A3_B7_PRETEND_ESTAND_1999_2004_COEF:inf}}, {{A3_B7_PRETEND_ESTAND_1999_2004_COEF:sup}}] | {{A3_B7_PRETEND_ESTAND_1999_2004_1DE}} | {{A3_B7_PRETEND_ESTAND_1999_2004_p}} | {{A3_B7_PRETEND_ESTAND_1999_2004_p_WCB}} |
+| 2000-2004, estandarizada por edad | {{A3_B7_PRETEND_ESTAND_2000_2004_COEF}} [{{A3_B7_PRETEND_ESTAND_2000_2004_COEF:inf}}, {{A3_B7_PRETEND_ESTAND_2000_2004_COEF:sup}}] | {{A3_B7_PRETEND_ESTAND_2000_2004_1DE}} | {{A3_B7_PRETEND_ESTAND_2000_2004_p}} | {{A3_B7_PRETEND_ESTAND_2000_2004_p_WCB}} |
+
+**Lectura.**
+- La pretendencia tiene el mismo signo que P1-E3a: antes de la gran llegada de 2005-2009, el empleo de los nativos con estudios bajos ya evolucionaba peor donde después llegaron más inmigrantes.
+- Con 17 comunidades y el wild bootstrap, que es la inferencia pre-registrada para la forma reducida, no rechaza el cero al 5 %.
+- La correlación de {{F5_P1_PRETEND_CORR}} entre los instrumentos de los dos periodos hace que el coeficiente controlado sea poco preciso.
+- Esto debilita la asociación publicada de P1-E3a. Su clasificación (ASOCIACIÓN) no cambia.
+- La correspondencia de los estudios de 1999 con la clasificación posterior es aproximada; la ventana 2000-2004 no la necesita.
+- *Corregido a posteriori (ronda 6; nota de la ronda 7, 19-12-2026):* «antes de la gran llegada de 2005-2009» debe leerse «antes del periodo de estimación (2005-2009)», no antes de la llegada: entre 1999 y 2004 la población nacida fuera empadronada se multiplicó por {{R6_M7_PADRON_NACIDOS_FUERA_RAZON_2004_1999}}. La misma prueba da una tendencia previa en el empleo total de los nativos (P1-H1), así que no es limpia en ninguna dirección y «esto debilita la asociación publicada» no se sostiene como tal (R6-M7 y R6-M8).
+
+### A4.4 Ciclo inmobiliario anterior a 2005 y jackknife de P1-E3a (C4, verificación)
+
+Con la EPA 1999-2004 se calcula el cambio del peso de la construcción en el empleo de cada provincia (mediana {{A4_B4_D_CONS_9904_MEDIANA}} pp) y se añade como control a P1-E3a (tasa de empleo de los nativos con estudios bajos). La estimación pasa de {{F5_P1_E3a_beta}} a {{A4_B4_E3a_DCONS}} (p AKM0 {{A4_B4_E3a_DCONS_p}}); con el nivel de 1999 además, {{A4_B4_E3a_DCONS_NIVEL}}. El conjunto AKM0 publicado ya no estaba acotado: es la semirrecta (−∞, {{F5_P1_E3a_beta:sup}}], que excluye el cero. Con el control es la unión de dos semirrectas, una negativa y otra de valores positivos grandes (extremos en output/a4/ciclo_inmobiliario_e3a.csv): no está acotado por ningún lado y sigue excluyendo el cero. Con el nivel de 1999 además es una semirrecta que llega a {{A4_B4_E3a_DCONS_NIVEL:sup}} y contiene el cero. Quitando una comunidad cada vez, la estimación es negativa en las 17 (mediana {{A4_B4_JK_E3a_DCONS}}, intervalo de la cifra) y rechaza el cero en {{A4_B4_JK_E3a_DCONS_RECHAZA}} de 17. La clasificación (ASOCIACIÓN) no cambia; la magnitud publicada puede recoger en parte el ciclo inmobiliario previo (A4.11). *Corregido a posteriori (ronda 6, 08-12-2026):* el cambio de 1999-2004 no es anterior a la llegada de inmigrantes y puede ser un mediador; con solo el nivel de 1999 la estimación es {{R6_M8_CICLO_P1_E3a_NIVEL1999}} (p {{R6_M8_CICLO_P1_E3a_NIVEL1999_p}}) y el conjunto AKM0 sigue excluyendo el cero. La misma prueba se aplica ahora a P1-H1, P1-H2 y P1-E3c (Parte V, R6-M8). Los visados de obra y los precios por provincia anteriores a 2005 no se pudieron descargar (NO ESTIMABLE).
+
+### R6-M7 y R6-M8 Pruebas de pretendencia y de ciclo de la construcción en las dos direcciones (C4, pruebas no limpias)
+
+**El dato.** Entre el 1 de enero de 1999 y el de 2004, la población nacida fuera empadronada se multiplica por {{R6_M7_PADRON_NACIDOS_FUERA_RAZON_2004_1999}} y la nacida fuera con nacionalidad extranjera por {{R6_M7_PADRON_EXTRANJEROS_RAZON_2004_1999}}. En cualquier caso, 1999-2004 no es anterior a la llegada: una «pretendencia» en esos años puede ser un efecto temprano de la propia inmigración y no una tendencia previa, y el cambio del peso de la construcción en esos años puede ser un mediador y no un control. **Las dos pruebas se rotulan como no limpias.**
+
+**Pretendencia, mismas reglas para las cuatro hipótesis** (Δ en pp por una desviación típica del instrumento; intervalo HC1; p del wild cluster bootstrap por comunidad; la ventana 2000-2004 evita el cambio de clasificación de estudios de 1999, y para P1-E3c es la única):
+
+| Hipótesis | 1999-2004 | p (WCB) | 2000-2004 | p (WCB) | 1999-2004 con el cambio observado de la población nacida fuera |
+|---|---|---|---|---|---|
+| P1-H1 empleo | {{R6_M8_PRETEND_P1_H1_1999_2004}} [{{R6_M8_PRETEND_P1_H1_1999_2004:inf}}, {{R6_M8_PRETEND_P1_H1_1999_2004:sup}}] | {{R6_M8_PRETEND_P1_H1_1999_2004_p_WCB}} | {{R6_M8_PRETEND_P1_H1_2000_2004}} | {{R6_M8_PRETEND_P1_H1_2000_2004_p_WCB}} | {{R6_M7_PRETEND_P1_H1_1999_2004_CON_DOBS}} |
+| P1-H2 paro | {{R6_M8_PRETEND_P1_H2_1999_2004}} [{{R6_M8_PRETEND_P1_H2_1999_2004:inf}}, {{R6_M8_PRETEND_P1_H2_1999_2004:sup}}] | {{R6_M8_PRETEND_P1_H2_1999_2004_p_WCB}} | {{R6_M8_PRETEND_P1_H2_2000_2004}} | {{R6_M8_PRETEND_P1_H2_2000_2004_p_WCB}} | {{R6_M7_PRETEND_P1_H2_1999_2004_CON_DOBS}} |
+| P1-E3a empleo, estudios bajos | {{R6_M8_PRETEND_P1_E3a_1999_2004}} [{{R6_M8_PRETEND_P1_E3a_1999_2004:inf}}, {{R6_M8_PRETEND_P1_E3a_1999_2004:sup}}] | {{R6_M8_PRETEND_P1_E3a_1999_2004_p_WCB}} | {{R6_M8_PRETEND_P1_E3a_2000_2004}} | {{R6_M8_PRETEND_P1_E3a_2000_2004_p_WCB}} | {{R6_M7_PRETEND_P1_E3a_1999_2004_CON_DOBS}} |
+| P1-E3c empleo, estudios superiores | — | — | {{R6_M8_PRETEND_P1_E3c_2000_2004}} [{{R6_M8_PRETEND_P1_E3c_2000_2004:inf}}, {{R6_M8_PRETEND_P1_E3c_2000_2004:sup}}] | {{R6_M8_PRETEND_P1_E3c_2000_2004_p_WCB}} | — |
+
+La tendencia previa negativa no es exclusiva del indicio desfavorable: la tasa de empleo total de los nativos (P1-H1) la muestra con la misma forma y un wild bootstrap que rechaza el cero en 1999-2004; en el paro (P1-H2) y en el empleo con estudios superiores (P1-E3c), los dos indicios favorables, no se distingue de cero. Controlar por el cambio observado de la población nacida fuera en 1999-2004 no mueve el coeficiente del instrumento: la prueba no separa una tendencia previa de un efecto temprano en ninguna de las dos direcciones. El placebo con los Censos de 1991 y 2001 es NO ESTIMABLE en esta ronda: esos censos no están en los datos descargados y su descarga no está en el registro de fuentes.
+
+**Control del ciclo de la construcción, mismas reglas para las cuatro hipótesis** (β en pp por pp; entre paréntesis el p de AKM0 sin ajustar):
+
+| Hipótesis | Publicada | Con Δ construcción 1999-2004 | Con Δ y nivel de 1999 | Solo nivel de 1999 (anterior, no mediador) |
+|---|---|---|---|---|
+| P1-H1 empleo | {{F5_P1_H1_beta}} | {{R6_M8_CICLO_P1_H1_DCONS}} ({{R6_M8_CICLO_P1_H1_DCONS_p}}) | {{R6_M8_CICLO_P1_H1_DCONS_NIVEL}} ({{R6_M8_CICLO_P1_H1_DCONS_NIVEL_p}}) | {{R6_M8_CICLO_P1_H1_NIVEL1999}} ({{R6_M8_CICLO_P1_H1_NIVEL1999_p}}) |
+| P1-H2 paro | {{F5_P1_H2_beta}} | {{R6_M8_CICLO_P1_H2_DCONS}} ({{R6_M8_CICLO_P1_H2_DCONS_p}}) | {{R6_M8_CICLO_P1_H2_DCONS_NIVEL}} ({{R6_M8_CICLO_P1_H2_DCONS_NIVEL_p}}) | {{R6_M8_CICLO_P1_H2_NIVEL1999}} ({{R6_M8_CICLO_P1_H2_NIVEL1999_p}}) |
+| P1-E3a empleo, estudios bajos | {{F5_P1_E3a_beta}} | {{R6_M8_CICLO_P1_E3a_DCONS}} ({{R6_M8_CICLO_P1_E3a_DCONS_p}}) | {{R6_M8_CICLO_P1_E3a_DCONS_NIVEL}} ({{R6_M8_CICLO_P1_E3a_DCONS_NIVEL_p}}) | {{R6_M8_CICLO_P1_E3a_NIVEL1999}} ({{R6_M8_CICLO_P1_E3a_NIVEL1999_p}}) |
+| P1-E3c empleo, estudios superiores | {{F5_P1_E3c_beta}} | {{R6_M8_CICLO_P1_E3c_DCONS}} ({{R6_M8_CICLO_P1_E3c_DCONS_p}}) | {{R6_M8_CICLO_P1_E3c_DCONS_NIVEL}} ({{R6_M8_CICLO_P1_E3c_DCONS_NIVEL_p}}) | {{R6_M8_CICLO_P1_E3c_NIVEL1999}} ({{R6_M8_CICLO_P1_E3c_NIVEL1999_p}}) |
+
+Los indicios favorables no se debilitan con el control (el de P1-H2 se hace algo mayor) y P1-H1 sigue próximo a cero. En P1-E3a, el control que A4.4 usó (Δ 1999-2004) es el que puede ser un mediador; con el nivel de 1999, que es anterior, la estimación apenas baja y el conjunto AKM0 sigue excluyendo el cero (conjuntos completos en output/r6/ciclo_construccion_p1.csv). **Con el mismo estándar, el «debilitamiento» del indicio desfavorable por el ciclo de la construcción depende del control que no es limpio, y las pruebas no debilitan ni refuerzan los indicios favorables.** Ninguna clasificación cambia: todo sigue en ASOCIACIÓN.
+
+### Anexo G. Quitar una comunidad autónoma (a posteriori)
+
+Especificación principal de cada pregunta excluyendo una comunidad autónoma cada vez (17 exclusiones; en P5, un país cada vez, 24). P1-E4 usa celdas nacionales sin dimensión geográfica: no aplica.
+
+| Pregunta | Principal | Mínimo y máximo al quitar una comunidad |
+|---|---|---|
+| P1-H1 empleo | {{F5V_SINCCAA_P1_H1}} | [{{F5V_SINCCAA_P1_H1:inf}}, {{F5V_SINCCAA_P1_H1:sup}}] |
+| P1-H2 paro | {{F5V_SINCCAA_P1_H2}} | [{{F5V_SINCCAA_P1_H2:inf}}, {{F5V_SINCCAA_P1_H2:sup}}] |
+| P1-E1 actividad | {{F5V_SINCCAA_P1_E1}} | [{{F5V_SINCCAA_P1_E1:inf}}, {{F5V_SINCCAA_P1_E1:sup}}] |
+| P1-E2 log ocupados | {{F5V_SINCCAA_P1_E2}} | [{{F5V_SINCCAA_P1_E2:inf}}, {{F5V_SINCCAA_P1_E2:sup}}] |
+| P1-E3a empleo, educación baja | {{F5V_SINCCAA_P1_E3a}} | [{{F5V_SINCCAA_P1_E3a:inf}}, {{F5V_SINCCAA_P1_E3a:sup}}] |
+| P1-E3b empleo, educación media | {{F5V_SINCCAA_P1_E3b}} | [{{F5V_SINCCAA_P1_E3b:inf}}, {{F5V_SINCCAA_P1_E3b:sup}}] |
+| P1-E3c empleo, educación alta | {{F5V_SINCCAA_P1_E3c}} | [{{F5V_SINCCAA_P1_E3c:inf}}, {{F5V_SINCCAA_P1_E3c:sup}}] |
+| P1-E6 población nativa | {{F5V_SINCCAA_P1_E6}} | [{{F5V_SINCCAA_P1_E6:inf}}, {{F5V_SINCCAA_P1_E6:sup}}] |
+| P2-E1 no manuales | {{F5V_SINCCAA_P2_E1}} | [{{F5V_SINCCAA_P2_E1:inf}}, {{F5V_SINCCAA_P2_E1:sup}}] |
+| P2-E2 alta cualificación | {{F5V_SINCCAA_P2_E2}} | [{{F5V_SINCCAA_P2_E2:inf}}, {{F5V_SINCCAA_P2_E2:sup}}] |
+| P3 alumnos por profesor (por pp) | {{F5V_SINCCAA_P3_educacion}} | [{{F5V_SINCCAA_P3_educacion:inf}}, {{F5V_SINCCAA_P3_educacion:sup}}] |
+| P5 Europa (quitar un país) | {{F5V_SINCCAA_P5}} | [{{F5V_SINCCAA_P5:inf}}, {{F5V_SINCCAA_P5:sup}}] |
+
+Cambian de signo al quitar alguna comunidad P1-H1 (4 de 17 exclusiones), P1-E2 (6), P1-E3b (4), P2-E1 (2), P1-E3c, P1-E6 y P3 (1 cada una); no cambian P1-H2, P1-E1, P1-E3a, P2-E2 ni P5. Mantener el signo no es significación: con AKM0, solo P1-E3a rechaza el cero sin ajustar en 11 de las 17 exclusiones, (p sin ajustar; recuentos en output/f5/x_verificacion_sin_ccaa.csv).
+
+## Bloque 4. Cuentas públicas y pensiones
+
+*Contabilidad fiscal estática y de ciclo vital con todas sus sensibilidades, prestaciones, dinastías y correcciones de la ronda 6; después, pensiones y demografía (sección 6 y anexo J) y la comparación con estimaciones externas (anexo H).*
+
+### Sección 3.5 Prestaciones
 
 Personas que perciben cada prestación o viven en un hogar que la percibe (ECV 2021-2025, rentas de 2020-2024):
 
@@ -267,7 +776,7 @@ Personas que perciben cada prestación o viven en un hogar que la percibe (ECV 2
 
 A igual edad, sexo, educación y región (C4), la diferencia en rentas mínimas de los nacidos fuera de la UE es de {{F3_PRE_BRECHA_perceptor_rentas_minimas_IMV_Resto_del_mundo_completo}} pp, y en jubilación de {{F3_PRE_BRECHA_perceptor_jubilacion_Resto_del_mundo_completo}} pp. Rentas mínimas, IMV y ayudas a la vivienda son el {{F6_PREST_NO_CONTRIB_CUOTA}} % de las prestaciones monetarias. Errores agrupados por hogar y año (la ECV pública no trae estratos ni conglomerados). Los registros administrativos (SEPE, IMV, pensionistas) solo distinguen nacionalidad; el contraste con ellos no se ha hecho y queda como mejora futura (docs/fuentes/admin.md; hecho a posteriori: véase A3.3, nota de la ronda 7). Las prestaciones del hogar se atribuyen a cada miembro, así que las tasas miden personas que viven en hogares perceptores, no hogares. Esta comparación da el nivel bruto (tabla) y el completo, no el de edad y sexo (forma, ronda 7).
 
-## 4. Contabilidad fiscal estática y de ciclo vital
+### Sección 4. Contabilidad fiscal estática y de ciclo vital
 
 **Método.** Se sigue la OCDE (2021; referencia NO VERIFICADA por discrepancia de autor en Crossref) adaptada a datos públicos. Los ingresos y los gastos de las administraciones de 2024 se reparten entre las personas de la ECV 2025:
 - impuestos sobre la renta, cotizaciones y prestaciones, observados en la encuesta y calibrados a las cuentas;
@@ -494,474 +1003,6 @@ Lectura, en los dos sentidos. Solo tres comparaciones tienen signo en todos los 
 
 ![Gráfico 3](figuras/fig3_fiscal_intervalos.png)
 
-## 5. Impacto sobre la población local
-
-**Diseño fijado en el plan de análisis interno** (docs/preregistro.md y su adenda, fijados en el commit c247555, que está en el historial remoto antes de cualquier estimación; lo fijó y lo custodia el mismo equipo, sin sello de tiempo externo; anexo F):
-- shift-share de Card por provincia, con cuotas de 1998 de los nacidos fuera con nacionalidad extranjera y shocks nacionales por país de nacimiento;
-- 50 provincias y tres periodos apilados (2005-2009, 2009-2015, 2015-2022), con controles de periodo, suma de cuotas, paro inicial, construcción y Bartik sectorial;
-- inferencia AKM0 agrupada por origen, validada por Monte Carlo;
-- ajuste dinámico de Jaeger, Ruist y Stuhler; pretendencia con la afiliación de 1999-2001; permutaciones; exclusión de los orígenes con mayor peso de Rotemberg; sensibilidad por nacionalidad; multiverso de 32 especificaciones por hipótesis, más 6 variantes de sensibilidad y las 2 lecturas alternativas del control de cuotas.
-
-**Corrección de un error que cambió los signos.** En la revisión de este documento se detectó que el control de cuotas incompletas del shift-share (la suma de las exposiciones del instrumento, por periodo) estaba mal construido en el código: no se dividía por la población inicial, como sí se hace en el instrumento. Con el control corregido, tal como lo define la adenda A1, cambian los signos de las dos confirmatorias y el diagnóstico de primera etapa al nivel del shock pasa a superar 10 (anexo A); el F efectivo de la tabla siguiente es, en cambio, mayor con el control erróneo. Las cifras que siguen son las corregidas y la corrección se documenta en docs/desviaciones.md (13). La corrección se hizo después de ver resultados y el texto del plan de análisis interno admite dos lecturas: la adenda A1, que prevalece, define la exposición como cuota de la provincia / población inicial con shocks en niveles (variante «bhj», la principal); el texto original habla de «cuota de nacidos fuera en 1998», que corresponde a escribir los shocks como tasas de crecimiento («cuota_1998», con la población de 2002, primer año de la ECP). Se publican las tres con el mismo rango:
-
-| Control de cuotas incompletas | F efectivo (Montiel Olea-Pflueger) | P1-H1 (empleo) | P1-H2 (paro) | P1-E3a (empleo, educación baja) |
-|---|---|---|---|---|
-| bhj (principal, adenda A1) | {{F5V_FMOP_CTRL_BHJ}} | {{F5_P1_H1_beta}} | {{F5_P1_H2_beta}} | {{F5_P1_E3a_beta}} |
-| original (con el error) | {{F5V_FMOP_CTRL_ORIGINAL}} | {{F5_P1_H1_CTRL_ORIGINAL}} | {{F5_P1_H2_CTRL_ORIGINAL}} | {{F5_P1_E3a_CTRL_ORIGINAL}} |
-| cuota_1998 (lectura literal) | {{F5V_FMOP_CTRL_CUOTA_1998}} | {{F5_P1_H1_CTRL_CUOTA_1998}} | {{F5_P1_H2_CTRL_CUOTA_1998}} | {{F5_P1_E3a_CTRL_CUOTA_1998}} |
-
-De las tres, la principal es la menos desfavorable para el empleo y el paro de los nativos y la menos negativa en P1-E3a; el signo positivo de P1-H1 solo aparece con ella. Ninguna de las tres rechaza el cero en las confirmatorias.
-
-**Primera etapa.** El F efectivo de Montiel Olea y Pflueger, que con un solo instrumento coincide con el F de Wald de la primera etapa agrupado por provincia, es {{F5V_FMOP_P1_H1}}; su valor crítico para un sesgo del 10 % del peor caso al 5 % es {{F5V_MOP_CRIT_10}} y no se supera: la primera etapa no es fuerte. El plan exigía además un segundo diagnóstico, el F al nivel del shock, que también supera 10; su definición y su valor están en el anexo A. Aun así, los conjuntos AKM0 no están acotados: en ocho de las diez hipótesis de P1 y P2 son la recta real entera; en P1-E1 excluyen un tramo positivo que no contiene el cero; en P1-E3a el conjunto es (−∞, {{F5_P1_E3a_beta:sup}}]. Con estos datos, ninguna hipótesis cumple la condición de IDENTIFICADO (conjunto acotado y convexo).
-
-**Qué se puede descartar (a posteriori; output/f5/x_verificacion_emd.csv).** El efecto mínimo detectable es 2,8 veces el error típico de la inferencia de cada pregunta (BHJ al nivel del shock en P1 y P2; agrupado por comunidad, por país o por celda en P3, P5 y P1-E4); con pocos grupos y primera etapa débil la potencia real es menor (docs/montecarlo.md), así que es una cota inferior de lo detectable. Los intervalos de Anderson-Rubin son robustos a un instrumento débil, pero se agrupan por provincia, comunidad o país. AKM0 es, en la práctica, el contraste de tipo Anderson-Rubin al nivel del shock: impone cada valor de β en y − βx y calcula la varianza con los residuos de los orígenes. Los errores típicos al nivel del shock (BHJ) y agrupados por provincia son parecidos (en P1-H1, 0,41 al nivel del shock y 0,42 agrupado por provincia; en P1-E1, P1-E2, P1-E6 y P2-E2 el del shock es incluso mayor; output/f5/x_verificacion_emd.csv), así que la falta de acotación de AKM0 no viene de un error típico mayor, sino de cómo se comporta el estadístico con la nula impuesta: cuando |β| crece, tiende a un estadístico de primera etapa al nivel del shock calculado con la varianza bajo π = 0 (sin primera etapa), y ese límite no supera el valor crítico de 3,84 (por eso el conjunto no tiene cota). No contradice el F al nivel del shock del anexo A, que usa la varianza sin imponer π = 0. La inferencia agrupada por provincia tiende a rechazar de más en diseños shift-share (Adão, Kolesár y Morales, 2019): sus intervalos son optimistas y lo que dejan fuera se lee como «quedaría fuera con inferencia agrupada», no como descartado.
-
-| Hipótesis | Resultado | β | Efecto mínimo detectable (80 %, 5 %) | Anderson-Rubin 95 % | F efectivo (MOP) | Conjunto AKM0 |
-|---|---|---|---|---|---|---|
-| P1-H1 | tasa de empleo (pp por pp) | {{F5V_AR_P1_H1}} | {{F5V_EMD_P1_H1}} | [{{F5V_AR_P1_H1:inf}}, {{F5V_AR_P1_H1:sup}}] | {{F5V_FMOP_P1_H1}} | no acotado |
-| P1-H2 | tasa de paro (pp por pp) | {{F5V_AR_P1_H2}} | {{F5V_EMD_P1_H2}} | [{{F5V_AR_P1_H2:inf}}, {{F5V_AR_P1_H2:sup}}] | {{F5V_FMOP_P1_H2}} | no acotado |
-| P1-E1 | tasa de actividad (pp por pp) | {{F5V_AR_P1_E1}} | {{F5V_EMD_P1_E1}} | [{{F5V_AR_P1_E1:inf}}, {{F5V_AR_P1_E1:sup}}] | {{F5V_FMOP_P1_E1}} | no acotado |
-| P1-E2 | log de ocupados (log por pp) | {{F5V_AR_P1_E2}} | {{F5V_EMD_P1_E2}} | [{{F5V_AR_P1_E2:inf}}, {{F5V_AR_P1_E2:sup}}] | {{F5V_FMOP_P1_E2}} | no acotado |
-| P1-E3a | empleo, educación baja (pp por pp) | {{F5V_AR_P1_E3a}} | {{F5V_EMD_P1_E3a}} | [{{F5V_AR_P1_E3a:inf}}, {{F5V_AR_P1_E3a:sup}}] | {{F5V_FMOP_P1_E3a}} | no acotado |
-| P1-E3b | empleo, educación media (pp por pp) | {{F5V_AR_P1_E3b}} | {{F5V_EMD_P1_E3b}} | [{{F5V_AR_P1_E3b:inf}}, {{F5V_AR_P1_E3b:sup}}] | {{F5V_FMOP_P1_E3b}} | no acotado |
-| P1-E3c | empleo, educación alta (pp por pp) | {{F5V_AR_P1_E3c}} | {{F5V_EMD_P1_E3c}} | [{{F5V_AR_P1_E3c:inf}}, {{F5V_AR_P1_E3c:sup}}] | {{F5V_FMOP_P1_E3c}} | no acotado |
-| P1-E6 | log de población nativa (log por pp) | {{F5V_AR_P1_E6}} | {{F5V_EMD_P1_E6}} | [{{F5V_AR_P1_E6:inf}}, {{F5V_AR_P1_E6:sup}}] | {{F5V_FMOP_P1_E6}} | no acotado |
-| P2-E1 | cuota no manual (pp por pp) | {{F5V_AR_P2_E1}} | {{F5V_EMD_P2_E1}} | [{{F5V_AR_P2_E1:inf}}, {{F5V_AR_P2_E1:sup}}] | {{F5V_FMOP_P2_E1}} | no acotado |
-| P2-E2 | cuota alta cualificación (pp por pp) | {{F5V_AR_P2_E2}} | {{F5V_EMD_P2_E2}} | [{{F5V_AR_P2_E2:inf}}, {{F5V_AR_P2_E2:sup}}] | {{F5V_FMOP_P2_E2}} | no acotado |
-| P3-educacion | alumnos por profesor (17 CCAA) (por pp) | {{F5V_AR_P3_educacion}} | {{F5V_EMD_P3_educacion}} | [{{F5V_AR_P3_educacion:inf}}, {{F5V_AR_P3_educacion:sup}}] | {{F5V_FMOP_P3_educacion}} | — |
-| P5 | empleo de los nativos, NUTS2 UE-27 (pp por pp) | {{F5V_AR_P5:d3}} | {{F5V_EMD_P5}} | [{{F5V_AR_P5:inf}}, {{F5V_AR_P5:sup}}] | {{F5V_FMOP_P5}} | — |
-| P1-E4 | log salario por hora, celdas (Borjas) | {{F5_P1_E4_beta}} | {{F5V_EMD_P1_E4}} | no aplica (sin instrumento; MCO [{{F5_P1_E4_beta:inf}}, {{F5_P1_E4_beta:sup}}]) | — | — |
-
-Lectura, con la misma regla para todas las filas de la tabla: **con la inferencia al nivel del shock (AKM0) no se descarta ningún efecto en P1 y P2.** Con la inferencia agrupada (Anderson-Rubin), quedarían fuera los valores fuera de cada intervalo y no se pueden descartar los de dentro; ningún intervalo excluye el cero. Por ejemplo, en la tasa de empleo de los nativos (P1-H1) no se pueden descartar valores entre {{F5V_AR_P1_H1:inf}} y {{F5V_AR_P1_H1:sup}} puntos por punto; en el paro (P1-H2), entre {{F5V_AR_P1_H2:inf}} y {{F5V_AR_P1_H2:sup}} (un aumento del paro de más de {{F5V_AR_P1_H2:sup}} quedaría fuera); en la actividad (P1-E1), entre {{F5V_AR_P1_E1:inf}} y {{F5V_AR_P1_E1:sup}}, con el extremo superior casi en cero (señal desfavorable); en el empleo de los nativos con educación baja (P1-E3a), entre {{F5V_AR_P1_E3a:inf}} y {{F5V_AR_P1_E3a:sup}} (aquí las dos inferencias discrepan: el intervalo agrupado contiene el cero y el conjunto AKM0, (−∞, {{F5_P1_E3a_beta:sup}}], lo excluye sin ajustar; tras la corrección BH no se rechaza); con educación alta (P1-E3c), entre {{F5V_AR_P1_E3c:inf}} y {{F5V_AR_P1_E3c:sup}} (señal favorable); en P1-E4, el salario, entre {{F5_P1_E4_beta:inf}} y {{F5_P1_E4_beta:sup}} en log por unidad de cuota (intervalo MCO); en P3, la ratio de alumnos por profesor, entre {{F5V_AR_P3_educacion:inf}} y {{F5V_AR_P3_educacion:sup}} por punto (P3 es la única con F efectivo por encima del valor crítico); en P5, entre {{F5V_AR_P5:inf}} y {{F5V_AR_P5:sup}}. Los efectos mínimos detectables con el error típico implícito de AKM0 (con la nula β = 0 impuesta; aproximación local, porque el conjunto AKM0 no está acotado) son parecidos o mayores: P1-H1 {{F5V_EMD_AKM0_P1_H1}}, P1-H2 {{F5V_EMD_AKM0_P1_H2}}, P1-E3a {{F5V_EMD_AKM0_P1_E3a}} (todos en output/f5/x_verificacion_emd.csv).
-
-**Curva de especificaciones con las tres lecturas del control de cuotas** (a posteriori; 32 especificaciones con cada lectura, que combinan año base, solo nacionalidad extranjera, pesos, controles y muestra; es una rejilla distinta de la del multiverso fijado de antemano, que varía también el diseño, el suelo, la UE-14, el tratamiento y el instrumento sin la propia provincia, por lo que sus recuentos no coinciden; mediana [mínimo, máximo] de β; recuentos de signo y de rechazos en output/f5/x_verificacion_curva.csv):
-
-| Hipótesis | bhj (principal) | original (con el error) | cuota_1998 (lectura literal) |
-|---|---|---|---|
-| P1-H1 | {{F5V_CURVA_P1_H1_BHJ}} [{{F5V_CURVA_P1_H1_BHJ:inf}}, {{F5V_CURVA_P1_H1_BHJ:sup}}] | {{F5V_CURVA_P1_H1_ORIGINAL}} [{{F5V_CURVA_P1_H1_ORIGINAL:inf}}, {{F5V_CURVA_P1_H1_ORIGINAL:sup}}] | {{F5V_CURVA_P1_H1_CUOTA_1998}} [{{F5V_CURVA_P1_H1_CUOTA_1998:inf}}, {{F5V_CURVA_P1_H1_CUOTA_1998:sup}}] |
-| P1-H2 | {{F5V_CURVA_P1_H2_BHJ}} [{{F5V_CURVA_P1_H2_BHJ:inf}}, {{F5V_CURVA_P1_H2_BHJ:sup}}] | {{F5V_CURVA_P1_H2_ORIGINAL}} [{{F5V_CURVA_P1_H2_ORIGINAL:inf}}, {{F5V_CURVA_P1_H2_ORIGINAL:sup}}] | {{F5V_CURVA_P1_H2_CUOTA_1998}} [{{F5V_CURVA_P1_H2_CUOTA_1998:inf}}, {{F5V_CURVA_P1_H2_CUOTA_1998:sup}}] |
-| P1-E3a | {{F5V_CURVA_P1_E3a_BHJ}} [{{F5V_CURVA_P1_E3a_BHJ:inf}}, {{F5V_CURVA_P1_E3a_BHJ:sup}}] | {{F5V_CURVA_P1_E3a_ORIGINAL}} [{{F5V_CURVA_P1_E3a_ORIGINAL:inf}}, {{F5V_CURVA_P1_E3a_ORIGINAL:sup}}] | {{F5V_CURVA_P1_E3a_CUOTA_1998}} [{{F5V_CURVA_P1_E3a_CUOTA_1998:inf}}, {{F5V_CURVA_P1_E3a_CUOTA_1998:sup}}] |
-
-Con la lectura principal, P1-H1 y P1-H2 cambian de signo dentro del multiverso; con las otras dos, P1-H1 es negativa en casi todas las especificaciones. P1-E3a es negativa en las tres lecturas salvo en dos especificaciones de la principal. Ninguna lectura da un rechazo de P1-H1 en el multiverso; P1-H2 rechaza en 2 especificaciones con la lectura original (más paro), y P1-E3a rechaza sin ajustar en 11, 20 y 13 de las 32 con las lecturas principal, original y literal (todas negativas; recuentos de output/f5/x_verificacion_curva.csv).
-
-**Resultados (estimación puntual de MC2E; clasificación según las reglas fijadas de antemano):**
-
-| Pregunta | Resultado de los nacidos en España | Estimación | p (Holm o BH) | Clasificación |
-|---|---|---|---|---|
-| P1-H1 | tasa de empleo (pp por pp) | {{F5_P1_H1_beta}} | {{F5_P1_H1_p}} | ASOCIACIÓN |
-| P1-H2 | tasa de paro (pp por pp) | {{F5_P1_H2_beta}} | {{F5_P1_H2_p}} | ASOCIACIÓN |
-| P1-E1 | tasa de actividad (pp por pp) | {{F5_P1_E1_beta}} | {{F5_P1_E1_p}} | ASOCIACIÓN |
-| P1-E2 | log de ocupados (log por pp) | {{F5_P1_E2_beta}} | {{F5_P1_E2_p}} | ASOCIACIÓN |
-| P1-E3a | tasa de empleo, educación baja (pp por pp) | {{F5_P1_E3a_beta}} | {{F5_P1_E3a_p}} | ASOCIACIÓN |
-| P1-E3b | tasa de empleo, educación media (pp por pp) | {{F5_P1_E3b_beta}} | {{F5_P1_E3b_p}} | ASOCIACIÓN |
-| P1-E3c | tasa de empleo, educación alta (pp por pp) | {{F5_P1_E3c_beta}} | {{F5_P1_E3c_p}} | ASOCIACIÓN |
-| P1-E4 | log salario por hora de los españoles, celdas educación × edad (Borjas) | {{F5_P1_E4_beta}} [{{F5_P1_E4_beta:inf}}, {{F5_P1_E4_beta:sup}}] | wild bootstrap | ASOCIACIÓN (techo) |
-| P1-E5 | salarios provinciales | — | — | NO ESTIMABLE (AEAT no accesible) |
-| P1-E6 | log de la población nacida en España de 15-64 (log por pp) | {{F5_P1_E6_beta}} | {{F5_P1_E6_p}} | ASOCIACIÓN |
-| P2-E1 | cuota en ocupaciones no manuales | {{F5_P2_E1_beta}} | {{F5_P2_E1_p}} | ASOCIACIÓN |
-| P2-E2 | cuota en ocupaciones de alta cualificación | {{F5_P2_E2_beta}} | {{F5_P2_E2_p}} | ASOCIACIÓN |
-| P3 | alumnos por profesor en la enseñanza pública (por pp, 17 CCAA) | {{F5_P3_EDUC_beta}} [{{F5_P3_EDUC_beta:inf}}, {{F5_P3_EDUC_beta:sup}}] | wild bootstrap | ASOCIACIÓN (techo) |
-| P3 | listas de espera quirúrgicas | — | — | NO ESTIMABLE (solo PDF) |
-| P4 | vivienda | — | — | no se duplica (Econometr-a) |
-| P5 | tasa de empleo 20-64 de los nativos, NUTS2 de la UE-27 (pp por pp) | {{F5_P5_beta:d3}} [{{F5_P5_beta:inf}}, {{F5_P5_beta:sup}}] | wild bootstrap | ASOCIACIÓN |
-
-«ASOCIACIÓN (techo)» indica que el plan de análisis interno fijó ASOCIACIÓN como clasificación máxima posible de esa pregunta, porque su diseño no tiene instrumento (forma, ronda 7). Los intervalos de P1-E4, P3 y P5 son orientativos (errores agrupados con pocos grupos); su inferencia es el wild bootstrap, que no rechaza el cero en ninguno. P1-E4 (15 celdas) y la heterogeneidad de P5 (de 3 a 9 países por grupo) quedan fuera de lo validado por Monte Carlo para el wild bootstrap, y sus p son poco informativos.
-
-**Todas las señales, con el mismo formato para lo favorable y lo desfavorable** (p de permutación recentrado; wild bootstrap de la forma reducida por comunidad; variante por nacionalidad con la envolvente de su conjunto AKM0; especificaciones del multiverso, de 32, con β negativo y que rechazan el cero sin ajustar):
-
-| Hipótesis | β | permutación | wild bootstrap | nacionalidad | multiverso β < 0 | rechazan |
-|---|---|---|---|---|---|---|
-| P1-H1 empleo | {{F5_P1_H1_beta}} | {{F5_P1_H1_PERMR_p}} | {{F5_P1_H1_WCBT_p}} | {{F5_P1_H1_NACT}} [{{F5_P1_H1_NACT:inf}}, {{F5_P1_H1_NACT:sup}}] | {{F5_P1_H1_MNEG}} | {{F5_P1_H1_MREJ}} |
-| P1-H2 paro | {{F5_P1_H2_beta}} | {{F5_P1_H2_PERMR_p}} | {{F5_P1_H2_WCBT_p}} | {{F5_P1_H2_NACT}} [{{F5_P1_H2_NACT:inf}}, {{F5_P1_H2_NACT:sup}}] | {{F5_P1_H2_MNEG}} | {{F5_P1_H2_MREJ}} |
-| P1-E1 actividad | {{F5_P1_E1_beta}} | {{F5_P1_E1_PERMR_p}} | {{F5_P1_E1_WCBT_p}} | {{F5_P1_E1_NACT}} [{{F5_P1_E1_NACT:inf}}, {{F5_P1_E1_NACT:sup}}] | {{F5_P1_E1_MNEG}} | {{F5_P1_E1_MREJ}} |
-| P1-E2 log ocupados | {{F5_P1_E2_beta}} | {{F5_P1_E2_PERMR_p}} | {{F5_P1_E2_WCBT_p}} | {{F5_P1_E2_NACT}} [{{F5_P1_E2_NACT:inf}}, {{F5_P1_E2_NACT:sup}}] | {{F5_P1_E2_MNEG}} | {{F5_P1_E2_MREJ}} |
-| P1-E3a empleo, educación baja | {{F5_P1_E3a_beta}} | {{F5_P1_E3a_PERMR_p}} | {{F5_P1_E3a_WCBT_p}} | {{F5_P1_E3a_NACT}} [{{F5_P1_E3a_NACT:inf}}, {{F5_P1_E3a_NACT:sup}}] | {{F5_P1_E3a_MNEG}} | {{F5_P1_E3a_MREJ}} |
-| P1-E3b empleo, educación media | {{F5_P1_E3b_beta}} | {{F5_P1_E3b_PERMR_p}} | {{F5_P1_E3b_WCBT_p}} | {{F5_P1_E3b_NACT}} [{{F5_P1_E3b_NACT:inf}}, {{F5_P1_E3b_NACT:sup}}] | {{F5_P1_E3b_MNEG}} | {{F5_P1_E3b_MREJ}} |
-| P1-E3c empleo, educación alta | {{F5_P1_E3c_beta}} | {{F5_P1_E3c_PERMR_p}} | {{F5_P1_E3c_WCBT_p}} | {{F5_P1_E3c_NACT}} [{{F5_P1_E3c_NACT:inf}}, {{F5_P1_E3c_NACT:sup}}] | {{F5_P1_E3c_MNEG}} | {{F5_P1_E3c_MREJ}} |
-| P1-E6 población nativa | {{F5_P1_E6_beta}} | {{F5_P1_E6_PERMR_p}} | {{F5_P1_E6_WCBT_p}} | {{F5_P1_E6_NACT}} [{{F5_P1_E6_NACT:inf}}, {{F5_P1_E6_NACT:sup}}] | {{F5_P1_E6_MNEG}} | {{F5_P1_E6_MREJ}} |
-| P2-E1 no manuales | {{F5_P2_E1_beta}} | {{F5_P2_E1_PERMR_p}} | {{F5_P2_E1_WCBT_p}} | {{F5_P2_E1_NACT}} [{{F5_P2_E1_NACT:inf}}, {{F5_P2_E1_NACT:sup}}] | {{F5_P2_E1_MNEG}} | {{F5_P2_E1_MREJ}} |
-| P2-E2 alta cualificación | {{F5_P2_E2_beta}} | {{F5_P2_E2_PERMR_p}} | {{F5_P2_E2_WCBT_p}} | {{F5_P2_E2_NACT}} [{{F5_P2_E2_NACT:inf}}, {{F5_P2_E2_NACT:sup}}] | {{F5_P2_E2_MNEG}} | {{F5_P2_E2_MREJ}} |
-
-Tres hipótesis tienen un t fuera del 95 % central de las permutaciones: P1-E3a (desfavorable), P1-H2 (menos paro, favorable) y P1-E3c (más empleo de los nativos con educación alta, favorable). Ninguna supera la corrección por multiplicidad ni el wild bootstrap. No tienen el mismo respaldo: en P1-E3a la variante por nacionalidad está acotada y es negativa, las {{F5_P1_E3a_MNEG}} especificaciones del multiverso tienen el mismo signo ({{F5_P1_E3a_MREJN}} rechazan el cero, todas negativas) y el jackknife por comunidad no cambia el signo (tampoco el de P1-H2); en P1-H2 la variante por nacionalidad tiene el signo contrario ({{F5_P1_H2_NACT}}), solo {{F5_P1_H2_MNEG}} de 32 especificaciones tienen el signo favorable y las que rechazan el cero ({{F5_P1_H2_MREJP}}) son de signo positivo (más paro); en P1-E3c, {{F5_P1_E3c_MNEG}} de 32 especificaciones tienen signo negativo y las {{F5_P1_E3c_MREJN}} que rechazan son negativas. En P1-H1, las {{F5_P1_H1_MREJN}} que rechazan son negativas. El signo favorable de P1-H1, P1-H2 y P1-E3c aparece sobre todo en las especificaciones ponderadas y apiladas. P1-E1 (actividad) tiene {{F5_P1_E1_MNEG}} de 32 especificaciones con β negativo y permutación p = {{F5_P1_E1_PERMR_p}}. Excluyendo cada comunidad, P1-H1 va de {{F5X_JK_P1_H1:inf}} a {{F5X_JK_P1_H1:sup}}, P1-H2 de {{F5X_JK_P1_H2:inf}} a {{F5X_JK_P1_H2:sup}} y P1-E3c de {{F5X_JK_P1_E3c:inf}} a {{F5X_JK_P1_E3c:sup}} (todas las preguntas de la fase 5 en el anexo G). Con 17 grupos, la potencia del wild bootstrap frente a β = 0,5 es baja en el Monte Carlo (docs/montecarlo.md), así que no rechazar con él informa poco en cualquier dirección. El wild bootstrap con 17 comunidades tiene una condición en el Monte Carlo: una comunidad concentra el {{F5_P1_APALANC_MAX}} % de la variación del instrumento, lo que con grupos asimétricos lo hace sobre-rechazar; sus p no favorecen el rechazo, pero tampoco son plenamente fiables. Los pesos de Rotemberg más altos son Rumanía en el periodo A ({{F5_P1_ROT_1}}), Venezuela en C ({{F5_P1_ROT_2}}), Marruecos en A ({{F5_P1_ROT_3}}) y en C ({{F5_P1_ROT_4}}) y el Reino Unido en A ({{F5_P1_ROT_5}}, negativo); el peso negativo es el {{F5_P1_ROT_NEG}} % del peso absoluto de los 15 mayores.
-
-**Lectura.** Ninguna hipótesis rechaza el cero con la corrección por multiplicidad fijada de antemano. Las dos confirmatorias tienen signos opuestos a los de la versión con el error y no son significativas: la tasa de empleo, {{F5_P1_H1_beta}} (p de Holm = {{F5_P1_H1_p}}), y la tasa de paro, {{F5_P1_H2_beta}} (p de Holm = {{F5_P1_H2_p}}). El wild bootstrap de la forma reducida por comunidad autónoma, fijado de antemano como control de dependencia espacial, tampoco rechaza (p = {{F5_P1_H1_WCB_p}} y {{F5_P1_H2_WCB_p}}). En la variante por nacionalidad, cuyos conjuntos sí están acotados (primera etapa en el anexo A), la tasa de empleo da {{F5_P1_H1_NACIONALIDAD}} [{{F5_P1_H1_NACIONALIDAD:inf}}, {{F5_P1_H1_NACIONALIDAD:sup}}] y la de paro {{F5_P1_H2_NACIONALIDAD}} [{{F5_P1_H2_NACIONALIDAD:inf}}, {{F5_P1_H2_NACIONALIDAD:sup}}]: no se detecta efecto, y esa variante es compatible con efectos de entre {{F5_P1_H1_NACIONALIDAD:inf}} y {{F5_P1_H1_NACIONALIDAD:sup}} puntos por punto en el empleo y de entre {{F5_P1_H2_NACIONALIDAD:inf}} y {{F5_P1_H2_NACIONALIDAD:sup}} en el paro. Esa variante usa como tratamiento la población de nacionalidad extranjera de todas las edades (padrón), por lo que su escala no es exactamente la de la principal.
-
-**P1-E3a: un indicio desfavorable, no un resultado.** La tasa de empleo de los nacidos en España con educación baja da {{F5_P1_E3a_beta}} puntos por punto. Con el p sin ajustar de AKM0 rechazaría el cero al 5 %, pero no tras la corrección BH fijada de antemano entre las seis exploratorias de P1 (p = {{F5_P1_E3a_p}}), ni con el wild bootstrap por comunidad (p = {{F5_P1_E3a_WCB_p}}). Señales que apuntan en la misma dirección, todas sin valor confirmatorio:
-- el t de la especificación principal ({{F5_P1_E3a_T}}) cae fuera del 95 % central de las 500 permutaciones de los shocks ([{{F5_P1_E3a_PERM_MED:inf}}, {{F5_P1_E3a_PERM_MED:sup}}]; p recentrado = {{F5_P1_E3a_PERM_p}});
-- en la variante por nacionalidad el conjunto está acotado y es negativo: {{F5_P1_E3a_NACIONALIDAD}} [{{F5_P1_E3a_NACIONALIDAD:inf}}, {{F5_P1_E3a_NACIONALIDAD:sup}}];
-- las {{F5_P1_E3a_MULT_NEG}} especificaciones del multiverso tienen β negativo (mediana {{F5_P1_E3a_MULT_MED}}); {{F5_P1_E3a_MULT_RECHAZA}} rechazan el cero sin ajustar, pero comparten datos y cuotas, así que no son pruebas independientes;
-- excluyendo cada comunidad autónoma por turno (exploratorio, a posteriori), β va de {{F5X_JK_P1_E3a:inf}} a {{F5X_JK_P1_E3a:sup}};
-- con la representación del instrumento en tasas de crecimiento (exploratoria, a posteriori; primera etapa en el anexo A), el conjunto AKM0 está acotado y es negativo: {{F5X_CREC_E3a}} [{{F5X_CREC_E3a:inf}}, {{F5X_CREC_E3a:sup}}]. En esa representación P1-H1 da {{F5X_CREC_H1}} y P1-H2 {{F5X_CREC_H2}}, sin rechazar el cero. La representación fijada de antemano es la de niveles, y esta variante no puede cambiar ninguna clasificación.
-En sentido contrario, cuatro indicios exploratorios (C4) lo debilitan (rótulo corregido a posteriori, ronda 6): (i) buena parte es composición por edad dentro del grupo: la proporción de jóvenes de 16-24 años entre los nativos con estudios bajos sube con el instrumento ({{F5X_E3a_CUOTA1624}}, p sin ajustar = {{F5X_E3a_CUOTA1624_p}}); con la tasa estandarizada por edad la estimación baja a {{F5X_E3a_ESTEDAD}} (p = {{F5X_E3a_ESTEDAD_p}}) y las señales de apoyo desaparecen: la variante por nacionalidad da {{F5X_E3a_ESTEDAD_NAC}} [{{F5X_E3a_ESTEDAD_NAC:inf}}, {{F5X_E3a_ESTEDAD_NAC:sup}}], la permutación p = {{F5X_E3a_ESTEDAD_PERM_p}} y el wild bootstrap p = {{F5X_E3a_ESTEDAD_WCB_p}} (sin la segunda generación identificable, en cambio, sigue rechazando sin ajustar, con un conjunto no convexo); con 25-64 años es {{F5X_E3a_2564}} (p = {{F5X_E3a_2564_p}}) y sin la segunda generación identificable, {{F5X_E3a_SINSG}}; (ii) depende mucho de una comunidad: sin la Comunitat Valenciana es {{F5X_JK_E3a_MAX}}, donde coinciden el ciclo de la construcción y las cuotas de rumanos y británicos; (iii) la exclusión de los tres orígenes de mayor peso de Rotemberg no es informativa (deja la primera etapa sin fuerza; anexo A); (iv) el conjunto AKM0 de la principal no tiene cota inferior y la pretendencia se contrasta con la afiliación total, no con la tasa de empleo de este grupo. Por la regla fijada de antemano queda en ASOCIACIÓN. Se trata con el mismo tono que los indicios favorables: es compatible con un efecto negativo moderado sobre los trabajadores nativos con estudios bajos, pero buena parte se explica por la composición por edad del grupo y se concentra en una comunidad, y no permite afirmarlo.
-
-**Lectura de P1-E3a (exploratorio, a posteriori; no cambia ninguna clasificación, docs/desviaciones.md, 12).**
-- *Magnitud frente a la literatura* (corregido en la revisión de cierre, a posteriori). Expresada como elasticidad de la tasa de empleo respecto a la cuota de nacidos fuera, con las medias de los años iniciales, P1-E3a equivale a {{F5X_E3a_ELAST}}. No hay una estimación española publicada y leída en la misma escala. El −0,17 de Carrasco, Jimeno y Ortega (versión de trabajo de 2004, tabla 6) es una elasticidad del empleo nativo del sector respecto a la ratio de permisos de trabajo sobre el empleo nativo, y no se puede comparar con P1-E3a; su estimación con los censos (tabla 7) es de unos −0,18 puntos de tasa de empleo nativa por punto de cuota de inmigrantes en el empleo, no significativa. González y Ortega (2011) estiman la absorción del empleo total, no la tasa de los nativos. La versión publicada de Carrasco, Jimeno y Ortega (2008) no se ha podido leer; las cifras son de la versión de trabajo (sin DOI). Dustmann, Schönberg y Stuhler (2016) advierten de que los efectos relativos por celdas no son comparables con los efectos totales por región.
-- *MCO.* Por MCO, con la misma especificación, la asociación es {{F5X_E3a_MCO}}. Con una primera etapa débil o moderada el MC2E tiende a sesgarse hacia el MCO; que el MC2E sea más negativo que el MCO indica que su magnitud no se explica por ese sesgo, aunque un MCO negativo es compatible con él.
-- *Empleo o población.* La estimación para el número de ocupados nativos con educación baja es negativa ({{F5X_E3a_OCU}} en log por punto, p sin ajustar = {{F5X_E3a_OCU_p}}) y también la de su población ({{F5X_E3a_POB}}, p = {{F5X_E3a_POB_p}}), y la de la población nativa con educación media o alta es positiva ({{F5X_E3a_POB_MA}}, p = {{F5X_E3a_POB_MA_p}}); ninguna es distinguible de cero. Una población menor sube la tasa, no la baja: la caída de la tasa es la diferencia entre las dos. Algo más de la mitad de la caída del número de ocupados se corresponde con una población del grupo más pequeña (salida geográfica, mejora educativa de los jóvenes o envejecimiento, que las encuestas transversales no distinguen), y la caída de la tasa queda íntegra después de descontarla. Ninguna de las tres estimaciones tiene un conjunto acotado, así que la descomposición es solo descriptiva.
-- *Agregación.* La educación baja pesa el {{F5X_PESO_BAJA}} % de los nativos de 16-64. En la variante por nacionalidad, la media ponderada de las estimaciones por nivel educativo (educación media {{F5X_E3b_NAC}}, alta {{F5X_E3c_NAC}}) es {{F5X_NAC_IMPLICITO}}, dentro del conjunto de la tasa total. La tasa total también cambia por la composición educativa (los pesos varían entre periodos), término que esta aritmética omite.
-
-**Multiverso y otras pruebas.** En el multiverso fijado de antemano (32 especificaciones por hipótesis, más 6 variantes de sensibilidad y 2 lecturas del control), P1-H1 tiene {{F5_P1_H1_MULT_NEG}} especificaciones con β negativo y mediana {{F5_P1_H1_MULT_MED}}; P1-H2, {{F5_P1_H2_MULT_NEG}} con β negativo y mediana {{F5_P1_H2_MULT_MED}}. Los valores extremos proceden de diferencias largas con primera etapa nula; en las especificaciones que superan el umbral de primera etapa del plan ({{F5_P1_H1_MULT_FUERTE_N}}; anexo A), las medianas son {{F5_P1_H1_MULT_FUERTE_MED}} (empleo) y {{F5_P1_H2_MULT_FUERTE_MED}} (paro). Con el control corregido, las permutaciones de los shocks se centran cerca de cero (mediana del t de P1-H1 = {{F5_P1_H1_PERM_MED}}). La pretendencia (afiliación 1999-2001) no es significativa (p = {{F5_P1_PRETEND_p}}), pero el instrumento del periodo previo está casi colineal con el del primer periodo (correlación {{F5_P1_PRETEND_CORR}}), lo que resta poder a esa prueba. En P5 ningún grupo institucional de países tiene un p del wild bootstrap por debajo de 0,3, y el anglosajón (un solo país) no es estimable. Con la potencia de este diseño, no detectar un efecto no equivale a ausencia de efecto (efectos mínimos detectables en esta sección). El detalle está en output/f5 (resultado.json por pregunta, con los conjuntos AKM0 como unión de intervalos, los pesos de Rotemberg, el multiverso y el jackknife).
-
-**Revisión.** El replicador ciego y el abogado del diablo solo actúan, según el plan de análisis interno, sobre lo que quede IDENTIFICADO o SUGESTIVO; no hay nada en esas categorías. Las desviaciones de implementación respecto al texto fijado de antemano se documentan en docs/desviaciones.md; ninguna cambia la clasificación.
-
-**Literatura verificada sobre España** (no es un resultado de M1): González y Ortega (2011) y el Banco de España (2026, Informe Anual 2025) no encuentran en general efectos negativos significativos sobre el empleo de los nativos; Carrasco, Jimeno y Ortega (2008) obtienen un efecto negativo cuando solo cuentan a los inmigrantes con permiso de trabajo.
-
-## 6. Pensiones y demografía
-
-Las pensiones de vejez y supervivencia suponen el {{F4_PEN_GASTO_PIB_2024}} % del PIB en 2024. Tasa de dependencia de mayores de EUROPOP2023 en 2050, por cada 100 personas de 20 a 64 años (gráfico 4):
-- variante base: {{F4_PEN_DEPENDENCIA_BSL_2050}};
-- sin migración: {{F4_PEN_DEPENDENCIA_NMIGR_2050}};
-- con un tercio más de migración: {{F4_PEN_DEPENDENCIA_HMIGR_2050}}.
-
-La regla mecánica de gasto en pensiones por escenarios, su comparación con el Ageing Report 2024 y la AIReF y su tratamiento están en el anexo J (a posteriori): como efecto de la inmigración, la pregunta es NO ESTIMABLE con datos públicos.
-
-![Gráfico 4](figuras/fig4_dependencia.png)
-
-## 7. Afirmaciones del debate y su veredicto
-
-Las fichas completas están en [afirmaciones.md](afirmaciones.md). Resumen:
-
-{{TABLA_AFIRMACIONES}}
-
-Criterio común: cuando la contabilidad apoya una parte de la afirmación pero su núcleo es contrafactual («quita», «la causa», «sin ellos», «pagan», «colapsan») o sobre preferencias («no quieren») y no está identificado, el veredicto es «no se puede saber», en los dos sentidos. «Engañosa» se reserva para afirmaciones cuya cantidad principal (en bruto con edades comparables o a igual edad y sexo) la contabilidad contradice; «se sostiene con matices», para las que la contabilidad apoya en la cantidad principal con excepciones. «Incorrecta» (usada en las Partes II a IV), para afirmaciones descriptivas que un dato oficial contradice en su sentido literal, sin parte cierta en la cantidad principal; cuando la contradicción vale solo en un ámbito, este se indica entre paréntesis.
-
-## 8. Limitaciones
-
-- La fase 5 no identifica efectos: los conjuntos de confianza AKM0 no están acotados y la primera etapa no supera el valor crítico de Montiel Olea y Pflueger (sección 5); los efectos mínimos detectables son mayores que los que suele estimar la literatura. Un error de código en el control de cuotas, corregido en la revisión, cambió los signos de las confirmatorias: la fragilidad de los signos es en sí un resultado.
-- La agrupación de origen está limitada por las fuentes: tres grupos en la ECV y Eurostat, y la EPA sin Magreb. Fuera de alcance con datos públicos: la contabilidad fiscal de los grupos dentro del «resto del mundo», el empleo con los ocho grupos y la contabilidad fiscal por provincia (la ECV solo publica la comunidad autónoma) y, en Europa, la contabilidad fiscal por país y NUTS2 (microdatos de la EU-SILC restringidos). La población por provincia y ocho grupos y el empleo por provincia y siete grupos sí se publican (secciones 3.1 y 3.2).
-- La ECV y la EPA públicas no traen el diseño muestral completo: los errores se agrupan por hogar (ECV), por celda (EPA) o por establecimiento (EES), y con ello los intervalos pueden ser algo estrechos.
-- Las encuestas de hogares cubren peor a los inmigrantes recién llegados y a los que están en situación irregular, y no incluyen hogares colectivos (residencias, centros de acogida). La dirección del sesgo en la contabilidad fiscal no es conocida.
-- La ENSE es de 2017 (a posteriori, A3.6 repite el uso sanitario con la EESE 2020; nota de la ronda 7).
-- La contabilidad fiscal depende de supuestos de imputación, que se muestran como intervalos. El ciclo vital, además, no incluye a los descendientes y aplica perfiles transversales de 2024 a vidas futuras.
-- La tasa de salida del ciclo vital incluye bajas por caducidad del padrón, que no siempre son salidas reales, y el perfil de riesgo por duración es un supuesto.
-- No hay salarios provinciales por nacionalidad: la estadística de la AEAT no fue accesible.
-- La ECV pondera unos {{F4_ECV_DEFICIT_ECP_FUERA}} millones de nacidos fuera menos que la ECP de 2025 (recién llegados, situación irregular, hogares colectivos); la clasificación «resto de la UE» de la ECV sigue la del INE en cada ola.
-- La regla mecánica de pensiones supone que el empleo, la cobertura y la pensión relativa de cada cohorte no cambian, es decir, que los nuevos residentes tienen el empleo medio; con la brecha de empleo a igual edad, la diferencia de {{F4_PEN_DIF_SIN_MIGRACION_2050}} puntos estaría sobrestimada (con empleo y salario relativos, {{F4_PEN_DIF_SIN_MIGRACION_KAPPA_2050:inf}}; anexo J).
-- «Positiva en las 64 combinaciones» se refiere a los supuestos; el error de muestreo solo se calcula para el principal y sin recalibrar.
-- La regla de tres niveles no está completa en todas las comparaciones: vivienda tiene el nivel bruto y el completo pero no el de edad y sexo, y la contabilidad fiscal tiene el bruto y el de edad y sexo pero no el completo. El nivel completo de la EPA mide la brecha de los nacidos fuera con 10 a 19 años de residencia.
-- El criterio para emitir veredictos sobre la cantidad literal de cada afirmación (matizada por los niveles ajustados) se fijó en la revisión, después de ver los datos.
-
-### Qué cambiaría con datos no públicos
-
-- **Muestra Continua de Vidas Laborales (MCVL).** Trayectorias individuales: convergencia salarial con los años de residencia, cotizaciones y pensiones futuras observadas, y retorno.
-- **Microdatos de investigación de la EU-LFS y la EU-SILC.** País de nacimiento detallado por NUTS2, réplica del método de la OCDE en Europa y un shift-share europeo con cuotas anteriores a la llegada.
-- **Datos administrativos de uso de servicios por origen** (historias clínicas, registros escolares, listas de espera por paciente). Congestión local y gasto en especie observado.
-- **Paneles fiscales del IEF.** IRPF observado por origen.
-
-## Anexos
-
-- **A. Métodos:** docs/preregistro.md, docs/preregistro_adenda.md, src/m1/econ.py. **Los dos diagnósticos de primera etapa** (aclaración de la revisión de cierre, a posteriori). (1) F efectivo de Montiel Olea y Pflueger: F de Wald de la primera etapa de MC2E por provincia (x sobre z y los controles, ponderada, errores agrupados por provincia; econ.f_efectivo); con un instrumento coincide con el F efectivo; {{F5V_FMOP_P1_H1}} en la principal, con valor crítico {{F5V_MOP_CRIT_10}}; es el que se usa en el texto. (2) F al nivel del shock (BHJ): regresión, al nivel de los orígenes, de la exposición agregada x̄_o sobre el shock g_o, ponderada por la exposición total s_o, con error robusto (econ.bhj); {{F5_P1_F_SHOCK}} en la principal. Es el pertinente para la variación del shift-share, pero el valor crítico de Montiel Olea y Pflueger no está derivado para él. El plan exigía que los dos superasen 10 (adenda A5) y los dos lo hacen; ninguno basta para IDENTIFICADO, que exige además un conjunto AKM0 acotado. Valores del F al nivel del shock en las variantes: control «original» {{F5_P1_F_CTRL_ORIGINAL}}, «cuota_1998» {{F5_P1_F_CTRL_CUOTA_1998}}, por nacionalidad {{F5_P1_F_NACIONALIDAD}}, sin los tres orígenes de mayor peso {{F5_P1_F_SIN_TOP3}}, representación en tasas de crecimiento {{F5X_CREC_F}}.
-- **B. Pruebas por estimación y validación Monte Carlo:** docs/montecarlo.md.
-- **C. Supuestos fiscales:** docstrings de src/m1/f4_fiscal.py y src/m1/f4_ciclo_vital.py, docs/supuestos/impuestos_indirectos_coicop.csv y output/f4/rejilla.csv.
-- **D. Inventario de fuentes públicas:** docs/fuentes_publicas.md, docs/fuentes/*.md y data/fuentes.csv (URL, licencia, edición, fecha y sha256).
-- **E. Bibliografía con estado de verificación:** output/f1/referencias.csv (VERIFICADA en Crossref o DataCite, o NO VERIFICADA).
-- **F. Plan de análisis interno.** Cubre solo la fase 5; C1, C2 y el ciclo vital no estuvieron pre-especificados. El plan de la fase 5 (docs/preregistro.md y su adenda) se fijó en el commit c247555d37e8d0dee45b87c3b959f35a47b762fb, antes de construir el instrumento y de estimar cualquier efecto, y no ha cambiado después. Se llama «plan de análisis interno», y no pre-registro, porque lo fijó y lo custodia el mismo equipo que lo ejecuta. La única prueba de que es anterior a las estimaciones es el orden de los commits en el repositorio remoto (https://github.com/Phraselium/Contribution, rama claude/m1-contribucion-origen). **Corrección (23-10-2026, a posteriori):** versiones anteriores de este anexo decían que la etiqueta git prereg-m1 apuntaba a ese commit y que solo faltaba subirla; esa etiqueta la había creado una sesión automatizada en el contenedor, no el autor, y se ha borrado. No existe ninguna etiqueta prereg-m1: el autor la creará desde cero. *Corregido a posteriori (ronda 6; nota de la ronda 7, 19-12-2026):* el autor creó la etiqueta prereg-m1 sobre c247555 el 05-12-2026 en el repositorio remoto. Certifica que el plan es el de ese commit, no su fecha, que solo prueba el orden de los commits en el repositorio remoto. Un sello externo (OSF, AsPredicted, Zenodo u OpenTimestamps) o una Release de GitHub solo certificarían que el plan existía desde la fecha de subida, que ya es posterior a las estimaciones.
-- **G. Quitar una comunidad autónoma** (a posteriori; output/f5/x_verificacion_sin_ccaa.csv): ver la tabla siguiente.
-- **H. Comparación con estimaciones externas** (a posteriori; docs/literatura/comparacion_externa.md): ver el resumen siguiente.
-- **I. Cuadre contable** (a posteriori): docs/cuadre.md y tests/test_cuadre_fiscal.py.
-- **J. Regla mecánica de pensiones** (a posteriori): ver el anexo J más abajo.
-- **Tablas:** tablas_m1.xlsx (azul: dato introducido con su fuente; negro: calculado; verde: de otra pestaña).
-
-### Anexo J. Regla mecánica de pensiones (a posteriori; NO ESTIMABLE como efecto)
-
-**Qué hace el código** (src/m1/f4_pensiones.py). Gasto en pensiones / PIB en el año t = gasto / PIB de 2024 × [65+ / 20-64](t) / [65+ / 20-64](base, 2025), con las variantes de EUROPOP2023. Equivale a un PIB proporcional a la población de 20 a 64 años (PIB endógeno: cada residente adicional en edad de trabajar aporta el empleo y la productividad medios) y a un gasto proporcional a la población de 65 y más años con la pensión media ligada al PIB por persona en edad de trabajar. No es un PIB fijo: con PIB fijo la migración solo añadiría pensionistas futuros y no podría reducir el cociente. Un informe anterior de la revisión lo describió como «PIB fijo»; es incorrecto.
-
-**Escenarios equivalentes.** La variación de la migración que publica el Ageing Report 2024 es ±33 % frente a la base. Con la misma variación, la regla da {{F4_PEN_MEC_DIF_LMIGR_BSL_2050}} puntos más de gasto en 2050 con menos migración y {{F4_PEN_MEC_DIF_HMIGR_BSL_2050}} con más, frente a {{F4_PEN_AR2024_DIF_MENOS_BASE_2050}} y {{F4_PEN_AR2024_DIF_MAS_BASE_2050}} en el Ageing Report (tablas publicadas). La regla es algo más sensible y parte de un nivel más alto, porque no tiene reformas, revalorización ni la caída de la tasa de beneficio que proyecta el Ageing Report, y usa otra definición de gasto. **No son comparables**: (i) la diferencia entre la variante sin migración y la base ({{F4_PEN_DIF_SIN_MIGRACION_2050}} puntos), porque ni el Ageing Report ni la AIReF publican un escenario de migración cero; (ii) los escenarios de la AIReF (2025), que varían los flujos un ±15 % sobre otra base de flujos y con un modelo en el que reaccionan la pensión media y el PIB (±0,1 puntos en 2050; anexo H): la regla no se puede reescalar a esa variación sin suponer linealidad y la misma base.
-
-Con una regla mecánica que mantiene constantes el empleo, la cobertura y la pensión relativa, el gasto de 2050 sería del {{F4_PEN_GASTO_MECANICO_BSL_2050}} % del PIB en la base y del {{F4_PEN_GASTO_MECANICO_NMIGR_2050}} % sin migración. El Ageing Report 2024, que modeliza empleo y reformas, da {{F4_PEN_AR2024_BASE_2050}} %, {{F4_PEN_AR2024_MAS_MIGRACION_2050}} % con más migración y {{F4_PEN_AR2024_MENOS_MIGRACION_2050}} % con menos.
-
-La regla mecánica es una comparación de escenarios, no un efecto estimado: sobrestima el nivel del gasto, pero el orden de los escenarios coincide con el del Ageing Report (más migración, menos gasto en proporción del PIB). Las cotizaciones de hoy generan derechos futuros (sección 4). La cifra del Ageing Report se leyó en el informe original (tabla II.1.86-87 y ficha de España; sin DOI, por lo que según la regla de M1 figura como NO VERIFICADA). Frente a su escenario base, el de menos migración da 1,4 puntos más de gasto en 2050, y la regla mecánica, con la misma variación de la migración, 1,7; la diferencia de {{F4_PEN_DIF_SIN_MIGRACION_2050}} puntos de la regla compara con un escenario sin migración, que el Ageing Report no publica. La AIReF (2025), con flujos un 15 % mayores o menores, obtiene variaciones de ±0,1 puntos en 2050, mucho menores (anexo H).
-
-**Ponderación por empleo y productividad** (output/f4/pensiones_kappa.csv). Si la población que añade la migración se pondera por κ = empleo relativo × productividad relativa, en sus trabajadores y en sus pensiones futuras, la diferencia en 2050 es de {{F4_PEN_DIF_SIN_MIGRACION_KAPPA_2050:inf}} puntos con κ = 0,73 (empleo de 25-54 años y salario bruto relativos) y de {{F4_PEN_DIF_SIN_MIGRACION_KAPPA_2050:sup}} con κ = 1. El extremo de {{F4_PEN_DIF_SIN_MIGRACION_KAPPA_2050:inf}} exagera la reducción porque κ se aplica también a los descendientes nacidos en España, que en 2050 forman parte de la población adicional; en sentido contrario, el salario por hora ignora las diferencias de jornada (con la brecha anual, κ sería menor). La regla no tiene reformas, revalorización ni respuesta del empleo; como efecto de la inmigración sobre el gasto en pensiones, la pregunta es NO ESTIMABLE con estos datos (haría falta un modelo de equilibrio con trayectorias de cotización observadas).
-
-### Anexo G. Quitar una comunidad autónoma (a posteriori)
-
-Especificación principal de cada pregunta excluyendo una comunidad autónoma cada vez (17 exclusiones; en P5, un país cada vez, 24). P1-E4 usa celdas nacionales sin dimensión geográfica: no aplica.
-
-| Pregunta | Principal | Mínimo y máximo al quitar una comunidad |
-|---|---|---|
-| P1-H1 empleo | {{F5V_SINCCAA_P1_H1}} | [{{F5V_SINCCAA_P1_H1:inf}}, {{F5V_SINCCAA_P1_H1:sup}}] |
-| P1-H2 paro | {{F5V_SINCCAA_P1_H2}} | [{{F5V_SINCCAA_P1_H2:inf}}, {{F5V_SINCCAA_P1_H2:sup}}] |
-| P1-E1 actividad | {{F5V_SINCCAA_P1_E1}} | [{{F5V_SINCCAA_P1_E1:inf}}, {{F5V_SINCCAA_P1_E1:sup}}] |
-| P1-E2 log ocupados | {{F5V_SINCCAA_P1_E2}} | [{{F5V_SINCCAA_P1_E2:inf}}, {{F5V_SINCCAA_P1_E2:sup}}] |
-| P1-E3a empleo, educación baja | {{F5V_SINCCAA_P1_E3a}} | [{{F5V_SINCCAA_P1_E3a:inf}}, {{F5V_SINCCAA_P1_E3a:sup}}] |
-| P1-E3b empleo, educación media | {{F5V_SINCCAA_P1_E3b}} | [{{F5V_SINCCAA_P1_E3b:inf}}, {{F5V_SINCCAA_P1_E3b:sup}}] |
-| P1-E3c empleo, educación alta | {{F5V_SINCCAA_P1_E3c}} | [{{F5V_SINCCAA_P1_E3c:inf}}, {{F5V_SINCCAA_P1_E3c:sup}}] |
-| P1-E6 población nativa | {{F5V_SINCCAA_P1_E6}} | [{{F5V_SINCCAA_P1_E6:inf}}, {{F5V_SINCCAA_P1_E6:sup}}] |
-| P2-E1 no manuales | {{F5V_SINCCAA_P2_E1}} | [{{F5V_SINCCAA_P2_E1:inf}}, {{F5V_SINCCAA_P2_E1:sup}}] |
-| P2-E2 alta cualificación | {{F5V_SINCCAA_P2_E2}} | [{{F5V_SINCCAA_P2_E2:inf}}, {{F5V_SINCCAA_P2_E2:sup}}] |
-| P3 alumnos por profesor (por pp) | {{F5V_SINCCAA_P3_educacion}} | [{{F5V_SINCCAA_P3_educacion:inf}}, {{F5V_SINCCAA_P3_educacion:sup}}] |
-| P5 Europa (quitar un país) | {{F5V_SINCCAA_P5}} | [{{F5V_SINCCAA_P5:inf}}, {{F5V_SINCCAA_P5:sup}}] |
-
-Cambian de signo al quitar alguna comunidad P1-H1 (4 de 17 exclusiones), P1-E2 (6), P1-E3b (4), P2-E1 (2), P1-E3c, P1-E6 y P3 (1 cada una); no cambian P1-H2, P1-E1, P1-E3a, P2-E2 ni P5. Mantener el signo no es significación: con AKM0, solo P1-E3a rechaza el cero sin ajustar en 11 de las 17 exclusiones, (p sin ajustar; recuentos en output/f5/x_verificacion_sin_ccaa.csv).
-
-### Anexo H. Comparación con estimaciones externas (a posteriori)
-
-Cifras leídas en las fuentes originales; detalle, páginas y huellas en docs/literatura/comparacion_externa.md. Las referencias sin DOI figuran como NO VERIFICADAS según la regla de M1 aunque se hayan leído en el original.
-
-- **OCDE (2021), International Migration Outlook, cap. 4**, media 2006-2018 con todos los bienes públicos y el déficit: nacidos fuera −0,15 % del PIB y nativos −5,29 %. Por persona sobre el PIB por habitante, la ventaja de los nacidos fuera es de unos 5 puntos; en M1 (2024), {{F4_NETA_DIF_NAT_FUERA_2024}} € por persona, unos 6 puntos del PIB por habitante. La OCDE promedia años con la Gran Recesión (más déficit) y un peso menor de nacidos fuera. Con los hijos nacidos en España asignados a los padres, la OCDE también obtiene un saldo negativo para los nacidos fuera, como M1.
-- **Fiorio et al. (2023)**, España 2014-2018, solo partidas individualizables: nativos −814 € y migrantes +793 € (diferencia de unos 1.600 €), frente a {{F4_NETA_DIF_NAT_FUERA_2024}} € en M1; a igual composición demográfica Fiorio et al. no hallan diferencia significativa; en M1, a igual edad y sexo, la del resto de la UE baja a {{F4_NETA_EST_DIF_NAT_Resto_UE_2024}} € y la del resto del mundo es {{F4_NETA_EST_DIF_NAT_Resto_del_mundo_2024}} € en el principal, con un intervalo de supuestos que contiene el cero.
-- **Comisión Europea, Ageing Report 2024**: el escenario con menos migración eleva el gasto en pensiones de 2050 en 1,4 puntos frente a la base; la regla mecánica de M1, con la misma variación, 1,7. **AIReF (2025)**: flujos un 15 % mayores o menores mueven el gasto de 2050 en ±0,1 puntos. La regla de M1 es mucho más sensible porque no tiene reformas ni respuesta de la pensión media y porque compara variaciones de la migración más grandes.
-- **Banco de España (2026, Informe Anual 2025)**: con un instrumento de Card por provincias, no encuentra efectos significativos sobre la tasa de empleo de los nativos (no publica el coeficiente), en línea con P1-H1; atribuye a la población inmigrante algo más de dos tercios del empleo creado en 2022-2025, frente al {{F3_EMP_CONTRIB_FUERA_2014_2025}} % de 2014-2025 en M1 (periodos distintos).
-- **Literatura española de shift-share y celdas**: Carrasco, Jimeno y Ortega (versión de trabajo de 2004; la publicada en 2008 no se ha podido leer) obtienen una elasticidad de −0,17 con permisos de trabajo, en otra escala, y, con los censos, unos −0,18 puntos de tasa de empleo nativa por punto de cuota en el empleo, no significativa: es la única cifra leída comparable en escala, y queda por debajo del efecto mínimo detectable de M1. González y Ortega (2011) y Amuedo-Dorantes y de la Rica (2011) no hallan efectos sobre el empleo de los nativos poco cualificados; Gálvez-Iniesta (2025, sin DOI) estima por celdas elasticidades pequeñas cuyo signo cambia con el periodo. Ninguna fuente publica intervalos al nivel del shock (AKM o BHJ), así que no hay referencia externa para la falta de acotación de los conjuntos de M1.
-- **Dato oficial**: las tasas de empleo de 25-54 años y de paro coinciden con Eurostat (misma EPA); la brecha anual de ganancias del INE (−22 %) es mayor que la horaria de M1 porque recoge la jornada.
-- **Otras publicaciones de organismos y de la literatura** (a posteriori, 05-12-2026; estado del verificador de referencias: Elias, Monras y Vázquez-Grenno, Meyer, Mok y Sullivan y Hurst, Li y Pugsley, VERIFICADA; NASEM, NO VERIFICADA porque Crossref registra al panel como autor; la Oficina Nacional de Prospectiva, sin DOI; docs/bibliografia_autoridad.md, ordenadas por autoridad y nivel de evidencia): el informe de consenso de las Academias Nacionales de EE. UU. (NASEM 2017) encuentra, como M1, que el reparto de los bienes públicos (la primera generación explica el 22 % del déficit a coste medio y menos del 4 % a coste marginal) y la asignación de los hijos son lo que más mueve el saldo; Elias, Monras y Vázquez-Grenno (2025), con la regularización española de 2005, muestran que la renta informal no cotiza hasta que se formaliza (al menos 4.000 € más de cotizaciones por trabajador regularizado), lo que separa los escenarios de renta gravada y de renta informal; Meyer, Mok y Sullivan (2015) y Hurst, Li y Pugsley (2014) documentan la infradeclaración de prestaciones y de rentas en las encuestas, en las dos direcciones de la rejilla, sin desglose por origen; el escenario de menos inmigración de la Oficina Nacional de Prospectiva (2026) eleva el gasto en pensiones en 1,2 puntos de PIB, en el mismo sentido que el Ageing Report y que la regla mecánica del anexo J. Ninguna da una contabilidad fiscal de España por país de nacimiento posterior a 2018.
-
-### Anexo K. Datos revisados por la fuente (a posteriori, 05-12-2026)
-
-Al reproducir el estudio desde cero el 05-12-2026, doce crudos públicos ya no coincidían con el sha256 registrado: diez tablas de Eurostat (migr_pop3ctb, migr_pop1ctz, migr_imm3ctb, migr_emi4ctb, lfsa_pgacws, lfst_r_lfsd2pwc, lfst_r_lfe2emprc, lfst_r_lfp2actrc, lfst_r_lfsd2pwn y gov_10a_exp) y las dos tablas de la Estadística Continua de Población del INE (t56947 y t56948), que ya llegan al 1-1-2026. Eurostat y el INE sustituyen sus ficheros y no conservan las ediciones anteriores, así que las cifras de la versión previa ya no se pueden reproducir desde la red. Por decisión del autor (05-12-2026; registrada en docs/decisiones.md) se adoptan las ediciones descargadas ese día; el registro conserva el sha256 de las anteriores. Datos revisados por la fuente, no corrección del análisis: el código de cálculo no cambia.
-
-Qué cambia: las cifras de población de la ECP pasan al 1-1-2026 (nacidos fuera, {{F3_POB_FUERA_ECP_2026}} %; 65 o más años, {{F3_POB_65MAS_nacidos fuera_2026}} % de los nacidos fuera y {{F3_POB_65MAS_España_2026}} % de los nacidos en España); con la tabla revisada de Eurostat, la UE-27 tiene un {{F3_POB_FUERA_UE27_2025}} % de nacidos fuera y España ocupa el puesto {{F3_POB_FUERA_ES_RANKING_2025}}; en P5 cambian la estimación de Anderson-Rubin ({{F5V_AR_P5:d4}}; en el cuarto decimal), el F efectivo ({{F5V_FMOP_P5}}; en el primer decimal) y la heterogeneidad por bloques de países. Ningún veredicto, clasificación ni signo cambia. La lista completa, con los valores anteriores, está en docs/reproduccion_20261205_cifras_cambiadas.csv y el procedimiento en docs/reproduccion_limpia.md.
-
-
-## Parte II. Ampliación A2 (a posteriori, 07-12-2026): sectores, concentración, automatización y escenarios
-
-**Todo lo de esta parte es a posteriori.** Se planificó en docs/ampliacion_a2.md, que se escribió y se registró en el repositorio antes de calcular nada. No forma parte del plan de análisis interno, no cambia ninguna cifra ni clasificación de la Parte I y solo usa las capas C1 (hechos con dato oficial) y C4 (exploratorio). Ningún resultado es causal. Cada comparación entre grupos se da en tres niveles: bruto; ajustado por edad y sexo; y ajustado además por educación, años de residencia y provincia. Las celdas con menos de 50 observaciones muestrales se suprimen.
-
-### Resumen de la ampliación
-
-- **Datos nuevos (C1).**
-  - EPA, tercer trimestre de 2026. En la media de enero a septiembre de 2026, la tasa de empleo de 16 a 64 años es del {{A2_EPA_TASA_EMPLEO_ESP_2026T1T3}} % para los nacidos en España y del {{A2_EPA_TASA_EMPLEO_FUERA_2026T1T3}} % para los nacidos fuera. La tasa de paro es del {{A2_EPA_TASA_PARO_ESP_2026T1T3}} % y del {{A2_EPA_TASA_PARO_FUERA_2026T1T3}} %.
-  - Paro registrado de extranjeros (SEPE, datos de avance de noviembre de 2026): {{A2_SEPE_PARO_EXT_2026_11}} personas, un {{A2_SEPE_PARO_EXT_VAR_2026_11}} % más que un año antes. El salto aparece en julio de 2026; A2 no analiza a qué se debe.
-  - Ingreso mínimo vital (octubre de 2026): los extranjeros son el {{A2_IMV_TITULARES_EXT_2026_10}} % de los titulares.
-- **Sectores (C1 y C4).**
-  - La cuota de nacidos fuera entre los ocupados pasó del {{A2_EPA_CUOTA_FUERA_TOTAL_2008}} % en 2008 al {{A2_EPA_CUOTA_FUERA_TOTAL_2025}} % en 2025.
-  - Esa cuota es mayor en otros servicios y hogares ({{A2_EPA_CUOTA_FUERA_RAMA9_2025}} %), construcción ({{A2_EPA_CUOTA_FUERA_RAMA4_2025}} %), agricultura ({{A2_EPA_CUOTA_FUERA_RAMA0_2025}} %) y comercio y hostelería ({{A2_EPA_CUOTA_FUERA_RAMA5_2025}} %).
-  - Entre 2019 y 2025, el {{A2_EPA_CONTRIB_FUERA_2019_2025}} % del aumento del empleo corresponde a nacidos fuera.
-- **Concentración (C1; rótulo corregido a posteriori, ronda 6).** La distribución por ramas de los nacidos fuera se parece hoy algo más a la de los nacidos en España que en 2008 (índice de Duncan {{A2_DUNCAN_RAMA_FUERA_2025}} frente a {{A2_DUNCAN_RAMA_FUERA_2008}}). La variación interna es grande: el índice es mucho mayor para Asia y África que para la UE-14, y baja con los años de residencia.
-- **Automatización e IA (C4).**
-  - Los nacidos fuera trabajan más a menudo en ocupaciones muy expuestas a robots: {{A2_AUT_ROBOT_ALTO_FUERA_2025}} % frente a {{A2_AUT_ROBOT_ALTO_ESP_2025}} %.
-  - Trabajan menos a menudo en ocupaciones expuestas a la IA generativa: {{A2_AUT_OIT_EXPUESTA_FUERA_2025}} % frente a {{A2_AUT_OIT_EXPUESTA_ESP_2025}} %.
-  - Las dos diferencias se reducen, pero no desaparecen, con el ajuste completo.
-  - **Riesgo o exposición técnica no equivale a automatización efectiva.**
-- **«¿Volverían los nativos?» (C4).** Los nacidos en España son mayoría en cada una de las cinco ramas con mayor cuota de nacidos fuera. La reserva nativa que desea trabajar es menor que el empleo de nacidos fuera en esas ramas, y la reserva amplia es mayor. Cubrir todo ese empleo con nativos exige, con los supuestos declarados (elasticidades de 0,1 a 0,5), subidas salariales fuera del rango en el que el modelo es defendible; con elasticidades de 1 o 2 las subidas son mucho menores, y no hay estimación pública que permita elegir (corregido a posteriori, ronda 6, R6-M13). Si aportaría más valor a largo plazo es una pregunta que no se puede responder con datos públicos.
-
-### A2.1 Datos y lo que permite cada fuente
-
-- **EPA (INE, microdatos 2008-2026T3).**
-  - La rama de actividad (ACT1) solo se publica a 1 dígito, en 10 agrupaciones; la 5 junta comercio y hostelería.
-  - La ocupación (OCUP1) solo se publica a 1 dígito: CNO-11 desde 2011 y CNO-94 antes.
-  - Con un dígito se pierde la variación dentro de cada grupo, así que las diferencias por origen salen atenuadas.
-  - El origen es el país de nacimiento.
-- **EES 2022 (INE).**
-  - Tiene 27 agrupaciones de actividad y 17 grupos de ocupación.
-  - Solo da la nacionalidad, no el país de nacimiento ni los años de residencia, y solo cubre a los asalariados en situación regular.
-  - Su ajuste completo es por edad, sexo, estudios y NUTS1.
-- **Afiliación a la Seguridad Social (TGSS).**
-  - Da los extranjeros por sección CNAE y provincia desde 2012.
-  - No hay afiliación de extranjeros por división ni por país de nacimiento, así que esos dos desgloses son NO ESTIMABLE.
-- **Índices de automatización y exposición a la IA.**
-  - OIT 2025 (Working Paper 140, tabla A1), Eloundou et al. (2024) y, recopilados en el repositorio de replicación de este último, Webb (2019) y Frey y Osborne (2017).
-  - Se pasan a la CNO-11 con la pasarela O*NET-ESCO y la correspondencia CNO-11/CIUO-08 del INE.
-  - Cada ocupación ISCO pesa según el empleo de España en 2025 (Eurostat).
-  - No son estimables con datos públicos: el índice de Nedelkoska y Quintini por ocupación (la OCDE no publica el fichero), el anexo de 2023 de la OIT (solo en PDF) y los robots instalados por sector (la IFR es de pago). En su lugar se usa la encuesta de uso de TIC de Eurostat.
-- **Fuentes nuevas registradas:** paro registrado (SEPE), ingreso mínimo vital, pensionistas extranjeros y la estadística SISLE, con URL, licencia, fecha y sha256 en data/fuentes.csv.
-
-### A2.2 Sectores y ocupaciones
-
-![Gráfico A2.1](figuras/a2_cuota_ramas.png)
-
-La cuota de nacidos fuera creció en todas las ramas entre 2008 y 2025. En otros servicios y hogares pasó del {{A2_EPA_CUOTA_FUERA_RAMA9_2008}} % al {{A2_EPA_CUOTA_FUERA_RAMA9_2025}} %, en construcción del {{A2_EPA_CUOTA_FUERA_RAMA4_2008}} % al {{A2_EPA_CUOTA_FUERA_RAMA4_2025}} % y en AAPP, educación y sanidad del {{A2_EPA_CUOTA_FUERA_RAMA8_2008}} % al {{A2_EPA_CUOTA_FUERA_RAMA8_2025}} %. Por ocupación, los nacidos fuera son el {{A2_EPA_CUOTA_FUERA_OCUP9_2025}} % de los ocupados en ocupaciones elementales y el {{A2_EPA_CUOTA_FUERA_OCUP2_2025}} % de los técnicos y profesionales científicos. En afiliación, los extranjeros son el {{A2_AFI_CUOTA_EXT_I_2025}} % de los afiliados de la hostelería y el {{A2_AFI_CUOTA_EXT_F_2025}} % de los de la construcción (total, {{A2_AFI_CUOTA_EXT_TOTAL_2025}} %).
-
-**Tres niveles.** La tabla da la diferencia entre nacidos fuera y nacidos en España en la probabilidad de trabajar en cada rama u ocupación (puntos porcentuales; EPA 2025).
-
-| Rama u ocupación | Bruto | Edad y sexo | Completo |
-|---|---|---|---|
-| Comercio, reparación y hostelería | {{A2_EPA_DIF_RAMA5_bruto}} | {{A2_EPA_DIF_RAMA5_edad_y_sexo}} | {{A2_EPA_DIF_RAMA5_completo}} |
-| Otros servicios y hogares | {{A2_EPA_DIF_RAMA9_bruto}} | {{A2_EPA_DIF_RAMA9_edad_y_sexo}} | {{A2_EPA_DIF_RAMA9_completo}} |
-| Construcción | {{A2_EPA_DIF_RAMA4_bruto}} | {{A2_EPA_DIF_RAMA4_edad_y_sexo}} | {{A2_EPA_DIF_RAMA4_completo}} |
-| AAPP, educación y sanidad | {{A2_EPA_DIF_RAMA8_bruto}} | {{A2_EPA_DIF_RAMA8_edad_y_sexo}} | {{A2_EPA_DIF_RAMA8_completo}} |
-| Ocupaciones elementales | {{A2_EPA_DIF_OCUP9_bruto}} | {{A2_EPA_DIF_OCUP9_edad_y_sexo}} | {{A2_EPA_DIF_OCUP9_completo}} |
-| Técnicos y profesionales científicos | {{A2_EPA_DIF_OCUP2_bruto}} | {{A2_EPA_DIF_OCUP2_edad_y_sexo}} | {{A2_EPA_DIF_OCUP2_completo}} |
-
-El ajuste completo reduce casi todas las diferencias, sobre todo las de ocupación: una parte de la concentración se explica por la composición (educación, años de residencia, provincia), y otra parte no. La descomposición no dice por qué.
-
-**Contribución al empleo creado.** Entre 2014 y 2025, el {{A2_EPA_CONTRIB_FUERA_2014_2025}} % del aumento de la ocupación corresponde a nacidos fuera. Es contabilidad, no un contrafactual.
-
-**Salarios dentro de cada sector (EES 2022; asalariados extranjeros frente a españoles; diferencia en % del salario por hora).**
-
-| Sector (EES) | Bruto | Completo |
-|---|---|---|
-| Construcción (F0) | {{A2_EES_BRECHA_SECTOR_F0_bruto}} | {{A2_EES_BRECHA_SECTOR_F0_completo}} |
-| Hostelería (I0) | {{A2_EES_BRECHA_SECTOR_I0_bruto}} | {{A2_EES_BRECHA_SECTOR_I0_completo}} |
-| Comercio minorista (G2) | {{A2_EES_BRECHA_SECTOR_G2_bruto}} | {{A2_EES_BRECHA_SECTOR_G2_completo}} |
-| Sanidad y servicios sociales (Q0) | {{A2_EES_BRECHA_SECTOR_Q0_bruto}} | {{A2_EES_BRECHA_SECTOR_Q0_completo}} |
-| Información y comunicaciones (J0) | {{A2_EES_BRECHA_SECTOR_J0_bruto}} | {{A2_EES_BRECHA_SECTOR_J0_completo}} |
-| Actividades profesionales (M0) | {{A2_EES_BRECHA_SECTOR_M0_bruto}} | {{A2_EES_BRECHA_SECTOR_M0_completo}} |
-
-Dentro de cada sector, la brecha ajustada va de algo por encima de cero a valores claramente negativos. El nivel intermedio (edad y sexo) está en output/a2/salarios_sector_2022.csv. La EES no recoge los años de residencia, así que su nivel completo es más corto que el de la EPA.
-
-### A2.3 Concentración
-
-El índice de disimilitud de Duncan mide qué parte de los ocupados de un grupo tendría que cambiar de rama para tener la misma distribución que los nacidos en España (0 = la misma distribución; 1 = ninguna coincidencia). Por ramas, el índice es {{A2_DUNCAN_RAMA_FUERA_2025}} en 2025 y {{A2_DUNCAN_RAMA_FUERA_2008}} en 2008; por ocupaciones, {{A2_DUNCAN_OCUP_FUERA_2025}}. Con un reparto al azar, el índice esperado sería muy pequeño en muestras de este tamaño (output/a2/concentracion_*.csv).
-
-**Variación interna.** Por grupo de origen, el índice va de {{A2_DUNCAN_RAMA_UE-14_2025}} para la UE-14 a {{A2_DUNCAN_RAMA_Asia_2025}} para Asia. Baja con los años de residencia: {{A2_DUNCAN_RAMA_FUERA_2025_residencia_0_4}} con 0-4 años y {{A2_DUNCAN_RAMA_FUERA_2025_residencia_20mas}} con 20 o más. Dentro de un mismo nivel de estudios es menor que en el total ({{A2_DUNCAN_RAMA_FUERA_2025_educ_baja}} entre quienes tienen estudios bajos). Especialización frente al empleo total (Krugman): {{A2_KRUGMAN_RAMA_FUERA_2025}} para los nacidos fuera y {{A2_KRUGMAN_RAMA_ESP_2025}} para los nacidos en España.
-
-**Provincias (afiliación, 2025).** Por secciones, el índice de los extranjeros es {{A2_DUNCAN_AFI_SECCION_2025}} ({{A2_DUNCAN_AFI_SECCION_2012}} en 2012). Por provincias va de {{A2_DUNCAN_AFI_PROV_MIN_2025}} a {{A2_DUNCAN_AFI_PROV_MAX_2025}}, con mediana {{A2_DUNCAN_AFI_PROV_MEDIANA_2025}}.
-
-![Mapa A2.1](figuras/a2_mapa_duncan_provincias.png)
-
-![Mapa A2.2](figuras/a2_mapa_lq_A.png)
-
-### A2.4 Automatización, robots e IA
-
-![Gráfico A2.2](figuras/a2_automatizacion.png)
-
-Cada índice se asigna a la ocupación del ocupado. La tabla da la diferencia entre nacidos fuera y nacidos en España en tres niveles (EPA 2025; puntos porcentuales de ocupados, o unidades del índice).
-
-| Índice | Nacidos en España | Nacidos fuera | Dif. bruta | Edad y sexo | Completo |
-|---|---|---|---|---|---|
-| Ocupación expuesta a la IA generativa (OIT, %) | {{A2_AUT_OIT_EXPUESTA_ESP_2025}} | {{A2_AUT_OIT_EXPUESTA_FUERA_2025}} | {{A2_AUT_DIF_OIT_EXPUESTA_bruto_2025}} | {{A2_AUT_DIF_OIT_EXPUESTA_edad_y_sexo_2025}} | {{A2_AUT_DIF_OIT_EXPUESTA_completo_2025}} |
-| Exposición a los LLM (Eloundou, índice) | {{A2_AUT_ELOUNDOU_ESP_2025}} | {{A2_AUT_ELOUNDOU_FUERA_2025}} | {{A2_AUT_DIF_ELOUNDOU_bruto_2025}} | {{A2_AUT_DIF_ELOUNDOU_edad_y_sexo_2025}} | {{A2_AUT_DIF_ELOUNDOU_completo_2025}} |
-| Riesgo alto de automatización (Frey-Osborne, %) | {{A2_AUT_FO_ALTO_ESP_2025}} | {{A2_AUT_FO_ALTO_FUERA_2025}} | {{A2_AUT_DIF_FO_ALTO_bruto_2025}} | {{A2_AUT_DIF_FO_ALTO_edad_y_sexo_2025}} | {{A2_AUT_DIF_FO_ALTO_completo_2025}} |
-| Muy expuesta a robots (Webb, %) | {{A2_AUT_ROBOT_ALTO_ESP_2025}} | {{A2_AUT_ROBOT_ALTO_FUERA_2025}} | {{A2_AUT_DIF_ROBOT_ALTO_bruto_2025}} | {{A2_AUT_DIF_ROBOT_ALTO_edad_y_sexo_2025}} | {{A2_AUT_DIF_ROBOT_ALTO_completo_2025}} |
-| Exposición a robots (Webb, percentil) | {{A2_AUT_WEBB_ROBOT_ESP_2025}} | {{A2_AUT_WEBB_ROBOT_FUERA_2025}} | {{A2_AUT_DIF_WEBB_ROBOT_bruto_2025}} | {{A2_AUT_DIF_WEBB_ROBOT_edad_y_sexo_2025}} | {{A2_AUT_DIF_WEBB_ROBOT_completo_2025}} |
-
-**La misma comparación con 17 grupos de ocupación (EES 2022, asalariados, por nacionalidad; niveles bruto y completo, sin el de edad y sexo).**
-- Frey-Osborne: diferencia de {{A2_AUT_EES_DIF_FREY_OSBORNE_bruto_2022}} en bruto y {{A2_AUT_EES_DIF_FREY_OSBORNE_completo_2022}} con el ajuste completo.
-- Webb, robots: {{A2_AUT_EES_DIF_WEBB_ROBOT_bruto_2022}} y {{A2_AUT_EES_DIF_WEBB_ROBOT_completo_2022}} percentiles.
-- OIT: {{A2_AUT_EES_DIF_OIT_bruto_2022}} y {{A2_AUT_EES_DIF_OIT_completo_2022}}.
-
-La dirección coincide con la de la EPA. Con el ajuste, las diferencias se hacen más pequeñas.
-
-**Uso efectivo de robots e IA por sector.**
-- Robots (Eurostat, 2022): ponderado por la distribución sectorial de los afiliados extranjeros, el {{A2_SECT_ROBOTS_EXT}} % de las empresas usa robots; ponderado por la de los no extranjeros, el {{A2_SECT_ROBOTS_NOEXT}} %.
-- IA (2025): {{A2_SECT_IA_EXT}} % y {{A2_SECT_IA_NOEXT}} %.
-- La encuesta no cubre la agricultura. En las explotaciones agrarias, el {{A2_AGRO_ROBOTICA_2023}} % usaba robótica en 2023.
-
-**Lectura en las dos direcciones.** Desfavorable para el empleo de los nacidos fuera: trabajan más a menudo en ocupaciones con más riesgo técnico de automatización por robots y software. Favorable: están menos expuestos a la IA generativa, que hoy afecta sobre todo a tareas administrativas y profesionales. Ninguna de las dos es una previsión. Los índices miden lo que una tecnología podría hacer, no lo que se adopta (Arntz, Gregory y Zierahn, 2016, estiman con tareas un riesgo mucho menor que el que se obtiene con ocupaciones enteras). En las empresas españolas, la adopción de robots se asocia a más producción y a creación neta de empleo en las que los adoptan (Koch, Manuylov y Smolka, 2021). Fichas en docs/literatura/a2_automatizacion_politicas.md.
-
-### A2.5 Salarios y políticas (fichas; nada causal nuevo)
-
-docs/bibliografia_autoridad.md (sección 4) clasifica cada política por autoridad y por nivel de evidencia sobre su efecto.
-- **Regularización extraordinaria de 2005 en España.** Según Elias, Monras y Vázquez-Grenno (2025), elevó las cotizaciones por regularizado y no produjo un efecto llamada medible.
-- **Regularizaciones de otros países.** En Italia en 2002 (Devillanova, Fasani y Frattini, 2018) y en EE. UU. con la IRCA (Kossoudji y Cobb-Clark, 2002), la regularización se asocia a más empleo y a algo más de salario. Son otros procesos y otras épocas.
-- **Arraigo del Real Decreto 1155/2024**, en vigor desde mayo de 2025: dos años de permanencia y modalidades sociolaboral, socioformativa, social, familiar y de segunda oportunidad. No se ha leído ninguna evaluación, y con datos públicos su efecto es NO ESTIMABLE, porque los microdatos no recogen la situación administrativa.
-- **Catálogo de ocupaciones de difícil cobertura y migración laboral de la UE** (COM(2022) 657; informe EURES de escaseces). Miden la escasez que se declara, no cómo respondería la oferta de trabajo.
-
-### A2.6 «¿Sería deseable que los nativos volvieran a esos sectores? ¿Aporta valor a largo plazo?»
-
-A2 evalúa afirmaciones con el mismo formato que la sección 7, no a personas. Los supuestos se fijaron antes de calcular (docs/ampliacion_a2.md, sección 6). Todo es C4.
-
-![Gráfico A2.3](figuras/a2_reserva_nativa.png)
-
-**Cuentas (EPA 2025).**
-- **Las cinco ramas con mayor cuota de nacidos fuera** emplean a {{A2_ESC_FUERA_TOP5_2025}} miles de nacidos fuera y a {{A2_ESC_NATIVOS_TOP5_2025}} miles de nacidos en España.
-- **Reserva nativa de 16 a 64 años:**
-  - {{A2_ESC_RESERVA_PARADOS_TODOS_2025}} miles de parados, de los que {{A2_ESC_PARADOS_EXP_TOP5_2025}} miles dejaron hace menos de un año un empleo en esas ramas;
-  - {{A2_ESC_RESERVA_INACTIVOS_TODOS_2025}} miles de inactivos que no estudian ni están jubilados, sobre todo dedicados a las labores del hogar y con estudios bajos ({{A2_ESC_RESERVA_INACTIVOS_BAJA_2025}} miles);
-  - de esos inactivos, {{A2_ESC_RESERVA_INACT_DESEAN_TODOS_2025}} miles desean trabajar.
-- **Empleo de nacidos fuera frente a la reserva.** El empleo de nacidos fuera en las cinco ramas equivale al {{A2_ESC_RATIO_FUERA_RESERVA_ESTRECHA}} % de la reserva estrecha (parados más inactivos que desean trabajar) y al {{A2_ESC_RATIO_FUERA_RESERVA_AMPLIA}} % de la amplia.
-- **Proyección mecánica por cohortes (ECP), cota superior:** los nacidos en España de 15 a 64 años pasarían de {{A2_ESC_NATIVOS_15_64_2026}} millones en 2026 a {{A2_ESC_NATIVOS_15_64_2036}} millones en 2036 ({{A2_ESC_NATIVOS_15_64_VAR}} millones). No descuenta mortalidad ni emigración.
-
-**Escenarios salariales (supuestos, no estimaciones).** Se supone una oferta nativa de cada rama con elasticidad constante. La tabla da la subida del salario relativo, en %, necesaria para cubrir con nativos el 25 % del empleo de nacidos fuera de la rama.
-
-| Rama | ε = 0,1 | ε = 0,25 | ε = 0,5 |
-|---|---|---|---|
-| Otros servicios y hogares | {{A2_ESC_RAMA9_SUBIDA_T25_E10}} | {{A2_ESC_RAMA9_SUBIDA_T25_E25}} | {{A2_ESC_RAMA9_SUBIDA_T25_E50}} |
-| Construcción | {{A2_ESC_RAMA4_SUBIDA_T25_E10}} | {{A2_ESC_RAMA4_SUBIDA_T25_E25}} | {{A2_ESC_RAMA4_SUBIDA_T25_E50}} |
-| Agricultura y pesca | {{A2_ESC_RAMA0_SUBIDA_T25_E10}} | {{A2_ESC_RAMA0_SUBIDA_T25_E25}} | {{A2_ESC_RAMA0_SUBIDA_T25_E50}} |
-| Comercio, reparación y hostelería | {{A2_ESC_RAMA5_SUBIDA_T25_E10}} | {{A2_ESC_RAMA5_SUBIDA_T25_E25}} | {{A2_ESC_RAMA5_SUBIDA_T25_E50}} |
-| Transporte, almacenamiento e información | {{A2_ESC_RAMA6_SUBIDA_T25_E10}} | {{A2_ESC_RAMA6_SUBIDA_T25_E25}} | {{A2_ESC_RAMA6_SUBIDA_T25_E50}} |
-
-- **Cubrir el 100 %** exige, incluso con ε = 0,5, subidas del {{A2_ESC_RAMA6_SUBIDA_T100_E50}} % (transporte) al {{A2_ESC_RAMA9_SUBIDA_T100_E50}} % (otros servicios y hogares). Están fuera del rango en el que una elasticidad constante es defendible y se marcan como extrapolación; con ε = 1 o 2 serían de {{R6_M13_A2_SUBIDA_T100_E100_MAX:inf:d0}}-{{R6_M13_A2_SUBIDA_T100_E100_MAX:d0}} % y de {{R6_M13_A2_SUBIDA_T100_E200_MAX:inf:d0}}-{{R6_M13_A2_SUBIDA_T100_E200_MAX:d0}} %, y la marca de extrapolación, que se refiere al tamaño del aumento de la oferta, no cambia (corregido a posteriori, ronda 6, R6-M13) (output/a2/escenarios_salariales.csv; la hoja A2_Escenarios de tablas_m1.xlsx permite cambiar los supuestos).
-- **Lo que el escenario no recoge:**
-  - que la demanda reaccionaría (precios, producción, sustitución por capital);
-  - que los nativos pueden moverse entre ramas, lo que haría su oferta a una rama concreta más elástica y bajaría las subidas.
-- **Salario por hora de partida (EES 2022, % de la media):**
-  - otros servicios ({{A2_ESC_RAMA9_SALARIO_REL_2022}}), construcción ({{A2_ESC_RAMA4_SALARIO_REL_2022}}) y comercio y hostelería ({{A2_ESC_RAMA5_SALARIO_REL_2022}}) están por debajo de la media;
-  - transporte e información ({{A2_ESC_RAMA6_SALARIO_REL_2022}}) está por encima;
-  - la agricultura y los hogares no están en la EES.
-
-**Dos lecturas, publicadas con la misma difusión.**
-- **Favorable a la tesis de que hace falta menos inmigración.** La reserva amplia supera el empleo de nacidos fuera de esas ramas, y cubrir una parte (un cuarto) exige subidas moderadas si la oferta es elástica.
-- **Desfavorable a esa tesis.** La reserva que desea trabajar no alcanza, la población nativa en edad de trabajar baja, y cubrir todo el empleo exige subidas muy grandes.
-
-**Afirmaciones y veredicto.**
-- **A2-1 · «Los nativos no quieren esos trabajos, a ningún salario.»** Incorrecta (confianza media): a los salarios actuales, los nativos son mayoría en esas ramas y también en las ocupaciones elementales, así que la contabilidad contradice la forma universal de la afirmación.
-  - Contraria, «volverían si subieran los salarios»: no se puede saber, porque depende de una elasticidad que A2 no estima.
-- **A2-2 · «Los sectores intensivos en inmigración son de baja productividad y frenan la productividad agregada.»** No se puede saber (media). Los salarios son más bajos en tres de las cuatro ramas medibles, pero «frenan» exige un contrafactual. Una media más baja por composición no implica menos producción, y el Banco de España atribuye a la población extranjera una aportación positiva al PIB per cápita en 2022-2024 (Cuadrado y Regil, 2025).
-  - Contraria, «sostienen actividades que de otro modo no existirían»: no se puede saber.
-- **A2-3 · «La automatización puede sustituir a la mano de obra inmigrante en esos sectores.»** No se puede saber (media): la exposición técnica es mayor a los robots, pero la adopción es baja y el riesgo por tareas mucho menor.
-  - Contraria, «no hay sustituto técnico a medio plazo»: no se puede saber.
-- **A2-4 · «No hay nativos suficientes en edad de trabajar para cubrir esos puestos.»** No se puede saber (media): no alcanza la reserva que desea trabajar, sí la amplia, la población nativa en edad de trabajar baja, y depende de cuántos inactivos querrían trabajar, que no se observa.
-  - Contraria, «hay reserva suficiente»: no se puede saber, por la misma razón; además, solo se sostiene con la definición amplia y sin descontar que esa reserva debe cubrir también otras ramas.
-- **A2-5 · «Que los nativos vuelvan a esos sectores aportaría más valor a largo plazo.»** No se puede saber (baja). La evidencia de especialización por tareas (Peri y Sparber, 2009; Amuedo-Dorantes y De la Rica, 2011, para España; Foged y Peri, 2016) muestra que los nativos se desplazaron hacia tareas menos manuales y mejor pagadas. Un retorno las revertiría en parte, pero la magnitud para España no está estimada con datos públicos.
-
-Los veredictos siguen el criterio común de la fase 6 (sección 7), aplicado en los dos sentidos (registrado en docs/decisiones.md). Las razones completas de cada veredicto están en output/a2/afirmaciones_a2.csv.
-
-### A2.7 Qué queda NO ESTIMABLE y por qué
-
-- **Robots instalados por sector:** los datos de la IFR son de pago.
-- **Afiliación de extranjeros por división CNAE y por país de nacimiento:** la TGSS no la publica.
-- **Índice de Nedelkoska y Quintini por ocupación:** la OCDE no publica el fichero.
-- **Anexo de 2023 de la OIT:** solo existe en PDF, sin lector en el entorno; se usa la edición de 2025.
-- **Ocupación y rama de la EPA a más de un dígito:** no se publican.
-- **Productividad por hora de la agricultura y de los hogares:** no están en la EES.
-- **Efecto del arraigo de 2025:** los microdatos públicos no recogen la situación administrativa.
-- **Si el retorno de nativos aportaría más valor a largo plazo:** haría falta un contrafactual de equilibrio general.
-
-## Parte III. Ampliación A3 (a posteriori, 07-12-2026): profundidad con datos públicos
-
-**Todo lo de esta parte es a posteriori.** Se planificó en docs/ampliacion_a3.md, escrito y registrado en el repositorio antes de calcular nada. No forma parte del plan de análisis interno y no cambia ninguna cifra ni clasificación de las Partes I y II. Solo usa las capas C1 (hechos con dato oficial) y C4 (exploratorio), y en la contabilidad fiscal las cotas C2 ya definidas. Ningún resultado es causal. Cada comparación entre grupos se da en tres niveles cuando la fuente lo permite; los registros administrativos (SEPE, IMV, afiliación) solo admiten el nivel bruto. Las celdas con menos de 50 observaciones muestrales se suprimen. Seis frases publicadas en las Partes I y II quedan en duda; se enumeran en A3.8 y no se han cambiado.
-
-### Resumen de la ampliación
-
-- **Paro registrado de extranjeros (C1).**
-  - En noviembre de 2026 (datos de avance del SEPE) hay {{A3_B1_PARO_EXT_VAR_ABS_2026_11}} parados extranjeros más que un año antes; el paro de los españoles varía en {{A3_B1_PARO_ESP_VAR_ABS_2026_11}} personas ({{A3_B1_PARO_ESP_VAR_2026_11}} %).
-  - El {{A3_B1_PARO_EXT_SEA_CONTRIB_2026_11}} % del aumento son parados sin empleo anterior, y casi todo corresponde a nacionales de fuera de la UE.
-  - Coincide en el tiempo con la regularización extraordinaria de 2026; con datos públicos no se puede saber a qué se debe.
-- **Empleo por sexo (C1 y C4).** A igual edad, la brecha de empleo de los nacidos fuera es de {{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025}} pp en las mujeres y de {{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025}} pp en los hombres, con un intervalo que contiene el cero. En bruto y con el ajuste completo, la de los hombres es positiva ({{A3_B2_EMP_BRECHA_FUERA_H_bruto_2025}} y {{A3_B2_EMP_BRECHA_FUERA_H_completo_2025}} pp) y la de las mujeres negativa ({{A3_B2_EMP_BRECHA_FUERA_M_bruto_2025}} y {{A3_B2_EMP_BRECHA_FUERA_M_completo_2025}} pp) (corregido a posteriori, ronda 6).
-- **Prestaciones, contraste administrativo (C1 y C4).**
-  - Por cada 100 parados registrados hay {{A3_B3_DESEMPLEO_BENEF_POR100_EXT_2026_10}} beneficiarios de prestaciones por desempleo extranjeros y {{A3_B3_DESEMPLEO_BENEF_POR100_ESP_2026_10}} españoles.
-  - Por cada 100 hogares hay {{A3_B3_IMV_TITULARES_POR100_HOGARES_EXT}} titulares del IMV extranjeros y {{A3_B3_IMV_TITULARES_POR100_HOGARES_ESP}} españoles; con los hogares extranjeros escalados a la población de la ECP, {{R6_M13_IMV_POR100_HOGARES_EXT_ESCALADO}} (corregido a posteriori, ronda 6, R6-M13).
-- **Contabilidad fiscal (C2 y C4).**
-  - Recalibrar la ECV a la población de la ECP apenas mueve la diferencia del resto del mundo con los nativos: {{A3_B4_DIF_NAT_RAKING_Resto_del_mundo}} € con pesos ajustados y {{A3_B4_DIF_NAT_Q1_Resto_del_mundo}} € si la población no cubierta tiene la renta del quintil inferior. En la Parte I era {{F4_NETA_DIF_NAT_Resto_del_mundo_2024}} €.
-  - Con perfiles de empleo por años de residencia, la diferencia de quien llega del resto de la UE a los 50 años deja de ser positiva en todas las combinaciones.
-  - Con un presupuesto equilibrado proporcional a los impuestos, la de quien llega de fuera de la UE a los 30 años es negativa en todas.
-- **Sanidad (C4).** Con la EESE 2020, a igual edad y sexo, ningún servicio tiene un uso relativo de los nacidos fuera con intervalo por encima de 1. Por tramos de edad, la mitad de las celdas superan 1 en bruto, frente a una de cada cuatro con la ENSE 2017.
-- **Pretendencia de P1-E3a (C4, verificación no limpia; corregido a posteriori, ronda 6: véase R6-M7 y R6-M8).** Antes de 2005, la tasa de empleo de los nativos con estudios bajos ya evolucionaba peor en las provincias más expuestas: {{A3_B7_PRETEND_TASA_1999_2004_1DE}} pp por desviación típica del instrumento. Es significativo con errores robustos, pero no con el wild bootstrap por comunidad.
-
-### A3.1 Paro registrado de extranjeros desde julio de 2026 (C1)
-
-![Gráfico A3.1](figuras/a3_paro_extranjeros.png)
-
-**Hechos.**
-- El paro registrado de extranjeros:
-  - bajaba en el primer trimestre de 2026 ({{A3_B1_PARO_EXT_VAR_2026T1}} % interanual);
-  - supera al del mismo mes del año anterior desde junio de 2026 (mes {{A3_B1_PARO_EXT_PRIMER_MES_SUBE_2026}}; {{A3_B1_PARO_EXT_VAR_PRIMER_MES_2026}} %), dos meses después de que se abriera la regularización extraordinaria (16-04-2026; plazo hasta el 30-06-2026);
-  - crece un {{A3_B1_PARO_EXT_VAR_2026_07}} % en julio;
-  - en noviembre suma {{A3_B1_PARO_EXT_VAR_ABS_2026_11}} personas más ({{A2_SEPE_PARO_EXT_VAR_2026_11}} %).
-- El paro de los españoles baja en todo el periodo: {{A3_B1_PARO_ESP_VAR_2026_07}} % en julio y {{A3_B1_PARO_ESP_VAR_2026_11}} % en noviembre.
-- **Composición.**
-  - Los parados extranjeros sin empleo anterior crecen un {{A3_B1_PARO_EXT_SEA_VAR_2026_11}} % y explican el {{A3_B1_PARO_EXT_SEA_CONTRIB_2026_11}} % del aumento. Los extranjeros son ya el {{A3_B1_SEA_EXT_CUOTA_2026_11}} % de todos los parados sin empleo anterior.
-  - Los parados extranjeros con empleo anterior crecen un {{A3_B1_PARO_EXT_CONEMP_VAR_2026_11}} %; los españoles con empleo anterior bajan un {{A3_B1_PARO_ESP_CONEMP_VAR_2026_11:abs}} %.
-  - Los nacionales de fuera de la UE explican el {{A3_B1_PARO_EXTRACOM_CONTRIB_2026_11}} % del aumento; el paro de los nacionales de otros países de la UE baja ({{A3_B1_PARO_COM_VAR_2026_11}} %).
-  - Sube más en los hombres ({{A3_B1_PARO_EXT_VAR_H_2026_11}} %) que en las mujeres ({{A3_B1_PARO_EXT_VAR_M_2026_11}} %); los menores de 25 años aportan el {{A3_B1_PARO_EXT_M25_CONTRIB_2026_11}} % del aumento.
-- **Territorio.** Sube en {{A3_B1_PARO_EXT_PROV_SUBEN_2026_11}} de 52 provincias y en {{A3_B1_PARO_EXT_CCAA_SUBEN_2026_11}} de 19 comunidades y ciudades autónomas; el de los españoles sube solo en {{A3_B1_PARO_ESP_CCAA_SUBEN_2026_11}}.
-- **Afiliación.** A la vez, los afiliados extranjeros a la Seguridad Social crecen un {{A3_B1_AFI_EXT_VAR_ULTIMO}} % ({{A3_B1_AFI_EXT_VAR_ABS_ULTIMO}} personas; no comunitarios, {{A3_B1_AFI_EXTRACOM_VAR_ULTIMO}} %) y los españoles un {{A3_B1_AFI_ESP_VAR_ULTIMO}} %.
-
-**Cronología (output/a3/cronologia.csv, con los textos del BOE).**
-- El 20-05-2025 entra en vigor el Reglamento de extranjería (Real Decreto 1155/2024). Su artículo 132.2.a condiciona la prórroga de los arraigos a estar inscrito en el servicio público de empleo y buscar empleo activamente.
-- El Real Decreto 316/2026 (en vigor el 16-04-2026) abre una regularización extraordinaria hasta el 30-06-2026. La solicitud habilita provisionalmente para trabajar.
-- Ninguno de los textos oficiales leídos exige la inscripción como demandante de empleo para la autorización extraordinaria.
-
-**Lectura.** La subida es casi toda de extranjeros de fuera de la UE sin empleo anterior, empieza cuando se abre la regularización, se da en casi todo el territorio y convive con un fuerte aumento de la afiliación. Eso es compatible con una entrada en los registros de personas que antes no constaban en ellos. También es compatible con un empeoramiento real del empleo de una parte de los extranjeros, porque el paro con empleo anterior también sube. Con datos públicos no se puede separar una explicación de la otra: la causa es NO ESTIMABLE.
-
-### A3.2 Brecha de empleo a igual edad, por sexo (C1 y C4)
-
-Mismos datos y año que la Parte I (EPA 2025, tasa de empleo de 16-64 años). Brecha de los nacidos fuera frente a los nacidos en España del mismo sexo, en puntos porcentuales:
-
-| Sexo | Bruta | Igual edad | Completa (edad, estudios, residencia, provincia) |
-|---|---|---|---|
-| Hombres | {{A3_B2_EMP_BRECHA_FUERA_H_bruto_2025}} [{{A3_B2_EMP_BRECHA_FUERA_H_bruto_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_H_bruto_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_H_completo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_H_completo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_H_completo_2025:sup}}] |
-| Mujeres | {{A3_B2_EMP_BRECHA_FUERA_M_bruto_2025}} [{{A3_B2_EMP_BRECHA_FUERA_M_bruto_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_M_bruto_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025:sup}}] | {{A3_B2_EMP_BRECHA_FUERA_M_completo_2025}} [{{A3_B2_EMP_BRECHA_FUERA_M_completo_2025:inf}}, {{A3_B2_EMP_BRECHA_FUERA_M_completo_2025:sup}}] |
-
-- **Hombres.** Su brecha a igual edad es pequeña y su intervalo contiene el cero. Con el ajuste completo es positiva.
-- **Mujeres.** A 25-54 años trabaja el {{A3_B2_EMP_TASA_FUERA_M_25_54_2025}} % de las nacidas fuera frente al {{A3_B2_EMP_TASA_ESP_M_25_54_2025}} % de las nacidas en España; en los hombres, {{A3_B2_EMP_TASA_FUERA_H_25_54_2025}} % frente a {{A3_B2_EMP_TASA_ESP_H_25_54_2025}} %.
-- **Descomposición (Oaxaca-Blinder).** La parte de la brecha bruta no explicada por edad, estudios y provincia es de {{A3_B2_EMP_OAXACA_RESTO_FUERA_M_2025}} pp en las mujeres y de {{A3_B2_EMP_OAXACA_RESTO_FUERA_H_2025}} pp en los hombres.
-- **Variación interna.** A igual edad, tienen una brecha negativa con intervalo por debajo de cero {{A3_B2_EMP_GRUPOS_NEG_M_2025}} grupos de origen en las mujeres y {{A3_B2_EMP_GRUPOS_NEG_H_2025}} en los hombres (output/a3/empleo_sexo_tres_niveles.csv).
-
 ### A3.3 Prestaciones: contraste administrativo (C1 y C4)
 
 - **Desempleo (SEPE, octubre de 2026).** Por cada 100 parados registrados hay {{A3_B3_DESEMPLEO_BENEF_POR100_EXT_2026_10}} beneficiarios de prestaciones por desempleo extranjeros y {{A3_B3_DESEMPLEO_BENEF_POR100_ESP_2026_10}} españoles. Contando solo los parados con empleo anterior, la diferencia casi desaparece: {{A3_B3_DESEMPLEO_BENEF_POR100_CONEMP_EXT_2026_10}} frente a {{A3_B3_DESEMPLEO_BENEF_POR100_CONEMP_ESP_2026_10}}.
@@ -1019,116 +1060,6 @@ La diferencia del resto del mundo con los nativos es {{A3_B4_DIF_NAT_RAKING_Rest
 - **Por persona (amplia).** Nacidos en España {{A3_B5_NOCONTRIB_AMPLIA_PC_España}} €, resto de la UE {{A3_B5_NOCONTRIB_AMPLIA_PC_Resto_UE}} € y resto del mundo {{A3_B5_NOCONTRIB_AMPLIA_PC_Resto_del_mundo}} €.
 - **A igual edad y sexo.** El resto del mundo recibe {{A3_B5_NOCONTRIB_ESTRICTA_EST_DIF_Resto_del_mundo}} € más que los nativos con la definición estricta y {{A3_B5_NOCONTRIB_AMPLIA_EST_DIF_Resto_del_mundo}} € con la amplia. El signo depende de la definición.
 
-### A3.6 Uso sanitario: EESE 2020 frente a ENSE 2017 (C4)
-
-**Datos y método.**
-- Encuesta Europea de Salud en España 2020, fichero de adultos: {{A3_B6_EESE_N_NACIDOS_FUERA}} nacidos fuera en la muestra.
-- El trabajo de campo va de julio de 2019 a julio de 2020, con la pandemia en medio, y el fichero no trae la fecha de entrevista.
-- Las razones de la ENSE 2017 se recalculan con el mismo código, y las brutas reproducen exactamente las de la Parte I.
-- Ninguna de las dos encuestas trae años de residencia, así que el ajuste completo es por edad, sexo, estudios y comunidad.
-
-Uso relativo de los nacidos fuera, 15 años y más (nacidos en España = 1):
-
-| Servicio | EESE bruto | EESE igual edad y sexo | EESE completo | ENSE igual edad y sexo |
-|---|---|---|---|---|
-| Consultas | {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO:sup}}] |
-| Días de hospital | {{A3_B6_EESE_RAZON_HOSP_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_HOSP_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_HOSP_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_HOSP_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_HOSP_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_HOSP_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_HOSP_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_HOSP_15MAS_EDADSEXO:sup}}] |
-| Urgencias | {{A3_B6_EESE_RAZON_URG_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_URG_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_URG_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_URG_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_URG_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_URG_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_URG_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_URG_15MAS_EDADSEXO:sup}}] |
-| Fármacos recetados | {{A3_B6_EESE_RAZON_FAR_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_FAR_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_FAR_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_FAR_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_FAR_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO:sup}}] |
-
-**Por tramos de edad.** Entre 15 y 74 años hay 12 celdas (tres tramos por cuatro servicios). La razón bruta es mayor que 1 en {{A3_B6_EESE_CELDAS_MAYOR1}} celdas con la EESE y en {{A3_B6_ENSE_CELDAS_MAYOR1}} con la ENSE (detalle en output/a3/salud_razones.csv).
-- Con la EESE suben las urgencias de 35-74 años y los días de hospital de 15-34. Bajan los usos de 75 y más años, aunque con muestras pequeñas.
-- **Segunda generación.** Son los nacidos en España con al menos un progenitor nacido fuera; hay {{A3_B6_EESE_SEGGEN_N}} en la muestra, que incluye a hijos de emigrantes españoles. A igual edad y sexo, sus intervalos contienen el 1 en los cuatro servicios.
-- **Lectura.** A igual edad y sexo, ni la EESE ni la ENSE muestran un uso por persona claramente mayor. La EESE da razones algo más altas que la ENSE, dentro de intervalos que se solapan. La variante «observado» de la Parte I usa la ENSE 2017 y no se ha recalculado.
-
-### A3.7 Pretendencia de P1-E3a con la EPA 1999-2004 (C4, verificación)
-
-**Datos.**
-- Microdatos trimestrales anonimizados de la EPA de 1999 a 2004, que el INE publica.
-- Los de 1996-1998 no están en su servidor: NO ESTIMABLE.
-
-**Medida.** Tasa de empleo de los nacidos en España de 16-64 años con estudios bajos por provincia, con medias anuales. Su variación entre 1999 o 2000 y 2004 se regresa sobre el instrumento del periodo A (z_A), controlando el del periodo previo y la suma de cuotas; es la regresión de la pretendencia publicada, que usaba la afiliación total de 1999-2001.
-
-| Ventana | Coeficiente | Por desviación típica de z_A (pp) | p (HC1) | p (wild bootstrap por comunidad) |
-|---|---|---|---|---|
-| 1999-2004 | {{A3_B7_PRETEND_TASA_1999_2004_COEF}} [{{A3_B7_PRETEND_TASA_1999_2004_COEF:inf}}, {{A3_B7_PRETEND_TASA_1999_2004_COEF:sup}}] | {{A3_B7_PRETEND_TASA_1999_2004_1DE}} | {{A3_B7_PRETEND_TASA_1999_2004_p}} | {{A3_B7_PRETEND_TASA_1999_2004_p_WCB}} |
-| 2000-2004 | {{A3_B7_PRETEND_TASA_2000_2004_COEF}} [{{A3_B7_PRETEND_TASA_2000_2004_COEF:inf}}, {{A3_B7_PRETEND_TASA_2000_2004_COEF:sup}}] | {{A3_B7_PRETEND_TASA_2000_2004_1DE}} | {{A3_B7_PRETEND_TASA_2000_2004_p}} | {{A3_B7_PRETEND_TASA_2000_2004_p_WCB}} |
-| 1999-2004, estandarizada por edad | {{A3_B7_PRETEND_ESTAND_1999_2004_COEF}} [{{A3_B7_PRETEND_ESTAND_1999_2004_COEF:inf}}, {{A3_B7_PRETEND_ESTAND_1999_2004_COEF:sup}}] | {{A3_B7_PRETEND_ESTAND_1999_2004_1DE}} | {{A3_B7_PRETEND_ESTAND_1999_2004_p}} | {{A3_B7_PRETEND_ESTAND_1999_2004_p_WCB}} |
-| 2000-2004, estandarizada por edad | {{A3_B7_PRETEND_ESTAND_2000_2004_COEF}} [{{A3_B7_PRETEND_ESTAND_2000_2004_COEF:inf}}, {{A3_B7_PRETEND_ESTAND_2000_2004_COEF:sup}}] | {{A3_B7_PRETEND_ESTAND_2000_2004_1DE}} | {{A3_B7_PRETEND_ESTAND_2000_2004_p}} | {{A3_B7_PRETEND_ESTAND_2000_2004_p_WCB}} |
-
-**Lectura.**
-- La pretendencia tiene el mismo signo que P1-E3a: antes de la gran llegada de 2005-2009, el empleo de los nativos con estudios bajos ya evolucionaba peor donde después llegaron más inmigrantes.
-- Con 17 comunidades y el wild bootstrap, que es la inferencia pre-registrada para la forma reducida, no rechaza el cero al 5 %.
-- La correlación de {{F5_P1_PRETEND_CORR}} entre los instrumentos de los dos periodos hace que el coeficiente controlado sea poco preciso.
-- Esto debilita la asociación publicada de P1-E3a. Su clasificación (ASOCIACIÓN) no cambia.
-- La correspondencia de los estudios de 1999 con la clasificación posterior es aproximada; la ventana 2000-2004 no la necesita.
-- *Corregido a posteriori (ronda 6; nota de la ronda 7, 19-12-2026):* «antes de la gran llegada de 2005-2009» debe leerse «antes del periodo de estimación (2005-2009)», no antes de la llegada: entre 1999 y 2004 la población nacida fuera empadronada se multiplicó por {{R6_M7_PADRON_NACIDOS_FUERA_RAZON_2004_1999}}. La misma prueba da una tendencia previa en el empleo total de los nativos (P1-H1), así que no es limpia en ninguna dirección y «esto debilita la asociación publicada» no se sostiene como tal (R6-M7 y R6-M8).
-
-### A3.8 Conclusiones publicadas en duda (no cambiadas)
-
-Ninguna se ha modificado; decide el autor (docs/ampliacion_a3.md, sección 10).
-
-1. **Parte I, ciclo vital.** «Positiva en todas para quien llega del resto de la UE a los 50 años»: con perfiles por años de residencia, el intervalo contiene el cero (A3.4).
-2. **Parte I, ciclo vital.** Para quien llega de fuera de la UE a los 30 años, la diferencia con los nativos «contiene el cero»: con presupuesto equilibrado proporcional, es negativa en todas las combinaciones (A3.5).
-3. **Afirmación F4.** «A igual edad y sexo trabajan menos»: solo se sostiene para las mujeres (A3.2). El veredicto no cambia.
-4. **Afirmación A1.** «Cierta para las prestaciones no contributivas, también a igualdad de características»: vale para la definición estricta y no para la amplia (A3.5). El veredicto no cambia.
-5. **Afirmación A4.** «El uso por persona a igual edad no es mayor en la mayoría de los tramos y partidas»: con la EESE 2020 es mayor en la mitad de las celdas en bruto (A3.6). El veredicto no cambia.
-6. **P1-E3a.** La pretendencia publicada (afiliación total) no detectaba tendencia previa; con el mismo resultado que P1-E3a sí aparece una del mismo signo, que no supera el wild bootstrap (A3.7). La clasificación no cambia.
-
-### A3.9 Qué queda NO ESTIMABLE y por qué
-
-- **Por qué sube el paro registrado de extranjeros:** no hay contrafactual público.
-- **Pensiones por nacionalidad:** no hay un fichero público descargable.
-- **Registro de pensiones no contributivas del IMSERSO:** su servidor bloqueó la descarga automática y no se insistió.
-- **Microdatos de la EPA de 1996-1998:** no están publicados en el servidor del INE.
-- **Años de residencia en la ECV, el SEPE, el IMV y la EESE:** no se recogen o no se publican.
-- **Uso sanitario antes y después de marzo de 2020 en la EESE:** el fichero no trae la fecha de entrevista.
-
-## Parte IV. Ampliación A4 (a posteriori, 07-12-2026): segunda generación, servicios, familias, dinastías, delincuencia y síntesis
-
-**Todo lo de esta parte es a posteriori.** Se planificó en docs/ampliacion_a4.md, escrito y registrado antes de calcular; los bloques de delincuencia y síntesis se añadieron por encargo del autor antes de mirar sus datos. No forma parte del plan de análisis interno y no cambia ninguna cifra, veredicto ni clasificación de las Partes I a III. Usa las capas C1, C2 y C4; ningún resultado es causal. Cada comparación se da en tres niveles cuando la fuente lo permite (bruto; edad y sexo; además educación, residencia o región) y se dice cuándo no. Las celdas con menos de 50 observaciones se suprimen. Las conclusiones publicadas que A4 pone en duda se enumeran en A4.11 y no se han cambiado.
-
-### Resumen de la ampliación
-
-- **Segunda generación (C4; corregido a posteriori, ronda 6).** Los nacidos en España con un progenitor de nacionalidad extranjera (principal) tienen una contribución directa de {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} % bruta, {{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO}} % a igual edad y sexo y {{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO}} % con el ajuste completo, con intervalos que contienen el cero, y una renta personal menor ({{A4_B1_RENTA_SEGGEN_EXT_BRUTO}} % bruta, intervalo por debajo de cero), frente a {{A4_B1_CONTRIB_PRIMGEN_BRUTO}} % de contribución de la primera generación (muestra pequeña: {{A4_B1_N_SEGGEN_EXT}} observaciones). Con al menos un progenitor nacido fuera, que incluye hijos de emigrantes españoles retornados ({{A4_B1_N_SEGGEN}} observaciones), la contribución es próxima a la de la referencia ({{A4_B1_CONTRIB_SEGGEN_BRUTO}} %). El rótulo anterior («con los dos padres nacidos fuera») era erróneo (R6-M6).
-- **Salidas por edad (C1 y C2; rótulo corregido a posteriori, ronda 6).** La tasa anual de salida es del {{A4_B2_TASA_SALIDA_Resto_UE}} % para el resto de la UE y del {{A4_B2_TASA_SALIDA_Resto_del_mundo}} % para el resto del mundo, mayor entre los jóvenes; con ellas, la diferencia de valor actual con un nativo de quien llega a los 30 es de {{A4_B2_VA_DIF_NAT_Resto_UE_LLEGADA_30}} y {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30}} miles de euros, con intervalos que contienen el cero; el valor de quien llega de fuera de la UE a los 50 años queda en [{{A4_B2_VA_Resto_del_mundo_LLEGADA_50:inf}}, {{A4_B2_VA_Resto_del_mundo_LLEGADA_50:sup}}] miles de euros (corregido a posteriori, ronda 6, R6-M10).
-- **Ciclo inmobiliario previo (C4, verificación).** Con el cambio del peso de la construcción en 1999-2004 como control, la estimación de P1-E3a pasa de {{F5_P1_E3a_beta}} a {{A4_B4_E3a_DCONS}} y sigue negativa en las 17 comunidades del jackknife. Ese control puede ser un mediador: con solo el nivel de 1999 es {{R6_M8_CICLO_P1_E3a_NIVEL1999}}, y los indicios favorables no cambian con ningún control (corregido a posteriori, ronda 6, R6-M8).
-- **IBI e IVA informal (C2).** Trasladar el IBI a los inquilinos e imputar IVA al consumo financiado con renta informal no cambia el signo de ninguna diferencia publicada.
-- **Servicios públicos (C2 y C4).** Los nacidos fuera reciben menos gasto por persona (resto del mundo: {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_BRUTO}} € bruto y {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_EDADSEXO}} € a igual edad y sexo, sobre todo por pensiones) y pagan menos ingresos públicos por persona ({{A4_B8_ING_INGRESOS_Resto_del_mundo_BRUTO}} € y {{A4_B8_ING_INGRESOS_Resto_del_mundo_EDADSEXO}} €). Son el {{A4_B8_EPA_RAMA8_PESO_FUERA_2025}} % de los ocupados en sanidad y educación y el {{A4_B8_EPA_RAMA9_PESO_FUERA_2025}} % en el resto de servicios.
-- **Familias (C1 y C4).** El indicador coyuntural de fecundidad de las madres extranjeras es {{A4_B9_ICF_EXTRANJERO_2024}} en 2024 (era {{A4_B9_ICF_EXTRANJERO_2009}} en 2009), frente a {{A4_B9_ICF_ESPANA_2024}} de las españolas, con mucha variación por origen.
-- **Dinastías (C4).** Contar a hijos y nietos nacidos en España reduce el valor actual de la llegada con los perfiles de 2024, porque el de un recién nacido nativo es negativo ({{A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF}} miles de euros con déficit; {{A4_B10_VA_RECIEN_NACIDO_NATIVO_EQ}} con presupuesto equilibrado). Frente a la dinastía de un nativo de la misma edad, construida igual ({{R6_M9_VA_DIN_NATIVO_30_DEF}} miles de euros a los 30 años con déficit), la del inmigrante queda por debajo en todos los perfiles (resto del mundo: {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_SEGGEN_EXT}}; resto de la UE: {{R6_M9_DIF_DIN_Resto_UE_30_DEF_SEGGEN_EXT}}) (corregido a posteriori, ronda 6, R6-M9).
-- **Delincuencia registrada (C1 y C4).** Por nacionalidad, el cociente de condenados extranjeros/españoles por 1.000 adultos es {{A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025}} bruto, {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}} a igual edad y sexo y {{A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025}} con provincia; a igual edad y sexo fue estable en 2013-2019 ({{R6_M5_COCIENTE_EST_2013_2019}}) y más bajo desde 2020 ({{R6_M5_COCIENTE_EST_2020_2022}} en 2020-2022), mientras la tasa total de condenados subía de {{R6_M5_TASA_TOTAL_2013}} a {{R6_M5_TASA_TOTAL_2025}} por 1.000 (corregido a posteriori, ronda 6, R6-M5). El efecto causal es NO ESTIMABLE con un diseño propio.
-- **Síntesis (A4.10).** Catorce dimensiones, sin índice compuesto.
-
-### A4.1 Segunda generación (C4)
-
-Con los módulos de transmisión intergeneracional de la ECV 2011 y 2019 (adultos de 25-59 años; país de nacimiento de los padres), se compara a los nacidos en España con al menos un progenitor nacido fuera (rótulo corregido a posteriori, ronda 6: antes decía «los dos padres»; R6-M6), a los nacidos fuera (primera generación) y a la referencia (nacidos en España con padres nacidos en España). Unidades: el empleo, en puntos porcentuales de diferencia con la tasa de la referencia; la renta personal (renta disponible equivalente) y la contribución directa, en porcentaje de diferencia con la media de la referencia:
-
-| Medida | Generación | Bruto | Edad y sexo | Completo |
-|---|---|---|---|---|
-| Empleo (pp) | Segunda | {{A4_B1_EMPLEO_SEGGEN_BRUTO}} | {{A4_B1_EMPLEO_SEGGEN_EDADSEXO}} | {{A4_B1_EMPLEO_SEGGEN_COMPLETO}} |
-| Empleo (pp) | Primera | {{A4_B1_EMPLEO_PRIMGEN_BRUTO}} | {{A4_B1_EMPLEO_PRIMGEN_EDADSEXO}} | {{A4_B1_EMPLEO_PRIMGEN_COMPLETO}} |
-| Renta personal (%) | Segunda | {{A4_B1_RENTA_SEGGEN_BRUTO}} | {{A4_B1_RENTA_SEGGEN_EDADSEXO}} | {{A4_B1_RENTA_SEGGEN_COMPLETO}} |
-| Renta personal (%) | Primera | {{A4_B1_RENTA_PRIMGEN_BRUTO}} | {{A4_B1_RENTA_PRIMGEN_EDADSEXO}} | {{A4_B1_RENTA_PRIMGEN_COMPLETO}} |
-| Contribución directa (%) | Segunda | {{A4_B1_CONTRIB_SEGGEN_BRUTO}} | {{A4_B1_CONTRIB_SEGGEN_EDADSEXO}} | {{A4_B1_CONTRIB_SEGGEN_COMPLETO}} |
-| Contribución directa (%) | Primera | {{A4_B1_CONTRIB_PRIMGEN_BRUTO}} | {{A4_B1_CONTRIB_PRIMGEN_EDADSEXO}} | {{A4_B1_CONTRIB_PRIMGEN_COMPLETO}} |
-| Contribución directa (%) | Con progenitor de nacionalidad extranjera (principal desde la ronda 6) | {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} | {{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO}} | {{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO}} |
-
-La segunda generación observada es pequeña y joven ({{A4_B1_N_SEGGEN}} observaciones; {{A4_B1_N_SEGGEN_EXT}} con un progenitor de nacionalidad extranjera; corregido a posteriori, ronda 6) y corresponde a quienes llegaron sus padres antes del periodo de mayor llegada (2000-2008): no representa a los hijos de la inmigración reciente. Los intervalos están en output/cifras_clave.csv.
-
-### A4.2 Tasas de salida por grupo de nacimiento y edad (C1 y C2; rótulo corregido a posteriori, ronda 6)
-
-Las salidas al extranjero de Eurostat (emigración por país de nacimiento) sobre la población media de la ECP, 2021-2024, dan una tasa anual de {{A4_B2_TASA_SALIDA_Resto_UE}} % para los nacidos en el resto de la UE ({{A4_B2_TASA_SALIDA_Resto_UE_20_34}} % a 20-34 años) y de {{A4_B2_TASA_SALIDA_Resto_del_mundo}} % para el resto del mundo ({{A4_B2_TASA_SALIDA_Resto_del_mundo_20_34}} %). Sustituyen en el ciclo vital a la tasa de la Parte I, única y común a todos los nacidos fuera (con un riesgo que decrece con los años de residencia). Diferencias de valor actual con un nativo de la misma edad (miles de euros, escenario principal):
-
-| Llegada | Resto de la UE | Resto del mundo |
-|---|---|---|
-| 20 años | {{A4_B2_VA_DIF_NAT_Resto_UE_LLEGADA_20}} | {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_20}} |
-| 30 años | {{A4_B2_VA_DIF_NAT_Resto_UE_LLEGADA_30}} | {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30}} |
-| 40 años | {{A4_B2_VA_DIF_NAT_Resto_UE_LLEGADA_40}} | {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_40}} |
-| 50 años | {{A4_B2_VA_DIF_NAT_Resto_UE_LLEGADA_50}} | {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_50}} |
-
-Los signos de la referencia y de los intervalos (24 combinaciones, en output/cifras_clave.csv) coinciden con los de la Parte I en las ocho celdas; por ejemplo, de fuera de la UE a los 30 años: {{F4_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30}} en la Parte I. Las salidas de Eurostat no distinguen retorno de traslado a un tercer país, y las bajas por caducidad del padrón pueden fecharse tarde.
-
 ### A4.3 Bootstrap con recalibración dentro de cada combinación fiscal (C2 y C4)
 
 Hasta ahora, el intervalo de muestreo solo se calculaba para el escenario principal. Aquí cada una de las 64 combinaciones de supuestos fiscales se recalcula en {{A4_B3_REPLICAS}} réplicas bootstrap por hogares (multiplicadores con la semilla del estudio), recalibrando dentro de cada réplica, y se cuenta en cuántas combinaciones el intervalo del 95 % queda por encima o por debajo de cero:
@@ -1143,42 +1074,9 @@ Hasta ahora, el intervalo de muestreo solo se calculaba para el escenario princi
 
 Las estimaciones puntuales reproducen la rejilla de la Parte I. El resultado más sólido a favor de los nacidos fuera, la diferencia bruta del resto de la UE con los nativos, conserva un intervalo por encima de cero en todas las combinaciones. La diferencia del resto de la UE **a igual edad y sexo**, positiva en las 64 combinaciones como estimación puntual, solo tiene un intervalo por encima de cero en {{A4_B3_DIF_NAT_EST_Resto_UE_IC_POSITIVAS}} y en ninguna por debajo: con el error de muestreo, su signo deja de estar determinado en la mitad de las combinaciones (A4.11). En el resto del mundo a igual edad y sexo, la mitad de las combinaciones queda por encima de cero y la otra mitad por debajo, como en la Parte I. *Corregido a posteriori (ronda 6, 08-12-2026):* las dos mitades coinciden exactamente con la convención de bienes públicos: con coste medio (principal) el resto del mundo queda por debajo de cero en todas y el resto de la UE contiene el cero en todas; con coste marginal cero para los nacidos fuera, los dos por encima de cero (Parte V, R6-M2; parada D). Los recuentos no son probabilidades. El bootstrap solo remuestrea los hogares de la ECV: las razones de la EPF y los perfiles sanitarios de la ENSE quedan fijos, y no se reproduce el diseño muestral (estratos y secciones) porque la ECV pública no lo publica; los intervalos infravaloran, por tanto, la incertidumbre de muestreo total.
 
-### A4.4 Ciclo inmobiliario anterior a 2005 y jackknife de P1-E3a (C4, verificación)
-
-Con la EPA 1999-2004 se calcula el cambio del peso de la construcción en el empleo de cada provincia (mediana {{A4_B4_D_CONS_9904_MEDIANA}} pp) y se añade como control a P1-E3a (tasa de empleo de los nativos con estudios bajos). La estimación pasa de {{F5_P1_E3a_beta}} a {{A4_B4_E3a_DCONS}} (p AKM0 {{A4_B4_E3a_DCONS_p}}); con el nivel de 1999 además, {{A4_B4_E3a_DCONS_NIVEL}}. El conjunto AKM0 publicado ya no estaba acotado: es la semirrecta (−∞, {{F5_P1_E3a_beta:sup}}], que excluye el cero. Con el control es la unión de dos semirrectas, una negativa y otra de valores positivos grandes (extremos en output/a4/ciclo_inmobiliario_e3a.csv): no está acotado por ningún lado y sigue excluyendo el cero. Con el nivel de 1999 además es una semirrecta que llega a {{A4_B4_E3a_DCONS_NIVEL:sup}} y contiene el cero. Quitando una comunidad cada vez, la estimación es negativa en las 17 (mediana {{A4_B4_JK_E3a_DCONS}}, intervalo de la cifra) y rechaza el cero en {{A4_B4_JK_E3a_DCONS_RECHAZA}} de 17. La clasificación (ASOCIACIÓN) no cambia; la magnitud publicada puede recoger en parte el ciclo inmobiliario previo (A4.11). *Corregido a posteriori (ronda 6, 08-12-2026):* el cambio de 1999-2004 no es anterior a la llegada de inmigrantes y puede ser un mediador; con solo el nivel de 1999 la estimación es {{R6_M8_CICLO_P1_E3a_NIVEL1999}} (p {{R6_M8_CICLO_P1_E3a_NIVEL1999_p}}) y el conjunto AKM0 sigue excluyendo el cero. La misma prueba se aplica ahora a P1-H1, P1-H2 y P1-E3c (Parte V, R6-M8). Los visados de obra y los precios por provincia anteriores a 2005 no se pudieron descargar (NO ESTIMABLE).
-
 ### A4.5 IBI trasladado a los inquilinos e IVA del consumo financiado con renta informal (C1, C2 y C4)
 
 Se traslada a los inquilinos la mitad o todo el IBI de las viviendas en alquiler y se imputa IVA al consumo de los nacidos fuera financiado con una renta no declarada del 5 % o del 10 %. La misma renta no declarada aplicada a todos los grupos por igual (escenario simétrico) no cambia ninguna diferencia, porque los impuestos se reparten al total de las cuentas. Los nacidos en el resto del mundo viven en hogares de alquiler (a precio de mercado o inferior, ECV 2025) en un {{A4_B5_ALQUILER_Resto_del_mundo}} % de los casos, frente al {{A4_B5_ALQUILER_España}} % de los nacidos en España; la sección 3.4 da solo el alquiler a precio de mercado, en la media de 2021-2025. Con los dos cambios juntos, la diferencia bruta del conjunto de nacidos fuera con los nativos es positiva en {{A4_B5_JUNTAS_DIF_NAT_nacidos_fuera_POSITIVAS}} de 64 combinaciones; la del resto de la UE, en {{A4_B5_JUNTAS_DIF_NAT_Resto_UE_POSITIVAS}}; la del resto del mundo a igual edad y sexo, en {{A4_B5_JUNTAS_DIF_NAT_EST_Resto_del_mundo_POSITIVAS}} ({{F4_NETA_EST_DIF_NAT_POSITIVAS_Resto_del_mundo}} en la Parte I); y la del resto de la UE a igual edad y sexo, en {{A4_B5_JUNTAS_DIF_NAT_EST_Resto_UE_POSITIVAS}} ({{F4_NETA_EST_DIF_NAT_POSITIVAS_Resto_UE}}). Ningún signo publicado cambia.
-
-### A4.6 Servicios públicos: consumo y aporte (C2 y C4)
-
-**Consumo.** Gasto público recibido por persona, diferencia con los nacidos en España (euros, 2024):
-
-| Partida | Resto de la UE, bruto | Resto de la UE, edad y sexo | Resto del mundo, bruto | Resto del mundo, edad y sexo | Resto del mundo, completo |
-|---|---|---|---|---|---|
-| Sanidad | {{A4_B7_COSTE_SANIDAD_Resto_UE_BRUTO}} | {{A4_B7_COSTE_SANIDAD_Resto_UE_EDADSEXO}} | {{A4_B7_COSTE_SANIDAD_Resto_del_mundo_BRUTO}} | {{A4_B7_COSTE_SANIDAD_Resto_del_mundo_EDADSEXO}} | {{A4_B7_COSTE_SANIDAD_Resto_del_mundo_COMPLETO}} |
-| Educación | {{A4_B7_COSTE_EDUCACION_Resto_UE_BRUTO}} | {{A4_B7_COSTE_EDUCACION_Resto_UE_EDADSEXO}} | {{A4_B7_COSTE_EDUCACION_Resto_del_mundo_BRUTO}} | {{A4_B7_COSTE_EDUCACION_Resto_del_mundo_EDADSEXO}} | {{A4_B7_COSTE_EDUCACION_Resto_del_mundo_COMPLETO}} |
-| Prestaciones monetarias | {{A4_B7_COSTE_PRESTACIONES_MONETARIAS_Resto_UE_BRUTO}} | {{A4_B7_COSTE_PRESTACIONES_MONETARIAS_Resto_UE_EDADSEXO}} | {{A4_B7_COSTE_PRESTACIONES_MONETARIAS_Resto_del_mundo_BRUTO}} | {{A4_B7_COSTE_PRESTACIONES_MONETARIAS_Resto_del_mundo_EDADSEXO}} | {{A4_B7_COSTE_PRESTACIONES_MONETARIAS_Resto_del_mundo_COMPLETO}} |
-| Total | {{A4_B7_COSTE_GASTO_TOTAL_Resto_UE_BRUTO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_UE_EDADSEXO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_BRUTO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_EDADSEXO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_COMPLETO}} |
-
-La sanidad se asigna con perfiles por edad y sexo, por lo que sus diferencias ajustadas son nulas por construcción; los bienes públicos y el resto de servicios se reparten por persona y no se comparan. Como en el escenario principal de la Parte I, la educación de los hijos nacidos en España se asigna al propio hijo, que cuenta como nacido en España (la asignación a los padres es la variante de la sección 4). El menor gasto procede sobre todo de las pensiones, por la edad. En el uso declarado (ECV), los nacidos fuera reciben menos pensiones y más prestaciones por desempleo y ayudas a la vivienda (output/a4/servicios_uso_tres_niveles.csv).
-
-**Aporte.** Ingresos públicos pagados por persona, diferencia con los nacidos en España (euros): resto de la UE {{A4_B8_ING_INGRESOS_Resto_UE_BRUTO}} bruto, {{A4_B8_ING_INGRESOS_Resto_UE_EDADSEXO}} a igual edad y sexo y {{A4_B8_ING_INGRESOS_Resto_UE_COMPLETO}} completo; resto del mundo {{A4_B8_ING_INGRESOS_Resto_del_mundo_BRUTO}}, {{A4_B8_ING_INGRESOS_Resto_del_mundo_EDADSEXO}} y {{A4_B8_ING_INGRESOS_Resto_del_mundo_COMPLETO}}. Como trabajadores de los servicios, los nacidos fuera pasan del {{A4_B8_EPA_RAMA8_PESO_FUERA_2005}} % de los ocupados en sanidad y educación en 2005 al {{A4_B8_EPA_RAMA8_PESO_FUERA_2025}} % en 2025 (EPA, un dígito de rama). En la EES 2022, los extranjeros son el {{A4_B8_EES_P_PESO_EXTRANJEROS_2022}} % de los asalariados de la educación y el {{A4_B8_EES_Q_PESO_EXTRANJEROS_2022}} % de los de sanidad y servicios sociales, con una brecha salarial por hora de {{A4_B8_EES_PQ_BRECHA_BRUTO}} % bruta y {{A4_B8_EES_PQ_BRECHA_COMPLETO}} % con el ajuste completo. La razón entre su peso entre los ocupados de la rama de sanidad, educación y servicios sociales (EPA, 2024) y su peso en el coste imputado de sanidad, educación y protección social en especie ({{A4_B8_PESO_COSTE_SERV_ESPECIE_FUERA}} %, escenario principal) es {{A4_B8_RAZON_TRABAJO_USO}}: por debajo de 1 significa que su peso como trabajadores de esos servicios es menor que su peso en su coste. Es contabilidad, no un contrafactual. Los empleados de hogar y la afiliación por rama a dos dígitos según nacionalidad son NO ESTIMABLE (la Seguridad Social deniega la descarga automática).
-
-*Corregido a posteriori (ronda 6, 08-12-2026):* las diferencias «a igual edad y sexo» de esta sección son las de una regresión con variables ficticias, que pesa sobre todo las edades de trabajar; la Parte I fija la estructura de los nativos, con más peso de los mayores. En el resto de la UE dan signos distintos ({{R6_M1_DIF_MCO_Resto_UE}} € frente a {{R6_M1_DIF_DIRECTA_Resto_UE}} €); conciliación en la Parte V (R6-M1).
-
-### A4.7 Familias (C1 y C4)
-
-![Gráfico A4.7](figuras/a4_fecundidad_icf.png)
-
-| Indicador | 2009 | 2024 |
-|---|---|---|
-| ICF, madres españolas | {{A4_B9_ICF_ESPANA_2009}} | {{A4_B9_ICF_ESPANA_2024}} |
-| ICF, madres extranjeras | {{A4_B9_ICF_EXTRANJERO_2009}} | {{A4_B9_ICF_EXTRANJERO_2024}} |
-| ICF, total | {{A4_B9_ICF_TOTAL_2009}} | {{A4_B9_ICF_TOTAL_2024}} |
-
-Por país de nacimiento de la madre (2024): Europa sin España {{A4_B9_ICF_GRUPO_EUROPA_SIN_ESPANA}}, Marruecos {{A4_B9_ICF_GRUPO_MARRUECOS}}, resto de África {{A4_B9_ICF_GRUPO_RESTO_DE_AFRICA}}, América salvo EE. UU. {{A4_B9_ICF_GRUPO_AMERICA_SALVO_EE_UU}}, Asia {{A4_B9_ICF_GRUPO_ASIA}}. Con la EPA 2025 (índice de hijos propios), la diferencia con las nacidas en España a igual edad varía con los años de residencia: {{A4_B9_HIJOS04_DIF_RESID_0_4_EDAD:d2}} con 0-4 años, {{A4_B9_HIJOS04_DIF_RESID_5_9_EDAD:d2}} con 5-9, {{A4_B9_HIJOS04_DIF_RESID_10_19_EDAD:d2}} con 10-19 y {{A4_B9_HIJOS04_DIF_RESID_20_EDAD:d2}} con 20 o más (hijos de 0-4 años por mujer; dos decimales). Hogares (EPA): tamaño medio {{A4_B9_TAM_HOGAR_ESPANA}} para los nacidos en España, {{A4_B9_TAM_HOGAR_AFRICA}} para África y {{A4_B9_TAM_HOGAR_AMERICA_LATINA}} para América Latina; parejas con un miembro nacido en España: {{A4_B9_PAREJA_MIXTA_AMERICA_LATINA}} % de las de América Latina y {{A4_B9_PAREJA_MIXTA_UE_14}} % de las de la UE-14. La reagrupación familiar y la fecundidad de la segunda generación son NO ESTIMABLE con datos públicos.
 
 ### A4.8 Ciclo de vida y dinastías (C4)
 
@@ -1193,108 +1091,18 @@ Valor actual de quien llega más el de sus hijos y nietos esperados nacidos en E
 
 Los hijos esperados por inmigrante son pocos ({{A4_B10_HIJOS_Resto_UE_30_DEF}} y {{A4_B10_HIJOS_Resto_del_mundo_30_DEF}}), porque se cuentan solo los nacidos en España tras la llegada, mientras el progenitor sigue en España, y la mitad de cada hijo. Con los perfiles de 2024, un recién nacido en España tiene un valor actual negativo ({{A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF}} con déficit y {{A4_B10_VA_RECIEN_NACIDO_NATIVO_EQ}} con presupuesto equilibrado): cualquier descendiente, nativo o no, resta. *Corregido a posteriori (ronda 6, 08-12-2026):* el nivel lo mueve ese signo mecánico; la comparación relevante es con la dinastía de un nativo de la misma edad, construida igual, que es positiva ({{R6_M9_VA_DIN_NATIVO_30_DEF}} miles de euros a los 30 con déficit), y frente a la cual la del inmigrante queda por debajo en todos los perfiles (Parte V, R6-M9). El valor dinástico depende más de ese supuesto que del origen; el perfil desfavorable (descendientes con el perfil de sus padres toda la vida) es una cota explícita, no una estimación.
 
-### A4.9 Delincuencia registrada (C1, C2 y C4)
+### R6-M9 Síntesis y dinastía nativa de comparación (C2 y C4)
 
-![Gráfico A4.9](figuras/a4_delincuencia_serie.png)
+La síntesis de A4.10 se corrige en cuatro filas (salarios, empleo, ciclo vital e impacto en los nativos) y en la de dinastías, que ahora se compara con la dinastía de un nativo construida igual: un nacido en España de la misma edad, con la mitad de la fecundidad por edad de las nativas, sus hijos y nietos con el perfil nativo. Diferencia del valor dinástico con la dinastía nativa (miles de euros, llegada a los 30, descuento 3 %; intervalo: descuento 2-3 % y fecundidad del grupo o de las nativas):
 
-**Medida.** Personas condenadas en sentencia firme inscritas en el año (INE) por 1.000 residentes de 18 años o más (ECP). La estadística publica la **nacionalidad**, no el país de nacimiento: los nacionalizados cuentan como españoles. Son condenas, no delitos cometidos. Más del 98 % de los residentes extranjeros no es condenado en un año (tasa bruta {{A4_B11_TASA_BRUTA_EXTRANJERA_2025}} por 1.000), y más del 99 % de los españoles (tasa bruta {{A4_B11_TASA_BRUTA_ESPANOLA_2025}} por 1.000): son agregados de registros, no rasgos de las personas.
-
-| Nacionalidad (2025) | Tasa bruta | Cociente bruto | Tasa a igual edad y sexo | Cociente a igual edad y sexo |
+| Llegada a los 30 | Dinastía nativa | Descendientes con perfil nativo | Con el de la segunda generación con progenitor extranjero | Perfil desfavorable |
 |---|---|---|---|---|
-| Española | {{A4_B11_TASA_BRUTA_ESPANOLA_2025}} | 1 | {{A4_B11_TASA_EST_ESPANOLA_2025}} | 1 |
-| Extranjera | {{A4_B11_TASA_BRUTA_EXTRANJERA_2025}} | {{A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025}} | {{A4_B11_TASA_EST_EXTRANJERA_2025}} | {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}} |
-| UE-27 sin España | {{A4_B11_TASA_BRUTA_UE_27_SIN_ESPANA_2025}} | {{A4_B11_COCIENTE_BRUTO_UE_27_SIN_ESPANA_2025}} | {{A4_B11_TASA_EST_UE_27_SIN_ESPANA_2025}} | {{A4_B11_COCIENTE_EST_UE_27_SIN_ESPANA_2025}} |
-| Resto de Europa | {{A4_B11_TASA_BRUTA_RESTO_DE_EUROPA_2025}} | {{A4_B11_COCIENTE_BRUTO_RESTO_DE_EUROPA_2025}} | {{A4_B11_TASA_EST_RESTO_DE_EUROPA_2025}} | {{A4_B11_COCIENTE_EST_RESTO_DE_EUROPA_2025}} |
-| África | {{A4_B11_TASA_BRUTA_AFRICA_2025}} | {{A4_B11_COCIENTE_BRUTO_AFRICA_2025}} | {{A4_B11_TASA_EST_AFRICA_2025}} | {{A4_B11_COCIENTE_EST_AFRICA_2025}} |
-| América | {{A4_B11_TASA_BRUTA_AMERICA_2025}} | {{A4_B11_COCIENTE_BRUTO_AMERICA_2025}} | {{A4_B11_TASA_EST_AMERICA_2025}} | {{A4_B11_COCIENTE_EST_AMERICA_2025}} |
-| Asia | {{A4_B11_TASA_BRUTA_ASIA_2025}} | {{A4_B11_COCIENTE_BRUTO_ASIA_2025}} | {{A4_B11_TASA_EST_ASIA_2025}} | {{A4_B11_COCIENTE_EST_ASIA_2025}} |
+| Resto de la UE, con déficit | {{R6_M9_VA_DIN_NATIVO_30_DEF}} | {{R6_M9_DIF_DIN_Resto_UE_30_DEF_NATIVO}} [{{R6_M9_DIF_DIN_Resto_UE_30_DEF_NATIVO:inf}}, {{R6_M9_DIF_DIN_Resto_UE_30_DEF_NATIVO:sup}}] | {{R6_M9_DIF_DIN_Resto_UE_30_DEF_SEGGEN_EXT}} | {{R6_M9_DIF_DIN_Resto_UE_30_DEF_DESFAV}} |
+| Resto de la UE, equilibrado | {{R6_M9_VA_DIN_NATIVO_30_EQ}} | {{R6_M9_DIF_DIN_Resto_UE_30_EQ_NATIVO}} [{{R6_M9_DIF_DIN_Resto_UE_30_EQ_NATIVO:inf}}, {{R6_M9_DIF_DIN_Resto_UE_30_EQ_NATIVO:sup}}] | {{R6_M9_DIF_DIN_Resto_UE_30_EQ_SEGGEN_EXT}} | {{R6_M9_DIF_DIN_Resto_UE_30_EQ_DESFAV}} |
+| Resto del mundo, con déficit | {{R6_M9_VA_DIN_NATIVO_30_DEF}} | {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_NATIVO}} [{{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_NATIVO:inf}}, {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_NATIVO:sup}}] | {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_SEGGEN_EXT}} | {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_DESFAV}} |
+| Resto del mundo, equilibrado | {{R6_M9_VA_DIN_NATIVO_30_EQ}} | {{R6_M9_DIF_DIN_Resto_del_mundo_30_EQ_NATIVO}} [{{R6_M9_DIF_DIN_Resto_del_mundo_30_EQ_NATIVO:inf}}, {{R6_M9_DIF_DIN_Resto_del_mundo_30_EQ_NATIVO:sup}}] | {{R6_M9_DIF_DIN_Resto_del_mundo_30_EQ_SEGGEN_EXT}} | {{R6_M9_DIF_DIN_Resto_del_mundo_30_EQ_DESFAV}} |
 
-- **Tercer nivel.** Con la provincia de condena, {{A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025}}; renta y educación NO ESTIMABLE (sin cruce público). La edad y el sexo explican cerca de la mitad del exceso bruto.
-- **Medida (C2).** Con un 0-20 % de condenados extranjeros no residentes y un 0-20 % de residentes extranjeros no empadronados, el cociente a igual edad y sexo queda entre {{A4_B11_COCIENTE_EST_COTAS_2025:inf}} y {{A4_B11_COCIENTE_EST_COTAS_2025}}. Hacia arriba, con un 0-20 % de extranjeros de la ECP que ya no residen, llega a {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:sup}} (corregido a posteriori, ronda 6: cotas en las dos direcciones, R6-M5).
-- **Evolución.** A igual edad y sexo, el cociente pasa de {{A4_B11_SERIE_COCIENTE_EST_2013:d2}} (2013) a {{A4_B11_SERIE_COCIENTE_EST_2025:d2}} (2025); el peso de los extranjeros entre los adultos sube de {{A4_B11_PESO_EXT_ADULTOS_2013}} % a {{A4_B11_PESO_EXT_ADULTOS_2025}} %, y la tasa de los españoles, de {{A4_B11_SERIE_TASA_EST_ESPANOLA_2013}} a {{A4_B11_SERIE_TASA_EST_ESPANOLA_2025}}. La serie comparable empieza en 2013. Las dos tasas suben en 2016, año que coincide con la entrada en vigor de la reforma del Código Penal de julio de 2015 (que convirtió las faltas en delitos leves), y bajan en 2020, el año de la pandemia; el cociente apenas se mueve en esos saltos.
-- **Tipo de delito (bruto).** Homicidio {{A4_B11_TIPO_1_COCIENTE_2025}}, lesiones {{A4_B11_TIPO_3_COCIENTE_2025}}, libertad sexual {{A4_B11_TIPO_8_COCIENTE_2025}}, patrimonio {{A4_B11_TIPO_13_COCIENTE_2025}}, seguridad colectiva {{A4_B11_TIPO_17_COCIENTE_2025}}, falsedades {{A4_B11_TIPO_18_COCIENTE_2025}}, relaciones familiares {{A4_B11_TIPO_12_COCIENTE_2025}}; total {{A4_B11_TIPO_TOTAL_COCIENTE_2025}}. No hay cruce de tipo y edad.
-- **Menores de 14-17.** {{A4_B11_MENORES_COCIENTE_BRUTO_2025}} bruto y {{A4_B11_MENORES_COCIENTE_SEXO_2025}} a igual sexo.
-- **Prisión en Europa (Eurostat).** Los extranjeros son el {{A4_B11_PRISION_PESO_EXT_ES_2024}} % de los reclusos en España; el cociente de tasas de reclusión es {{A4_B11_PRISION_COCIENTE_ES_2024}}, en la mediana de los países europeos con dato. La proporción, en cambio, está por encima de la mediana ({{R6_M5_PRISION_PESO_EXT_MEDIANA}} %; puesto {{R6_M5_PRISION_PESO_EXT_ES_PUESTO}} de {{R6_M5_PRISION_N_PAISES}}) (corregido a posteriori, ronda 6).
-- **Sesgos sin cuantificar.** Nacionalidad en lugar de nacimiento, condena en lugar de delito, prisión preventiva y conformidad según el arraigo (dirección probable: al alza del cociente) y menor denuncia entre personas en situación irregular (a la baja). Victimización y detenidos por nacionalidad: NO ESTIMABLE (el portal del Ministerio del Interior no permite una descarga tabulable).
-- **Literatura con diseño** (docs/literatura/delincuencia.md, verificada): en Italia y el Reino Unido, el efecto depende del acceso al empleo legal (Bell, Fasani y Machin, 2013; Bianchi, Buonanno y Pinotti, 2012; Mastrobuoni y Pinotti, 2015; Pinotti, 2017); en España, 1999-2009, la relación se explica sobre todo por la composición de capital humano (Alonso-Borrego, Garoupa y Vázquez, 2012); el metaanálisis de Ousey y Kubrin (2018), sobre todo de EE. UU., halla una asociación débil y heterogénea.
-
-**Afirmaciones del debate (veredictos a posteriori).**
-
-| Afirmación | Dirección | Veredicto | Base |
-|---|---|---|---|
-| «Los extranjeros están sobrerrepresentados entre los condenados» | desfavorable | se sostiene con matices | Cociente mayor que 1 en los tres niveles y en la cota inferior de medida; por nacionalidad y condena, la mitad del exceso es edad y sexo, y varía mucho por grupo (Asia {{A4_B11_COCIENTE_EST_ASIA_2025}}). |
-| «La diferencia se explica solo por la edad y el sexo» | favorable | incorrecta | A igual edad y sexo el cociente es {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}}, no 1. |
-| «La llegada de inmigrantes ha disparado la delincuencia» | desfavorable | no se puede saber (corregido a posteriori, ronda 6) | Sin diseño propio. Es una afirmación sobre el nivel: la tasa total de condenados sube de {{R6_M5_TASA_TOTAL_2013}} (2013) a {{R6_M5_TASA_TOTAL_2025}} (2025) por 1.000 adultos, con el salto de la reforma penal de 2015; el cociente a igual edad y sexo es estable en 2013-2019 y más bajo desde 2020. Ninguna serie dice qué habría pasado sin inmigración. |
-| «Los inmigrantes delinquen menos que los nativos» | favorable | incorrecta (agregado de condenas) | Cociente mayor que 1 salvo en Asia a igual edad y sexo; la asociación negativa del metaanálisis es de EE. UU. y de otra pregunta. |
-| «Los extranjeros cometen sobre todo delitos graves y violentos» | desfavorable | engañosa | Los cocientes de homicidio ({{A4_B11_TIPO_1_COCIENTE_2025}}), lesiones ({{A4_B11_TIPO_3_COCIENTE_2025}}) y libertad sexual ({{A4_B11_TIPO_8_COCIENTE_2025}}) son próximos al del total ({{A4_B11_TIPO_TOTAL_COCIENTE_2025}}), el primero por debajo y los otros dos por encima; el mayor es el de falsedades ({{A4_B11_TIPO_18_COCIENTE_2025}}); composición por tipo parecida. |
-| «España tiene una proporción de extranjeros en prisión excepcional en Europa» | desfavorable | engañosa (corregido a posteriori, ronda 6) | La proporción de extranjeros entre los reclusos ({{A4_B11_PRISION_PESO_EXT_ES_2024}} %) está por encima de la mediana europea ({{R6_M5_PRISION_PESO_EXT_MEDIANA}} %; puesto {{R6_M5_PRISION_PESO_EXT_ES_PUESTO}} de {{R6_M5_PRISION_N_PAISES}}), sin ser la mayor; el cociente de tasas de reclusión está en la mediana. |
-| «Dar estatus legal a los inmigrantes reduce su delincuencia» | favorable | no se puede saber (corregido a posteriori, ronda 6) | M1 no lo estima; la evidencia con diseño es de Italia y su validez para España es media. Mismo estándar que las demás afirmaciones sin estimación propia. |
-| «Los menores extranjeros tienen tasas de condena mucho mayores» | desfavorable | se sostiene con matices | Cociente {{A4_B11_MENORES_COCIENTE_BRUTO_2025}}, menor que el de los adultos; sin dato de menores no acompañados. |
-
-### A4.10 Síntesis multidimensional
-
-| Dimensión | Indicador | Bruto | Edad y sexo | Completo | Capa | Dirección | Veredicto |
-|---|---|---|---|---|---|---|---|
-| Población | Nacidos fuera, % de la población (ECP 1-1-2026) | {{F3_POB_FUERA_ECP_2026}} | no aplica (descriptiva) | no aplica (descriptiva) | C1 | descriptiva | hecho (C1) |
-| Empleo | Brecha de tasa de empleo 16-64 con los nacidos en España, pp | {{F3_EMP_BRECHA_FUERA_bruto_2025}} | {{F3_EMP_BRECHA_FUERA_edad_y_sexo_2025}} | {{F3_EMP_BRECHA_FUERA_completo_2025}} | C1/C4 | menor empleo a igual edad y sexo, concentrado en las mujeres (A3) | hecho (bruto); exploratorio (ajustado) |
-| Salarios | Brecha salarial por hora con los españoles, % (EES 2022) | {{F3_SAL_BRECHA_bruto_2022}} | {{F3_SAL_BRECHA_edad_2022}} | {{F3_SAL_BRECHA_completo_2022}} | C1/C4 | menor salario; la mayor parte se corresponde con composición | hecho (bruto); exploratorio (ajustado) |
-| Impacto en nativos (empleo) | Efecto en la tasa de empleo de los nativos de 16-64 años (P1-H1), puntos por punto (shift-share), con intervalo de Anderson-Rubin | no aplica (diseño causal) | no aplica (diseño causal) | {{F5V_AR_P1_H1}} | C4 | sin signo determinado (intervalo que contiene el cero); señales no concluyentes en los dos sentidos: desfavorable en el empleo con estudios bajos (P1-E3a, {{F5_P1_E3a_beta}}) y favorables en el paro (P1-H2, {{F5_P1_H2_beta}}) y en el empleo con estudios superiores (P1-E3c, {{F5_P1_E3c_beta}}); las pruebas de pretendencia y de ciclo de la construcción, aplicadas ahora a las tres, no son limpias (R6-M7 y R6-M8) (corregido a posteriori, ronda 6) | ASOCIACIÓN (ningún efecto IDENTIFICADO ni SUGESTIVO; AKM0 no acotado) |
-| Cuentas públicas (estático) | Diferencia de la contribución neta por persona con los nativos, €, 2024 (resto del mundo) | {{F4_NETA_DIF_NAT_Resto_del_mundo_2024}} | {{F4_NETA_EST_DIF_NAT_Resto_del_mundo_2024}} | la contabilidad fiscal no ajusta por educación | C2/C4 | referencia positiva en bruto y negativa a igual edad y sexo; a igual edad y sexo, el signo depende de una convención sin base empírica: con bienes públicos a coste medio (principal) el intervalo queda por debajo de cero en {{R6_M2_MEDIO_DIF_NAT_EST_Resto_del_mundo_IC_NEG}} combinaciones; con coste marginal cero, por encima en {{R6_M2_MARGINAL_DIF_NAT_EST_Resto_del_mundo_IC_POS}} (sección 4) (corregido a posteriori, ronda 6) | cotas de supuestos (C2); signo condicionado a la convención de bienes públicos (parada D) |
-| Ciclo vital | Diferencia de valor actual con un nativo de la misma edad, llegada a los 30, miles de € (tasas de salida por edad, A4) | {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30}} | escenarios por edad de llegada | escenarios por edad de llegada | C2 | intervalo que contiene el cero a los 30 sin convergencia; depende de la edad de llegada (corregido a posteriori, ronda 6) | cotas de supuestos (C2) |
-| Dinastías | Diferencia del valor dinástico (inmigrante, hijos y nietos) con la dinastía de un nativo de la misma edad, llegada a los 30, con déficit, perfil de la segunda generación con progenitor extranjero, miles de € | {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_SEGGEN_EXT}} | escenarios | escenarios | C4 | por debajo de la dinastía nativa ({{R6_M9_VA_DIN_NATIVO_30_DEF}} miles de €) en todos los perfiles; el nivel sin comparación lo mueve el signo mecánico del recién nacido (corregido a posteriori, ronda 6) | escenarios (C4) |
-| Servicios públicos: consumo | Diferencia de gasto público recibido por persona con los nacidos en España, € (resto del mundo) | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_BRUTO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_EDADSEXO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_COMPLETO}} | C2/C4 | menor gasto por persona, sobre todo por prestaciones monetarias (pensiones) | contabilidad (C2) y exploratorio (C4) |
-| Servicios públicos: aporte | Diferencia de ingresos públicos pagados por persona con los nacidos en España, € (resto del mundo) | {{A4_B8_ING_INGRESOS_Resto_del_mundo_BRUTO}} | {{A4_B8_ING_INGRESOS_Resto_del_mundo_EDADSEXO}} | {{A4_B8_ING_INGRESOS_Resto_del_mundo_COMPLETO}} | C2/C4 | menor aporte por persona; alta presencia en el trabajo de cuidados (otros servicios, incluido el empleo doméstico) | contabilidad (C2) y exploratorio (C4) |
-| Vivienda | Personas en vivienda en propiedad, nacidos fuera de la UE, % (ECV 2021-2025; nacidos en España: {{F3_VIV_propietario_España_2021_2025}} %) | {{F3_VIV_propietario_Resto_del_mundo_2021_2025}} | no estimado en A4 | no estimado en A4 | C1 | mucho más alquiler y sobrecarga del gasto | hecho (C1); efecto en precios: NO ESTIMABLE en M1 |
-| Familias y fecundidad | Indicador coyuntural de fecundidad, madres extranjeras (2024) | {{A4_B9_ICF_EXTRANJERO_2024}} | el ICF no se ajusta; ajuste por edad y residencia en A4.7 | el ICF no se ajusta; ajuste por edad y residencia en A4.7 | C1/C4 | fecundidad algo mayor que la de las españolas ({{A4_B9_ICF_ESPANA_2024}}) y en descenso desde 2009; a igual edad, la diferencia varía con los años de residencia (A4.7) | hecho (C1) y exploratorio (C4) |
-| Segunda generación | Contribución directa de los nacidos en España con al menos un progenitor de nacionalidad extranjera, % de la referencia | {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} | {{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO}} | {{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO}} | C4 | menor que la de la referencia en el punto, con intervalos que contienen el cero (muestra pequeña); renta personal menor con intervalo por debajo de cero ({{A4_B1_RENTA_SEGGEN_EXT_BRUTO}} %) (corregido a posteriori, ronda 6) | exploratorio (C4) |
-| Delincuencia registrada | Cociente extranjeros/españoles de condenados por 1.000 residentes de 18 y más (2025; «completo» solo añade la provincia de condena) | {{A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025}} | {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}} | {{A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025}} | C1/C4 | mayor que 1 en los tres niveles y reducido a la mitad del exceso por edad y sexo; a igual edad y sexo, estable en 2013-2019 ({{R6_M5_COCIENTE_EST_2013_2019}}), más bajo en 2020-2022 ({{R6_M5_COCIENTE_EST_2020_2022}}); la tasa total de condenados sube ({{R6_M5_TASA_TOTAL_2013}} a {{R6_M5_TASA_TOTAL_2025}} por 1.000) (corregido a posteriori, ronda 6) | hecho (C1) y exploratorio (C4); efecto causal NO ESTIMABLE |
-| Pensiones y demografía | Efecto de la inmigración sobre el gasto en pensiones | NO ESTIMABLE | NO ESTIMABLE | NO ESTIMABLE | — | — | NO ESTIMABLE con datos públicos (anexo J) |
-
-| Dimensión | Bienestar de los residentes previos | Externalidades | Distribución | Corto frente a largo plazo |
-|---|---|---|---|---|
-| Población | Escala de todas las demás dimensiones; por sí sola no mide bienestar. | — | Estructura por edad más joven (sección 3). | Corto y largo: el stock cambia lento; la edad de llegada fija el ciclo vital. |
-| Empleo | Canal fiscal: menos empleo, menos impuestos y cotizaciones por persona. | Complementariedad o sustitución con los nativos: ver «Impacto en nativos». | Variación interna amplia por grupo (sección 3). | El empleo es mayor entre quienes llevan más años de residencia (comparación transversal, no seguimiento de las mismas personas; Parte III, A3.4) (corregido a posteriori, ronda 6). |
-| Salarios | Menor base imponible por hora. | Posible excedente de la inmigración para empleadores y consumidores (no medido) y, corregido a posteriori (ronda 6; nota de la ronda 7), posible pérdida para los trabajadores que compiten con ellos (tampoco medida). | Brecha mayor en la parte alta de la distribución (décimo percentil: {{F3_SAL_BRECHA_P10_2022}} %; nonagésimo: {{F3_SAL_BRECHA_P90_2022}} %) (corregido a posteriori, ronda 6). | Reducción con la residencia: no estimada con la EES (sin años de residencia). |
-| Impacto en nativos (empleo) | Es la dimensión que mide directamente el bienestar de los residentes previos en el mercado de trabajo, y no se puede conocer con datos públicos. | Efectos de equilibrio general (demanda, vivienda, servicios) incluidos en el diseño pero sin potencia. | Si hubiera un efecto, las señales apuntan en sentidos opuestos según el nivel de estudios; ninguna está identificada (corregido a posteriori, ronda 6). | Corto plazo: no estimable; largo plazo: ajuste del capital no observado. |
-| Cuentas públicas (estático) | Transferencia fiscal neta hacia o desde los residentes previos en un año. | Bienes públicos puros: coste medio o marginal cero (supuesto que mueve el signo); corregido a posteriori (ronda 6; nota de la ronda 7): también la variante de servicios congestionables; la convención mueve el signo (parada D). | Depende de imputar a los padres la educación de sus hijos nacidos en España. | Un año; no dice nada del ciclo vital. |
-| Ciclo vital | Valor actual de impuestos menos gasto de por vida. | — | Distribución entre generaciones: pensiones futuras. | Largo plazo; muy sensible a la convergencia salarial y a las salidas. |
-| Dinastías | Extiende el horizonte a los descendientes nacidos en España. | — | Entre generaciones; depende del reparto del déficit ({{A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF}} miles de € para un recién nacido nativo con déficit; A4.8). | Muy largo plazo; supuestos de fecundidad y perfiles. |
-| Servicios públicos: consumo | Uso de servicios financiado por todos. | Congestión local de servicios: NO ESTIMABLE con datos públicos (sin uso por centro). | Mayor uso relativo de desempleo y de ayudas a la vivienda (A4.6). | El gasto en pensiones llega con la edad: ver ciclo vital. |
-| Servicios públicos: aporte | Aporte en impuestos y como trabajadores de los servicios (el {{A4_B8_EPA_RAMA8_PESO_FUERA_2025}} % de los ocupados en sanidad y educación). | Oferta de cuidados que libera trabajo de los hogares (no medida). | — | Corto plazo (un año). |
-| Vivienda | Una mayor demanda de alquiler podría elevar los alquileres (a favor de los propietarios previos y en contra de los inquilinos previos) o atraer más oferta que lo compense; no medido. | Precios y alquileres locales: fuera del alcance de este documento. | Entre propietarios e inquilinos. | Corto plazo: precios; largo: oferta de vivienda. |
-| Familias y fecundidad | Más nacimientos: más gasto en educación hoy y más contribuyentes mañana; corregido a posteriori (ronda 6; nota de la ronda 7): con los perfiles de 2024, el valor actual de un recién nacido es negativo ({{A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF}} miles de € con déficit; A4.8). | — | Variación interna amplia por origen (A4.7). | Largo plazo: estructura de edades. |
-| Segunda generación | Convergencia entre generaciones: clave para el valor dinástico. | — | Con al menos un progenitor nacido fuera (incluye hijos de emigrantes españoles), próxima a la referencia ({{A4_B1_CONTRIB_SEGGEN_BRUTO}} %; A4.1); corregido a posteriori (ronda 6; nota de la ronda 7): con progenitor de nacionalidad extranjera, el subgrupo principal, {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} %, con intervalos que contienen el cero. | Largo plazo. |
-| Delincuencia registrada | Coste del delito para las víctimas y gasto en seguridad y justicia (no imputado por origen: NO ESTIMABLE). | Externalidad negativa si el efecto causal existe; la literatura con diseño la liga al acceso al empleo legal. | Las víctimas no se conocen por nacionalidad con datos tabulables (Interior). | La literatura apunta a efectos de la política migratoria. |
-| Pensiones y demografía | Las cotizaciones de hoy generan derechos de mañana. | — | Entre generaciones. | Muy largo plazo. |
-
-**Por qué no hay índice compuesto.** Las dimensiones se miden en unidades, capas y niveles de ajuste distintos; sumarlas exige pesos, y cualquier ponderación (también contar dimensiones «a favor» y «en contra») es un juicio de valor que M1 no hace.
-
-**Lectura.** La dimensión que mide directamente el bienestar de los residentes previos en el mercado de trabajo es la que menos se puede conocer con datos públicos. Lo que se mide con precisión son contribuciones contables, que dicen quién paga y quién recibe, no qué habría pasado sin inmigración. En casi todas las dimensiones, la brecha bruta y la ajustada difieren mucho: la composición por edad explica una parte grande de lo que se discute. Las dimensiones de largo plazo (ciclo vital, dinastías, pensiones) dependen más de supuestos que de datos, y las externalidades (congestión, vivienda, coste del delito para las víctimas, cuidados) son las menos medidas.
-
-**Lo que no se puede saber con datos públicos (NO ESTIMABLE).** El efecto causal de la inmigración en el empleo, los salarios, los precios de la vivienda, los servicios y la delincuencia; la congestión de servicios por centro; la incidencia de la demanda de alquiler en los inquilinos previos; el gasto en seguridad y justicia por origen; la victimización por nacionalidad; las trayectorias fiscales individuales; y el efecto sobre el gasto en pensiones.
-
-### A4.11 Conclusiones publicadas en duda (no cambiadas)
-
-Ninguna se modificó en A4; decide el autor (docs/ampliacion_a4.md, sección 14). *Corregido a posteriori (ronda 6, 08-12-2026):* el autor decidió aplicar las correcciones de la ronda 6, que cambian los puntos siguientes y añaden los 3 y 4 (Parte V).
-
-1. **Parte I, contabilidad estática a igual edad y sexo.** «[La diferencia con los nativos es …] para el resto de la UE, positiva en las 64 combinaciones»: es cierto para la estimación puntual, pero con el bootstrap recalibrado dentro de cada combinación el intervalo del 95 % solo queda por encima de cero en {{A4_B3_DIF_NAT_EST_Resto_UE_IC_POSITIVAS}} de 64 (en ninguna por debajo) (A4.3). La diferencia bruta conserva el signo en las 64.
-2. **P1-E3a (sección 5).** Con el cambio del peso de la construcción en 1999-2004 como control, la estimación baja de {{F5_P1_E3a_beta}} a {{A4_B4_E3a_DCONS}}; el conjunto AKM0, que ya no estaba acotado, pasa de una semirrecta negativa a la unión de dos semirrectas y sigue excluyendo el cero (con el nivel de 1999 además, lo contiene); la estimación sigue negativa en las 17 comunidades del jackknife. Refuerza la lectura de la Parte III (pretendencia): la magnitud publicada puede recoger en parte el ciclo inmobiliario previo. La clasificación (ASOCIACIÓN) no cambia (A4.4). *Corregido a posteriori (ronda 6, 08-12-2026):* el control usado puede ser un mediador; con el nivel de 1999 la estimación es {{R6_M8_CICLO_P1_E3a_NIVEL1999}} y el conjunto sigue excluyendo el cero; las mismas pruebas no debilitan los indicios favorables y la pretendencia aparece también en P1-H1 (R6-M7 y R6-M8). *Corregido a posteriori (ronda 6; nota de la ronda 7, 19-12-2026):* «refuerza la lectura de la Parte III» no se sostiene como tal: ni la pretendencia ni este control son pruebas limpias en ninguna dirección (R6-M7).
-3. **Parte I, ciclo vital** (corregido a posteriori, ronda 6). «Todos los intervalos de nivel contienen el cero»: con las tasas de salida por edad de A4.2, el de quien llega de fuera de la UE a los 50 años es [{{A4_B2_VA_Resto_del_mundo_LLEGADA_50:inf}}, {{A4_B2_VA_Resto_del_mundo_LLEGADA_50:sup}}] miles de euros (R6-M10).
-4. **Parte I, contabilidad estática a igual edad y sexo** (corregido a posteriori, ronda 6). «Ninguna diferencia con los nativos tiene signo negativo determinado»: con la convención principal de bienes públicos, la del resto del mundo tiene un intervalo de muestreo por debajo de cero en todas las combinaciones; el signo depende de esa convención (R6-M2, parada D).
-
-Los bloques de IBI e IVA, servicios y familias no ponen en duda ninguna conclusión publicada. Los de segunda generación, salidas por edad, dinastías, delincuencia y síntesis sí cambiaban mensajes de la propia Parte IV, que la ronda 6 corrige (corregido a posteriori, ronda 6, R6-M5, R6-M6, R6-M9 y R6-M10).
-
-### A4.12 Qué queda NO ESTIMABLE y por qué
-
-- Totalización de cotizaciones y coste sanitario S1 por origen; uso de justicia y seguridad por origen; años de residencia en la Estadística de Migraciones y en el MNP.
-- Visados de obra y precios de la vivienda por provincia antes de 2005 (servidor del Ministerio de Transportes no disponible; no se esquivó).
-- Empleados de hogar y afiliación por rama a dos dígitos según nacionalidad (la Seguridad Social deniega la descarga automática; no se esquivó).
-- Reagrupación familiar y fecundidad de la segunda generación (sin serie pública).
-- Delincuencia: tercer nivel por renta o educación, victimización y detenidos por nacionalidad, y el efecto causal con un diseño propio.
-
-## Parte V. Ronda 6 (a posteriori, 08-12-2026): correcciones que cambian mensajes publicados
-
-**Todo lo de esta parte es a posteriori.** Una revisión independiente (docs/rondas/ronda_6_revision_independiente.md) encontró trece puntos en los que un mensaje publicado no se sostenía con el mismo estándar en las dos direcciones. El autor decidió aplicarlos todos y publicar la tabla de lo que cambia (docs/rondas/ronda_6_antes_despues.md). No se borra ninguna cifra anterior: las nuevas tienen identificadores R6_* en output/cifras_clave.csv y las frases reescritas en el resto del documento llevan la marca «corregido a posteriori (ronda 6)». Ningún resultado es causal y ninguna clasificación de la fase 5 cambia.
+La dinastía nativa de 30 años es positiva, porque empieza en la edad de trabajar; la del inmigrante queda por debajo en todos los perfiles y supuestos, con una diferencia algo menor que la individual (los descendientes, nacidos en España, acercan la dinastía a la nativa). El «los descendientes restan» de A4.8 describía el nivel, que mueve el signo mecánico del recién nacido (con un descuento mayor que el crecimiento, el gasto en la infancia pesa más que los impuestos futuros); la comparación relevante es esta (output/r6/dinastia_nativa.csv).
 
 ### R6-M1 Dos estimandos «a igual edad y sexo» (C4)
 
@@ -1339,71 +1147,9 @@ Desde la ECV 2013 el INE obtiene la renta de los hogares de los registros de la 
 
 En los escenarios plausibles la diferencia del conjunto de nacidos fuera contiene el cero en todos: no hay inclinación en ningún sentido. Los escenarios con intervalo positivo eran los de renta gravada infradeclarada. La rejilla sigue sin ser simétrica (no hay escenario de sobredeclaración), y los recuentos no son probabilidades (output/r6/escenarios_recuento.csv).
 
-### R6-M5 Delincuencia registrada con el mismo estándar (C1, C2 y C4)
-
-- **Nivel y cociente son preguntas distintas.** La tasa total de condenados (españoles y extranjeros) por 1.000 residentes de 18 y más pasa de {{R6_M5_TASA_TOTAL_2013}} en 2013 a {{R6_M5_TASA_TOTAL_2019}} en 2019 y {{R6_M5_TASA_TOTAL_2025}} en 2025; buena parte del salto de 2016 coincide con la reforma del Código Penal (A4.9). El cociente extranjeros/españoles a igual edad y sexo no es «descendente desde 2013»: es estable en 2013-2019 ({{R6_M5_COCIENTE_EST_2013_2019}}, entre {{R6_M5_COCIENTE_EST_2013_2019:inf}} y {{R6_M5_COCIENTE_EST_2013_2019:sup}}), más bajo en 2020-2022 ({{R6_M5_COCIENTE_EST_2020_2022}}) y de {{R6_M5_COCIENTE_EST_2023_2025}} en 2023-2025.
-- **Cotas de medida en las dos direcciones (C2).** A la cota hacia abajo de A4.9 se añade una hacia arriba: si un 0-20 % de los extranjeros de la ECP ya no residiera (bajas por caducidad que se fechan tarde), el denominador sería menor. El cociente de 2025 a igual edad y sexo queda entre {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:inf}} y {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:sup}} (referencia {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES}}). Son supuestos, no estimaciones.
-- **Prisión: las dos cantidades.** La proporción de extranjeros entre los reclusos en España ({{A4_B11_PRISION_PESO_EXT_ES_2024}} %) está por encima de la mediana de los {{R6_M5_PRISION_N_PAISES}} países europeos con dato ({{R6_M5_PRISION_PESO_EXT_MEDIANA}} %; España ocupa el puesto {{R6_M5_PRISION_PESO_EXT_ES_PUESTO}}), mientras que el cociente de tasas de reclusión está en la mediana ({{R6_M5_PRISION_COCIENTE_MEDIANA}}). La afirmación habla de la proporción, que en parte refleja cuántos extranjeros residen en cada país.
-- **Veredictos corregidos** (tabla de A4.9): «la llegada de inmigrantes ha disparado la delincuencia», **no se puede saber** (sin diseño propio; el nivel sube y el cociente no baja de forma continuada, y ninguna de las dos series dice qué habría pasado sin inmigración); «dar estatus legal a los inmigrantes reduce su delincuencia», **no se puede saber** (M1 no lo estima; la evidencia con diseño es de Italia), el mismo estándar que las demás afirmaciones sin estimación propia; «España tiene una proporción de extranjeros en prisión excepcional en Europa», **engañosa** (la proporción es alta, por encima de la mediana, aunque no la mayor; el cociente de tasas está en la mediana).
-
-### R6-M6 Segunda generación: rótulo y subgrupo principal (C4)
-
-La ECV identifica el país de nacimiento y la nacionalidad de los padres. El código define la segunda generación como nacidos en España con **al menos un** progenitor nacido fuera (no «los dos»), y de esas {{A4_B1_N_SEGGEN}} observaciones, {{R6_M6_N_SEGGEN_SIN_EXT}} no tienen ningún progenitor de nacionalidad extranjera: pueden ser hijos de emigrantes españoles retornados. El subgrupo con progenitor de nacionalidad extranjera ({{A4_B1_N_SEGGEN_EXT}} observaciones) es el que se acerca a los hijos de la inmigración y pasa a ser el principal:
-
-| Medida (subgrupo con progenitor extranjero) | Bruto | Edad y sexo | Completo |
-|---|---|---|---|
-| Contribución directa (% de la referencia) | {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} [{{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO:inf}}, {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO:sup}}] | {{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO}} [{{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO:inf}}, {{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO:sup}}] | {{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO}} [{{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO:inf}}, {{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO:sup}}] |
-| Renta personal (%) | {{A4_B1_RENTA_SEGGEN_EXT_BRUTO}} [{{A4_B1_RENTA_SEGGEN_EXT_BRUTO:inf}}, {{A4_B1_RENTA_SEGGEN_EXT_BRUTO:sup}}] | {{A4_B1_RENTA_SEGGEN_EXT_EDADSEXO}} [{{A4_B1_RENTA_SEGGEN_EXT_EDADSEXO:inf}}, {{A4_B1_RENTA_SEGGEN_EXT_EDADSEXO:sup}}] | {{A4_B1_RENTA_SEGGEN_EXT_COMPLETO}} [{{A4_B1_RENTA_SEGGEN_EXT_COMPLETO:inf}}, {{A4_B1_RENTA_SEGGEN_EXT_COMPLETO:sup}}] |
-| Empleo (pp) | {{R6_M6_EMPLEO_SEGGEN_EXT_BRUTO}} [{{R6_M6_EMPLEO_SEGGEN_EXT_BRUTO:inf}}, {{R6_M6_EMPLEO_SEGGEN_EXT_BRUTO:sup}}] | {{A4_B1_EMPLEO_SEGGEN_EXT_EDADSEXO}} [{{A4_B1_EMPLEO_SEGGEN_EXT_EDADSEXO:inf}}, {{A4_B1_EMPLEO_SEGGEN_EXT_EDADSEXO:sup}}] | {{A4_B1_EMPLEO_SEGGEN_EXT_COMPLETO}} [{{A4_B1_EMPLEO_SEGGEN_EXT_COMPLETO:inf}}, {{A4_B1_EMPLEO_SEGGEN_EXT_COMPLETO:sup}}] |
-
-La contribución directa queda por debajo de la referencia en el punto, con intervalos que contienen el cero; la renta personal es menor con intervalos por debajo de cero en los tres niveles; el empleo no se distingue del de la referencia. Las brechas brutas de empleo de la segunda generación pasan de C1 a C4 ({{R6_M6_EMPLEO_SEGGEN_BRUTO}} pp con al menos un progenitor nacido fuera): son muestras pequeñas con una definición propia. Con la EPA (sección 3.2), la segunda generación identificable por el país de nacimiento de los padres del mismo hogar es otra población (jóvenes que viven con sus padres): las dos fuentes no miden lo mismo y no se concilian en una cifra.
-
-### R6-M7 y R6-M8 Pruebas de pretendencia y de ciclo de la construcción en las dos direcciones (C4, pruebas no limpias)
-
-**El dato.** Entre el 1 de enero de 1999 y el de 2004, la población nacida fuera empadronada se multiplica por {{R6_M7_PADRON_NACIDOS_FUERA_RAZON_2004_1999}} y la nacida fuera con nacionalidad extranjera por {{R6_M7_PADRON_EXTRANJEROS_RAZON_2004_1999}}. En cualquier caso, 1999-2004 no es anterior a la llegada: una «pretendencia» en esos años puede ser un efecto temprano de la propia inmigración y no una tendencia previa, y el cambio del peso de la construcción en esos años puede ser un mediador y no un control. **Las dos pruebas se rotulan como no limpias.**
-
-**Pretendencia, mismas reglas para las cuatro hipótesis** (Δ en pp por una desviación típica del instrumento; intervalo HC1; p del wild cluster bootstrap por comunidad; la ventana 2000-2004 evita el cambio de clasificación de estudios de 1999, y para P1-E3c es la única):
-
-| Hipótesis | 1999-2004 | p (WCB) | 2000-2004 | p (WCB) | 1999-2004 con el cambio observado de la población nacida fuera |
-|---|---|---|---|---|---|
-| P1-H1 empleo | {{R6_M8_PRETEND_P1_H1_1999_2004}} [{{R6_M8_PRETEND_P1_H1_1999_2004:inf}}, {{R6_M8_PRETEND_P1_H1_1999_2004:sup}}] | {{R6_M8_PRETEND_P1_H1_1999_2004_p_WCB}} | {{R6_M8_PRETEND_P1_H1_2000_2004}} | {{R6_M8_PRETEND_P1_H1_2000_2004_p_WCB}} | {{R6_M7_PRETEND_P1_H1_1999_2004_CON_DOBS}} |
-| P1-H2 paro | {{R6_M8_PRETEND_P1_H2_1999_2004}} [{{R6_M8_PRETEND_P1_H2_1999_2004:inf}}, {{R6_M8_PRETEND_P1_H2_1999_2004:sup}}] | {{R6_M8_PRETEND_P1_H2_1999_2004_p_WCB}} | {{R6_M8_PRETEND_P1_H2_2000_2004}} | {{R6_M8_PRETEND_P1_H2_2000_2004_p_WCB}} | {{R6_M7_PRETEND_P1_H2_1999_2004_CON_DOBS}} |
-| P1-E3a empleo, estudios bajos | {{R6_M8_PRETEND_P1_E3a_1999_2004}} [{{R6_M8_PRETEND_P1_E3a_1999_2004:inf}}, {{R6_M8_PRETEND_P1_E3a_1999_2004:sup}}] | {{R6_M8_PRETEND_P1_E3a_1999_2004_p_WCB}} | {{R6_M8_PRETEND_P1_E3a_2000_2004}} | {{R6_M8_PRETEND_P1_E3a_2000_2004_p_WCB}} | {{R6_M7_PRETEND_P1_E3a_1999_2004_CON_DOBS}} |
-| P1-E3c empleo, estudios superiores | — | — | {{R6_M8_PRETEND_P1_E3c_2000_2004}} [{{R6_M8_PRETEND_P1_E3c_2000_2004:inf}}, {{R6_M8_PRETEND_P1_E3c_2000_2004:sup}}] | {{R6_M8_PRETEND_P1_E3c_2000_2004_p_WCB}} | — |
-
-La tendencia previa negativa no es exclusiva del indicio desfavorable: la tasa de empleo total de los nativos (P1-H1) la muestra con la misma forma y un wild bootstrap que rechaza el cero en 1999-2004; en el paro (P1-H2) y en el empleo con estudios superiores (P1-E3c), los dos indicios favorables, no se distingue de cero. Controlar por el cambio observado de la población nacida fuera en 1999-2004 no mueve el coeficiente del instrumento: la prueba no separa una tendencia previa de un efecto temprano en ninguna de las dos direcciones. El placebo con los Censos de 1991 y 2001 es NO ESTIMABLE en esta ronda: esos censos no están en los datos descargados y su descarga no está en el registro de fuentes.
-
-**Control del ciclo de la construcción, mismas reglas para las cuatro hipótesis** (β en pp por pp; entre paréntesis el p de AKM0 sin ajustar):
-
-| Hipótesis | Publicada | Con Δ construcción 1999-2004 | Con Δ y nivel de 1999 | Solo nivel de 1999 (anterior, no mediador) |
-|---|---|---|---|---|
-| P1-H1 empleo | {{F5_P1_H1_beta}} | {{R6_M8_CICLO_P1_H1_DCONS}} ({{R6_M8_CICLO_P1_H1_DCONS_p}}) | {{R6_M8_CICLO_P1_H1_DCONS_NIVEL}} ({{R6_M8_CICLO_P1_H1_DCONS_NIVEL_p}}) | {{R6_M8_CICLO_P1_H1_NIVEL1999}} ({{R6_M8_CICLO_P1_H1_NIVEL1999_p}}) |
-| P1-H2 paro | {{F5_P1_H2_beta}} | {{R6_M8_CICLO_P1_H2_DCONS}} ({{R6_M8_CICLO_P1_H2_DCONS_p}}) | {{R6_M8_CICLO_P1_H2_DCONS_NIVEL}} ({{R6_M8_CICLO_P1_H2_DCONS_NIVEL_p}}) | {{R6_M8_CICLO_P1_H2_NIVEL1999}} ({{R6_M8_CICLO_P1_H2_NIVEL1999_p}}) |
-| P1-E3a empleo, estudios bajos | {{F5_P1_E3a_beta}} | {{R6_M8_CICLO_P1_E3a_DCONS}} ({{R6_M8_CICLO_P1_E3a_DCONS_p}}) | {{R6_M8_CICLO_P1_E3a_DCONS_NIVEL}} ({{R6_M8_CICLO_P1_E3a_DCONS_NIVEL_p}}) | {{R6_M8_CICLO_P1_E3a_NIVEL1999}} ({{R6_M8_CICLO_P1_E3a_NIVEL1999_p}}) |
-| P1-E3c empleo, estudios superiores | {{F5_P1_E3c_beta}} | {{R6_M8_CICLO_P1_E3c_DCONS}} ({{R6_M8_CICLO_P1_E3c_DCONS_p}}) | {{R6_M8_CICLO_P1_E3c_DCONS_NIVEL}} ({{R6_M8_CICLO_P1_E3c_DCONS_NIVEL_p}}) | {{R6_M8_CICLO_P1_E3c_NIVEL1999}} ({{R6_M8_CICLO_P1_E3c_NIVEL1999_p}}) |
-
-Los indicios favorables no se debilitan con el control (el de P1-H2 se hace algo mayor) y P1-H1 sigue próximo a cero. En P1-E3a, el control que A4.4 usó (Δ 1999-2004) es el que puede ser un mediador; con el nivel de 1999, que es anterior, la estimación apenas baja y el conjunto AKM0 sigue excluyendo el cero (conjuntos completos en output/r6/ciclo_construccion_p1.csv). **Con el mismo estándar, el «debilitamiento» del indicio desfavorable por el ciclo de la construcción depende del control que no es limpio, y las pruebas no debilitan ni refuerzan los indicios favorables.** Ninguna clasificación cambia: todo sigue en ASOCIACIÓN.
-
-### R6-M9 Síntesis y dinastía nativa de comparación (C2 y C4)
-
-La síntesis de A4.10 se corrige en cuatro filas (salarios, empleo, ciclo vital e impacto en los nativos) y en la de dinastías, que ahora se compara con la dinastía de un nativo construida igual: un nacido en España de la misma edad, con la mitad de la fecundidad por edad de las nativas, sus hijos y nietos con el perfil nativo. Diferencia del valor dinástico con la dinastía nativa (miles de euros, llegada a los 30, descuento 3 %; intervalo: descuento 2-3 % y fecundidad del grupo o de las nativas):
-
-| Llegada a los 30 | Dinastía nativa | Descendientes con perfil nativo | Con el de la segunda generación con progenitor extranjero | Perfil desfavorable |
-|---|---|---|---|---|
-| Resto de la UE, con déficit | {{R6_M9_VA_DIN_NATIVO_30_DEF}} | {{R6_M9_DIF_DIN_Resto_UE_30_DEF_NATIVO}} [{{R6_M9_DIF_DIN_Resto_UE_30_DEF_NATIVO:inf}}, {{R6_M9_DIF_DIN_Resto_UE_30_DEF_NATIVO:sup}}] | {{R6_M9_DIF_DIN_Resto_UE_30_DEF_SEGGEN_EXT}} | {{R6_M9_DIF_DIN_Resto_UE_30_DEF_DESFAV}} |
-| Resto de la UE, equilibrado | {{R6_M9_VA_DIN_NATIVO_30_EQ}} | {{R6_M9_DIF_DIN_Resto_UE_30_EQ_NATIVO}} [{{R6_M9_DIF_DIN_Resto_UE_30_EQ_NATIVO:inf}}, {{R6_M9_DIF_DIN_Resto_UE_30_EQ_NATIVO:sup}}] | {{R6_M9_DIF_DIN_Resto_UE_30_EQ_SEGGEN_EXT}} | {{R6_M9_DIF_DIN_Resto_UE_30_EQ_DESFAV}} |
-| Resto del mundo, con déficit | {{R6_M9_VA_DIN_NATIVO_30_DEF}} | {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_NATIVO}} [{{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_NATIVO:inf}}, {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_NATIVO:sup}}] | {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_SEGGEN_EXT}} | {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_DESFAV}} |
-| Resto del mundo, equilibrado | {{R6_M9_VA_DIN_NATIVO_30_EQ}} | {{R6_M9_DIF_DIN_Resto_del_mundo_30_EQ_NATIVO}} [{{R6_M9_DIF_DIN_Resto_del_mundo_30_EQ_NATIVO:inf}}, {{R6_M9_DIF_DIN_Resto_del_mundo_30_EQ_NATIVO:sup}}] | {{R6_M9_DIF_DIN_Resto_del_mundo_30_EQ_SEGGEN_EXT}} | {{R6_M9_DIF_DIN_Resto_del_mundo_30_EQ_DESFAV}} |
-
-La dinastía nativa de 30 años es positiva, porque empieza en la edad de trabajar; la del inmigrante queda por debajo en todos los perfiles y supuestos, con una diferencia algo menor que la individual (los descendientes, nacidos en España, acercan la dinastía a la nativa). El «los descendientes restan» de A4.8 describía el nivel, que mueve el signo mecánico del recién nacido (con un descuento mayor que el crecimiento, el gasto en la infancia pesa más que los impuestos futuros); la comparación relevante es esta (output/r6/dinastia_nativa.csv).
-
 ### R6-M10 Salidas por edad: el nivel de quien llega de fuera de la UE a los 50 (C2)
 
 Con las tasas de salida por edad de A4.2, el valor actual de por vida de quien llega de fuera de la UE a los 50 años es {{A4_B2_VA_Resto_del_mundo_LLEGADA_50}} miles de euros, con un intervalo de [{{A4_B2_VA_Resto_del_mundo_LLEGADA_50:inf}}, {{A4_B2_VA_Resto_del_mundo_LLEGADA_50:sup}}] que no llega a ser positivo, frente al «todos los intervalos de nivel contienen el cero» de la Parte I. Se añade a A4.11 junto al debilitamiento de un resultado favorable que ya recogía (A4.11, punto 1).
-
-### R6-M11 y R6-M12 Misma difusión y capas bien citadas
-
-El resumen ejecutivo recoge ahora un párrafo por cada ampliación (Partes II, III y IV), con capas y niveles, y la nota de empleo por sexo da los tres niveles de los hombres además de los de las mujeres. Se corrigen los rótulos de capa de tres frases: las salidas por edad (cifras C1 y C2), la concentración sectorial (C1) y los «cuatro hechos» que debilitan P1-E3a, que son indicios exploratorios (C4).
 
 ### R6-M13 Supuestos que se movían en un solo sentido (C2 y C4, sensibilidad)
 
@@ -1416,3 +1162,385 @@ El resumen ejecutivo recoge ahora un párrafo por cada ampliación (Partes II, I
 | Elasticidad de la oferta nativa por rama (A2.6) | ε = 0,1-0,5 | ε = 1 y 2 | cubrir el 100 %: subidas de {{R6_M13_A2_SUBIDA_T100_E100_MAX:inf:d0}} % a {{R6_M13_A2_SUBIDA_T100_E100_MAX:d0}} % con ε = 1 y de {{R6_M13_A2_SUBIDA_T100_E200_MAX:inf:d0}} % a {{R6_M13_A2_SUBIDA_T100_E200_MAX:d0}} % con ε = 2 |
 
 Ninguna variante cambia el signo de una diferencia publicada en la contabilidad estática. La del IMV apenas mueve la cifra: la ECV cubre casi toda la población extranjera adulta de la ECP. La de las elasticidades cambia la magnitud de una conclusión de A2.6: las subidas necesarias para cubrir todo el empleo de nacidos fuera en esas ramas dependen sobre todo de la elasticidad supuesta, y con ε = 1 o 2 son mucho menores que con ε = 0,1-0,5. La marca de extrapolación no cambia, porque se refiere al tamaño del aumento de la oferta (más del 25 %), no a la elasticidad, y no hay una estimación pública de la elasticidad por rama que permita elegir entre los dos rangos.
+
+**Pensiones y demografía.**
+
+### Sección 6. Pensiones y demografía
+
+Las pensiones de vejez y supervivencia suponen el {{F4_PEN_GASTO_PIB_2024}} % del PIB en 2024. Tasa de dependencia de mayores de EUROPOP2023 en 2050, por cada 100 personas de 20 a 64 años (gráfico 4):
+- variante base: {{F4_PEN_DEPENDENCIA_BSL_2050}};
+- sin migración: {{F4_PEN_DEPENDENCIA_NMIGR_2050}};
+- con un tercio más de migración: {{F4_PEN_DEPENDENCIA_HMIGR_2050}}.
+
+La regla mecánica de gasto en pensiones por escenarios, su comparación con el Ageing Report 2024 y la AIReF y su tratamiento están en el anexo J (a posteriori): como efecto de la inmigración, la pregunta es NO ESTIMABLE con datos públicos.
+
+![Gráfico 4](figuras/fig4_dependencia.png)
+
+### Anexo J. Regla mecánica de pensiones (a posteriori; NO ESTIMABLE como efecto)
+
+**Qué hace el código** (src/m1/f4_pensiones.py). Gasto en pensiones / PIB en el año t = gasto / PIB de 2024 × [65+ / 20-64](t) / [65+ / 20-64](base, 2025), con las variantes de EUROPOP2023. Equivale a un PIB proporcional a la población de 20 a 64 años (PIB endógeno: cada residente adicional en edad de trabajar aporta el empleo y la productividad medios) y a un gasto proporcional a la población de 65 y más años con la pensión media ligada al PIB por persona en edad de trabajar. No es un PIB fijo: con PIB fijo la migración solo añadiría pensionistas futuros y no podría reducir el cociente. Un informe anterior de la revisión lo describió como «PIB fijo»; es incorrecto.
+
+**Escenarios equivalentes.** La variación de la migración que publica el Ageing Report 2024 es ±33 % frente a la base. Con la misma variación, la regla da {{F4_PEN_MEC_DIF_LMIGR_BSL_2050}} puntos más de gasto en 2050 con menos migración y {{F4_PEN_MEC_DIF_HMIGR_BSL_2050}} con más, frente a {{F4_PEN_AR2024_DIF_MENOS_BASE_2050}} y {{F4_PEN_AR2024_DIF_MAS_BASE_2050}} en el Ageing Report (tablas publicadas). La regla es algo más sensible y parte de un nivel más alto, porque no tiene reformas, revalorización ni la caída de la tasa de beneficio que proyecta el Ageing Report, y usa otra definición de gasto. **No son comparables**: (i) la diferencia entre la variante sin migración y la base ({{F4_PEN_DIF_SIN_MIGRACION_2050}} puntos), porque ni el Ageing Report ni la AIReF publican un escenario de migración cero; (ii) los escenarios de la AIReF (2025), que varían los flujos un ±15 % sobre otra base de flujos y con un modelo en el que reaccionan la pensión media y el PIB (±0,1 puntos en 2050; anexo H): la regla no se puede reescalar a esa variación sin suponer linealidad y la misma base.
+
+Con una regla mecánica que mantiene constantes el empleo, la cobertura y la pensión relativa, el gasto de 2050 sería del {{F4_PEN_GASTO_MECANICO_BSL_2050}} % del PIB en la base y del {{F4_PEN_GASTO_MECANICO_NMIGR_2050}} % sin migración. El Ageing Report 2024, que modeliza empleo y reformas, da {{F4_PEN_AR2024_BASE_2050}} %, {{F4_PEN_AR2024_MAS_MIGRACION_2050}} % con más migración y {{F4_PEN_AR2024_MENOS_MIGRACION_2050}} % con menos.
+
+La regla mecánica es una comparación de escenarios, no un efecto estimado: sobrestima el nivel del gasto, pero el orden de los escenarios coincide con el del Ageing Report (más migración, menos gasto en proporción del PIB). Las cotizaciones de hoy generan derechos futuros (sección 4). La cifra del Ageing Report se leyó en el informe original (tabla II.1.86-87 y ficha de España; sin DOI, por lo que según la regla de M1 figura como NO VERIFICADA). Frente a su escenario base, el de menos migración da 1,4 puntos más de gasto en 2050, y la regla mecánica, con la misma variación de la migración, 1,7; la diferencia de {{F4_PEN_DIF_SIN_MIGRACION_2050}} puntos de la regla compara con un escenario sin migración, que el Ageing Report no publica. La AIReF (2025), con flujos un 15 % mayores o menores, obtiene variaciones de ±0,1 puntos en 2050, mucho menores (anexo H).
+
+**Ponderación por empleo y productividad** (output/f4/pensiones_kappa.csv). Si la población que añade la migración se pondera por κ = empleo relativo × productividad relativa, en sus trabajadores y en sus pensiones futuras, la diferencia en 2050 es de {{F4_PEN_DIF_SIN_MIGRACION_KAPPA_2050:inf}} puntos con κ = 0,73 (empleo de 25-54 años y salario bruto relativos) y de {{F4_PEN_DIF_SIN_MIGRACION_KAPPA_2050:sup}} con κ = 1. El extremo de {{F4_PEN_DIF_SIN_MIGRACION_KAPPA_2050:inf}} exagera la reducción porque κ se aplica también a los descendientes nacidos en España, que en 2050 forman parte de la población adicional; en sentido contrario, el salario por hora ignora las diferencias de jornada (con la brecha anual, κ sería menor). La regla no tiene reformas, revalorización ni respuesta del empleo; como efecto de la inmigración sobre el gasto en pensiones, la pregunta es NO ESTIMABLE con estos datos (haría falta un modelo de equilibrio con trayectorias de cotización observadas).
+
+### Anexo H. Comparación con estimaciones externas (a posteriori)
+
+Cifras leídas en las fuentes originales; detalle, páginas y huellas en docs/literatura/comparacion_externa.md. Las referencias sin DOI figuran como NO VERIFICADAS según la regla de M1 aunque se hayan leído en el original.
+
+- **OCDE (2021), International Migration Outlook, cap. 4**, media 2006-2018 con todos los bienes públicos y el déficit: nacidos fuera −0,15 % del PIB y nativos −5,29 %. Por persona sobre el PIB por habitante, la ventaja de los nacidos fuera es de unos 5 puntos; en M1 (2024), {{F4_NETA_DIF_NAT_FUERA_2024}} € por persona, unos 6 puntos del PIB por habitante. La OCDE promedia años con la Gran Recesión (más déficit) y un peso menor de nacidos fuera. Con los hijos nacidos en España asignados a los padres, la OCDE también obtiene un saldo negativo para los nacidos fuera, como M1.
+- **Fiorio et al. (2023)**, España 2014-2018, solo partidas individualizables: nativos −814 € y migrantes +793 € (diferencia de unos 1.600 €), frente a {{F4_NETA_DIF_NAT_FUERA_2024}} € en M1; a igual composición demográfica Fiorio et al. no hallan diferencia significativa; en M1, a igual edad y sexo, la del resto de la UE baja a {{F4_NETA_EST_DIF_NAT_Resto_UE_2024}} € y la del resto del mundo es {{F4_NETA_EST_DIF_NAT_Resto_del_mundo_2024}} € en el principal, con un intervalo de supuestos que contiene el cero.
+- **Comisión Europea, Ageing Report 2024**: el escenario con menos migración eleva el gasto en pensiones de 2050 en 1,4 puntos frente a la base; la regla mecánica de M1, con la misma variación, 1,7. **AIReF (2025)**: flujos un 15 % mayores o menores mueven el gasto de 2050 en ±0,1 puntos. La regla de M1 es mucho más sensible porque no tiene reformas ni respuesta de la pensión media y porque compara variaciones de la migración más grandes.
+- **Banco de España (2026, Informe Anual 2025)**: con un instrumento de Card por provincias, no encuentra efectos significativos sobre la tasa de empleo de los nativos (no publica el coeficiente), en línea con P1-H1; atribuye a la población inmigrante algo más de dos tercios del empleo creado en 2022-2025, frente al {{F3_EMP_CONTRIB_FUERA_2014_2025}} % de 2014-2025 en M1 (periodos distintos).
+- **Literatura española de shift-share y celdas**: Carrasco, Jimeno y Ortega (versión de trabajo de 2004; la publicada en 2008 no se ha podido leer) obtienen una elasticidad de −0,17 con permisos de trabajo, en otra escala, y, con los censos, unos −0,18 puntos de tasa de empleo nativa por punto de cuota en el empleo, no significativa: es la única cifra leída comparable en escala, y queda por debajo del efecto mínimo detectable de M1. González y Ortega (2011) y Amuedo-Dorantes y de la Rica (2011) no hallan efectos sobre el empleo de los nativos poco cualificados; Gálvez-Iniesta (2025, sin DOI) estima por celdas elasticidades pequeñas cuyo signo cambia con el periodo. Ninguna fuente publica intervalos al nivel del shock (AKM o BHJ), así que no hay referencia externa para la falta de acotación de los conjuntos de M1.
+- **Dato oficial**: las tasas de empleo de 25-54 años y de paro coinciden con Eurostat (misma EPA); la brecha anual de ganancias del INE (−22 %) es mayor que la horaria de M1 porque recoge la jornada.
+- **Otras publicaciones de organismos y de la literatura** (a posteriori, 05-12-2026; estado del verificador de referencias: Elias, Monras y Vázquez-Grenno, Meyer, Mok y Sullivan y Hurst, Li y Pugsley, VERIFICADA; NASEM, NO VERIFICADA porque Crossref registra al panel como autor; la Oficina Nacional de Prospectiva, sin DOI; docs/bibliografia_autoridad.md, ordenadas por autoridad y nivel de evidencia): el informe de consenso de las Academias Nacionales de EE. UU. (NASEM 2017) encuentra, como M1, que el reparto de los bienes públicos (la primera generación explica el 22 % del déficit a coste medio y menos del 4 % a coste marginal) y la asignación de los hijos son lo que más mueve el saldo; Elias, Monras y Vázquez-Grenno (2025), con la regularización española de 2005, muestran que la renta informal no cotiza hasta que se formaliza (al menos 4.000 € más de cotizaciones por trabajador regularizado), lo que separa los escenarios de renta gravada y de renta informal; Meyer, Mok y Sullivan (2015) y Hurst, Li y Pugsley (2014) documentan la infradeclaración de prestaciones y de rentas en las encuestas, en las dos direcciones de la rejilla, sin desglose por origen; el escenario de menos inmigración de la Oficina Nacional de Prospectiva (2026) eleva el gasto en pensiones en 1,2 puntos de PIB, en el mismo sentido que el Ageing Report y que la regla mecánica del anexo J. Ninguna da una contabilidad fiscal de España por país de nacimiento posterior a 2018.
+
+## Bloque 5. Servicios públicos: uso y provisión
+
+*Uso de los servicios públicos (sanidad) y su coste y aporte por persona. El efecto causal sobre los servicios (P3) está en la sección 5, bloque 3.*
+
+### A3.6 Uso sanitario: EESE 2020 frente a ENSE 2017 (C4)
+
+**Datos y método.**
+- Encuesta Europea de Salud en España 2020, fichero de adultos: {{A3_B6_EESE_N_NACIDOS_FUERA}} nacidos fuera en la muestra.
+- El trabajo de campo va de julio de 2019 a julio de 2020, con la pandemia en medio, y el fichero no trae la fecha de entrevista.
+- Las razones de la ENSE 2017 se recalculan con el mismo código, y las brutas reproducen exactamente las de la Parte I.
+- Ninguna de las dos encuestas trae años de residencia, así que el ajuste completo es por edad, sexo, estudios y comunidad.
+
+Uso relativo de los nacidos fuera, 15 años y más (nacidos en España = 1):
+
+| Servicio | EESE bruto | EESE igual edad y sexo | EESE completo | ENSE igual edad y sexo |
+|---|---|---|---|---|
+| Consultas | {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO:sup}}] |
+| Días de hospital | {{A3_B6_EESE_RAZON_HOSP_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_HOSP_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_HOSP_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_HOSP_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_HOSP_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_HOSP_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_HOSP_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_HOSP_15MAS_EDADSEXO:sup}}] |
+| Urgencias | {{A3_B6_EESE_RAZON_URG_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_URG_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_URG_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_URG_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_URG_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_URG_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_URG_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_URG_15MAS_EDADSEXO:sup}}] |
+| Fármacos recetados | {{A3_B6_EESE_RAZON_FAR_15MAS_BRUTO}} | {{A3_B6_EESE_RAZON_FAR_15MAS_EDADSEXO}} [{{A3_B6_EESE_RAZON_FAR_15MAS_EDADSEXO:inf}}, {{A3_B6_EESE_RAZON_FAR_15MAS_EDADSEXO:sup}}] | {{A3_B6_EESE_RAZON_FAR_15MAS_COMPLETO}} | {{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO}} [{{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO:sup}}] |
+
+**Por tramos de edad.** Entre 15 y 74 años hay 12 celdas (tres tramos por cuatro servicios). La razón bruta es mayor que 1 en {{A3_B6_EESE_CELDAS_MAYOR1}} celdas con la EESE y en {{A3_B6_ENSE_CELDAS_MAYOR1}} con la ENSE (detalle en output/a3/salud_razones.csv).
+- Con la EESE suben las urgencias de 35-74 años y los días de hospital de 15-34. Bajan los usos de 75 y más años, aunque con muestras pequeñas.
+- **Segunda generación.** Son los nacidos en España con al menos un progenitor nacido fuera; hay {{A3_B6_EESE_SEGGEN_N}} en la muestra, que incluye a hijos de emigrantes españoles. A igual edad y sexo, sus intervalos contienen el 1 en los cuatro servicios.
+- **Lectura.** A igual edad y sexo, ni la EESE ni la ENSE muestran un uso por persona claramente mayor. La EESE da razones algo más altas que la ENSE, dentro de intervalos que se solapan. La variante «observado» de la Parte I usa la ENSE 2017 y no se ha recalculado.
+
+### A4.6 Servicios públicos: consumo y aporte (C2 y C4)
+
+**Consumo.** Gasto público recibido por persona, diferencia con los nacidos en España (euros, 2024):
+
+| Partida | Resto de la UE, bruto | Resto de la UE, edad y sexo | Resto del mundo, bruto | Resto del mundo, edad y sexo | Resto del mundo, completo |
+|---|---|---|---|---|---|
+| Sanidad | {{A4_B7_COSTE_SANIDAD_Resto_UE_BRUTO}} | {{A4_B7_COSTE_SANIDAD_Resto_UE_EDADSEXO}} | {{A4_B7_COSTE_SANIDAD_Resto_del_mundo_BRUTO}} | {{A4_B7_COSTE_SANIDAD_Resto_del_mundo_EDADSEXO}} | {{A4_B7_COSTE_SANIDAD_Resto_del_mundo_COMPLETO}} |
+| Educación | {{A4_B7_COSTE_EDUCACION_Resto_UE_BRUTO}} | {{A4_B7_COSTE_EDUCACION_Resto_UE_EDADSEXO}} | {{A4_B7_COSTE_EDUCACION_Resto_del_mundo_BRUTO}} | {{A4_B7_COSTE_EDUCACION_Resto_del_mundo_EDADSEXO}} | {{A4_B7_COSTE_EDUCACION_Resto_del_mundo_COMPLETO}} |
+| Prestaciones monetarias | {{A4_B7_COSTE_PRESTACIONES_MONETARIAS_Resto_UE_BRUTO}} | {{A4_B7_COSTE_PRESTACIONES_MONETARIAS_Resto_UE_EDADSEXO}} | {{A4_B7_COSTE_PRESTACIONES_MONETARIAS_Resto_del_mundo_BRUTO}} | {{A4_B7_COSTE_PRESTACIONES_MONETARIAS_Resto_del_mundo_EDADSEXO}} | {{A4_B7_COSTE_PRESTACIONES_MONETARIAS_Resto_del_mundo_COMPLETO}} |
+| Total | {{A4_B7_COSTE_GASTO_TOTAL_Resto_UE_BRUTO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_UE_EDADSEXO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_BRUTO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_EDADSEXO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_COMPLETO}} |
+
+La sanidad se asigna con perfiles por edad y sexo, por lo que sus diferencias ajustadas son nulas por construcción; los bienes públicos y el resto de servicios se reparten por persona y no se comparan. Como en el escenario principal de la Parte I, la educación de los hijos nacidos en España se asigna al propio hijo, que cuenta como nacido en España (la asignación a los padres es la variante de la sección 4). El menor gasto procede sobre todo de las pensiones, por la edad. En el uso declarado (ECV), los nacidos fuera reciben menos pensiones y más prestaciones por desempleo y ayudas a la vivienda (output/a4/servicios_uso_tres_niveles.csv).
+
+**Aporte.** Ingresos públicos pagados por persona, diferencia con los nacidos en España (euros): resto de la UE {{A4_B8_ING_INGRESOS_Resto_UE_BRUTO}} bruto, {{A4_B8_ING_INGRESOS_Resto_UE_EDADSEXO}} a igual edad y sexo y {{A4_B8_ING_INGRESOS_Resto_UE_COMPLETO}} completo; resto del mundo {{A4_B8_ING_INGRESOS_Resto_del_mundo_BRUTO}}, {{A4_B8_ING_INGRESOS_Resto_del_mundo_EDADSEXO}} y {{A4_B8_ING_INGRESOS_Resto_del_mundo_COMPLETO}}. Como trabajadores de los servicios, los nacidos fuera pasan del {{A4_B8_EPA_RAMA8_PESO_FUERA_2005}} % de los ocupados en sanidad y educación en 2005 al {{A4_B8_EPA_RAMA8_PESO_FUERA_2025}} % en 2025 (EPA, un dígito de rama). En la EES 2022, los extranjeros son el {{A4_B8_EES_P_PESO_EXTRANJEROS_2022}} % de los asalariados de la educación y el {{A4_B8_EES_Q_PESO_EXTRANJEROS_2022}} % de los de sanidad y servicios sociales, con una brecha salarial por hora de {{A4_B8_EES_PQ_BRECHA_BRUTO}} % bruta y {{A4_B8_EES_PQ_BRECHA_COMPLETO}} % con el ajuste completo. La razón entre su peso entre los ocupados de la rama de sanidad, educación y servicios sociales (EPA, 2024) y su peso en el coste imputado de sanidad, educación y protección social en especie ({{A4_B8_PESO_COSTE_SERV_ESPECIE_FUERA}} %, escenario principal) es {{A4_B8_RAZON_TRABAJO_USO}}: por debajo de 1 significa que su peso como trabajadores de esos servicios es menor que su peso en su coste. Es contabilidad, no un contrafactual. Los empleados de hogar y la afiliación por rama a dos dígitos según nacionalidad son NO ESTIMABLE (la Seguridad Social deniega la descarga automática).
+
+*Corregido a posteriori (ronda 6, 08-12-2026):* las diferencias «a igual edad y sexo» de esta sección son las de una regresión con variables ficticias, que pesa sobre todo las edades de trabajar; la Parte I fija la estructura de los nativos, con más peso de los mayores. En el resto de la UE dan signos distintos ({{R6_M1_DIF_MCO_Resto_UE}} € frente a {{R6_M1_DIF_DIRECTA_Resto_UE}} €); conciliación en la Parte V (R6-M1).
+
+## Bloque 6. Vivienda
+
+*Tenencia, sobrecarga y demanda de hogares. El efecto sobre los precios (P4) no se duplica en M1: sección 5, bloque 3; la fila de vivienda de la síntesis está en el bloque 9.*
+
+### Sección 3.4 Vivienda
+
+**Propiedad**, en la ECV 2021-2025:
+- nacidos en España: {{F3_VIV_propietario_España_2021_2025}} %;
+- resto de la UE: {{F3_VIV_propietario_Resto_UE_2021_2025}} %;
+- resto del mundo: {{F3_VIV_propietario_Resto_del_mundo_2021_2025}} %.
+
+Eurostat, como segunda fuente, da {{F3_VIV_EU_ilc_lvps16_NAT_ES_2025}} % para los nativos y {{F3_VIV_EU_ilc_lvps16_FOR_ES_2025}} % para los nacidos fuera. A igual edad, sexo, educación y región, la diferencia en propiedad de los nacidos fuera de la UE es de {{F3_VIV_propietario_BRECHA_COMPLETO_Resto_del_mundo}} pp (C4; vivienda tiene el nivel bruto y el completo, no el de edad y sexo: sección 8). Viven de alquiler a precio de mercado el {{F3_VIV_alquiler_mercado_España_2021_2025}} % de los nacidos en España, el {{F3_VIV_alquiler_mercado_Resto_UE_2021_2025}} % de los nacidos en el resto de la UE y el {{F3_VIV_alquiler_mercado_Resto_del_mundo_2021_2025}} % de los nacidos fuera de la UE.
+
+**Sobrecarga del gasto en vivienda** (ECV 2021-2025): {{F3_VIV_sobrecarga_Resto_del_mundo_2021_2025}} % de los nacidos fuera de la UE frente a {{F3_VIV_sobrecarga_España_2021_2025}} % de los nacidos en España.
+
+**Hacinamiento** (Eurostat, 18 o más años, 2025): {{F3_VIV_EU_ilc_lvho16_FOR_ES_2025}} % de los nacidos fuera frente a {{F3_VIV_EU_ilc_lvho16_NAT_ES_2025}} % de los nativos.
+
+**Demanda de hogares** (C2). A tasa de jefatura constante, el aumento de población de 2015-2022 implica {{F3_VIV_DEMANDA_FUERA_2015_2022}} mil hogares de nacidos fuera y {{F3_VIV_DEMANDA_ESPANA_2015_2022}} mil de nacidos en España. No incluye la formación de hogares por envejecimiento.
+
+## Bloque 7. Convivencia y seguridad
+
+*Delincuencia registrada por nacionalidad, con el mismo estándar en las dos direcciones.*
+
+### A4.9 Delincuencia registrada (C1, C2 y C4)
+
+![Gráfico A4.9](figuras/a4_delincuencia_serie.png)
+
+**Medida.** Personas condenadas en sentencia firme inscritas en el año (INE) por 1.000 residentes de 18 años o más (ECP). La estadística publica la **nacionalidad**, no el país de nacimiento: los nacionalizados cuentan como españoles. Son condenas, no delitos cometidos. Más del 98 % de los residentes extranjeros no es condenado en un año (tasa bruta {{A4_B11_TASA_BRUTA_EXTRANJERA_2025}} por 1.000), y más del 99 % de los españoles (tasa bruta {{A4_B11_TASA_BRUTA_ESPANOLA_2025}} por 1.000): son agregados de registros, no rasgos de las personas.
+
+| Nacionalidad (2025) | Tasa bruta | Cociente bruto | Tasa a igual edad y sexo | Cociente a igual edad y sexo |
+|---|---|---|---|---|
+| Española | {{A4_B11_TASA_BRUTA_ESPANOLA_2025}} | 1 | {{A4_B11_TASA_EST_ESPANOLA_2025}} | 1 |
+| Extranjera | {{A4_B11_TASA_BRUTA_EXTRANJERA_2025}} | {{A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025}} | {{A4_B11_TASA_EST_EXTRANJERA_2025}} | {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}} |
+| UE-27 sin España | {{A4_B11_TASA_BRUTA_UE_27_SIN_ESPANA_2025}} | {{A4_B11_COCIENTE_BRUTO_UE_27_SIN_ESPANA_2025}} | {{A4_B11_TASA_EST_UE_27_SIN_ESPANA_2025}} | {{A4_B11_COCIENTE_EST_UE_27_SIN_ESPANA_2025}} |
+| Resto de Europa | {{A4_B11_TASA_BRUTA_RESTO_DE_EUROPA_2025}} | {{A4_B11_COCIENTE_BRUTO_RESTO_DE_EUROPA_2025}} | {{A4_B11_TASA_EST_RESTO_DE_EUROPA_2025}} | {{A4_B11_COCIENTE_EST_RESTO_DE_EUROPA_2025}} |
+| África | {{A4_B11_TASA_BRUTA_AFRICA_2025}} | {{A4_B11_COCIENTE_BRUTO_AFRICA_2025}} | {{A4_B11_TASA_EST_AFRICA_2025}} | {{A4_B11_COCIENTE_EST_AFRICA_2025}} |
+| América | {{A4_B11_TASA_BRUTA_AMERICA_2025}} | {{A4_B11_COCIENTE_BRUTO_AMERICA_2025}} | {{A4_B11_TASA_EST_AMERICA_2025}} | {{A4_B11_COCIENTE_EST_AMERICA_2025}} |
+| Asia | {{A4_B11_TASA_BRUTA_ASIA_2025}} | {{A4_B11_COCIENTE_BRUTO_ASIA_2025}} | {{A4_B11_TASA_EST_ASIA_2025}} | {{A4_B11_COCIENTE_EST_ASIA_2025}} |
+
+- **Tercer nivel.** Con la provincia de condena, {{A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025}}; renta y educación NO ESTIMABLE (sin cruce público). La edad y el sexo explican cerca de la mitad del exceso bruto.
+- **Medida (C2).** Con un 0-20 % de condenados extranjeros no residentes y un 0-20 % de residentes extranjeros no empadronados, el cociente a igual edad y sexo queda entre {{A4_B11_COCIENTE_EST_COTAS_2025:inf}} y {{A4_B11_COCIENTE_EST_COTAS_2025}}. Hacia arriba, con un 0-20 % de extranjeros de la ECP que ya no residen, llega a {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:sup}} (corregido a posteriori, ronda 6: cotas en las dos direcciones, R6-M5).
+- **Evolución.** A igual edad y sexo, el cociente pasa de {{A4_B11_SERIE_COCIENTE_EST_2013:d2}} (2013) a {{A4_B11_SERIE_COCIENTE_EST_2025:d2}} (2025); el peso de los extranjeros entre los adultos sube de {{A4_B11_PESO_EXT_ADULTOS_2013}} % a {{A4_B11_PESO_EXT_ADULTOS_2025}} %, y la tasa de los españoles, de {{A4_B11_SERIE_TASA_EST_ESPANOLA_2013}} a {{A4_B11_SERIE_TASA_EST_ESPANOLA_2025}}. La serie comparable empieza en 2013. Las dos tasas suben en 2016, año que coincide con la entrada en vigor de la reforma del Código Penal de julio de 2015 (que convirtió las faltas en delitos leves), y bajan en 2020, el año de la pandemia; el cociente apenas se mueve en esos saltos.
+- **Tipo de delito (bruto).** Homicidio {{A4_B11_TIPO_1_COCIENTE_2025}}, lesiones {{A4_B11_TIPO_3_COCIENTE_2025}}, libertad sexual {{A4_B11_TIPO_8_COCIENTE_2025}}, patrimonio {{A4_B11_TIPO_13_COCIENTE_2025}}, seguridad colectiva {{A4_B11_TIPO_17_COCIENTE_2025}}, falsedades {{A4_B11_TIPO_18_COCIENTE_2025}}, relaciones familiares {{A4_B11_TIPO_12_COCIENTE_2025}}; total {{A4_B11_TIPO_TOTAL_COCIENTE_2025}}. No hay cruce de tipo y edad.
+- **Menores de 14-17.** {{A4_B11_MENORES_COCIENTE_BRUTO_2025}} bruto y {{A4_B11_MENORES_COCIENTE_SEXO_2025}} a igual sexo.
+- **Prisión en Europa (Eurostat).** Los extranjeros son el {{A4_B11_PRISION_PESO_EXT_ES_2024}} % de los reclusos en España; el cociente de tasas de reclusión es {{A4_B11_PRISION_COCIENTE_ES_2024}}, en la mediana de los países europeos con dato. La proporción, en cambio, está por encima de la mediana ({{R6_M5_PRISION_PESO_EXT_MEDIANA}} %; puesto {{R6_M5_PRISION_PESO_EXT_ES_PUESTO}} de {{R6_M5_PRISION_N_PAISES}}) (corregido a posteriori, ronda 6).
+- **Sesgos sin cuantificar.** Nacionalidad en lugar de nacimiento, condena en lugar de delito, prisión preventiva y conformidad según el arraigo (dirección probable: al alza del cociente) y menor denuncia entre personas en situación irregular (a la baja). Victimización y detenidos por nacionalidad: NO ESTIMABLE (el portal del Ministerio del Interior no permite una descarga tabulable).
+- **Literatura con diseño** (docs/literatura/delincuencia.md, verificada): en Italia y el Reino Unido, el efecto depende del acceso al empleo legal (Bell, Fasani y Machin, 2013; Bianchi, Buonanno y Pinotti, 2012; Mastrobuoni y Pinotti, 2015; Pinotti, 2017); en España, 1999-2009, la relación se explica sobre todo por la composición de capital humano (Alonso-Borrego, Garoupa y Vázquez, 2012); el metaanálisis de Ousey y Kubrin (2018), sobre todo de EE. UU., halla una asociación débil y heterogénea.
+
+**Afirmaciones del debate (veredictos a posteriori).**
+
+| Afirmación | Dirección | Veredicto | Base |
+|---|---|---|---|
+| «Los extranjeros están sobrerrepresentados entre los condenados» | desfavorable | se sostiene con matices | Cociente mayor que 1 en los tres niveles y en la cota inferior de medida; por nacionalidad y condena, la mitad del exceso es edad y sexo, y varía mucho por grupo (Asia {{A4_B11_COCIENTE_EST_ASIA_2025}}). |
+| «La diferencia se explica solo por la edad y el sexo» | favorable | incorrecta | A igual edad y sexo el cociente es {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}}, no 1. |
+| «La llegada de inmigrantes ha disparado la delincuencia» | desfavorable | no se puede saber (corregido a posteriori, ronda 6) | Sin diseño propio. Es una afirmación sobre el nivel: la tasa total de condenados sube de {{R6_M5_TASA_TOTAL_2013}} (2013) a {{R6_M5_TASA_TOTAL_2025}} (2025) por 1.000 adultos, con el salto de la reforma penal de 2015; el cociente a igual edad y sexo es estable en 2013-2019 y más bajo desde 2020. Ninguna serie dice qué habría pasado sin inmigración. |
+| «Los inmigrantes delinquen menos que los nativos» | favorable | incorrecta (agregado de condenas) | Cociente mayor que 1 salvo en Asia a igual edad y sexo; la asociación negativa del metaanálisis es de EE. UU. y de otra pregunta. |
+| «Los extranjeros cometen sobre todo delitos graves y violentos» | desfavorable | engañosa | Los cocientes de homicidio ({{A4_B11_TIPO_1_COCIENTE_2025}}), lesiones ({{A4_B11_TIPO_3_COCIENTE_2025}}) y libertad sexual ({{A4_B11_TIPO_8_COCIENTE_2025}}) son próximos al del total ({{A4_B11_TIPO_TOTAL_COCIENTE_2025}}), el primero por debajo y los otros dos por encima; el mayor es el de falsedades ({{A4_B11_TIPO_18_COCIENTE_2025}}); composición por tipo parecida. |
+| «España tiene una proporción de extranjeros en prisión excepcional en Europa» | desfavorable | engañosa (corregido a posteriori, ronda 6) | La proporción de extranjeros entre los reclusos ({{A4_B11_PRISION_PESO_EXT_ES_2024}} %) está por encima de la mediana europea ({{R6_M5_PRISION_PESO_EXT_MEDIANA}} %; puesto {{R6_M5_PRISION_PESO_EXT_ES_PUESTO}} de {{R6_M5_PRISION_N_PAISES}}), sin ser la mayor; el cociente de tasas de reclusión está en la mediana. |
+| «Dar estatus legal a los inmigrantes reduce su delincuencia» | favorable | no se puede saber (corregido a posteriori, ronda 6) | M1 no lo estima; la evidencia con diseño es de Italia y su validez para España es media. Mismo estándar que las demás afirmaciones sin estimación propia. |
+| «Los menores extranjeros tienen tasas de condena mucho mayores» | desfavorable | se sostiene con matices | Cociente {{A4_B11_MENORES_COCIENTE_BRUTO_2025}}, menor que el de los adultos; sin dato de menores no acompañados. |
+
+### R6-M5 Delincuencia registrada con el mismo estándar (C1, C2 y C4)
+
+- **Nivel y cociente son preguntas distintas.** La tasa total de condenados (españoles y extranjeros) por 1.000 residentes de 18 y más pasa de {{R6_M5_TASA_TOTAL_2013}} en 2013 a {{R6_M5_TASA_TOTAL_2019}} en 2019 y {{R6_M5_TASA_TOTAL_2025}} en 2025; buena parte del salto de 2016 coincide con la reforma del Código Penal (A4.9). El cociente extranjeros/españoles a igual edad y sexo no es «descendente desde 2013»: es estable en 2013-2019 ({{R6_M5_COCIENTE_EST_2013_2019}}, entre {{R6_M5_COCIENTE_EST_2013_2019:inf}} y {{R6_M5_COCIENTE_EST_2013_2019:sup}}), más bajo en 2020-2022 ({{R6_M5_COCIENTE_EST_2020_2022}}) y de {{R6_M5_COCIENTE_EST_2023_2025}} en 2023-2025.
+- **Cotas de medida en las dos direcciones (C2).** A la cota hacia abajo de A4.9 se añade una hacia arriba: si un 0-20 % de los extranjeros de la ECP ya no residiera (bajas por caducidad que se fechan tarde), el denominador sería menor. El cociente de 2025 a igual edad y sexo queda entre {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:inf}} y {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:sup}} (referencia {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES}}). Son supuestos, no estimaciones.
+- **Prisión: las dos cantidades.** La proporción de extranjeros entre los reclusos en España ({{A4_B11_PRISION_PESO_EXT_ES_2024}} %) está por encima de la mediana de los {{R6_M5_PRISION_N_PAISES}} países europeos con dato ({{R6_M5_PRISION_PESO_EXT_MEDIANA}} %; España ocupa el puesto {{R6_M5_PRISION_PESO_EXT_ES_PUESTO}}), mientras que el cociente de tasas de reclusión está en la mediana ({{R6_M5_PRISION_COCIENTE_MEDIANA}}). La afirmación habla de la proporción, que en parte refleja cuántos extranjeros residen en cada país.
+- **Veredictos corregidos** (tabla de A4.9): «la llegada de inmigrantes ha disparado la delincuencia», **no se puede saber** (sin diseño propio; el nivel sube y el cociente no baja de forma continuada, y ninguna de las dos series dice qué habría pasado sin inmigración); «dar estatus legal a los inmigrantes reduce su delincuencia», **no se puede saber** (M1 no lo estima; la evidencia con diseño es de Italia), el mismo estándar que las demás afirmaciones sin estimación propia; «España tiene una proporción de extranjeros en prisión excepcional en Europa», **engañosa** (la proporción es alta, por encima de la mediana, aunque no la mayor; el cociente de tasas está en la mediana).
+
+## Bloque 8. Afirmaciones del debate
+
+*Las doce afirmaciones de la fase 6 con su criterio. Las de A2 están en A2.6 (bloque 3) y las de delincuencia en A4.9 (bloque 7).*
+
+### Sección 7. Afirmaciones del debate y su veredicto
+
+Las fichas completas están en [afirmaciones.md](afirmaciones.md). Resumen:
+
+{{TABLA_AFIRMACIONES}}
+
+Criterio común: cuando la contabilidad apoya una parte de la afirmación pero su núcleo es contrafactual («quita», «la causa», «sin ellos», «pagan», «colapsan») o sobre preferencias («no quieren») y no está identificado, el veredicto es «no se puede saber», en los dos sentidos. «Engañosa» se reserva para afirmaciones cuya cantidad principal (en bruto con edades comparables o a igual edad y sexo) la contabilidad contradice; «se sostiene con matices», para las que la contabilidad apoya en la cantidad principal con excepciones. «Incorrecta» (usada en las Partes II a IV), para afirmaciones descriptivas que un dato oficial contradice en su sentido literal, sin parte cierta en la cantidad principal; cuando la contradicción vale solo en un ámbito, este se indica entre paréntesis.
+
+## Bloque 9. Síntesis multidimensional
+
+*La tabla de catorce dimensiones, sin índice compuesto.*
+
+### A4.10 Síntesis multidimensional
+
+| Dimensión | Indicador | Bruto | Edad y sexo | Completo | Capa | Dirección | Veredicto |
+|---|---|---|---|---|---|---|---|
+| Población | Nacidos fuera, % de la población (ECP 1-1-2026) | {{F3_POB_FUERA_ECP_2026}} | no aplica (descriptiva) | no aplica (descriptiva) | C1 | descriptiva | hecho (C1) |
+| Empleo | Brecha de tasa de empleo 16-64 con los nacidos en España, pp | {{F3_EMP_BRECHA_FUERA_bruto_2025}} | {{F3_EMP_BRECHA_FUERA_edad_y_sexo_2025}} | {{F3_EMP_BRECHA_FUERA_completo_2025}} | C1/C4 | menor empleo a igual edad y sexo, concentrado en las mujeres (A3) | hecho (bruto); exploratorio (ajustado) |
+| Salarios | Brecha salarial por hora con los españoles, % (EES 2022) | {{F3_SAL_BRECHA_bruto_2022}} | {{F3_SAL_BRECHA_edad_2022}} | {{F3_SAL_BRECHA_completo_2022}} | C1/C4 | menor salario; la mayor parte se corresponde con composición | hecho (bruto); exploratorio (ajustado) |
+| Impacto en nativos (empleo) | Efecto en la tasa de empleo de los nativos de 16-64 años (P1-H1), puntos por punto (shift-share), con intervalo de Anderson-Rubin | no aplica (diseño causal) | no aplica (diseño causal) | {{F5V_AR_P1_H1}} | C4 | sin signo determinado (intervalo que contiene el cero); señales no concluyentes en los dos sentidos: desfavorable en el empleo con estudios bajos (P1-E3a, {{F5_P1_E3a_beta}}) y favorables en el paro (P1-H2, {{F5_P1_H2_beta}}) y en el empleo con estudios superiores (P1-E3c, {{F5_P1_E3c_beta}}); las pruebas de pretendencia y de ciclo de la construcción, aplicadas ahora a las tres, no son limpias (R6-M7 y R6-M8) (corregido a posteriori, ronda 6) | ASOCIACIÓN (ningún efecto IDENTIFICADO ni SUGESTIVO; AKM0 no acotado) |
+| Cuentas públicas (estático) | Diferencia de la contribución neta por persona con los nativos, €, 2024 (resto del mundo) | {{F4_NETA_DIF_NAT_Resto_del_mundo_2024}} | {{F4_NETA_EST_DIF_NAT_Resto_del_mundo_2024}} | la contabilidad fiscal no ajusta por educación | C2/C4 | referencia positiva en bruto y negativa a igual edad y sexo; a igual edad y sexo, el signo depende de una convención sin base empírica: con bienes públicos a coste medio (principal) el intervalo queda por debajo de cero en {{R6_M2_MEDIO_DIF_NAT_EST_Resto_del_mundo_IC_NEG}} combinaciones; con coste marginal cero, por encima en {{R6_M2_MARGINAL_DIF_NAT_EST_Resto_del_mundo_IC_POS}} (sección 4) (corregido a posteriori, ronda 6) | cotas de supuestos (C2); signo condicionado a la convención de bienes públicos (parada D) |
+| Ciclo vital | Diferencia de valor actual con un nativo de la misma edad, llegada a los 30, miles de € (tasas de salida por edad, A4) | {{A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30}} | escenarios por edad de llegada | escenarios por edad de llegada | C2 | intervalo que contiene el cero a los 30 sin convergencia; depende de la edad de llegada (corregido a posteriori, ronda 6) | cotas de supuestos (C2) |
+| Dinastías | Diferencia del valor dinástico (inmigrante, hijos y nietos) con la dinastía de un nativo de la misma edad, llegada a los 30, con déficit, perfil de la segunda generación con progenitor extranjero, miles de € | {{R6_M9_DIF_DIN_Resto_del_mundo_30_DEF_SEGGEN_EXT}} | escenarios | escenarios | C4 | por debajo de la dinastía nativa ({{R6_M9_VA_DIN_NATIVO_30_DEF}} miles de €) en todos los perfiles; el nivel sin comparación lo mueve el signo mecánico del recién nacido (corregido a posteriori, ronda 6) | escenarios (C4) |
+| Servicios públicos: consumo | Diferencia de gasto público recibido por persona con los nacidos en España, € (resto del mundo) | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_BRUTO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_EDADSEXO}} | {{A4_B7_COSTE_GASTO_TOTAL_Resto_del_mundo_COMPLETO}} | C2/C4 | menor gasto por persona, sobre todo por prestaciones monetarias (pensiones) | contabilidad (C2) y exploratorio (C4) |
+| Servicios públicos: aporte | Diferencia de ingresos públicos pagados por persona con los nacidos en España, € (resto del mundo) | {{A4_B8_ING_INGRESOS_Resto_del_mundo_BRUTO}} | {{A4_B8_ING_INGRESOS_Resto_del_mundo_EDADSEXO}} | {{A4_B8_ING_INGRESOS_Resto_del_mundo_COMPLETO}} | C2/C4 | menor aporte por persona; alta presencia en el trabajo de cuidados (otros servicios, incluido el empleo doméstico) | contabilidad (C2) y exploratorio (C4) |
+| Vivienda | Personas en vivienda en propiedad, nacidos fuera de la UE, % (ECV 2021-2025; nacidos en España: {{F3_VIV_propietario_España_2021_2025}} %) | {{F3_VIV_propietario_Resto_del_mundo_2021_2025}} | no estimado en A4 | no estimado en A4 | C1 | mucho más alquiler y sobrecarga del gasto | hecho (C1); efecto en precios: NO ESTIMABLE en M1 |
+| Familias y fecundidad | Indicador coyuntural de fecundidad, madres extranjeras (2024) | {{A4_B9_ICF_EXTRANJERO_2024}} | el ICF no se ajusta; ajuste por edad y residencia en A4.7 | el ICF no se ajusta; ajuste por edad y residencia en A4.7 | C1/C4 | fecundidad algo mayor que la de las españolas ({{A4_B9_ICF_ESPANA_2024}}) y en descenso desde 2009; a igual edad, la diferencia varía con los años de residencia (A4.7) | hecho (C1) y exploratorio (C4) |
+| Segunda generación | Contribución directa de los nacidos en España con al menos un progenitor de nacionalidad extranjera, % de la referencia | {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} | {{A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO}} | {{A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO}} | C4 | menor que la de la referencia en el punto, con intervalos que contienen el cero (muestra pequeña); renta personal menor con intervalo por debajo de cero ({{A4_B1_RENTA_SEGGEN_EXT_BRUTO}} %) (corregido a posteriori, ronda 6) | exploratorio (C4) |
+| Delincuencia registrada | Cociente extranjeros/españoles de condenados por 1.000 residentes de 18 y más (2025; «completo» solo añade la provincia de condena) | {{A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025}} | {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}} | {{A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025}} | C1/C4 | mayor que 1 en los tres niveles y reducido a la mitad del exceso por edad y sexo; a igual edad y sexo, estable en 2013-2019 ({{R6_M5_COCIENTE_EST_2013_2019}}), más bajo en 2020-2022 ({{R6_M5_COCIENTE_EST_2020_2022}}); la tasa total de condenados sube ({{R6_M5_TASA_TOTAL_2013}} a {{R6_M5_TASA_TOTAL_2025}} por 1.000) (corregido a posteriori, ronda 6) | hecho (C1) y exploratorio (C4); efecto causal NO ESTIMABLE |
+| Pensiones y demografía | Efecto de la inmigración sobre el gasto en pensiones | NO ESTIMABLE | NO ESTIMABLE | NO ESTIMABLE | — | — | NO ESTIMABLE con datos públicos (anexo J) |
+
+| Dimensión | Bienestar de los residentes previos | Externalidades | Distribución | Corto frente a largo plazo |
+|---|---|---|---|---|
+| Población | Escala de todas las demás dimensiones; por sí sola no mide bienestar. | — | Estructura por edad más joven (sección 3). | Corto y largo: el stock cambia lento; la edad de llegada fija el ciclo vital. |
+| Empleo | Canal fiscal: menos empleo, menos impuestos y cotizaciones por persona. | Complementariedad o sustitución con los nativos: ver «Impacto en nativos». | Variación interna amplia por grupo (sección 3). | El empleo es mayor entre quienes llevan más años de residencia (comparación transversal, no seguimiento de las mismas personas; Parte III, A3.4) (corregido a posteriori, ronda 6). |
+| Salarios | Menor base imponible por hora. | Posible excedente de la inmigración para empleadores y consumidores (no medido) y, corregido a posteriori (ronda 6; nota de la ronda 7), posible pérdida para los trabajadores que compiten con ellos (tampoco medida). | Brecha mayor en la parte alta de la distribución (décimo percentil: {{F3_SAL_BRECHA_P10_2022}} %; nonagésimo: {{F3_SAL_BRECHA_P90_2022}} %) (corregido a posteriori, ronda 6). | Reducción con la residencia: no estimada con la EES (sin años de residencia). |
+| Impacto en nativos (empleo) | Es la dimensión que mide directamente el bienestar de los residentes previos en el mercado de trabajo, y no se puede conocer con datos públicos. | Efectos de equilibrio general (demanda, vivienda, servicios) incluidos en el diseño pero sin potencia. | Si hubiera un efecto, las señales apuntan en sentidos opuestos según el nivel de estudios; ninguna está identificada (corregido a posteriori, ronda 6). | Corto plazo: no estimable; largo plazo: ajuste del capital no observado. |
+| Cuentas públicas (estático) | Transferencia fiscal neta hacia o desde los residentes previos en un año. | Bienes públicos puros: coste medio o marginal cero (supuesto que mueve el signo); corregido a posteriori (ronda 6; nota de la ronda 7): también la variante de servicios congestionables; la convención mueve el signo (parada D). | Depende de imputar a los padres la educación de sus hijos nacidos en España. | Un año; no dice nada del ciclo vital. |
+| Ciclo vital | Valor actual de impuestos menos gasto de por vida. | — | Distribución entre generaciones: pensiones futuras. | Largo plazo; muy sensible a la convergencia salarial y a las salidas. |
+| Dinastías | Extiende el horizonte a los descendientes nacidos en España. | — | Entre generaciones; depende del reparto del déficit ({{A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF}} miles de € para un recién nacido nativo con déficit; A4.8). | Muy largo plazo; supuestos de fecundidad y perfiles. |
+| Servicios públicos: consumo | Uso de servicios financiado por todos. | Congestión local de servicios: NO ESTIMABLE con datos públicos (sin uso por centro). | Mayor uso relativo de desempleo y de ayudas a la vivienda (A4.6). | El gasto en pensiones llega con la edad: ver ciclo vital. |
+| Servicios públicos: aporte | Aporte en impuestos y como trabajadores de los servicios (el {{A4_B8_EPA_RAMA8_PESO_FUERA_2025}} % de los ocupados en sanidad y educación). | Oferta de cuidados que libera trabajo de los hogares (no medida). | — | Corto plazo (un año). |
+| Vivienda | Una mayor demanda de alquiler podría elevar los alquileres (a favor de los propietarios previos y en contra de los inquilinos previos) o atraer más oferta que lo compense; no medido. | Precios y alquileres locales: fuera del alcance de este documento. | Entre propietarios e inquilinos. | Corto plazo: precios; largo: oferta de vivienda. |
+| Familias y fecundidad | Más nacimientos: más gasto en educación hoy y más contribuyentes mañana; corregido a posteriori (ronda 6; nota de la ronda 7): con los perfiles de 2024, el valor actual de un recién nacido es negativo ({{A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF}} miles de € con déficit; A4.8). | — | Variación interna amplia por origen (A4.7). | Largo plazo: estructura de edades. |
+| Segunda generación | Convergencia entre generaciones: clave para el valor dinástico. | — | Con al menos un progenitor nacido fuera (incluye hijos de emigrantes españoles), próxima a la referencia ({{A4_B1_CONTRIB_SEGGEN_BRUTO}} %; A4.1); corregido a posteriori (ronda 6; nota de la ronda 7): con progenitor de nacionalidad extranjera, el subgrupo principal, {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} %, con intervalos que contienen el cero. | Largo plazo. |
+| Delincuencia registrada | Coste del delito para las víctimas y gasto en seguridad y justicia (no imputado por origen: NO ESTIMABLE). | Externalidad negativa si el efecto causal existe; la literatura con diseño la liga al acceso al empleo legal. | Las víctimas no se conocen por nacionalidad con datos tabulables (Interior). | La literatura apunta a efectos de la política migratoria. |
+| Pensiones y demografía | Las cotizaciones de hoy generan derechos de mañana. | — | Entre generaciones. | Muy largo plazo. |
+
+**Por qué no hay índice compuesto.** Las dimensiones se miden en unidades, capas y niveles de ajuste distintos; sumarlas exige pesos, y cualquier ponderación (también contar dimensiones «a favor» y «en contra») es un juicio de valor que M1 no hace.
+
+**Lectura.** La dimensión que mide directamente el bienestar de los residentes previos en el mercado de trabajo es la que menos se puede conocer con datos públicos. Lo que se mide con precisión son contribuciones contables, que dicen quién paga y quién recibe, no qué habría pasado sin inmigración. En casi todas las dimensiones, la brecha bruta y la ajustada difieren mucho: la composición por edad explica una parte grande de lo que se discute. Las dimensiones de largo plazo (ciclo vital, dinastías, pensiones) dependen más de supuestos que de datos, y las externalidades (congestión, vivienda, coste del delito para las víctimas, cuidados) son las menos medidas.
+
+**Lo que no se puede saber con datos públicos (NO ESTIMABLE).** El efecto causal de la inmigración en el empleo, los salarios, los precios de la vivienda, los servicios y la delincuencia; la congestión de servicios por centro; la incidencia de la demanda de alquiler en los inquilinos previos; el gasto en seguridad y justicia por origen; la victimización por nacionalidad; las trayectorias fiscales individuales; y el efecto sobre el gasto en pensiones.
+
+## Bloque 10. Limitaciones y NO ESTIMABLE
+
+*Limitaciones de la parte original y lo que queda NO ESTIMABLE en cada ampliación.*
+
+### Sección 8. Limitaciones
+
+- La fase 5 no identifica efectos: los conjuntos de confianza AKM0 no están acotados y la primera etapa no supera el valor crítico de Montiel Olea y Pflueger (sección 5); los efectos mínimos detectables son mayores que los que suele estimar la literatura. Un error de código en el control de cuotas, corregido en la revisión, cambió los signos de las confirmatorias: la fragilidad de los signos es en sí un resultado.
+- La agrupación de origen está limitada por las fuentes: tres grupos en la ECV y Eurostat, y la EPA sin Magreb. Fuera de alcance con datos públicos: la contabilidad fiscal de los grupos dentro del «resto del mundo», el empleo con los ocho grupos y la contabilidad fiscal por provincia (la ECV solo publica la comunidad autónoma) y, en Europa, la contabilidad fiscal por país y NUTS2 (microdatos de la EU-SILC restringidos). La población por provincia y ocho grupos y el empleo por provincia y siete grupos sí se publican (secciones 3.1 y 3.2).
+- La ECV y la EPA públicas no traen el diseño muestral completo: los errores se agrupan por hogar (ECV), por celda (EPA) o por establecimiento (EES), y con ello los intervalos pueden ser algo estrechos.
+- Las encuestas de hogares cubren peor a los inmigrantes recién llegados y a los que están en situación irregular, y no incluyen hogares colectivos (residencias, centros de acogida). La dirección del sesgo en la contabilidad fiscal no es conocida.
+- La ENSE es de 2017 (a posteriori, A3.6 repite el uso sanitario con la EESE 2020; nota de la ronda 7).
+- La contabilidad fiscal depende de supuestos de imputación, que se muestran como intervalos. El ciclo vital, además, no incluye a los descendientes y aplica perfiles transversales de 2024 a vidas futuras.
+- La tasa de salida del ciclo vital incluye bajas por caducidad del padrón, que no siempre son salidas reales, y el perfil de riesgo por duración es un supuesto.
+- No hay salarios provinciales por nacionalidad: la estadística de la AEAT no fue accesible.
+- La ECV pondera unos {{F4_ECV_DEFICIT_ECP_FUERA}} millones de nacidos fuera menos que la ECP de 2025 (recién llegados, situación irregular, hogares colectivos); la clasificación «resto de la UE» de la ECV sigue la del INE en cada ola.
+- La regla mecánica de pensiones supone que el empleo, la cobertura y la pensión relativa de cada cohorte no cambian, es decir, que los nuevos residentes tienen el empleo medio; con la brecha de empleo a igual edad, la diferencia de {{F4_PEN_DIF_SIN_MIGRACION_2050}} puntos estaría sobrestimada (con empleo y salario relativos, {{F4_PEN_DIF_SIN_MIGRACION_KAPPA_2050:inf}}; anexo J).
+- «Positiva en las 64 combinaciones» se refiere a los supuestos; el error de muestreo solo se calcula para el principal y sin recalibrar.
+- La regla de tres niveles no está completa en todas las comparaciones: vivienda tiene el nivel bruto y el completo pero no el de edad y sexo, y la contabilidad fiscal tiene el bruto y el de edad y sexo pero no el completo. El nivel completo de la EPA mide la brecha de los nacidos fuera con 10 a 19 años de residencia.
+- El criterio para emitir veredictos sobre la cantidad literal de cada afirmación (matizada por los niveles ajustados) se fijó en la revisión, después de ver los datos.
+
+### Qué cambiaría con datos no públicos (sección 8)
+
+- **Muestra Continua de Vidas Laborales (MCVL).** Trayectorias individuales: convergencia salarial con los años de residencia, cotizaciones y pensiones futuras observadas, y retorno.
+- **Microdatos de investigación de la EU-LFS y la EU-SILC.** País de nacimiento detallado por NUTS2, réplica del método de la OCDE en Europa y un shift-share europeo con cuotas anteriores a la llegada.
+- **Datos administrativos de uso de servicios por origen** (historias clínicas, registros escolares, listas de espera por paciente). Congestión local y gasto en especie observado.
+- **Paneles fiscales del IEF.** IRPF observado por origen.
+
+### A2.7 Qué queda NO ESTIMABLE y por qué
+
+- **Robots instalados por sector:** los datos de la IFR son de pago.
+- **Afiliación de extranjeros por división CNAE y por país de nacimiento:** la TGSS no la publica.
+- **Índice de Nedelkoska y Quintini por ocupación:** la OCDE no publica el fichero.
+- **Anexo de 2023 de la OIT:** solo existe en PDF, sin lector en el entorno; se usa la edición de 2025.
+- **Ocupación y rama de la EPA a más de un dígito:** no se publican.
+- **Productividad por hora de la agricultura y de los hogares:** no están en la EES.
+- **Efecto del arraigo de 2025:** los microdatos públicos no recogen la situación administrativa.
+- **Si el retorno de nativos aportaría más valor a largo plazo:** haría falta un contrafactual de equilibrio general.
+
+### A3.9 Qué queda NO ESTIMABLE y por qué
+
+- **Por qué sube el paro registrado de extranjeros:** no hay contrafactual público.
+- **Pensiones por nacionalidad:** no hay un fichero público descargable.
+- **Registro de pensiones no contributivas del IMSERSO:** su servidor bloqueó la descarga automática y no se insistió.
+- **Microdatos de la EPA de 1996-1998:** no están publicados en el servidor del INE.
+- **Años de residencia en la ECV, el SEPE, el IMV y la EESE:** no se recogen o no se publican.
+- **Uso sanitario antes y después de marzo de 2020 en la EESE:** el fichero no trae la fecha de entrevista.
+
+### A4.12 Qué queda NO ESTIMABLE y por qué
+
+- Totalización de cotizaciones y coste sanitario S1 por origen; uso de justicia y seguridad por origen; años de residencia en la Estadística de Migraciones y en el MNP.
+- Visados de obra y precios de la vivienda por provincia antes de 2005 (servidor del Ministerio de Transportes no disponible; no se esquivó).
+- Empleados de hogar y afiliación por rama a dos dígitos según nacionalidad (la Seguridad Social deniega la descarga automática; no se esquivó).
+- Reagrupación familiar y fecundidad de la segunda generación (sin serie pública).
+- Delincuencia: tercer nivel por renta o educación, victimización y detenidos por nacionalidad, y el efecto causal con un diseño propio.
+
+## Bloque 11. Historial de revisiones a posteriori
+
+*Procedencia y fecha de cada texto, las presentaciones originales de las Partes II a V y las conclusiones que las ampliaciones pusieron en duda (A3.8 y A4.11), con sus notas.*
+
+### Procedencia y fecha de cada sección
+
+Fecha de la primera versión de cada sección y revisiones posteriores; cada nota a posteriori lleva además su propia fecha y su origen en el texto. Las decisiones (D) están en docs/decisiones.md. Las marcas de las notas siguen el formato «… a posteriori (origen, fecha):», en cursiva; las de la ronda 7 dicen «nota de la ronda 7, 19-12-2026».
+
+| Sección | Bloque | Origen y fecha | Revisiones posteriores |
+|---|---|---|---|
+| Resumen ejecutivo | 0 | fase 7 (19-10-2026); parte fiscal reescrita a posteriori (05-12-2026) | notas D19 (07-12-2026), D21 (08-12-2026), ronda 6 (D23, 08-12-2026) y ronda 7 (D24, 19-12-2026) |
+| Resumen no técnico | 0 | fase 7 (19-10-2026), coherencia de la ronda 4 | notas D19 (07-12-2026) y ronda 7 (D24, 19-12-2026) |
+| 1. Introducción | 1 | fase 7 (19-10-2026) | aclaración de la revisión de cierre (20-10-2026) |
+| 2. Datos públicos y definiciones | 1 | fase 7 (19-10-2026) | cuadros de segunda generación y de nivel completo, ronda 7 (D24) |
+| 3.1 Población | 2 | fase 3 y fase 7 (19-10-2026) | ECP a 1-1-2026 (D16, 05-12-2026) |
+| 3.2 Empleo | 3 | fase 3 y fase 7 (19-10-2026) | a posteriori 20-10-2026 (nacionalidad, provincias) |
+| 3.3 Salarios | 3 | fase 3 y fase 7 (19-10-2026) | — |
+| 3.4 Vivienda | 6 | fase 3 y fase 7 (19-10-2026) | niveles que faltan dichos en su sitio, ronda 7 |
+| 3.5 Prestaciones | 4 | fase 3 y fase 7 (19-10-2026) | remisión a A3.3, ronda 7 |
+| 4. Contabilidad fiscal estática y de ciclo vital | 4 | fase 4 y fase 7 (19-10-2026) | cuadre (20-10-2026), neutralidad (05-12-2026), ronda 6 (D23) y ronda 7 (D24) |
+| 5. Impacto sobre la población local | 3 | fase 5 (19-10-2026; plan fijado en c247555) | verificación a posteriori (20-10-2026), rótulos de la ronda 6 y «techo» definido en la ronda 7 |
+| 6. Pensiones y demografía | 4 | fase 4 y fase 7 (19-10-2026) | regla mecánica movida al anexo J (20-10-2026) |
+| 7. Afirmaciones del debate y su veredicto | 8 | fase 6 (19-10-2026), criterio D15 | «incorrecta» definida en la ronda 6 (D22) |
+| 8. Limitaciones | 10 | fase 7 (19-10-2026) | remisión a A3.6, ronda 7 |
+| Qué cambiaría con datos no públicos | 10 | fase 7 (19-10-2026) | — |
+| Anexos | 1 | fase 7 (19-10-2026) | anexos G-K a posteriori; anexo F actualizado en la ronda 7 (etiqueta prereg-m1) |
+| Anexo J. Regla mecánica de pensiones (a posteriori; NO ESTIMABLE como efecto) | 4 | a posteriori, 20-10-2026 | — |
+| Anexo G. Quitar una comunidad autónoma (a posteriori) | 3 | a posteriori, 20-10-2026 | — |
+| Anexo H. Comparación con estimaciones externas (a posteriori) | 4 | a posteriori, 20-10-2026; otras publicaciones 05-12-2026 | — |
+| Anexo K. Datos revisados por la fuente (a posteriori, 05-12-2026) | 1 | a posteriori, 05-12-2026 (D16) | — |
+| Parte II. Ampliación A2 (a posteriori, 07-12-2026): sectores, concentración, automatiza… | 11 | ampliación A2, 07-12-2026 (D17) | forma de la ronda 6 (D22); ronda 7 donde se indica |
+| Resumen de la ampliación | 0 | ampliación A2, 07-12-2026 (D17) | forma de la ronda 6 (D22); ronda 7 donde se indica |
+| A2.1 Datos y lo que permite cada fuente | 1 | ampliación A2, 07-12-2026 (D17) | forma de la ronda 6 (D22); ronda 7 donde se indica |
+| A2.2 Sectores y ocupaciones | 3 | ampliación A2, 07-12-2026 (D17) | forma de la ronda 6 (D22); ronda 7 donde se indica |
+| A2.3 Concentración | 3 | ampliación A2, 07-12-2026 (D17) | forma de la ronda 6 (D22); ronda 7 donde se indica |
+| A2.4 Automatización, robots e IA | 3 | ampliación A2, 07-12-2026 (D17) | forma de la ronda 6 (D22); ronda 7 donde se indica |
+| A2.5 Salarios y políticas (fichas; nada causal nuevo) | 3 | ampliación A2, 07-12-2026 (D17) | forma de la ronda 6 (D22); ronda 7 donde se indica |
+| A2.6 «¿Sería deseable que los nativos volvieran a esos sectores? ¿Aporta valor a largo … | 3 | ampliación A2, 07-12-2026 (D17) | forma de la ronda 6 (D22); ronda 7 donde se indica |
+| A2.7 Qué queda NO ESTIMABLE y por qué | 10 | ampliación A2, 07-12-2026 (D17) | forma de la ronda 6 (D22); ronda 7 donde se indica |
+| Parte III. Ampliación A3 (a posteriori, 07-12-2026): profundidad con datos públicos | 11 | ampliación A2, 07-12-2026 (D17) | forma de la ronda 6 (D22); ronda 7 donde se indica |
+| Resumen de la ampliación | 0 | ampliación A2, 07-12-2026 (D17) | forma de la ronda 6 (D22); ronda 7 donde se indica |
+| A3.1 Paro registrado de extranjeros desde julio de 2026 (C1) | 3 | ampliación A3, 07-12-2026 (D18) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A3.2 Brecha de empleo a igual edad, por sexo (C1 y C4) | 3 | ampliación A3, 07-12-2026 (D18) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A3.3 Prestaciones: contraste administrativo (C1 y C4) | 4 | ampliación A3, 07-12-2026 (D18) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A3.4 Contabilidad fiscal: recalibración a la ECP y perfiles por años de residencia (C2 … | 4 | ampliación A3, 07-12-2026 (D18) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A3.5 Presupuesto equilibrado proporcional y prestaciones no contributivas amplias (C2 y… | 4 | ampliación A3, 07-12-2026 (D18) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A3.6 Uso sanitario: EESE 2020 frente a ENSE 2017 (C4) | 5 | ampliación A3, 07-12-2026 (D18) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A3.7 Pretendencia de P1-E3a con la EPA 1999-2004 (C4, verificación) | 3 | ampliación A3, 07-12-2026 (D18) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A3.8 Conclusiones publicadas en duda (no cambiadas) | 11 | ampliación A3, 07-12-2026 (D18) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A3.9 Qué queda NO ESTIMABLE y por qué | 10 | ampliación A3, 07-12-2026 (D18) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| Parte IV. Ampliación A4 (a posteriori, 07-12-2026): segunda generación, servicios, fami… | 11 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| Resumen de la ampliación | 0 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.1 Segunda generación (C4) | 2 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.2 Tasas de salida por grupo de nacimiento y edad (C1 y C2; rótulo corregido a poster… | 2 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.3 Bootstrap con recalibración dentro de cada combinación fiscal (C2 y C4) | 4 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.4 Ciclo inmobiliario anterior a 2005 y jackknife de P1-E3a (C4, verificación) | 3 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.5 IBI trasladado a los inquilinos e IVA del consumo financiado con renta informal (C… | 4 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.6 Servicios públicos: consumo y aporte (C2 y C4) | 5 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.7 Familias (C1 y C4) | 2 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.8 Ciclo de vida y dinastías (C4) | 4 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.9 Delincuencia registrada (C1, C2 y C4) | 7 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.10 Síntesis multidimensional | 9 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.11 Conclusiones publicadas en duda (no cambiadas) | 11 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| A4.12 Qué queda NO ESTIMABLE y por qué | 10 | ampliación A4, 07-12-2026 (D20) | notas de la ronda 6 (D23) y de la ronda 7 donde se indica |
+| Parte V. Ronda 6 (a posteriori, 08-12-2026): correcciones que cambian mensajes publicados | 11 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R6-M1 Dos estimandos «a igual edad y sexo» (C4) | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R6-M2 El signo a igual edad y sexo depende de la convención de bienes públicos (C2 y C4… | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R6-M3 Ciclo vital: valor fiscal futuro, no «aporta más» (C2) | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R6-M4 Escenarios de infradeclaración y remesas: recuento con la metodología de la ECV (… | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R6-M5 Delincuencia registrada con el mismo estándar (C1, C2 y C4) | 7 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R6-M6 Segunda generación: rótulo y subgrupo principal (C4) | 2 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R6-M7 y R6-M8 Pruebas de pretendencia y de ciclo de la construcción en las dos direccio… | 3 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R6-M9 Síntesis y dinastía nativa de comparación (C2 y C4) | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R6-M10 Salidas por edad: el nivel de quien llega de fuera de la UE a los 50 (C2) | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R6-M11 y R6-M12 Misma difusión y capas bien citadas | 11 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R6-M13 Supuestos que se movían en un solo sentido (C2 y C4, sensibilidad) | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+
+**Equivalencias de reglas citadas por su identificador en notas antiguas.** D11: con un intervalo de supuestos que contiene el cero solo se publica el intervalo, sin frase con signo. D15: criterio común de veredicto de la fase 6 (sección 7). D16: adopción de las ediciones de los datos revisados por la fuente del 05-12-2026 (anexo K). D17, D18 y D20: planes de las ampliaciones A2, A3 y A4. D19 y D21: notas a posteriori en el resumen ejecutivo. D22 y D23: ronda 6 (forma y mensaje). D24: ronda 7 (forma, propagación de D23 y esta reorganización).
+
+### Parte II. Ampliación A2 (a posteriori, 07-12-2026): sectores, concentración, automatización y escenarios: presentación y procedencia
+
+**Todo lo de esta parte es a posteriori.** Se planificó en docs/ampliacion_a2.md, que se escribió y se registró en el repositorio antes de calcular nada. No forma parte del plan de análisis interno, no cambia ninguna cifra ni clasificación de la Parte I y solo usa las capas C1 (hechos con dato oficial) y C4 (exploratorio). Ningún resultado es causal. Cada comparación entre grupos se da en tres niveles: bruto; ajustado por edad y sexo; y ajustado además por educación, años de residencia y provincia. Las celdas con menos de 50 observaciones muestrales se suprimen.
+
+### Parte III. Ampliación A3 (a posteriori, 07-12-2026): profundidad con datos públicos: presentación y procedencia
+
+**Todo lo de esta parte es a posteriori.** Se planificó en docs/ampliacion_a3.md, escrito y registrado en el repositorio antes de calcular nada. No forma parte del plan de análisis interno y no cambia ninguna cifra ni clasificación de las Partes I y II. Solo usa las capas C1 (hechos con dato oficial) y C4 (exploratorio), y en la contabilidad fiscal las cotas C2 ya definidas. Ningún resultado es causal. Cada comparación entre grupos se da en tres niveles cuando la fuente lo permite; los registros administrativos (SEPE, IMV, afiliación) solo admiten el nivel bruto. Las celdas con menos de 50 observaciones muestrales se suprimen. Seis frases publicadas en las Partes I y II quedan en duda; se enumeran en A3.8 y no se han cambiado.
+
+### Parte IV. Ampliación A4 (a posteriori, 07-12-2026): segunda generación, servicios, familias, dinastías, delincuencia y síntesis: presentación y procedencia
+
+**Todo lo de esta parte es a posteriori.** Se planificó en docs/ampliacion_a4.md, escrito y registrado antes de calcular; los bloques de delincuencia y síntesis se añadieron por encargo del autor antes de mirar sus datos. No forma parte del plan de análisis interno y no cambia ninguna cifra, veredicto ni clasificación de las Partes I a III. Usa las capas C1, C2 y C4; ningún resultado es causal. Cada comparación se da en tres niveles cuando la fuente lo permite (bruto; edad y sexo; además educación, residencia o región) y se dice cuándo no. Las celdas con menos de 50 observaciones se suprimen. Las conclusiones publicadas que A4 pone en duda se enumeran en A4.11 y no se han cambiado.
+
+### Parte V. Ronda 6 (a posteriori, 08-12-2026): correcciones que cambian mensajes publicados: presentación y procedencia
+
+**Todo lo de esta parte es a posteriori.** Una revisión independiente (docs/rondas/ronda_6_revision_independiente.md) encontró trece puntos en los que un mensaje publicado no se sostenía con el mismo estándar en las dos direcciones. El autor decidió aplicarlos todos y publicar la tabla de lo que cambia (docs/rondas/ronda_6_antes_despues.md). No se borra ninguna cifra anterior: las nuevas tienen identificadores R6_* en output/cifras_clave.csv y las frases reescritas en el resto del documento llevan la marca «corregido a posteriori (ronda 6)». Ningún resultado es causal y ninguna clasificación de la fase 5 cambia.
+
+### A3.8 Conclusiones publicadas en duda (no cambiadas)
+
+Ninguna se ha modificado; decide el autor (docs/ampliacion_a3.md, sección 10).
+
+1. **Parte I, ciclo vital.** «Positiva en todas para quien llega del resto de la UE a los 50 años»: con perfiles por años de residencia, el intervalo contiene el cero (A3.4).
+2. **Parte I, ciclo vital.** Para quien llega de fuera de la UE a los 30 años, la diferencia con los nativos «contiene el cero»: con presupuesto equilibrado proporcional, es negativa en todas las combinaciones (A3.5).
+3. **Afirmación F4.** «A igual edad y sexo trabajan menos»: solo se sostiene para las mujeres (A3.2). El veredicto no cambia.
+4. **Afirmación A1.** «Cierta para las prestaciones no contributivas, también a igualdad de características»: vale para la definición estricta y no para la amplia (A3.5). El veredicto no cambia.
+5. **Afirmación A4.** «El uso por persona a igual edad no es mayor en la mayoría de los tramos y partidas»: con la EESE 2020 es mayor en la mitad de las celdas en bruto (A3.6). El veredicto no cambia.
+6. **P1-E3a.** La pretendencia publicada (afiliación total) no detectaba tendencia previa; con el mismo resultado que P1-E3a sí aparece una del mismo signo, que no supera el wild bootstrap (A3.7). La clasificación no cambia.
+
+### A4.11 Conclusiones publicadas en duda (no cambiadas)
+
+Ninguna se modificó en A4; decide el autor (docs/ampliacion_a4.md, sección 14). *Corregido a posteriori (ronda 6, 08-12-2026):* el autor decidió aplicar las correcciones de la ronda 6, que cambian los puntos siguientes y añaden los 3 y 4 (Parte V).
+
+1. **Parte I, contabilidad estática a igual edad y sexo.** «[La diferencia con los nativos es …] para el resto de la UE, positiva en las 64 combinaciones»: es cierto para la estimación puntual, pero con el bootstrap recalibrado dentro de cada combinación el intervalo del 95 % solo queda por encima de cero en {{A4_B3_DIF_NAT_EST_Resto_UE_IC_POSITIVAS}} de 64 (en ninguna por debajo) (A4.3). La diferencia bruta conserva el signo en las 64.
+2. **P1-E3a (sección 5).** Con el cambio del peso de la construcción en 1999-2004 como control, la estimación baja de {{F5_P1_E3a_beta}} a {{A4_B4_E3a_DCONS}}; el conjunto AKM0, que ya no estaba acotado, pasa de una semirrecta negativa a la unión de dos semirrectas y sigue excluyendo el cero (con el nivel de 1999 además, lo contiene); la estimación sigue negativa en las 17 comunidades del jackknife. Refuerza la lectura de la Parte III (pretendencia): la magnitud publicada puede recoger en parte el ciclo inmobiliario previo. La clasificación (ASOCIACIÓN) no cambia (A4.4). *Corregido a posteriori (ronda 6, 08-12-2026):* el control usado puede ser un mediador; con el nivel de 1999 la estimación es {{R6_M8_CICLO_P1_E3a_NIVEL1999}} y el conjunto sigue excluyendo el cero; las mismas pruebas no debilitan los indicios favorables y la pretendencia aparece también en P1-H1 (R6-M7 y R6-M8). *Corregido a posteriori (ronda 6; nota de la ronda 7, 19-12-2026):* «refuerza la lectura de la Parte III» no se sostiene como tal: ni la pretendencia ni este control son pruebas limpias en ninguna dirección (R6-M7).
+3. **Parte I, ciclo vital** (corregido a posteriori, ronda 6). «Todos los intervalos de nivel contienen el cero»: con las tasas de salida por edad de A4.2, el de quien llega de fuera de la UE a los 50 años es [{{A4_B2_VA_Resto_del_mundo_LLEGADA_50:inf}}, {{A4_B2_VA_Resto_del_mundo_LLEGADA_50:sup}}] miles de euros (R6-M10).
+4. **Parte I, contabilidad estática a igual edad y sexo** (corregido a posteriori, ronda 6). «Ninguna diferencia con los nativos tiene signo negativo determinado»: con la convención principal de bienes públicos, la del resto del mundo tiene un intervalo de muestreo por debajo de cero en todas las combinaciones; el signo depende de esa convención (R6-M2, parada D).
+
+Los bloques de IBI e IVA, servicios y familias no ponen en duda ninguna conclusión publicada. Los de segunda generación, salidas por edad, dinastías, delincuencia y síntesis sí cambiaban mensajes de la propia Parte IV, que la ronda 6 corrige (corregido a posteriori, ronda 6, R6-M5, R6-M6, R6-M9 y R6-M10).
+
+### R6-M11 y R6-M12 Misma difusión y capas bien citadas
+
+El resumen ejecutivo recoge ahora un párrafo por cada ampliación (Partes II, III y IV), con capas y niveles, y la nota de empleo por sexo da los tres niveles de los hombres además de los de las mujeres. Se corrigen los rótulos de capa de tres frases: las salidas por edad (cifras C1 y C2), la concentración sectorial (C1) y los «cuatro hechos» que debilitan P1-E3a, que son indicios exploratorios (C4).

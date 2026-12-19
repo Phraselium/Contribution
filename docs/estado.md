@@ -220,3 +220,25 @@ a los 50; (5) pretendencia y ciclo de la construcción como pruebas no limpias a
 (6) segunda generación con progenitor extranjero como principal; (7) veredictos de delincuencia D3 y D7 «no se puede saber», D6
 «engañosa»; (8) resumen con un párrafo por cada ampliación. NO ESTIMABLE: placebo con los Censos 1991-2001.
 Publicación aprobada por Borja el 08-12-2026 (tarjeta «¿Publico ya las 13 correcciones de mensaje, con la parada D?» → «Publicar ya»): la parada D se publica con las tres convenciones y el coste medio como principal.
+
+## Ronda 7 · revisión, propagación de D23, forma y bloques MECE (19-12-2026)
+Encargo de Borja: «Añade revisión y resuelve lo que necesites; si consideras útil separar en bloques MECE los distintos informes, hazlo»
+(D24). Revisiones independientes en docs/rondas/ronda_7/ (A cifras y fuentes; B lógica y texto; síntesis con la clasificación).
+- **Commit 7b713d3 (propagación y forma).** Notas «Corregido a posteriori (ronda 6; nota de la ronda 7)» junto a cada frase que D23 había
+  dejado sin corregir (resumen no técnico con un párrafo de las Partes II-IV en las dos direcciones, sección 4, afirmaciones.md, síntesis,
+  rótulo de A4.2, remisiones de pretendencia, recuentos en las dos direcciones, etiqueta prereg-m1, segunda generación, D11 frente a D23).
+  Forma: signo «−» y «0» en render, enteros, F de los dos diagnósticos, rótulos internos, ids de decisiones descritos, cuadros de nivel
+  completo y de segunda generación, Excel (R6_Convenciones, R6_Estimandos, síntesis verde, fecundidad por nacimiento, notas de redondeo),
+  bibliografía (sección 5) y D9.
+- **Commit siguiente (MECE).** docs/documento/documento.md en bloques 0-11 moviendo secciones enteras con su etiqueta; procedencia y fecha
+  de cada sección en el bloque 11; correspondencia en docs/documento/correspondencia_mece.md; tests/test_remisiones_documento.py. Tabla
+  antes/después en docs/rondas/ronda_7_antes_despues.md.
+- **Cifras.** Ninguna cambia: 2.268 marcadores (1.328 ids) sin diferencias de valor, ningún «{{…}}» ni «[FALTA CIFRA». output/cifras_clave.csv
+  intacto; se regeneraron solo output/f6/afirmaciones.md, output/a4/sintesis_multidimensional.* y output/f7/tablas_m1.xlsx (pestaña
+  «Cifras» idéntica).
+- **Sin publicar.** `python src/m1/publicar.py` no corre en la nube: la puerta de pytest falla (6 tests de cuadre por crudos grandes
+  ausentes; y test_a4::test_cifras_a4_rotuladas_y_sin_c3 por el motor de expresiones regulares de pandas, que falla igual sin los cambios de la ronda). publicacion/ sigue en
+  00dcefa. El renderizado con las mismas funciones se dejó como borrador para revisión (fuera del repositorio).
+- **Pendiente del autor.** (1) Decidir la sección 3 de la síntesis (16 hallazgos de mensaje nuevo) y la reescritura del resumen en
+  pirámide. (2) En su ordenador: A-F3, A-F8 y A-F16 (requieren volver a ejecutar scripts con crudos), A-F11 (registrar la metodología de la
+  ECV), A-F18 (EESE 2023), `make check`, `make publicacion` y `make web`. (3) Push de la rama.
