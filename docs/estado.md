@@ -219,4 +219,4 @@ la UE a igual edad y sexo es frágil (dos estimandos); (4) ciclo vital como valo
 a los 50; (5) pretendencia y ciclo de la construcción como pruebas no limpias aplicadas a los indicios en las dos direcciones;
 (6) segunda generación con progenitor extranjero como principal; (7) veredictos de delincuencia D3 y D7 «no se puede saber», D6
 «engañosa»; (8) resumen con un párrafo por cada ampliación. NO ESTIMABLE: placebo con los Censos 1991-2001.
-**Pendiente del autor:** la parada D (R6-M2).
+Publicación aprobada por Borja el 08-12-2026 (tarjeta «¿Publico ya las 13 correcciones de mensaje, con la parada D?» → «Publicar ya»): la parada D se publica con las tres convenciones y el coste medio como principal.
