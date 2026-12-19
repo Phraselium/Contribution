@@ -1340,10 +1340,17 @@ def pagina_bloque(n: int, b: dict, ej: dict, ctx: Contexto, c, ej_sig: dict | No
              f'<a class="repo" href="{GITHUB_BLOB}output/cifras_clave.csv">output/cifras_clave.csv</a>.')
     if ej.get("pregunta"):
         cg = cifra_grande(c, ej["cifra"])
-        cab = (f'<header class="cap-cab cab-preg"><div class="marco"><p class="cap-num">Pregunta {n} de 10 · {esc(nombre)}</p>'
+        hitos = "".join(f'<a href="{BLOQUES[k][0]}.html" class="hito{" hito-a" if k == n else (" hito-h" if k < n else "")}"'
+                        f'{" aria-current=" + chr(34) + "step" + chr(34) if k == n else ""} title="{k}. {esc(BLOQUES[k][1])}">'
+                        f'<span>{k:02d}</span></a>' for k in range(1, 11))
+        porque = "".join(f'<li><a href="#a{k}">{inline(_partes(x, 4)[0], None)}</a></li>' for k, x in enumerate(ej.get("argumentos", [])[:3], 1))
+        cab = (f'<header class="cap-cab cab-preg"><div class="marco"><nav class="hitos" aria-label="Las diez preguntas">{hitos}</nav>'
+               f'<p class="cap-num">Pregunta {n} de 10 · {esc(nombre)}</p>'
                f'<p class="preg">{esc(ej["pregunta"])}</p><div class="cab-g"><div><h1>{inline(ej["titular"], None)}</h1>'
                f'<p class="entradilla">{inline(ej.get("respuesta", ""), None)}</p></div>{bloque_cifra(cg, "big big-cab")}</div>'
-               f'<p class="tesis-cap"><span>En una frase</span>{inline(titulo, None)}</p>{meta_capas(ej.get("capas", ""))}</div></header>')
+               + (f'<div class="porque"><p class="porque-t">Por qué</p><ol>{porque}</ol></div>' if porque else "")
+               + f'<details class="salv"><summary>En una frase, capas de evidencia y salvedades</summary><p class="tesis-cap">{inline(titulo, None)}</p>'
+               f'{meta_capas(ej.get("capas", ""))}<p class="tesis-cap"><a href="#implicaciones">Implicaciones</a> · <a href="#desarrollo">Texto íntegro con todas las salvedades</a></p></details></div></header>')
         if n < 10 and ej_sig and ej_sig.get("pregunta"):
             cs = cifra_grande(c, ej_sig["cifra"])
             pn = (f'<a class="sig-preg" href="{BLOQUES[n + 1][0]}.html"><span class="sig-k">Siguiente pregunta · {n + 1:02d}</span>'
@@ -2124,6 +2131,19 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
  .prevnext a.sig-preg{grid-template-columns:1fr;grid-template-areas:"k" "q" "v" "ir"}.prevnext a.sig-preg .sig-v{text-align:left}.prevnext a.sig-preg .sig-v small{text-align:left;margin-left:0}
  .boton{width:100%;justify-content:center}
 }
+.hitos{display:flex;gap:4px;margin:6px 0 22px;max-width:520px}
+.hito{flex:1 1 0;min-width:0;text-decoration:none;border-top:3px solid var(--regla);padding-top:6px;color:var(--tinta3);font:600 11.5px/1 var(--sans);text-align:left}
+.hito-h{border-top-color:var(--claro)}.hito-a{border-top-color:var(--azul);color:var(--azul)}.hito:hover{color:var(--marino);border-top-color:var(--marino)}
+.porque{margin:30px 0 6px;padding-top:20px;border-top:1px solid var(--regla)}
+.porque-t{font:600 12px/1.6 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--tinta3);margin:0 0 10px}
+.porque ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 28px;counter-reset:pq}
+.porque li{counter-increment:pq;border-left:2px solid var(--clarisimo);padding-left:14px}
+.porque li::before{content:counter(pq,decimal-leading-zero);display:block;font:600 12px/1.6 var(--sans);color:var(--azul)}
+.porque a{color:var(--marino);text-decoration:none;font-family:var(--serif);font-size:17px;line-height:1.35}.porque a:hover{color:var(--azul)}
+.salv{margin-top:20px;border-top:1px solid var(--regla);padding-top:12px}
+.salv summary{cursor:pointer;font:600 14px/1.5 var(--sans);color:var(--tinta2);min-height:44px;display:flex;align-items:center;gap:10px;list-style:none}.salv summary::-webkit-details-marker{display:none}.salv summary::before{content:"+";font:400 22px/1 var(--sans);color:var(--azul);width:16px}.salv[open] summary::before{content:"\2212"}
+.salv .tesis-cap{border-top:0;padding-top:0;margin:10px 0}
+@media (max-width:900px){.porque ol{grid-template-columns:1fr}}
 @media (max-width:340px){.ex-filtros{grid-template-columns:1fr}}
 @media (max-width:420px){.marco{padding:0 16px}.kpi-v{font-size:40px}h1{font-size:28px}.tesis{font-size:28px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
