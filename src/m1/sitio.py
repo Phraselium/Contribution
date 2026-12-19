@@ -585,7 +585,15 @@ def graf_delincuencia_desc(c):
         y += 16
     out.append(txt(izq, 252, "Puntos de la tasa total por 1.000 residentes de 18 y más; contabilidad, no un efecto", 12.5, TINTA2))
     out.append("</svg>")
-    return "".join(out), ids + ["R8_DEL_DTOTAL_2013_2025", "R8_DEL_DTOTAL_2019_2025"]
+    filas = []
+    for per, et in (("2013_2025", "2013-2025"), ("2019_2025", "2019-2025")):
+        tot = float(c.loc[f"R8_DEL_DTOTAL_{per}", "valor"])
+        filas.append({"e": et, "s": f"variación total {num(tot, 2)}",
+                      "v": {n: [float(c.loc[f"R8_DEL_{k}_{per}", "valor"]), 0.0, float(c.loc[f"R8_DEL_{k}_{per}", "valor"]), None, f"R8_DEL_{k}_{per}"]
+                            for n, k, _ in comp}})
+    spec = {"tipo": "rangos", "lo": -0.6, "hi": 1.8, "dec": 2, "unidad": "puntos por 1.000 adultos (contabilidad, no un efecto)", "punto": False,
+            "barra": True, "etq": False, "margen": 20, "dosLineas": True, "series": [{"n": n, "c": col} for n, _, col in comp], "filas": filas}
+    return con_spec("".join(out), spec), ids + ["R8_DEL_DTOTAL_2013_2025", "R8_DEL_DTOTAL_2019_2025"]
 
 
 def graf_perfil_edad(c):
@@ -651,7 +659,12 @@ def graf_europa(c):
         y += 22
     out.append(txt(der, h - 2, "% de la población de 20 a 64 años", 12.5, TINTA2, "end"))
     out.append("</svg>")
-    return "".join(out), [i for i in (f"F3_EMP_EU_ES_BRECHA_{a}", f"F3_EMP_EU_UE27_BRECHA_{a}") if i in c.index]
+    spec = {"tipo": "rangos", "lo": 50, "hi": 95, "dec": 1, "unidad": "% de la población de 20 a 64 años", "punto": True, "etq": False, "margen": 20,
+            "series": [{"n": "Nacidos en el país", "c": GRIS}, {"n": "Nacidos fuera", "c": AZUL}],
+            "filas": [{"e": nombres.get(g, g), "s": "", "v": {"Nacidos en el país": [float(r.NAT), None, None, None, None],
+                                                         "Nacidos fuera": [float(r.FOR), None, None, f"diferencia {num(r.dif, 1)} pp", None]}}
+                      for g, r in w.iterrows()]}
+    return con_spec("".join(out), spec), [i for i in (f"F3_EMP_EU_ES_BRECHA_{a}", f"F3_EMP_EU_UE27_BRECHA_{a}") if i in c.index]
 
 
 # ── mapas ──
@@ -2152,7 +2165,7 @@ R.rangos=function(cont,spec,W){
       var t=f.v[s.n];if(!t)return;
       var v=t[0],a=t[1],b=t[2],nota=t[3],id=t[4],cy=y+altoS/2,u=spec.unidadCorta||(spec.cif&&id&&spec.cif[id]?spec.cif[id].u:'');
       var o={t:titulo+(spec.series.length>1?' · '+s.n:''),v:fmt(v,dec+(spec.decTip||0))+(u?' '+u:''),
-             l:[(!nulo(a)&&!nulo(b))?'Intervalo: ['+fmt(a,dec+(spec.decTip||0))+', '+fmt(b,dec+(spec.decTip||0))+']':'',nota?String(nota).replace(/^· /,''):''],m:metaId(spec,id)};
+             l:[(!spec.barra&&!nulo(a)&&!nulo(b))?'Intervalo: ['+fmt(a,dec+(spec.decTip||0))+', '+fmt(b,dec+(spec.decTip||0))+']':'',nota?String(nota).replace(/^· /,''):''],m:metaId(spec,id)};
       if(!nulo(a)&&!nulo(b)){
         var x0=Math.min(X(a),X(b)),x1=Math.max(X(a),X(b));
         var r=el('rect',{x:x0.toFixed(1),y:(cy-5).toFixed(1),width:Math.max(x1-x0,3).toFixed(1),height:10,rx:4,fill:s.c,opacity:spec.punto===false?1:0.5},g);

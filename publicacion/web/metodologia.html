@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
 <link rel="stylesheet" href="assets/estilo.css">
+<script>document.documentElement.className+=" js"</script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -16,9 +17,10 @@
 <header class="cabecera">
  <div class="marco cab">
   <a class="marca" href="index.html"><span class="marca-n">Estudio M1</span><span class="marca-t">Contribución e impacto económico de la población según su origen</span></a>
-  <nav class="nav" aria-label="Principal"><a href="resumen.html">Resumen</a><a href="afirmaciones.html">Afirmaciones</a><a href="metodologia.html" aria-current="page">Metodología</a><a href="fuentes.html">Fuentes</a><a href="datos.html">Datos</a><a href="glosario.html">Glosario</a></nav>
+  <button class="menu-b" type="button" aria-expanded="false" aria-controls="nav-principal nav-caps"><span class="menu-i" aria-hidden="true"></span>Menú</button>
+  <nav class="nav" id="nav-principal" aria-label="Principal"><a href="resumen.html">Resumen</a><a href="afirmaciones.html">Afirmaciones</a><a href="explorar.html">Explorar</a><a href="metodologia.html" aria-current="page">Metodología</a><a href="fuentes.html">Fuentes</a><a href="datos.html">Datos</a><a href="glosario.html">Glosario</a></nav>
  </div>
- <nav class="caps" aria-label="Capítulos"><div class="marco"><a href="marco.html"><span>1</span> Marco</a><a href="poblacion.html"><span>2</span> Población</a><a href="trabajo.html"><span>3</span> Trabajo</a><a href="cuentas-publicas.html"><span>4</span> Cuentas públicas</a><a href="servicios.html"><span>5</span> Servicios</a><a href="vivienda.html"><span>6</span> Vivienda</a><a href="seguridad.html"><span>7</span> Seguridad</a><a href="debate.html"><span>8</span> Debate</a><a href="sintesis.html"><span>9</span> Síntesis</a><a href="limitaciones.html"><span>10</span> Limitaciones</a></div></nav>
+ <nav class="caps" id="nav-caps" aria-label="Capítulos"><div class="marco"><p class="caps-t">Capítulos</p><a href="marco.html"><span>1</span> Marco</a><a href="poblacion.html"><span>2</span> Población</a><a href="trabajo.html"><span>3</span> Trabajo</a><a href="cuentas-publicas.html"><span>4</span> Cuentas públicas</a><a href="servicios.html"><span>5</span> Servicios</a><a href="vivienda.html"><span>6</span> Vivienda</a><a href="seguridad.html"><span>7</span> Seguridad</a><a href="debate.html"><span>8</span> Debate</a><a href="sintesis.html"><span>9</span> Síntesis</a><a href="limitaciones.html"><span>10</span> Limitaciones</a></div></nav>
 </header>
 <main id="contenido">
 <div class="marco"><nav class="migas" aria-label="Migas de pan"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><span>Metodología</span></nav></div>
@@ -98,6 +100,8 @@ Solo información pública; lo que no es público queda NO ESTIMABLE o se imputa
   <p><a href="https://github.com/Phraselium/Contribution/tree/claude/m1-contribucion-origen">Repositorio</a> · <a href="datos.html">Reproducibilidad</a> · <a href="historial.html">Historial</a></p></div>
  </div>
 </footer>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="assets/sitio.js" defer></script>
 
 </body>
 </html>
