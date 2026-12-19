@@ -9,6 +9,8 @@ ninguno). Añadido el 19-12-2026 (ronda 7, web); iteración 2 del mismo día: re
 contenido, cifras, salvedades y veredictos. -->
 
 @@ portada
+hilo_titulo: Diez preguntas sobre la población nacida en el extranjero, respondidas solo con datos públicos.
+hilo_ent: Cada respuesta separa lo que se mide de lo que no, y aplica la misma vara a lo favorable y a lo desfavorable. Empiece por cualquier pregunta: cada una lleva a la siguiente.
 titulo: Los datos públicos establecen las diferencias de empleo, salario, vivienda y cuentas públicas entre la población nacida en el extranjero y la nacida en España; el saldo fiscal agregado y el efecto sobre los nativos quedan acotados, sin signo determinado.
 entradilla: Los resultados establecidos son hechos y contabilidad. A igual edad y sexo, la población nacida en el extranjero registra una tasa de empleo inferior, concentrada en las mujeres, y un salario por hora más bajo; reside, además, en régimen de alquiler en una proporción muy superior. El signo del saldo fiscal lo determinan dos convenciones sin contraste empírico. La asociación con la tasa de empleo de los nativos se sitúa cerca de cero y, donde el intervalo está acotado, entre {{F5_P1_H1_NACIONALIDAD:inf}} y {{F5_P1_H1_NACIONALIDAD:sup}} puntos por punto, sin efecto identificado. Cada una de las {{R7_BM7_N_TOTAL}} afirmaciones del debate se publica con lo establecido antes del veredicto; en la mayoría, el núcleo contrafactual no es verificable con datos públicos, en ambas direcciones.
 hallazgo: @fiscal|El signo del saldo fiscal frente a los nativos depende de dos convenciones sin base empírica: la imputación de los bienes públicos y la asignación de la educación de los hijos.|El resultado más sólido en cada dirección se mantiene con dos de las tres convenciones de bienes públicos y no con la tercera; ambos se publican condicionados a cada convención (parada D).|cuentas-publicas
@@ -21,6 +23,10 @@ favorable: Resto de la UE, diferencia bruta con los nativos|Con bienes públicos
 desfavorable: Resto del mundo, diferencia con los nativos a igual edad y sexo|Con bienes públicos a coste medio (principal), entre {{R6_M2_MEDIO_DIF_NAT_EST_Resto_del_mundo:inf}} y {{R6_M2_MEDIO_DIF_NAT_EST_Resto_del_mundo:sup}} € por persona y año, con un intervalo de muestreo por debajo de cero en {{R6_M2_MEDIO_DIF_NAT_EST_Resto_del_mundo_IC_NEG}} de 32. Se mantiene con dos de las tres convenciones; con coste marginal cero, es positiva en las 32.|C4
 
 @@ bloque-1
+pregunta: ¿Cómo se mide sin tomar partido?
+cifra: @ncifras||cifras publicadas, cada una con su fuente, su capa de evidencia y su nivel de ajuste
+titular: Cada cifra lleva su fuente, su capa de evidencia y tres niveles de comparación.
+respuesta: Lo que aporta y recibe cada grupo es contabilidad; el efecto sobre los demás residentes exige identificación. Las dos cosas no se mezclan, y lo favorable y lo desfavorable se miden con el mismo estándar.
 titulo: El estudio distingue la contribución, que es contabilidad, del impacto, que exige identificación; cada cifra se publica con su capa de evidencia y su nivel de ajuste.
 entradilla: Preguntas del estudio, capas de evidencia, reglas comunes y fuentes de datos, con el desglose de origen que permite cada una, los datos revisados por la fuente y la relación de anexos de métodos.
 capas: C1 · C2 · C3 · C4
@@ -31,6 +37,10 @@ sintesis: Contribución (contabilidad) e impacto (identificación), solo con dat
 implicaciones: Las cifras de capas distintas no se agregan ni se comparan como equivalentes: un hecho oficial (C1) no tiene el mismo estatus que una cota con supuestos (C2) ni que una brecha exploratoria (C4).
 
 @@ bloque-2
+pregunta: ¿Cuántos son y cómo ha cambiado?
+cifra: F3_POB_FUERA_ECP_2026| %|de los residentes nació en el extranjero (1 de enero de 2026)
+titular: Del {{F3_POB_FUERA_PADRON_1998}} % al {{F3_POB_FUERA_ECP_2026}} % de la población residente entre 1998 y 2026.
+respuesta: Es una población más joven: el {{F3_POB_65MAS_nacidos fuera_2026}} % tiene 65 o más años, frente al {{F3_POB_65MAS_España_2026}} % de los nacidos en España, y su peso varía mucho entre provincias.
 titulo: La población nacida en el extranjero ha pasado del {{F3_POB_FUERA_PADRON_1998}} % de los residentes en 1998 al {{F3_POB_FUERA_ECP_2026}} % a 1 de enero de 2026; su estructura por edad es más joven y su peso varía de forma acusada entre provincias.
 entradilla: Población por país de nacimiento, segunda generación, salidas por grupo de origen y edad, y estructura de las familias.
 capas: C1 · C2 · C4
@@ -41,6 +51,10 @@ sintesis: Del {{F3_POB_FUERA_PADRON_1998}} % (1998) al {{F3_POB_FUERA_ECP_2026}}
 implicaciones: La estructura por edad explica buena parte de las diferencias brutas de empleo y de cuentas públicas de los capítulos 3 y 4; por ello cada comparación se presenta también a igual edad y sexo.
 
 @@ bloque-3
+pregunta: ¿Trabajan menos? ¿Desplazan a los nacidos en España?
+cifra: F3_EMP_CONTRIB_FUERA_2014_2025| %|del aumento de la ocupación de 2014-2025 corresponde a nacidos en el extranjero
+titular: Más de la mitad del aumento del empleo, mientras la ocupación de los nacidos en España creció en {{R8_EMP_AUM_NACIDOS_ESPANA_2014_2025:d2}} millones.
+respuesta: A igual edad y sexo, su tasa de empleo es {{F3_EMP_BRECHA_FUERA_edad_y_sexo_2025:abs}} pp inferior, sobre todo en las mujeres. La asociación con el empleo de los nativos está cerca de cero, sin efecto identificado en ningún sentido.
 titulo: A igual edad y sexo, la tasa de empleo de los nacidos en el extranjero es {{F3_EMP_BRECHA_FUERA_edad_y_sexo_2025:abs}} pp inferior, sobre todo en las mujeres; la asociación con el empleo de los nacidos en España se sitúa cerca de cero, sin efecto identificado.
 entradilla: Contribución al mercado de trabajo (empleo, salarios, sectores, concentración, automatización y paro registrado, en términos contables) y diseño de identificación del impacto sobre los nativos (sección 5), con sus pruebas de pretendencia, ciclo de la construcción y exclusión de comunidades.
 capas: C1 · C4 · ASOCIACIÓN · NO ESTIMABLE
@@ -52,6 +66,10 @@ sintesis: Brecha de empleo ajustada concentrada en las mujeres y salario por hor
 implicaciones: La aportación de los nacidos en el extranjero al aumento de la ocupación de 2014-2025 ({{F3_EMP_CONTRIB_FUERA_2014_2025}} %) es contabilidad y no informa del escenario sin inmigración. La literatura sobre España y las síntesis internacionales sitúan el efecto medio sobre el empleo de los nativos en valores nulos o pequeños; con datos públicos, el diseño propio carece de potencia para detectar efectos de ese tamaño. Lo resolverían las cuotas por origen de los Censos de 1991 y 2001 (públicas) o las trayectorias de la MCVL (acceso restringido).
 
 @@ bloque-4
+pregunta: ¿Aportan más de lo que reciben?
+cifra: F4_NETA_PC_FUERA_POSITIVAS|de 64|combinaciones de supuestos con contribución neta positiva del conjunto de nacidos fuera
+titular: Saldo positivo en {{F4_NETA_PC_FUERA_POSITIVAS}} de 64 combinaciones; frente a los nativos, el signo lo deciden dos convenciones contables.
+respuesta: Con la convención principal, la diferencia del resto del mundo con los nativos a igual edad y sexo es negativa en las 32 combinaciones; la del resto de la UE contiene el cero, y su contribución neta es positiva en las 64. El simulador permite cambiar cada supuesto.
 titulo: Con información pública, el signo del saldo fiscal frente a los nativos no está determinado: lo deciden la convención de imputación de los bienes públicos y la asignación de la educación de los hijos.
 entradilla: Contabilidad fiscal estática y de ciclo vital con todas sus sensibilidades, prestaciones y dinastías, con las correcciones de la ronda 6; pensiones y demografía (sección 6 y anexo J) y contraste con estimaciones externas (anexo H).
 capas: C2 · C4 · parada D
@@ -64,6 +82,10 @@ sintesis: El signo fiscal frente a los nativos depende de dos convenciones sin b
 implicaciones: Las cifras fiscales son cotas de supuestos, no estimaciones puntuales. El resultado activa la regla de parada del plan (parada D) y se publica con las tres convenciones, con el coste medio como principal y sin seleccionar ninguna por su resultado.
 
 @@ bloque-5
+pregunta: ¿Saturan la sanidad?
+cifra: A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO|×|consultas por persona respecto a un nacido en España de igual edad y sexo (= 1)
+titular: A igual edad y sexo, el mismo uso de consultas que los nativos; la excepción, las urgencias de 35 a 54 años ({{A3_B6_EESE_RAZON_URG_35_54_EDADSEXO}} veces).
+respuesta: Los nacidos fuera de la UE reciben menos gasto público por persona y aportan menos ingresos. La congestión local de los servicios no se puede medir con datos públicos.
 titulo: A igual edad y sexo, ningún servicio sanitario muestra un uso por persona de los nacidos en el extranjero con intervalo superior al de los nativos; los nacidos fuera de la UE reciben menos gasto público por persona y aportan menos ingresos.
 entradilla: Uso de los servicios sanitarios y gasto recibido e ingresos aportados por persona. La pregunta de identificación sobre los servicios (P3) y su veredicto figuran en la sección 5, capítulo 3.
 capas: C2 · C4
@@ -74,6 +96,10 @@ sintesis: A igual edad y sexo, el uso sanitario no es mayor con intervalo claro;
 implicaciones: El uso por persona está medido: en consultas y medicamentos, la proporción que corresponde a los nacidos fuera es inferior a su peso en la población, y la asociación con la ratio de alumnos por profesor es {{F5_P3_EDUC_beta}} [{{F5_P3_EDUC_beta:inf}}, {{F5_P3_EDUC_beta:sup}}]. Uso no equivale a congestión: la espera y la calidad por centro son NO ESTIMABLE con datos públicos, y las resolverían las listas de espera por centro en formato tabulable (P3, sección 5).
 
 @@ bloque-6
+pregunta: ¿Cómo viven?
+cifra: F3_VIV_propietario_Resto_del_mundo_2021_2025| %|de los nacidos fuera de la UE vive en vivienda en propiedad
+titular: Propietarios: {{F3_VIV_propietario_Resto_del_mundo_2021_2025}} % de los nacidos fuera de la UE frente al {{F3_VIV_propietario_España_2021_2025}} % de los nacidos en España.
+respuesta: Viven mucho más de alquiler y soportan más sobrecarga del gasto en vivienda. Con tasa de jefatura constante, su aumento supone {{F3_VIV_DEMANDA_FUERA_2015_2022}} mil hogares en 2015-2022, frente a {{F3_VIV_DEMANDA_ESPANA_2015_2022}} mil de los nativos; la relación con los precios no está identificada con datos públicos.
 titulo: La población nacida en el extranjero reside mucho más en alquiler y soporta más sobrecarga del gasto en vivienda: la tasa de propiedad es del {{F3_VIV_propietario_Resto_del_mundo_2021_2025}} % entre los nacidos fuera de la UE, frente al {{F3_VIV_propietario_España_2021_2025}} % de los nacidos en España.
 entradilla: Régimen de tenencia, sobrecarga del gasto y demanda de hogares. La relación con los precios (P4) se trata en la sección 5 (capítulo 3), y la fila de vivienda de la síntesis, en el capítulo 9.
 capas: C1 · C2 · C4
@@ -84,6 +110,10 @@ sintesis: Propiedad del {{F3_VIV_propietario_Resto_del_mundo_2021_2025}} % (fuer
 implicaciones: El componente demográfico de la demanda de hogares de 2015-2022 procede de la población nacida fuera ({{F3_VIV_DEMANDA_FUERA_2015_2022}} mil hogares, frente a {{F3_VIV_DEMANDA_ESPANA_2015_2022}} mil de los nacidos en España), y la literatura internacional asocia la inmigración a precios más altos, sobre todo a escala provincial. La parte de la subida reciente atribuible a la inmigración no se identifica en M1 (P4 se estudia en el trabajo de vivienda): lo que se mide es la situación residencial de cada grupo.
 
 @@ bloque-7
+pregunta: ¿Qué dicen los datos de delincuencia?
+cifra: A4_B11_COCIENTE_EST_EXTRANJERA_2025|×|la tasa de condenados de los españoles, a igual edad y sexo (2025)
+titular: A igual edad y sexo, {{A4_B11_COCIENTE_EST_EXTRANJERA_2025}} veces la tasa de condenados de los españoles; en 2013-2019 el cociente era {{R6_M5_COCIENTE_EST_2013_2019}}.
+respuesta: Son condenados, no delitos, y agregados con una variación interna amplia: más del 98 % de los residentes extranjeros no es condenado en un año. De la subida de la tasa total entre 2013 y 2025, {{R8_DEL_COMPOSICION_2013_2025:d2}} de {{R8_DEL_DTOTAL_2013_2025:d2}} puntos corresponden al mayor peso de los extranjeros en la población adulta.
 titulo: Por nacionalidad, los extranjeros figuran más entre los condenados por 1.000 adultos ({{A4_B11_COCIENTE_EST_EXTRANJERA_2025}} veces a igual edad y sexo; entre {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:inf}} y {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:sup}} con cotas de medida), con un cociente más bajo desde 2020 y una tasa total de condenados que no aumenta.
 entradilla: Delincuencia registrada por nacionalidad, evaluada con el mismo estándar en las dos direcciones.
 capas: C1 · C2 · C4 · NO ESTIMABLE
@@ -95,6 +125,10 @@ sintesis: Cociente de condenados extranjeros/españoles de {{A4_B11_COCIENTE_EST
 implicaciones: Son agregados con una variación interna amplia, no rasgos de un grupo: más del 98 % de los residentes extranjeros no es condenado en un año. Lo establecido sobre la relación con la inmigración es contable y de otros países: la composición explica {{R8_DEL_COMPOSICION_2013_2025:d2}} de los {{R8_DEL_DTOTAL_2013_2025:d2}} puntos de subida de la tasa total en 2013-2025; la síntesis de la literatura halla una asociación media negativa y muy débil, y en Italia la legalización reduce los delitos de los afectados. Un efecto en España es NO ESTIMABLE con un diseño propio: lo resolverían los detenidos y las víctimas por nacionalidad en formato tabulable.
 
 @@ bloque-8
+pregunta: ¿Quién tiene razón en el debate?
+cifra: R9_BM_N_TOTAL||afirmaciones de las dos direcciones, juzgadas con la misma regla
+titular: Ninguna dirección sale indemne: {{R9_BM_FAV_INCORRECTA}} afirmaciones favorables son incorrectas y {{R9_BM_DESFAV_SIN_RESPALDO}} desfavorables quedan sin respaldo.
+respuesta: Cada ficha muestra primero lo establecido y después el veredicto, con su versión anterior visible. Se filtran por dirección, veredicto y origen.
 titulo: Ninguna de las {{R9_BM_N_TOTAL}} afirmaciones evaluadas queda en «no se puede saber»: cada una lleva lo establecido y un veredicto graduado con la misma regla en las dos direcciones, y las {{R9_BM_FAV_INCORRECTA}} «incorrecta» son favorables a la inmigración.
 entradilla: Las doce afirmaciones de la fase 6 y su criterio de evaluación; las del mercado de trabajo figuran en A2.6 (capítulo 3) y las de delincuencia, en A4.9 (capítulo 7).
 capas: C4 · veredictos
@@ -105,6 +139,10 @@ sintesis: {{R9_BM_N_TOTAL}} afirmaciones con un criterio común en las dos direc
 implicaciones: La tabla con las {{R9_BM_N_TOTAL}} afirmaciones, filtrable por dirección y veredicto y con su ficha, figura en la página de afirmaciones.
 
 @@ bloque-9
+pregunta: ¿Cuál es el balance?
+cifra: =14||dimensiones, cada una con su capa de evidencia y su nivel de ajuste
+titular: Catorce dimensiones y ningún índice único: sumarlas exigiría ponderaciones que son juicios de valor.
+respuesta: La síntesis ordena cada dimensión por dirección, capa y nivel de ajuste, junto a su relevancia para los residentes previos, sin reducirla a un número.
 titulo: La síntesis de catorce dimensiones no admite un índice compuesto: difieren en unidades, capas y niveles de ajuste, y de lo más relevante para los residentes previos se conoce el orden de magnitud, no el signo.
 entradilla: Tabla de catorce dimensiones, cada una con su capa y su nivel de ajuste, sin índice compuesto.
 capas: C1 · C2 · C4
@@ -115,6 +153,10 @@ sintesis: Catorce dimensiones sin índice compuesto: agregarlas exigiría ponder
 implicaciones: La lectura fila a fila, cada una con su capa, evita reducir hechos de naturaleza distinta a un saldo único.
 
 @@ bloque-10
+pregunta: ¿Qué queda por saber?
+cifra: R8_SABER_N_PREGUNTAS||preguntas abiertas, cada una con el dato que la resolvería
+titular: Lo que falta no es una opinión, sino un dato concreto, con su custodio y su forma de acceso.
+respuesta: De cada pregunta abierta se conocen ya hechos, cotas o evidencia de otros países; la ficha lo expone antes del límite.
 titulo: De cada pregunta abierta se conocen hechos, cotas o evidencia de otros países; lo que falta es un dato concreto, identificado con su custodio y su acceso.
 entradilla: Lo establecido en cada pregunta abierta, ordenado de lo más firme a lo que no se puede afirmar; el dato que la resolvería; limitaciones de la parte original y preguntas que quedan NO ESTIMABLE en cada ampliación.
 capas: Limitaciones · NO ESTIMABLE

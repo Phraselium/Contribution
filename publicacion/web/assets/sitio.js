@@ -397,4 +397,12 @@ window.M1G={fmt:fmt,ticks:ticks,marca:marca,el:el,texto:texto,recorta:recorta,ob
 })();
 
 avisoTablas();
+/* ── hilo de preguntas: aparición progresiva (sin JavaScript o con movimiento reducido, todo visible) ── */
+(function(){
+  var pasos=D.querySelectorAll('.paso');if(!pasos.length||!('IntersectionObserver' in window))return;
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  D.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+  [].forEach.call(pasos,function(p){var r=p.getBoundingClientRect();if(r.top<window.innerHeight)p.classList.add('visto');io.observe(p);});
+})();
 })();

@@ -1213,6 +1213,49 @@ def kpi(c, i, etiqueta, unidad, fuente) -> str:
             f'<p class="kpi-e">{etiqueta}</p><p class="kpi-f">{esc(fuente)}{ic} · Capa {esc(r.capa)}</p></div>')
 
 
+def cifra_grande(c, campo: str) -> dict:
+    """«ID[:abs]|unidad|leyenda» (o «@ncifras», o «=N» para un recuento del propio documento) → cifra de portada del hilo de preguntas."""
+    ref, unidad, leyenda = (_partes(campo, 3) + ["", ""])[:3]
+    ref = ref.strip()
+    if ref == "@ncifras":
+        return {"v": num(len(c)), "u": unidad, "l": leyenda, "capa": "", "id": "", "ic": ""}
+    if ref.startswith("="):
+        return {"v": ref[1:], "u": unidad, "l": leyenda, "capa": "", "id": "", "ic": ""}
+    i, _, mod = ref.partition(":")
+    r = c.loc[i]
+    v = float(r.valor)
+    v = abs(v) if mod == "abs" else v
+    from f6_afirmaciones import render   # mismo formato que el texto (p. ej. «1,80» en la cifra y en el titular)
+    texto_v = render("{{" + ref + "}}", c.reset_index())
+    if float(v).is_integer() and re.fullmatch(r"[\d.]+,0+", texto_v):   # recuentos («11», no «11,0»)
+        texto_v = texto_v.split(",")[0]
+    dec = len(texto_v.split(",")[1]) if "," in texto_v else 0
+    ic = ""
+    if not (pd.isna(r.ic_inf) or pd.isna(r.ic_sup)):
+        lo, hi = sorted((abs(float(r.ic_inf)), abs(float(r.ic_sup)))) if mod == "abs" else (float(r.ic_inf), float(r.ic_sup))
+        ic = f"IC 95 %: [{num(lo, dec)}; {num(hi, dec)}]"
+    return {"v": texto_v, "u": unidad, "l": leyenda, "capa": str(r.capa), "id": i, "ic": ic}
+
+
+def bloque_cifra(cg: dict, clase: str = "big") -> str:
+    meta = " · ".join(x for x in (cg["ic"], f'Capa {cg["capa"]}' if cg["capa"] else "") if x)
+    return (f'<div class="{clase}"' + (f' data-cifra="{esc(cg["id"])}"' if cg["id"] else "") + f'><p class="big-v">{esc(cg["v"])}'
+            + (f'<span class="big-u">{esc(cg["u"].strip())}</span>' if cg["u"].strip() else "") + f'</p><p class="big-l">{esc(cg["l"])}</p>'
+            + (f'<p class="big-m">{esc(meta)}</p>' if meta else "") + "</div>")
+
+
+def hilo_item(n: int, ej: dict, c, ctx, cabeza: str = "h3") -> str:
+    pag = BLOQUES[n][0]
+    cg = cifra_grande(c, ej["cifra"])
+    return (f'<li class="paso" id="p{n}"><a class="paso-a" href="{pag}.html">'
+            f'<span class="paso-n" aria-hidden="true">{n:02d}</span>'
+            f'<span class="paso-q">{esc(ej["pregunta"])}</span>'
+            f'{bloque_cifra(cg)}'
+            f'<{cabeza} class="paso-t">{inline(ej["titular"], None)}</{cabeza}>'
+            f'<span class="paso-r">{inline(ej.get("respuesta", ""), None)}</span>'
+            f'<span class="paso-ir">Ver la respuesta completa <span aria-hidden="true">→</span></span></a></li>')
+
+
 def _partes(s: str, n: int) -> list[str]:
     p = [x.strip() for x in s.split("|")]
     return p + [""] * (n - len(p))
@@ -1252,7 +1295,7 @@ def preguntas_abiertas(c, ctx) -> str:
             f'<tbody>{"".join(filas)}</tbody></table></div>{"".join(fichas)}</section>')
 
 
-def pagina_bloque(n: int, b: dict, ej: dict, ctx: Contexto, c) -> str:
+def pagina_bloque(n: int, b: dict, ej: dict, ctx: Contexto, c, ej_sig: dict | None = None) -> str:
     pag, nombre = BLOQUES[n]
     fig = Figuras(c)
     md = b["md"]
@@ -1295,8 +1338,21 @@ def pagina_bloque(n: int, b: dict, ej: dict, ctx: Contexto, c) -> str:
     num_cap = f"Capítulo {n}" if n <= 10 else "Anexo"
     aviso = ((inline(descripcion, ctx) + " ") if ej.get("entradilla") and descripcion else "") + (f"Reproduce el bloque {n} del documento de trabajo, incluidas las notas «a posteriori». Todas las cifras proceden de "
              f'<a class="repo" href="{GITHUB_BLOB}output/cifras_clave.csv">output/cifras_clave.csv</a>.')
+    if ej.get("pregunta"):
+        cg = cifra_grande(c, ej["cifra"])
+        cab = (f'<header class="cap-cab cab-preg"><div class="marco"><p class="cap-num">Pregunta {n} de 10 · {esc(nombre)}</p>'
+               f'<p class="preg">{esc(ej["pregunta"])}</p><div class="cab-g"><div><h1>{inline(ej["titular"], None)}</h1>'
+               f'<p class="entradilla">{inline(ej.get("respuesta", ""), None)}</p></div>{bloque_cifra(cg, "big big-cab")}</div>'
+               f'<p class="tesis-cap"><span>En una frase</span>{inline(titulo, None)}</p>{meta_capas(ej.get("capas", ""))}</div></header>')
+        if n < 10 and ej_sig and ej_sig.get("pregunta"):
+            cs = cifra_grande(c, ej_sig["cifra"])
+            pn = (f'<a class="sig-preg" href="{BLOQUES[n + 1][0]}.html"><span class="sig-k">Siguiente pregunta · {n + 1:02d}</span>'
+                  f'<span class="sig-q">{esc(ej_sig["pregunta"])}</span><span class="sig-v">{esc(cs["v"])}{esc(cs["u"].strip() and " " + cs["u"].strip())}'
+                  f'<small>{esc(cs["l"])}</small></span><span class="paso-ir">Seguir leyendo <span aria-hidden="true">→</span></span></a>' + pn)
+    else:
+        cab = cabecera(inline(titulo, None), inline(ej.get("entradilla") or descripcion, ctx), meta_capas(ej.get("capas", "")), num_cap)
     return pagina(pag, f"{num_cap}. {nombre}", re.sub(r"<[^>]+>", "", titulo), f"""
-{cabecera(inline(titulo, None), inline(ej.get("entradilla") or descripcion, ctx), meta_capas(ej.get("capas", "")), num_cap)}
+{cab}
 <div class="marco cap-g">
  {indice}
  <article class="cuerpo">
@@ -1349,16 +1405,22 @@ def pagina_portada(ej: dict, bloques_ej: dict, c, ctx) -> str:
                      ("datos.html", "Datos y reproducibilidad", "Documento, tablas en Excel, cifras clave en CSV y procedimiento de reproducción sin red."),
                      ("glosario.html", "Glosario", "Términos, siglas y convenciones del estudio.")]
     docum = "".join(f'<div><dt><a href="{h}">{esc(t)}</a></dt><dd>{esc(d)}</dd></div>' for h, t, d in documentacion)
+    hilo = "".join(hilo_item(n, bloques_ej[f"bloque-{n}"], c, ctx) for n in range(1, 11) if "pregunta" in bloques_ej.get(f"bloque-{n}", {}))
+    preguntas = "".join(f'<li><a href="#p{n}"><span>{n:02d}</span>{esc(bloques_ej[f"bloque-{n}"]["pregunta"])}</a></li>'
+                        for n in range(1, 11) if "pregunta" in bloques_ej.get(f"bloque-{n}", {}))
     cuerpo = f"""
-<header class="portada"><div class="marco">
- <p class="port-serie">Documento de trabajo · Versión de {FECHA}</p>
- <h1 class="tesis">{inline(ej["titulo"], None)}</h1>
- <p class="port-ent">{inline(ej["entradilla"], None)}</p>
- <p class="port-autor">{esc(AUTOR.split(" (")[0])} · Solo información pública</p>
+<header class="portada portada-h"><div class="marco">
+ <p class="port-serie">Documento de trabajo · Versión de {FECHA} · Solo información pública</p>
+ <h1 class="tesis">{inline(ej.get("hilo_titulo", ej["titulo"]), None)}</h1>
+ <p class="port-ent">{inline(ej.get("hilo_ent", ""), None)}</p>
+ <p class="port-cta"><a class="boton" href="#p1">Empezar por la primera pregunta</a> <a class="boton b2" href="#resumen-ejecutivo">Ir al resumen ejecutivo</a></p>
+ <ol class="port-preg" aria-label="Las diez preguntas">{preguntas}</ol>
 </div></header>
+<section class="hilo-s" aria-label="Las diez preguntas y sus respuestas"><div class="marco"><ol class="hilo">{hilo}</ol></div></section>
 <section class="franja" aria-label="Cifras clave"><div class="marco franja-g">{kpis}</div></section>
 <section class="marco seccion" id="resumen-ejecutivo"><div class="sec-g">
  <h2 class="sec-t">Resumen ejecutivo</h2>
+ <div class="tesis-larga"><p class="h-tit">{inline(ej["titulo"], None)}</p><p>{inline(ej["entradilla"], None)}</p></div>
  <div><ol class="hallazgos">{"".join(items)}</ol>{fig("convenciones")}</div>
 </div></section>
 <section class="marco seccion" id="capitulos"><div class="sec-g">
@@ -2006,6 +2068,62 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
  .ex-filtros{grid-template-columns:1fr 1fr;gap:12px}
  .f-fila output{margin-left:0;width:100%}
 }
+/* ── hilo conductor de preguntas (a posteriori, 19-12-2026): portada y cabeceras de capítulo ── */
+.portada-h{background:var(--marino);color:#fff;border-bottom:0;padding:clamp(48px,8vw,112px) 0 clamp(40px,6vw,80px)}
+.portada-h .port-serie{color:#9FB3CC}.portada-h .tesis{color:#fff;font-size:clamp(34px,5.4vw,72px);line-height:1.06;max-width:1100px;letter-spacing:-.02em}
+.portada-h .port-ent{color:#C9D6E6;font-size:clamp(17px,1.6vw,21px);max-width:760px}
+.port-cta{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 0}
+.boton{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;background:var(--azul);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--azul)}
+.boton:hover{background:#1A3FD6}.boton.b2{background:transparent;border-color:#5E7590;color:#fff}.boton.b2:hover{border-color:#fff}
+.port-preg{list-style:none;margin:48px 0 0;padding:24px 0 0;border-top:1px solid #23405E;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 40px;counter-reset:none}
+.port-preg a{display:flex;gap:14px;padding:9px 0;color:#DCE6F2;text-decoration:none;font-family:var(--serif);font-size:18px;line-height:1.35;border-bottom:1px solid #16324F}
+.port-preg a:hover{color:#fff}.port-preg span{font:600 13px/1.9 var(--sans);color:var(--cian);min-width:22px}
+.hilo-s{background:#fff}
+.hilo{list-style:none;margin:0;padding:0;position:relative}
+.hilo::before{content:"";position:absolute;left:31px;top:0;bottom:0;width:2px;background:linear-gradient(var(--clarisimo),var(--claro) 50%,var(--clarisimo))}
+.paso{border-bottom:1px solid var(--regla);scroll-margin-top:90px}
+.paso-a{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(240px,360px);grid-template-areas:"n q big" "n t big" "n r big" "n ir big";column-gap:40px;padding:clamp(44px,6vw,84px) 0;color:inherit;text-decoration:none}
+.paso-n{grid-area:n;position:relative;z-index:1;width:64px;height:64px;border-radius:50%;background:var(--marino);color:#fff;display:flex;align-items:center;justify-content:center;font:600 18px var(--sans);letter-spacing:.02em}
+.paso-q{grid-area:q;font:600 13px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--azul);margin:4px 0 14px}
+.paso-t{grid-area:t;font-family:var(--serif);font-size:clamp(24px,2.6vw,36px);line-height:1.18;letter-spacing:-.012em;color:var(--marino);margin:0 0 16px;max-width:760px}
+.paso-r{grid-area:r;font-size:17px;line-height:1.6;color:var(--tinta2);max-width:700px}
+.paso-ir{grid-area:ir;margin-top:20px;font-weight:600;font-size:15px;color:var(--azul)}
+.paso-a:hover .paso-t{color:var(--azul)}.paso-a:hover .paso-ir span{display:inline-block;transform:translateX(4px)}
+.paso .big{grid-area:big;align-self:center;border-left:3px solid var(--azul);padding:4px 0 4px 24px}
+.big-v{font-family:var(--serif);font-weight:600;font-size:clamp(56px,7vw,108px);line-height:.95;color:var(--marino);margin:0;letter-spacing:-.03em;font-variant-numeric:lining-nums}
+.big-u{font-size:.38em;letter-spacing:0;margin-left:.12em;color:var(--azul)}
+.big-l{font-size:15px;line-height:1.45;color:var(--tinta2);margin:12px 0 0;max-width:320px}
+.big-m{font-size:12.5px;color:var(--tinta3);margin:8px 0 0}
+.tesis-larga{border-left:3px solid var(--marino);padding-left:20px;margin-bottom:28px}
+.cab-preg{padding-bottom:40px}.cab-preg .preg{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.2vw,28px);color:var(--azul);margin:6px 0 18px}
+.cab-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,340px);gap:48px;align-items:end}
+.cab-preg h1{font-size:clamp(30px,3.8vw,52px);line-height:1.1;letter-spacing:-.018em;margin-bottom:18px}
+.big-cab{border-left:3px solid var(--azul);padding:4px 0 4px 24px;margin-bottom:10px}
+.tesis-cap{font-size:15.5px;line-height:1.6;color:var(--tinta2);max-width:900px;margin:30px 0 8px;padding-top:18px;border-top:1px solid var(--regla)}
+.tesis-cap span{display:block;font:600 12px/1.6 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--tinta3)}
+.prevnext a.sig-preg{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"k k" "q v" "ir v";gap:10px 48px;background:var(--marino);color:#fff;padding:clamp(28px,4vw,52px);text-decoration:none;text-align:left}
+.prevnext a.sig-preg span{margin:0}.prevnext a.sig-preg .paso-ir span{display:inline}
+.prevnext a.sig-preg .sig-k{grid-area:k;font:600 13px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--cian)}
+.prevnext a.sig-preg .sig-q{grid-area:q;font:600 clamp(26px,3.2vw,44px)/1.12 var(--serif);color:#fff;letter-spacing:-.012em}
+.prevnext a.sig-preg .sig-v{grid-area:v;font:600 clamp(48px,5.6vw,84px)/1 var(--serif);color:#fff;text-align:right;align-self:center;letter-spacing:-.03em}
+.prevnext a.sig-preg .sig-v small{display:block;font:400 13.5px/1.45 var(--sans);color:#9FB3CC;max-width:260px;margin:10px 0 0 auto;text-align:right;letter-spacing:0}
+.prevnext a.sig-preg .paso-ir{grid-area:ir;font:600 15px/1.4 var(--sans);color:var(--claro);margin-top:6px}
+.prevnext a.sig-preg:hover .sig-q{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.js .paso{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}.js .paso.visto{opacity:1;transform:none}
+@media (max-width:1080px){
+ .paso-a{grid-template-columns:56px minmax(0,1fr);grid-template-areas:"n q" "n big" "n t" "n r" "n ir";column-gap:28px}
+ .paso-n{width:56px;height:56px;font-size:16px}.hilo::before{left:27px}
+ .paso .big{margin:4px 0 22px;align-self:start}.big-l{max-width:520px}
+ .cab-g{grid-template-columns:1fr;gap:12px;align-items:start}
+}
+@media (max-width:640px){
+ .port-preg{grid-template-columns:1fr;margin-top:32px}.port-preg a{font-size:16.5px;padding:8px 0}
+ .paso-a{grid-template-columns:1fr;grid-template-areas:"n" "q" "big" "t" "r" "ir";padding:44px 0}
+ .hilo::before{display:none}.paso-n{width:auto;height:auto;border-radius:0;background:none;color:var(--claro);font:600 44px/1 var(--serif);justify-content:flex-start;margin-bottom:6px}
+ .paso .big,.big-cab{padding-left:16px}.big-v{font-size:64px}
+ .prevnext a.sig-preg{grid-template-columns:1fr;grid-template-areas:"k" "q" "v" "ir"}.prevnext a.sig-preg .sig-v{text-align:left}.prevnext a.sig-preg .sig-v small{text-align:left;margin-left:0}
+ .boton{width:100%;justify-content:center}
+}
 @media (max-width:340px){.ex-filtros{grid-template-columns:1fr}}
 @media (max-width:420px){.marco{padding:0 16px}.kpi-v{font-size:40px}h1{font-size:28px}.tesis{font-size:28px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
@@ -2460,6 +2578,14 @@ window.M1G={fmt:fmt,ticks:ticks,marca:marca,el:el,texto:texto,recorta:recorta,ob
 })();
 
 avisoTablas();
+/* ── hilo de preguntas: aparición progresiva (sin JavaScript o con movimiento reducido, todo visible) ── */
+(function(){
+  var pasos=D.querySelectorAll('.paso');if(!pasos.length||!('IntersectionObserver' in window))return;
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  D.documentElement.classList.add('js');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+  [].forEach.call(pasos,function(p){var r=p.getBoundingClientRect();if(r.top<window.innerHeight)p.classList.add('visto');io.observe(p);});
+})();
 })();
 """
 
@@ -2654,7 +2780,7 @@ def construir(destino: Path, texto: str, afirm_md: str, c: pd.DataFrame | None =
     salida = {"index.html": pagina_portada(ej["portada"], ej, ci, ctxf("index"))}
     for n in range(1, 12):
         pag = BLOQUES[n][0]
-        salida[f"{pag}.html"] = pagina_bloque(n, bloques[n], ej.get(f"bloque-{n}", {}), ctxf(pag), ci)
+        salida[f"{pag}.html"] = pagina_bloque(n, bloques[n], ej.get(f"bloque-{n}", {}), ctxf(pag), ci, ej.get(f"bloque-{n + 1}", {}))
     salida["resumen.html"] = pagina_resumen(intro, bloques[0], ctxf("resumen"), ci)
     salida["afirmaciones.html"] = pagina_afirmaciones(afirm_md, ctxf("afirmaciones"), ci)
     salida["metodologia.html"] = pagina_metodologia(ej["metodologia"], bloques, ctxf("metodologia"), ci)
