@@ -1202,7 +1202,7 @@ Cifras leídas en las fuentes originales; detalle, páginas y huellas en docs/li
 
 ## Bloque 5. Servicios públicos: uso y provisión
 
-*Uso de los servicios públicos (sanidad) y su coste y aporte por persona. El efecto causal sobre los servicios (P3) está en la sección 5, bloque 3.*
+*Uso de los servicios públicos (sanidad) y su coste y aporte por persona. La pregunta causal sobre los servicios (P3) y su veredicto están en la sección 5, bloque 3.*
 
 ### A3.6 Uso sanitario: EESE 2020 frente a ENSE 2017 (C4)
 
