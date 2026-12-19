@@ -143,13 +143,13 @@ Estado según el verificador en docs/literatura/ (V = VERIFICADA; NV = NO VERIFI
 | A · E3 | Cuadrado, Gómez y Sastre (2024), Banco de España | flujos | V |
 | A · E4 | AIReF, opiniones de sostenibilidad 2023 y 2025 | pensiones, deuda | NV (sin DOI) |
 | A · E4 | Comisión Europea y CPE (2024), Ageing Report | pensiones | NV |
-| A · E3 | OCDE, Damas de Matos (2021), IMO cap. 4 | saldo fiscal | NV (discrepa el título) |
+| A · E3 | OCDE, Damas de Matos (2021), IMO cap. 4 | saldo fiscal | NV (discrepa el primer autor; corregido en la ronda 7) |
 | A · E3 | Christl y otros (2021, 2022), JRC de la Comisión Europea | saldo fiscal UE | NV / V |
 | A · E3 | Ministerio de Finanzas de Dinamarca (2019) | saldo fiscal por origen | NV (sin DOI) |
 | B · E1 | Dustmann, Schönberg y Stuhler (2016); Edo (2019) | empleo y salarios | V |
 | B · E1 | Larkin y otros (2019), metaanálisis | vivienda | V |
 | B · E2 | Card (2001); Borjas (2003); Ottaviano y Peri (2012); Dustmann, Frattini y Preston (2013); Foged y Peri (2016) | empleo y salarios | V |
-| B · E2 | Carrasco, Jimeno y Ortega (2008); González y Ortega (2011, 2013) | España: empleo, vivienda | V |
+| B · E2 | Carrasco, Jimeno y Ortega (2008; solo leído el resumen de su versión de trabajo, FEDEA DT 2004-17, con otro título; la versión de 2008 no se ha leído); González y Ortega (2011, 2013) | España: empleo, vivienda | V |
 | B · E2 | Saiz (2003, 2007); Sá (2015); Degen y Fischer (2017); Accetturo y otros (2014) | vivienda | V |
 | B · E2 | Giuntella, Nicodemo y Vargas-Silva (2018); Farré, Ortega y Tanaka (2018); Zinovyeva y otros (2014) | servicios | V |
 | B · E3 | Fiorio, Frattini, Riganti y Christl (2023); Dustmann y Frattini (2014) | saldo fiscal | V |
@@ -175,6 +175,9 @@ Estado según el verificador en docs/literatura/ (V = VERIFICADA; NV = NO VERIFI
   de productividad; M1 no estima productividad.
 - **Lo que no cambia:** ninguna fuente nueva da una contabilidad fiscal de España por país de nacimiento con datos posteriores a
   2018. La de la OCDE (2021) sigue siendo el único contraste externo directo, y está NO VERIFICADA por discrepancia de título.
+  *Corregido a posteriori (ronda 7, 19-12-2026):* la discrepancia del verificador es de primer autor (Crossref registra a la OCDE como
+  autor), no de título; y no es el único contraste externo directo: Fiorio et al. (2023, B-E3, VERIFICADA) estiman España en
+  2014-2018 y el documento los usa en la sección 4 y en el anexo H.
 
 ## 4. Ampliación A2 (a posteriori, 07-12-2026): automatización, regularización y políticas
 
@@ -206,3 +209,22 @@ Cuadrado y Regil (2025) y Cardoso y García (2026, BBVA Research), que usa el bl
 Misma regla en las dos direcciones: los resultados favorables de las regularizaciones (cotizaciones, empleo) son de procesos
 concretos y no se trasladan sin más al arraigo de 2025; tampoco hay evidencia leída de efectos desfavorables que A2 pueda citar con
 el mismo nivel, y se dice.
+
+## 5. Ampliaciones A3, A4 y ronda 6 (a posteriori; sección añadida en la ronda 7, 19-12-2026)
+
+Fichas en docs/literatura/delincuencia.md y docs/literatura/servicios.md (estado del verificador en cada ficha). El nivel se asigna con el
+diseño que describe la propia ficha («Diseño e identificación»); cuando el resumen no detalla la identificación se dice. Misma regla en las
+dos direcciones que en las secciones anteriores.
+
+| Autoridad · nivel | Referencia | Uso en M1 | Estado |
+|---|---|---|---|
+| B · E2 | Bell, Fasani y Machin (2013); Bianchi, Buonanno y Pinotti (2012); Alonso-Borrego, Garoupa y Vázquez (2012, España) | efecto causal de la inmigración en la delincuencia (A4.9; M1 no lo estima) | V |
+| B · E2 | Mastrobuoni y Pinotti (2015); Pinotti (2017) | estatus legal y delincuencia (A4.9) | V |
+| B · E1 | Ousey y Kubrin (2018); Fasani, Mastrobuoni, Owens y Pinotti (2019, libro) | síntesis de la literatura sobre delincuencia (A4.9) | V |
+| A · método | INE (2026), Estadística de Condenados: metodología | definición de la medida (condenas por nacionalidad, A4.9 y R6-M5) | NV (sin DOI) |
+| B · E2 | Giuntella, Nicodemo y Vargas-Silva (2018; la ficha no detalla el instrumento); Juanmarti Mestres, López Casasnovas y Vall Castelló (2021, España, experimento natural) | uso y espera sanitaria (A3.6, A4.6) | V |
+| B · E3 | Wadsworth (2013); Antón y Muñoz de Bustillo (2010, España); Jiménez-Rubio y Hernández-Quevedo (2011, España) | uso sanitario comparado (A3.6) | V |
+| B · E2 | Geay, McNally y Telhaj (2013); Jensen y Rasmussen (2011); Hunt (2017); Ohinata y van Ours (2013) y Farré, Ortega y Tanaka (2018) (estas dos fichas no detallan la identificación) | educación (sección 5, P3; A4.6) | V |
+| B · E4 | Tanaka, Farré y Ortega (2018) | modelo calibrado de economía política de la educación pública | V |
+| B · E3 | Zinovyeva, Felgueroso y Vázquez (2014, España); Cabrales y Anghel (2014, España) | resultados escolares (contexto) | V |
+| A · método | INE, metodología de la ECV (ecv_metodo.pdf y ecv_aprov_ficheros.pdf) | renta de registros desde la ECV 2013 (R6-M4) | pendiente de registrar en data/fuentes.csv (A-F11, ronda 7) |

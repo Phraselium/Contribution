@@ -1,4 +1,4 @@
-"""M1-A4 · Bloque 12 (a posteriori): síntesis multidimensional como economista (docs/ampliacion_a4.md, 12). Sin cifras nuevas.
+"""M1-A4 · Bloque 12 (a posteriori): síntesis multidimensional (docs/ampliacion_a4.md, 12; «como economista» en el encargo). Sin cifras nuevas.
 
 Una fila por dimensión con: indicador; identificadores de las cifras en los tres niveles (bruto; edad y sexo; completo) o la razón de que
 falte un nivel; capa; dirección de la diferencia; veredicto o clasificación; y el marco económico (bienestar de los residentes previos,
@@ -37,7 +37,8 @@ FILAS: list[tuple[str, ...]] = [
     ("Salarios", "Brecha salarial por hora con los españoles, % (EES 2022)", "F3_SAL_BRECHA_bruto_2022", "F3_SAL_BRECHA_edad_2022",
      "F3_SAL_BRECHA_completo_2022", "C1/C4", "menor salario; la mayor parte se corresponde con composición",
      "hecho (bruto); exploratorio (ajustado)",
-     "Menor base imponible por hora.", "Posible excedente de la inmigración para empleadores y consumidores (no medido).",
+     "Menor base imponible por hora.", ("Posible excedente de la inmigración para empleadores y consumidores (no medido) y, corregido a posteriori (ronda 6; nota de la ronda 7), "
+      "posible pérdida para los trabajadores que compiten con ellos (tampoco medida)."),
      "Brecha mayor en la parte alta de la distribución (décimo percentil: {{F3_SAL_BRECHA_P10_2022}} %; nonagésimo: {{F3_SAL_BRECHA_P90_2022}} %) (corregido a "
           "posteriori, ronda 6).",
      "Reducción con la residencia: no estimada con la EES (sin años de residencia)."),
@@ -58,7 +59,9 @@ FILAS: list[tuple[str, ...]] = [
      "{{R6_M2_MEDIO_DIF_NAT_EST_Resto_del_mundo_IC_NEG}} combinaciones; con coste marginal cero, por encima en "
      "{{R6_M2_MARGINAL_DIF_NAT_EST_Resto_del_mundo_IC_POS}} (sección 4) (corregido a posteriori, ronda 6)", "cotas de supuestos (C2); signo condicionado a la convención "
           "de bienes públicos (parada D)",
-     "Transferencia fiscal neta hacia o desde los residentes previos en un año.", "Bienes públicos puros: coste medio o marginal cero (supuesto que mueve el signo).",
+     "Transferencia fiscal neta hacia o desde los residentes previos en un año.", ("Bienes públicos puros: coste medio o marginal cero (supuesto que mueve el signo); "
+     "corregido a posteriori (ronda 6; nota de la ronda 7): "
+     "también la variante de servicios congestionables; la convención mueve el signo (parada D)."),
      "Depende de imputar a los padres la educación de sus hijos nacidos en España.", "Un año; no dice nada del ciclo vital."),
     ("Ciclo vital", "Diferencia de valor actual con un nativo de la misma edad, llegada a los 30, miles de € (tasas de salida por edad, A4)",
      "A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30", NA, NA, "C2",
@@ -82,7 +85,7 @@ FILAS: list[tuple[str, ...]] = [
     ("Servicios públicos: aporte", "Diferencia de ingresos públicos pagados por persona con los nacidos en España, € (resto del mundo)",
      "A4_B8_ING_INGRESOS_Resto_del_mundo_BRUTO", "A4_B8_ING_INGRESOS_Resto_del_mundo_EDADSEXO",
      "A4_B8_ING_INGRESOS_Resto_del_mundo_COMPLETO", "C2/C4",
-     "menor aporte por persona; alta presencia en el trabajo de cuidados (rama 9 de la EPA)", "contabilidad (C2) y exploratorio (C4)",
+     "menor aporte por persona; alta presencia en el trabajo de cuidados (otros servicios, incluido el empleo doméstico)", "contabilidad (C2) y exploratorio (C4)",
      "Aporte en impuestos y como trabajadores de los servicios (el {{A4_B8_EPA_RAMA8_PESO_FUERA_2025}} % de los ocupados en sanidad y educación).",
      "Oferta de cuidados que libera trabajo de los hogares (no medida).", "—", "Corto plazo (un año)."),
     ("Vivienda", "Personas en vivienda en propiedad, nacidos fuera de la UE, % (ECV 2021-2025; nacidos en España: {{F3_VIV_propietario_España_2021_2025}} %)",
@@ -90,20 +93,23 @@ FILAS: list[tuple[str, ...]] = [
      "mucho más alquiler y sobrecarga del gasto", "hecho (C1); efecto en precios: NO ESTIMABLE en M1",
      "Una mayor demanda de alquiler podría elevar los alquileres (a favor de los propietarios previos y en contra de los inquilinos previos) o atraer más oferta que lo compense; "
      "no medido.",
-     "Precios y alquileres locales: informe de vivienda pendiente de revisión, fuera de A4.", "Entre propietarios e inquilinos.",
+     "Precios y alquileres locales: fuera del alcance de este documento.", "Entre propietarios e inquilinos.",
      "Corto plazo: precios; largo: oferta de vivienda."),
     ("Familias y fecundidad", "Indicador coyuntural de fecundidad, madres extranjeras (2024)", "A4_B9_ICF_EXTRANJERO_2024",
      NA, NA, "C1/C4",
      "fecundidad algo mayor que la de las españolas ({{A4_B9_ICF_ESPANA_2024}}) y en descenso desde 2009; a igual edad, la diferencia "
      "varía con los años de residencia (A4.7)", "hecho (C1) y exploratorio (C4)",
-     "Más nacimientos: más gasto en educación hoy y más contribuyentes mañana.", "—",
+     ("Más nacimientos: más gasto en educación hoy y más contribuyentes mañana; corregido a posteriori (ronda 6; nota de la ronda 7): "
+     "con los perfiles de 2024, el valor actual de un recién nacido es negativo ({{A4_B10_VA_RECIEN_NACIDO_NATIVO_DEF}} miles de € con déficit; A4.8)."), "—",
      "Variación interna amplia por origen (A4.7).", "Largo plazo: estructura de edades."),
     ("Segunda generación", "Contribución directa de los nacidos en España con al menos un progenitor de nacionalidad extranjera, % de la referencia",
      "A4_B1_CONTRIB_SEGGEN_EXT_BRUTO", "A4_B1_CONTRIB_SEGGEN_EXT_EDADSEXO", "A4_B1_CONTRIB_SEGGEN_EXT_COMPLETO", "C4",
      "menor que la de la referencia en el punto, con intervalos que contienen el cero (muestra pequeña); renta personal menor con intervalo por debajo de cero "
           "({{A4_B1_RENTA_SEGGEN_EXT_BRUTO}} %) (corregido a posteriori, ronda 6)", "exploratorio (C4)",
      "Convergencia entre generaciones: clave para el valor dinástico.", "—",
-     "Con al menos un progenitor nacido fuera (incluye hijos de emigrantes españoles), próxima a la referencia ({{A4_B1_CONTRIB_SEGGEN_BRUTO}} %; A4.1).", "Largo plazo."),
+     ("Con al menos un progenitor nacido fuera (incluye hijos de emigrantes españoles), próxima a la referencia ({{A4_B1_CONTRIB_SEGGEN_BRUTO}} %; A4.1); "
+     "corregido a posteriori (ronda 6; nota de la ronda 7): "
+     "con progenitor de nacionalidad extranjera, el subgrupo principal, {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} %, con intervalos que contienen el cero."), "Largo plazo."),
     ("Delincuencia registrada", "Cociente extranjeros/españoles de condenados por 1.000 residentes de 18 y más (2025; «completo» solo añade la provincia de condena)",
      "A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025", "A4_B11_COCIENTE_EST_EXTRANJERA_2025", "A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025",
      "C1/C4", "mayor que 1 en los tres niveles y reducido a la mitad del exceso por edad y sexo; a igual edad y sexo, estable en "
@@ -119,9 +125,9 @@ FILAS: list[tuple[str, ...]] = [
 ]
 COLS = ["dimension", "indicador", "id_bruto", "id_edad_sexo", "id_completo", "capa", "direccion", "veredicto", "bienestar_residentes_previos",
         "externalidades", "distribucion", "corto_largo_plazo"]
-NIVEL_FALTA = {"Población": "no aplica (descriptiva)", "Impacto en nativos (empleo)": "el diseño compara provincias con controles",
+NIVEL_FALTA = {"Población": "no aplica (descriptiva)", "Impacto en nativos (empleo)": "no aplica (diseño causal)",
                "Familias y fecundidad": "el ICF no se ajusta; ajuste por edad y residencia en A4.7",
-               "Cuentas públicas (estático)": "F4 no ajusta por educación", "Ciclo vital": "escenarios por edad de llegada",
+               "Cuentas públicas (estático)": "la contabilidad fiscal no ajusta por educación", "Ciclo vital": "escenarios por edad de llegada",
                "Dinastías": "escenarios", "Vivienda": "no estimado en A4", "Pensiones y demografía": "NO ESTIMABLE"}
 
 

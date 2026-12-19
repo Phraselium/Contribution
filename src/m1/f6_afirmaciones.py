@@ -19,9 +19,38 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comun import OUT, Cifras, tabla_md  # noqa: E402
 
 O = OUT / "f6"
+# Ronda 7 (B-M3): notas a posteriori que el documento ya recoge (D19, D21 y D23) y que no habían llegado a las fichas. Se AÑADEN al final de
+# cada ficha; el texto original de la ficha, su veredicto y su razón no cambian.
+_R6 = "Corregido a posteriori (ronda 6; nota de la ronda 7, 19-12-2026): "
+_R63 = ("«aporta más» (quien llega del resto de la UE a los 50 años) debe leerse como «tiene un valor fiscal futuro para España mayor»: el nativo de 50 "
+        "años cobrará pensiones ganadas con cotizaciones anteriores, que la cuenta no incluye ({{R6_M3_VA_NATIVO_50}} miles de euros; documento, R6-M3).")
+_R612 = ("A igual edad y sexo, la diferencia del resto de la UE con los nativos tiene dos estimandos: con la estructura por edad de los nativos, "
+         "{{R6_M1_DIF_DIRECTA_Resto_UE}} € y positiva en {{R6_M1_DIF_DIRECTA_Resto_UE_POSITIVAS}} combinaciones; con la regresión que pesa las edades de "
+         "trabajar, {{R6_M1_DIF_MCO_Resto_UE}} € y positiva en {{R6_M1_DIF_MCO_Resto_UE_POSITIVAS}} (R6-M1). En el resto del mundo, el signo depende de la "
+         "convención de bienes públicos: con coste medio (principal), el intervalo de muestreo queda por debajo de cero en "
+         "{{R6_M2_MEDIO_DIF_NAT_EST_Resto_del_mundo_IC_NEG}} de 32 combinaciones; con coste marginal cero, por encima en "
+         "{{R6_M2_MARGINAL_DIF_NAT_EST_Resto_del_mundo_IC_POS}}; con servicios congestionables, por debajo en "
+         "{{R6_M2_CONGESTION_DIF_NAT_EST_Resto_del_mundo_IC_NEG}} (R6-M2; regla de parada del plan: se publica condicionado a cada convención).")
+NOTAS = {
+    "A1": ["A posteriori (A3, 07-12-2026): la razón del veredicto («cierta para las prestaciones no contributivas, también a igualdad de "
+           "características») vale para la definición estricta ({{A3_B5_NOCONTRIB_ESTRICTA_EST_DIF_Resto_del_mundo}} € por persona a igual edad y sexo, "
+           "resto del mundo) y no para la amplia, que suma familia y desempleo ({{A3_B5_NOCONTRIB_AMPLIA_EST_DIF_Resto_del_mundo}} €). El veredicto no "
+           "cambia (documento, A3.5 y A3.8)."],
+    "A4": ["A posteriori (A3, 07-12-2026): la razón del veredicto («no es mayor en la mayoría de los tramos y partidas») no se sostiene con la EESE "
+           "2020: el uso por persona de los nacidos fuera supera al de los nativos de su tramo de edad en {{A3_B6_EESE_CELDAS_MAYOR1}} de 12 celdas, "
+           "frente a {{A3_B6_ENSE_CELDAS_MAYOR1}} con la ENSE 2017; a igual edad y sexo ningún servicio tiene un intervalo por encima de 1. El veredicto "
+           "no cambia (documento, A3.6 y A3.8)."],
+    "A5": [_R6 + _R612, _R6 + _R63],
+    "F1": [_R6 + _R63],
+    "F3": [_R6 + _R612, _R6 + _R63],
+    "F4": ["A posteriori (A3, 07-12-2026): «a igual edad y sexo trabajan menos» solo se sostiene para las mujeres ({{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025}} "
+           "pp); en los hombres la brecha a igual edad es de {{A3_B2_EMP_BRECHA_FUERA_H_edad_y_sexo_2025}} pp, con un intervalo que contiene el cero, y es "
+           "positiva en bruto y con el ajuste completo. El veredicto no cambia (documento, A3.2 y A3.8)."],
+}
 CAUSAL_M1 = ("Estimación propia de M1 (fase 5, con el diseño fijado de antemano; corregido un error de código en el control de cuotas que cambió los signos): "
-             "la primera etapa del shift-share provincial supera el umbral de 10 (F al nivel del shock = {{F5_P1_F_SHOCK}}) pero no el valor crítico de "
-             "Montiel Olea y Pflueger ({{F5V_MOP_CRIT_10}}), y los conjuntos AKM0 no están acotados (no se descarta ningún efecto), de modo que todas las preguntas "
+             "el F de la primera etapa del shift-share provincial al nivel del shock ({{F5_P1_F_SHOCK}}) supera el umbral pre-registrado de 10; el F efectivo "
+             "de Montiel Olea y Pflueger ({{F5V_FMOP_P1_H1}}) no supera su valor crítico ({{F5V_MOP_CRIT_10}}), y los conjuntos AKM0 no están acotados "
+             "(no se descarta ningún efecto), de modo que todas las preguntas "
              "causales quedan en ASOCIACIÓN y ninguna rechaza el cero con la corrección por multiplicidad.")
 
 FICHAS = [
@@ -186,7 +215,8 @@ FICHAS = [
 
 def render(texto: str, cifras: pd.DataFrame) -> str:
     """Sustituye {{id}}, {{id:inf}}, {{id:sup}} y {{id:abs}} (valor absoluto, para «un 18 % menos»), con «:dN» opcional (N decimales). Recuentos y posiciones sin
-    decimales; euros y miles de euros sin decimales; el resto con un decimal si |v| < 100."""
+    decimales; euros y miles de euros sin decimales; el resto con un decimal si |v| < 100. Ronda 7 (forma): el signo menos es «−» (U+2212), como en el texto
+    escrito a mano, y un valor que se redondea a cero se escribe sin signo («0», no «−0»)."""
     c = cifras.set_index("id")
 
     def fmt(v, unidad: str):
@@ -195,7 +225,8 @@ def render(texto: str, cifras: pd.DataFrame) -> str:
         v = float(v)
         u = str(unidad)
         entero = any(k in u for k in ("posición", "provincias", "€", "miles de hogares", "especificaciones", "combinaciones", "escenarios",
-                                       "celdas de", "grupos de", "comunidades y", "mes de")) or abs(v) >= 100   # los cuatro últimos: A3
+                                       "celdas de", "grupos de", "comunidades y", "mes de", "países", "% de salario relativo")) or abs(v) >= 100
+        # «celdas de» … «mes de»: A3; «países» y «% de salario relativo»: ronda 7
         if entero:
             s = f"{v:,.0f}"
         elif u in ("p", "p ajustado"):
@@ -204,7 +235,12 @@ def render(texto: str, cifras: pd.DataFrame) -> str:
             s = f"{v:,.2f}"
         else:
             s = f"{v:,.1f}"
-        return s.replace(",", "X").replace(".", ",").replace("X", ".")
+        return _signo(s.replace(",", "X").replace(".", ",").replace("X", "."))
+
+    def _signo(s: str) -> str:   # ronda 7 (forma): «−0» → «0» y guion → signo menos U+2212
+        if s.startswith("-") and not s.strip("-0,."):
+            s = s[1:]
+        return s.replace("-", "\u2212")
 
     def rep(m):
         k, parte, dec = m.group(1), m.group(2), m.group(3)
@@ -215,7 +251,7 @@ def render(texto: str, cifras: pd.DataFrame) -> str:
         if parte == "abs" and pd.notna(v):
             v = abs(float(v))
         if dec is not None and pd.notna(v):   # {{id:d2}}: n decimales cuando el redondeo general ocultaría lo que se describe
-            return f"{float(v):,.{int(dec)}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+            return _signo(f"{float(v):,.{int(dec)}f}".replace(",", "X").replace(".", ",").replace("X", "."))
         return fmt(v, c.loc[k, "unidad"])
     return re.sub(r"\{\{([^}:]+)(?::(inf|sup|abs))?(?::d(\d))?\}\}", rep, texto)
 
@@ -256,7 +292,8 @@ def main() -> int:
         md += [f"## {f['id']} · «{f['afirmacion']}»", f"- Sentido: {f['sentido']}.",
                f"- Contabilidad: {render(f['contabilidad'], todas)}", f"- Evidencia causal: {render(f['causal'], todas)}",
                f"- Depende de supuestos: {render(f['supuestos'], todas)}",
-               f"- **Veredicto: {f['veredicto']}** (confianza {f['confianza']}). {render(f['razon'], todas)}", ""]
+               f"- **Veredicto: {f['veredicto']}** (confianza {f['confianza']}). {render(f['razon'], todas)}"]
+        md += [f"- *{render(n, todas)}*" for n in NOTAS.get(f["id"], [])] + [""]
         filas.append({**{k: f[k] for k in ("id", "sentido", "afirmacion", "veredicto", "confianza")}, "razon": render(f["razon"], todas)})
     t = pd.DataFrame(filas)
     t.to_csv(O / "afirmaciones.csv", index=False)

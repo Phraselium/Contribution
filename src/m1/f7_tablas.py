@@ -39,6 +39,65 @@ def dato(ws, f, c, v, fuente):
     return cel
 
 
+def ref_cifra(ws, f, c, id_, filas: dict, col: str = "B"):
+    """Ronda 7 (A-F4, A-F5): celda verde con una referencia a la pestaña «Cifras» (B = valor, C = ic_inf, D = ic_sup) en lugar de un dato azul."""
+    cel = ws.cell(f, c, f"=Cifras!{col}{filas[id_]}")
+    cel.font = VERDE
+    return cel
+
+
+def hojas_r6(wb, filas: dict) -> None:
+    """Ronda 7 (A-F5): pestañas de la ronda 6 (D23), con todos los valores enlazados a «Cifras» (verde)."""
+    ws = wb.create_sheet("R6_Convenciones")
+    cabecera(ws, 1, ["Diferencia con los nativos (€ por persona, 2024)", "Convención de bienes públicos", "Mínimo de las 32 combinaciones",
+                     "Máximo de las 32 combinaciones", "Combinaciones con IC > 0", "Combinaciones con IC < 0"])
+    i = 2
+    for med, etq in (("DIF_NAT_Resto_UE", "Resto de la UE, bruta"), ("DIF_NAT_EST_Resto_UE", "Resto de la UE, edad y sexo"),
+                     ("DIF_NAT_Resto_del_mundo", "Resto del mundo, bruta"), ("DIF_NAT_EST_Resto_del_mundo", "Resto del mundo, edad y sexo")):
+        for conv, etc in (("MARGINAL", "coste marginal cero (favorable)"), ("MEDIO", "coste medio (principal)"),
+                          ("CONGESTION", "servicios congestionables (desfavorable)")):
+            k = f"R6_M2_{conv}_{med}"
+            ws.cell(i, 1, etq)
+            ws.cell(i, 2, etc)
+            ref_cifra(ws, i, 3, k, filas, "C")
+            ref_cifra(ws, i, 4, k, filas, "D")
+            ref_cifra(ws, i, 5, k + "_IC_POS", filas)
+            ref_cifra(ws, i, 6, k + "_IC_NEG", filas)
+            i += 1
+    ws.cell(i + 1, 1, "Parada D (documento, R6-M2): el signo a igual edad y sexo depende de la convención; se publica condicionado a cada una, con "
+                      "el coste medio como principal. Bootstrap de hogares recalibrado, 200 réplicas. Valores enlazados a la pestaña «Cifras».")
+    anchos(ws, [32, 38, 16, 16, 16, 16])
+    ws = wb.create_sheet("R6_Estimandos")
+    cabecera(ws, 1, ["Diferencia a igual edad y sexo (€ por persona, 2024)", "Estimando", "Referencia", "Mínimo de las 64 combinaciones",
+                     "Máximo de las 64 combinaciones", "Combinaciones positivas (de 64)"])
+    i = 2
+    for g, etq in (("Resto_UE", "Resto de la UE"), ("Resto_del_mundo", "Resto del mundo")):
+        for est, ete in (("DIRECTA", "estructura por edad de los nativos (Parte I)"), ("ESTR_GRUPO", "estructura por edad del propio grupo"),
+                         ("MCO", "regresión con variables ficticias (A4.6)")):
+            k = f"R6_M1_DIF_{est}_{g}"
+            ws.cell(i, 1, etq)
+            ws.cell(i, 2, ete)
+            ref_cifra(ws, i, 3, k, filas)
+            ref_cifra(ws, i, 4, k, filas, "C")
+            ref_cifra(ws, i, 5, k, filas, "D")
+            ref_cifra(ws, i, 6, k + "_POSITIVAS", filas)
+            i += 1
+    i += 1
+    cabecera(ws, i, ["Subida salarial para cubrir con nativos el empleo de nacidos fuera (A2.6, R6-M13)", "Elasticidad", "Máximo entre ramas (%)",
+                     "Mínimo entre ramas (%)", "", ""])
+    i += 1
+    for t, et in (("T25", "25 %"), ("T100", "100 %")):
+        for el, ee in (("E100", "ε = 1"), ("E200", "ε = 2")):
+            k = f"R6_M13_A2_SUBIDA_{t}_{el}_MAX"
+            ws.cell(i, 1, f"Cubrir el {et}")
+            ws.cell(i, 2, ee)
+            ref_cifra(ws, i, 3, k, filas)
+            ref_cifra(ws, i, 4, k, filas, "C")
+            i += 1
+    ws.cell(i + 1, 1, "Documento, R6-M1 y R6-M13. Valores enlazados a la pestaña «Cifras».")
+    anchos(ws, [44, 44, 14, 16, 16, 16])
+
+
 def anchos(ws, w):
     for j, x in enumerate(w, 1):
         ws.column_dimensions[get_column_letter(j)].width = x
@@ -247,14 +306,15 @@ def hojas_a4(wb) -> None:
     anchos(ws, [24, 16, 18, 14, 16, 18, 16])
     c = pd.read_csv(A4 / "fecundidad_icf_espana_extranjero.csv").set_index(["madre", "anio"]).icf
     ws = wb.create_sheet("A4_Fecundidad")
-    cabecera(ws, 1, ["Nacionalidad de la madre", "ICF 2009", "ICF 2024", "Variación"])
-    f = "INE, Indicadores Demográficos Básicos (tabla 1407); output/a4/fecundidad_icf_espana_extranjero.csv (A4, C1)"
+    cabecera(ws, 1, ["País de nacimiento de la madre", "ICF 2009", "ICF 2024", "Variación"])
+    f = ("INE, MNP (tablas 77169 y 58930) y ECP (tabla 56937), por país de nacimiento de la madre; output/a4/fecundidad_icf_espana_extranjero.csv "
+         "(A4, C1). El ICF del INE por nacionalidad (tabla 1407) es otra definición: su valor figura en la descripción de A4_B9_ICF_* en «Cifras»")
     for i, m in enumerate(["España", "Extranjero"], 2):
-        ws.cell(i, 1, m)
+        ws.cell(i, 1, {"España": "Nacidas en España", "Extranjero": "Nacidas fuera de España"}[m])
         dato(ws, i, 2, round(float(c[(m, 2009)]), 4), f)
         dato(ws, i, 3, round(float(c[(m, 2024)]), 4), f)
         ws.cell(i, 4, f"=C{i}-B{i}").font = NEGRO
-    ws.cell(4, 1, "Diferencia extranjero - España").font = CAB
+    ws.cell(4, 1, "Diferencia nacidas fuera - nacidas en España").font = CAB
     for j in "BCD":
         ws[f"{j}4"] = f"={j}3-{j}2"
         ws[f"{j}4"].font = NEGRO
@@ -278,9 +338,11 @@ def hojas_a4(wb) -> None:
         ws[f"{j}{k}"] = f"=SUM({j}2:{j}{k - 1})"
         ws[f"{j}{k}"].font = NEGRO
     ws.cell(k + 2, 1, "A igual edad y sexo y con el ajuste completo: pestaña «Cifras», A4_B7_COSTE_*.")
+    ws.cell(k + 3, 1, "Los totales suman partidas redondeadas y pueden diferir en ±1 € de output/cifras_clave.csv (ronda 7).")
     anchos(ws, [40, 16, 16, 16, 18, 18])
     s = pd.read_csv(A4 / "sintesis_multidimensional.csv")
     cifras = pd.read_csv(OUT / "cifras_clave.csv")   # los textos de la síntesis llevan marcadores {{id}}: se sustituyen aquí
+    filas = {k: i for i, k in enumerate(cifras["id"], 2)}   # fila de cada id en la pestaña «Cifras» (ronda 7, A-F4)
     ws = wb.create_sheet("A4_Sintesis")
     cab = ["Dimensión", "Indicador", "Bruto", "Edad y sexo", "Completo", "Capa", "Dirección", "Veredicto", "Bienestar de los residentes previos",
            "Externalidades", "Distribución", "Corto frente a largo plazo"]
@@ -290,7 +352,7 @@ def hojas_a4(wb) -> None:
             ws.cell(i, j, render(str(r[k2]), cifras))
         for j, (v, idc) in enumerate((("valor_bruto", "id_bruto"), ("valor_edad_sexo", "id_edad_sexo"), ("valor_completo", "id_completo")), 3):
             if not pd.isna(r[v]):
-                dato(ws, i, j, float(r[v]), f"output/cifras_clave.csv, id {r[idc]} (A4.10 del documento)")
+                ref_cifra(ws, i, j, r[idc], filas)   # verde: viene de la pestaña «Cifras» (A4.10 del documento)
         for j, k2 in enumerate(["capa", "direccion", "veredicto", "bienestar_residentes_previos", "externalidades", "distribucion",
                                 "corto_largo_plazo"], 6):
             ws.cell(i, j, render(str(r[k2]), cifras) if isinstance(r[k2], str) else r[k2])
@@ -331,6 +393,7 @@ def main() -> int:
     for j in range(2, 2 + len(r.index)):
         L = get_column_letter(j)
         ws.cell(n + 4, j, f"={L}{n + 2}-{L}{n + 3}").font = NEGRO
+    ws.cell(n + 6, 1, "La contribución neta suma partidas redondeadas a un decimal y puede diferir en ±1 € de output/cifras_clave.csv (ronda 7).")
     anchos(ws, [38, 16, 16, 18])
     # Resumen que toma la neta de la hoja Fiscal (verde)
     ws2 = wb.create_sheet("Resumen")
@@ -361,6 +424,9 @@ def main() -> int:
         hojas_a3(wb)
     if (OUT / "a4" / "sintesis_multidimensional.csv").exists():
         hojas_a4(wb)
+    cc = pd.read_csv(OUT / "cifras_clave.csv")
+    if cc["id"].str.startswith("R6_M2_").any():   # ronda 7 (A-F5)
+        hojas_r6(wb, {k: i for i, k in enumerate(cc["id"], 2)})
     # Cifras clave
     c = pd.read_csv(OUT / "cifras_clave.csv")
     ws4 = wb.create_sheet("Cifras")
