@@ -403,6 +403,8 @@ avisoTablas();
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   D.documentElement.classList.add('js');
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
-  [].forEach.call(pasos,function(p){var r=p.getBoundingClientRect();if(r.top<window.innerHeight)p.classList.add('visto');io.observe(p);});
+  function barre(){[].forEach.call(pasos,function(p){if(p.getBoundingClientRect().top<window.innerHeight*0.95)p.classList.add('visto');});}
+  [].forEach.call(pasos,function(p){io.observe(p);});barre();
+  var pend=false;window.addEventListener('scroll',function(){if(pend)return;pend=true;requestAnimationFrame(function(){pend=false;barre();});},{passive:true});
 })();
 })();
