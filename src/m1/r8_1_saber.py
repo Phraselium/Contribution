@@ -161,7 +161,7 @@ PREGUNTAS = [
     dict(
         clave="fiscal",
         pregunta="Signo del saldo fiscal del conjunto de nacidos fuera frente a los nativos",
-        clase="«no se puede saber» (contabilidad C2 condicionada a convenciones; parada D)", afirmaciones="A5, F3",
+        clase="«depende de supuestos» desde la ronda 9; antes «no se puede saber» (contabilidad C2 condicionada a convenciones; parada D)", afirmaciones="A5, F3",
         hechos="Saldo por persona en 2024, intervalo de supuestos: nacidos en España [{{F4_NETA_PC_RANGO_SUPUESTOS_España_2024:inf}}, "
                "{{F4_NETA_PC_RANGO_SUPUESTOS_España_2024:sup}}] €; resto de la UE [{{F4_NETA_PC_RANGO_SUPUESTOS_Resto_UE_2024:inf}}, "
                "{{F4_NETA_PC_RANGO_SUPUESTOS_Resto_UE_2024:sup}}] €; resto del mundo [{{F4_NETA_PC_RANGO_SUPUESTOS_Resto_del_mundo_2024:inf}}, "
@@ -180,7 +180,7 @@ PREGUNTAS = [
     dict(
         clave="ocupaciones",
         pregunta="Preferencias de los nativos por los trabajos que ocupan los nacidos fuera",
-        clase="«no se puede saber» (preferencias no observadas)", afirmaciones="F6, A2-1c",
+        clase="«exagerada» (F6) y «depende de supuestos» (A2-1c) desde la ronda 9; antes «no se puede saber» (preferencias no observadas)", afirmaciones="F6, A2-1c",
         hechos="Ocupados en ocupaciones elementales: {{F3_EMP_OCUP_ELEMENTALES_FUERA_2025}} % de los nacidos fuera y "
                "{{F3_EMP_OCUP_ELEMENTALES_España_2025}} % de los nacidos en España (2025); titulados superiores en puestos que no lo requieren: "
                "{{F3_EMP_SOBRECUALIFICACION_FUERA_2025}} % y {{F3_EMP_SOBRECUALIFICACION_España_2025}} %. En las cinco ramas con más nacidos fuera, los "
@@ -196,7 +196,7 @@ PREGUNTAS = [
     dict(
         clave="productividad",
         pregunta="Productividad de los sectores intensivos en inmigración y su automatización",
-        clase="«no se puede saber» (contrafactual)", afirmaciones="A2-2, A2-2c, A2-3, A2-3c, A2-5",
+        clase="«se sostiene en parte» o «sin respaldo» desde la ronda 9; antes «no se puede saber» (contrafactual)", afirmaciones="A2-2, A2-2c, A2-3, A2-3c, A2-5",
         hechos="El salario por hora es inferior a la media en tres de las cuatro ramas medibles de la EES (EES 2022). Los nacidos fuera trabajan más en "
                "ocupaciones muy expuestas a robots (+{{A2_AUT_DIF_ROBOT_ALTO_edad_y_sexo_2025}} pp a igual edad y sexo) y menos en las expuestas a "
                "la IA generativa ({{A2_AUT_DIF_OIT_EXPUESTA_edad_y_sexo_2025}} pp).",
@@ -406,7 +406,7 @@ def con_lo_que_se_sabe(md: str, c: pd.DataFrame) -> str:
     for ln in md.splitlines():
         if ln.startswith("## "):
             actual = ln[3:].split(" · ")[0].strip()
-        if ln.startswith("- **Veredicto: no se puede saber") and actual in lin:
+        if (ln.startswith("- **Veredicto: no se puede saber") or (ln.startswith("- **Veredicto: ") and "antes: no se puede saber" in ln)) and actual in lin:
             out.append(f"- **Lo que se sabe:** {lin[actual]}")
         out.append(ln)
     return "\n".join(out) + ("\n" if md.endswith("\n") else "")

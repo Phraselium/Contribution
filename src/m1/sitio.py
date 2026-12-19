@@ -467,7 +467,15 @@ def graf_salarios_dfl(c):
 
 # Veredictos: se leen de los datos. Colores no valorativos (azules, cian y grises; nunca rojo/verde); las etiquetas que no estén en la
 # lista reciben un color de la paleta por defecto, en orden alfabético, para que un veredicto nuevo no rompa la web.
-COLOR_VEREDICTO = {"no se puede saber": GRIS, "engañosa": CIAN, "se sostiene con matices": CLARO, "se sostiene": AZUL, "incorrecta": MARINO}
+# Orden de la escala de la ronda 9 (D27), de más a menos apoyo; «no se puede saber» al final.
+COLOR_VEREDICTO = {"se sostiene": AZUL, "se sostiene con matices": CLARO, "se sostiene en parte": "#5B86FF", "exagerada": "#7C6FD8",
+                   "depende de supuestos": "#8FB8D8", "sin respaldo": "#6B7686", "engañosa": CIAN, "incorrecta": MARINO, "no se puede saber": GRIS}
+
+
+def afirmaciones_29() -> pd.DataFrame:
+    """Las 29 afirmaciones con el veredicto vigente: escala de la ronda 9 (output/r9) si existe; si no, la de la ronda 7."""
+    r9 = OUT / "r9" / "afirmaciones_29.csv"
+    return pd.read_csv(r9 if r9.exists() else OUT / "r7" / "afirmaciones_29.csv")
 PALETA_EXTRA = ["#7C6FD8", "#2F6F8F", "#B7A6E8", "#5B86FF", "#6B7686", "#C9D3E3", "#3D4F8A", "#8FB8D8"]
 
 
@@ -486,7 +494,7 @@ def oscuro(color: str) -> bool:
 
 
 def graf_balance(c):
-    t = pd.read_csv(OUT / "r7" / "afirmaciones_29.csv")
+    t = afirmaciones_29()
     colores = colores_veredicto(t.veredicto)
     orden = list(colores)
     sentidos = [s for s in ("desfavorable", "favorable", "sin dirección") if s in set(t.sentido)] + sorted(set(t.sentido) - {"desfavorable", "favorable", "sin dirección"})
@@ -802,7 +810,7 @@ GRAFICOS = {
                     "Eurostat, EUROPOP2023 (proj_23np), España, 2022-2070. Son escenarios de proyección; el efecto en el gasto en pensiones es NO ESTIMABLE.",
                     "C2", "metodologia.html#capas", "Personas de 65 y más años por cada 100 de 20 a 64; escenarios de Eurostat, 2022-2070"),
     "balance": (graf_balance, "En la mayoría de las afirmaciones el núcleo contrafactual no es verificable; cada ficha expone antes lo establecido",
-                "Elaboración del estudio, output/r7/afirmaciones_29.csv: las 12 de la sección 7, las 9 de A2.6 y las 8 de A4.9.", "C4 (veredictos)",
+                "Elaboración del estudio, output/r9/afirmaciones_29.csv (escala de la ronda 9): las 12 de la sección 7, las 9 de A2.6 y las 8 de A4.9.", "C4 (veredictos)",
                 "afirmaciones.html#criterio", "Número de afirmaciones por dirección y veredicto"),
     "lecturas_control": (graf_lecturas_control, "Con el control de cuotas corregido, la asociación con el empleo de los nativos se centra en cero",
                          "Padrón, ECP y EPA (INE), 50 provincias, 2005-2022; 32 especificaciones por lectura; verificación a posteriori (F5V). "
@@ -1380,7 +1388,7 @@ def pagina_resumen(intro: str, b0: dict, ctx, c) -> str:
 
 def pagina_afirmaciones(afirm_md: str, ctx, c) -> str:
     fig = Figuras(c)
-    t = pd.read_csv(OUT / "r7" / "afirmaciones_29.csv")
+    t = afirmaciones_29()
     f6 = pd.read_csv(OUT / "f6" / "afirmaciones.csv").set_index("id")
     lugar = {"sección 7": ("debate", "seccion-7"), "A2.6": ("trabajo", "a2-6"), "A4.9": ("seguridad", "a4-9")}
     colores = colores_veredicto(t.veredicto)
@@ -1392,7 +1400,9 @@ def pagina_afirmaciones(afirm_md: str, ctx, c) -> str:
         filas.append(f'<tr data-sentido="{esc(r.sentido)}" data-veredicto="{esc(r.veredicto)}" data-origen="{esc(r.origen)}" data-texto="{esc(texto)}">'
                      f'<th scope="row"><a href="#{slug("f-" + r.id)}">{esc(r.id)}</a></th>'
                      f"<td class=\"af\">«{esc(r.afirmacion.rstrip('.'))}»</td><td>{esc(r.sentido)}</td>"
-                     f'<td><span class="ver" style="--c:{colores[r.veredicto]}">{esc(r.veredicto)}</span>{conf}</td>'
+                     f'<td><span class="ver" style="--c:{colores[r.veredicto]}">{esc(r.veredicto)}</span>{conf}'
+                     + (f'<span class="conf">antes: {esc(r.veredicto_anterior)} (ronda 9)</span>' if getattr(r, "veredicto_anterior", r.veredicto) != r.veredicto else "")
+                     + '</td>'
                      f'<td><a href="{pg}.html#{an}">{esc(r.origen)}</a></td></tr>')
     orden_s = [x for x in ("desfavorable", "favorable", "sin dirección") if x in set(t.sentido)] + sorted(set(t.sentido) - {"desfavorable", "favorable", "sin dirección"})
     orden_o = [x for x in lugar if x in set(t.origen)] + sorted(set(t.origen) - set(lugar))
@@ -1410,14 +1420,19 @@ def pagina_afirmaciones(afirm_md: str, ctx, c) -> str:
     recuento = (f'<div class="tabla" tabindex="0" role="region" aria-label="Recuento por veredicto y dirección"><table id="t-recuento"><thead><tr><th scope="col">Veredicto</th>'
                 f'{cab_r}<th scope="col" class="num">Total</th></tr></thead><tbody>{cuerpo_r}</tbody></table></div>')
     import r8_1_saber
-    afirm_md = r8_1_saber.con_lo_que_se_sabe(afirm_md, c.reset_index() if "id" not in c.columns else c)
+    import r9_1_veredictos
+    cc = c.reset_index() if "id" not in c.columns else c
+    afirm_md = r9_1_veredictos.aplicar_md(r8_1_saber.con_lo_que_se_sabe(afirm_md, cc), cc)
     afirm_md = afirm_md.replace("- **Lo que se sabe:**", "- **Establecido con datos públicos:**")
     fichas = re.sub(r"(?m)^## ([A-Z][\w-]*) · ", lambda m: f"### {m.group(1)} · ", afirm_md)
     fichas = re.sub(r"(?m)^# ", "## ", fichas)
     fichas_html = md_a_html(fichas, ctx)
     fichas_html = re.sub(r'<h3 id="[^"]*">([A-Z][\w-]*) · ', lambda m: f'<h3 id="{slug("f-" + m.group(1))}">{m.group(1)} · ', fichas_html)
-    criterio = ("Cuando la contabilidad respalda una parte de la afirmación pero su núcleo es contrafactual o relativo a preferencias y no está "
-                "identificado, el veredicto es «no se puede saber», con independencia de su dirección. El veredicto se refiere a la afirmación, nunca a quien la formula.")
+    criterio = ("Cada afirmación se separa en su parte medible y su núcleo (contrafactual, causal o sobre preferencias). El núcleo se juzga con las cotas "
+                "que impone lo medido, la literatura identificada verificada (con país y periodo) y los indicios propios con su fragilidad, con la misma "
+                "regla en las dos direcciones: «se sostiene en parte», «exagerada», «depende de supuestos» o «sin respaldo»; «no se puede saber» queda para "
+                "cuando no hay nada medible ni evidencia aplicable (ronda 9, D27; el veredicto anterior sigue visible). El veredicto se refiere a la "
+                "afirmación, nunca a quien la formula.")
     cuerpo = f"""
 {cabecera(inline(pagina_afirmaciones.titulo, None), "", '<p class="meta">Capa C4 · Veredictos con el mismo estándar en las dos direcciones · Bloque 8, A2.6 y A4.9</p>')}
 <div class="marco ancho">

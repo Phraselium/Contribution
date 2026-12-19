@@ -47,7 +47,11 @@ def signo(lo: float, hi: float) -> int:
 
 
 def veredicto_base(v: str) -> str:
-    """«no se puede saber (corregido a posteriori, ronda 6)» → «no se puede saber»."""
+    """«no se puede saber (corregido a posteriori, ronda 6)» → «no se puede saber». Desde la ronda 9 (D27) la tabla de A4.9 muestra el veredicto
+    nuevo con «antes: …»; el balance de la ronda 7 se reconstruye con el anterior, para que ninguna cifra R7_* cambie."""
+    m = re.search(r"antes: ([^,;)]+)", v)
+    if m:
+        v = m.group(1)
     v = re.sub(r"\s*\(.*\)\s*$", "", v.strip())
     if v not in VEREDICTOS:
         raise ValueError(f"veredicto desconocido: {v}")

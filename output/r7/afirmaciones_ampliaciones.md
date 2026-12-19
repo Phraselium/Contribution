@@ -49,7 +49,7 @@ Las nueve afirmaciones de A2.6 y las ocho de delincuencia de A4.9, con el mismo 
 
 ## D-3 · «La llegada de inmigrantes ha disparado la delincuencia»
 - Sentido: desfavorable.
-- **Veredicto: no se puede saber (corregido a posteriori, ronda 6).** Sin diseño propio. Es una afirmación sobre el nivel: la tasa total de condenados sube de 5,8 (2013) a 7,4 (2025) por 1.000 adultos, con el salto de la reforma penal de 2015; el cociente a igual edad y sexo es estable en 2013-2019 y más bajo desde 2020. Ninguna serie dice qué habría pasado sin inmigración.
+- **Veredicto: exagerada (corregido a posteriori, ronda 9; antes: no se puede saber, ronda 6).** Sin diseño propio. Es una afirmación sobre el nivel: la tasa total de condenados sube de 5,8 (2013) a 7,4 (2025) por 1.000 adultos, con el salto de la reforma penal de 2015; el cociente a igual edad y sexo es estable en 2013-2019 y más bajo desde 2020. Con las tasas de cada nacionalidad fijas, el mayor peso de los extranjeros en la población adulta corresponde a 0,35 de los 1,64 puntos de subida, y en 2019-2025 la tasa total no varía (C2, ronda 8). Ninguna serie dice qué habría pasado sin inmigración. Ronda 9: «disparado» choca con la serie reciente (ficha D-3).
 
 ## D-4 · «Los inmigrantes delinquen menos que los nativos»
 - Sentido: favorable.
@@ -65,7 +65,7 @@ Las nueve afirmaciones de A2.6 y las ocho de delincuencia de A4.9, con el mismo 
 
 ## D-7 · «Dar estatus legal a los inmigrantes reduce su delincuencia»
 - Sentido: favorable.
-- **Veredicto: no se puede saber (corregido a posteriori, ronda 6).** M1 no lo estima; la evidencia con diseño es de Italia y su validez para España es media. Mismo estándar que las demás afirmaciones sin estimación propia.
+- **Veredicto: se sostiene en parte (corregido a posteriori, ronda 9; antes: no se puede saber, ronda 6).** M1 no lo estima; la evidencia con diseño es de Italia (la legalización reduce los delitos de los afectados; Pinotti, 2017) y su validez para España es media; en España no hay datos públicos por situación administrativa. Mismo estándar que las demás afirmaciones sin estimación propia. Ronda 9: la evidencia identificada sobre esa misma pregunta, fuera de España, apunta en esa dirección (ficha D-7).
 
 ## D-8 · «Los menores extranjeros tienen tasas de condena mucho mayores»
 - Sentido: desfavorable.

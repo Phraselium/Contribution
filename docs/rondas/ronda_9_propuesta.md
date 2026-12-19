@@ -1,4 +1,4 @@
-# Ronda 9 (a posteriori, 19-12-2026; D27, pendiente del autor): veredictos «no se puede saber» → escala graduada
+# Ronda 9 (a posteriori, 19-12-2026; D27, aprobada por el autor el 19-12-2026 en la tarjeta «Sí, aplícala»): veredictos «no se puede saber» → escala graduada
 
 *Antes «ronda 8 (propuesta)»; renombrada para no chocar con la ronda 8 subida (d0ff82b, D26: lo que se sabe antes de lo que no, sin cambiar veredictos). Esta propuesta sí cambia veredictos y no se aplica hasta que el autor lo decida.*
 

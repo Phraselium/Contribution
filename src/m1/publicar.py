@@ -27,7 +27,8 @@ NUM = {1: "una", 2: "dos", 3: "tres", 4: "cuatro", 5: "cinco", 6: "seis", 7: "si
 
 
 NUM.update({13: "trece", 15: "quince", 17: "diecisiete", 29: "veintinueve"})
-ORDEN_VER = ["no se puede saber", "engañosa", "se sostiene con matices", "se sostiene", "incorrecta"]
+ORDEN_VER = ["se sostiene", "se sostiene con matices", "se sostiene en parte", "exagerada", "depende de supuestos", "sin respaldo", "engañosa",
+             "incorrecta", "no se puede saber"]   # escala de la ronda 9 (D27)
 
 
 def bloques(texto: str) -> str:
@@ -35,9 +36,16 @@ def bloques(texto: str) -> str:
     para las 29 afirmaciones del documento (sección 7, A2.6 y A4.9), leído de output/r7/afirmaciones_29.csv (src/m1/r7_1_mensaje.py)."""
     import pandas as pd
     a = pd.read_csv(OUT / "f6" / "afirmaciones.csv")
+    r9 = OUT / "r9" / "afirmaciones_29.csv"   # ronda 9 (D27): veredictos con la escala graduada; el anterior sigue visible
+    t = pd.read_csv(r9 if r9.exists() else OUT / "r7" / "afirmaciones_29.csv")
+    nuevo = t.set_index("id").veredicto
+    ant = t.set_index("id").veredicto_anterior if "veredicto_anterior" in t.columns else nuevo
+
+    def celda(r):
+        v = nuevo.get(r.id, r.veredicto)
+        return f"{v} ({r.confianza})" if v == ant.get(r.id, v) else f"{v} (corregido a posteriori, ronda 9; antes: {ant[r.id]}, {r.confianza})"
     filas = ["| id | Afirmación | Sentido | Veredicto |", "|---|---|---|---|"]
-    filas += [f"| {r.id} | «{r.afirmacion}» | {r.sentido} | {r.veredicto} ({r.confianza}) |" for r in a.itertuples()]
-    t = pd.read_csv(OUT / "r7" / "afirmaciones_29.csv")
+    filas += [f"| {r.id} | «{r.afirmacion}» | {r.sentido} | {celda(r)} |" for r in a.itertuples()]
     n_or = t.origen.value_counts()
     partes = []
     for s in ("desfavorable", "favorable", "sin dirección"):
@@ -69,7 +77,9 @@ def afirmaciones_md() -> str:
     texto = (OUT / "f6" / "afirmaciones.md").read_text(encoding="utf-8")
     texto = texto + (r7.read_text(encoding="utf-8") if r7.exists() else "")
     import r8_1_saber   # ronda 8 (D26): «Lo que se sabe» antes de cada veredicto «no se puede saber»
-    return r8_1_saber.con_lo_que_se_sabe(texto, cmod.consolidar())
+    import r9_1_veredictos   # ronda 9 (D27): veredicto de la escala graduada antes del anterior, que sigue visible
+    c = cmod.consolidar()
+    return r9_1_veredictos.aplicar_md(r8_1_saber.con_lo_que_se_sabe(texto, c), c)
 
 
 def main() -> int:

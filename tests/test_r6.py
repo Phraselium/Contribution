@@ -73,9 +73,10 @@ def test_documento_veredictos_de_delincuencia_con_el_mismo_estandar():
     d = DOC.read_text(encoding="utf-8")
     fila = {k: next(ln for ln in d.splitlines() if ln.startswith(f"| «{k}")) for k in
             ("La llegada de inmigrantes ha disparado", "Dar estatus legal", "España tiene una proporción")}
-    assert "| no se puede saber" in fila["La llegada de inmigrantes ha disparado"]
+    # ronda 9 (D27, aprobada por el autor): escala graduada con el veredicto anterior visible, en las dos direcciones
+    assert "| exagerada (corregido a posteriori, ronda 9; antes: no se puede saber" in fila["La llegada de inmigrantes ha disparado"]
     assert "no la apoya" not in fila["La llegada de inmigrantes ha disparado"]
-    assert "| no se puede saber" in fila["Dar estatus legal"]
+    assert "| se sostiene en parte (corregido a posteriori, ronda 9; antes: no se puede saber" in fila["Dar estatus legal"]
     assert "| engañosa" in fila["España tiene una proporción"]
 
 
