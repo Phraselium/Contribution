@@ -360,6 +360,51 @@ def hojas_a4(wb) -> None:
     anchos(ws, [26, 50, 12, 12, 12, 8, 50, 40, 50, 40, 40, 40])
 
 
+def hojas_r8(wb, filas: dict) -> None:
+    """Ronda 8 (D26): lo que se sabe de cada pregunta abierta (texto, sin cifras tecleadas: marcadores sustituidos desde «Cifras») y la
+    descomposición contable de la tasa de condenados con los datos en azul, las fórmulas en negro y la comprobación en verde."""
+    cifras = pd.read_csv(OUT / "cifras_clave.csv")
+    t = pd.read_csv(OUT / "r8" / "lo_que_se_sabe.csv", keep_default_na=False)
+    ws = wb.create_sheet("R8_Lo_que_se_sabe")
+    cols = ["pregunta", "clase", "afirmaciones", "hechos", "cotas", "signo", "literatura", "no_afirmable", "dato", "custodio", "acceso"]
+    cabecera(ws, 1, ["Pregunta", "Clase", "Afirmaciones", "Hechos (C1/C4)", "Cotas y orden de magnitud", "Signo de lo estimado",
+                     "Evidencia de otros estudios", "Lo que no se puede afirmar", "Dato que lo resolvería", "Custodio", "Acceso"])
+    for i, (_, r) in enumerate(t.iterrows(), 2):
+        for j, k in enumerate(cols, 1):
+            cel = ws.cell(i, j, render(str(r[k]), cifras))
+            cel.alignment = Alignment(wrap_text=True, vertical="top")
+    ws.cell(len(t) + 3, 1, "Texto con las cifras de la pestaña «Cifras» (ids R8_* y anteriores); src/m1/r8_1_saber.py. Ninguna clase cambia.")
+    anchos(ws, [34, 22, 14, 60, 60, 50, 60, 40, 50, 24, 30])
+    d = pd.read_csv(OUT / "a4" / "delincuencia_tasas_adultos.csv")
+    ws = wb.create_sheet("R8_Delincuencia")
+    cabecera(ws, 1, ["Año", "Condenados españoles", "Residentes españoles de 18 y más", "Condenados extranjeros", "Residentes extranjeros de 18 y más",
+                     "Tasa españoles (por 1.000)", "Tasa extranjeros (por 1.000)", "Peso de los extranjeros", "Tasa total (por 1.000)"])
+    fuente = "output/a4/delincuencia_tasas_adultos.csv (INE, Estadística de Condenados, y ECP)"
+    anios = (2013, 2019, 2025)
+    for i, a in enumerate(anios, 2):
+        x = d[d.anio == a].set_index("nac")
+        ws.cell(i, 1, a)
+        for j, (nac, col) in enumerate((("española", "condenados"), ("española", "poblacion_18"), ("extranjera", "condenados"),
+                                         ("extranjera", "poblacion_18")), 2):
+            dato(ws, i, j, float(x.loc[nac, col]), fuente)
+        for j, f in enumerate((f"=B{i}/C{i}*1000", f"=D{i}/E{i}*1000", f"=E{i}/(C{i}+E{i})", f"=(B{i}+D{i})/(C{i}+E{i})*1000"), 6):
+            ws.cell(i, j, f).font = NEGRO
+    cabecera(ws, 6, ["Periodo", "Variación de la tasa total", "Composición (peso de los extranjeros)", "Tasa de los españoles",
+                     "Tasa de los extranjeros", "Suma de las tres", "Composición en cifras_clave", "Variación en cifras_clave"])
+    for i, (r0, r1, per) in enumerate(((2, 4, "2013_2025"), (3, 4, "2019_2025")), 7):
+        ws.cell(i, 1, per.replace("_", "-"))
+        ws.cell(i, 2, f"=I{r1}-I{r0}").font = NEGRO
+        ws.cell(i, 3, f"=(H{r1}-H{r0})*((G{r0}+G{r1})/2-(F{r0}+F{r1})/2)").font = NEGRO
+        ws.cell(i, 4, f"=(F{r1}-F{r0})*((1-H{r0})+(1-H{r1}))/2").font = NEGRO
+        ws.cell(i, 5, f"=(G{r1}-G{r0})*(H{r0}+H{r1})/2").font = NEGRO
+        ws.cell(i, 6, f"=C{i}+D{i}+E{i}").font = NEGRO
+        ref_cifra(ws, i, 7, f"R8_DEL_COMPOSICION_{per}", filas)
+        ref_cifra(ws, i, 8, f"R8_DEL_DTOTAL_{per}", filas)
+    ws.cell(10, 1, "Descomposición de Shapley con dos grupos (españoles y extranjeros, por nacionalidad): contabilidad con las tasas de cada "
+                   "grupo fijas, no un efecto (ronda 8, D26).")
+    anchos(ws, [12, 18, 22, 18, 22, 18, 18, 18, 18])
+
+
 def main() -> int:
     wb = Workbook()
     # Leyenda
@@ -427,6 +472,8 @@ def main() -> int:
     cc = pd.read_csv(OUT / "cifras_clave.csv")
     if cc["id"].str.startswith("R6_M2_").any():   # ronda 7 (A-F5)
         hojas_r6(wb, {k: i for i, k in enumerate(cc["id"], 2)})
+    if (OUT / "r8" / "lo_que_se_sabe.csv").exists() and cc["id"].str.startswith("R8_DEL_").any():   # ronda 8 (D26)
+        hojas_r8(wb, {k: i for i, k in enumerate(cc["id"], 2)})
     # Cifras clave
     c = pd.read_csv(OUT / "cifras_clave.csv")
     ws4 = wb.create_sheet("Cifras")

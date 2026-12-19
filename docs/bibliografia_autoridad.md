@@ -4,8 +4,8 @@ Este fichero ordena las referencias de docs/literatura/ y añade **12 publicacio
 académica. No sustituye a las fichas: el estado de cada referencia (VERIFICADA o NO VERIFICADA) lo da solo el verificador
 (`src/m1/verificar_referencias.py`). **Actualización del 05-12-2026:** las nuevas están ya como fichas en docs/literatura/fiscal.md
 (5) y docs/literatura/trabajo.md (8), y se ha ejecutado `python src/m1/verificar_referencias.py --red`; el estado que da el
-verificador figura al final de cada entrada («Estado del verificador»). Son 13, no 12 como se decía antes (6 de organismos, 4 de
-revistas y 3 de servicios de estudios): la cuenta anterior estaba mal. De todas se ha leído al menos el resumen; la URL leída va
+verificador figura al final de cada entrada («Estado del verificador»). Son 13 (6 de organismos, 4 de
+revistas y 3 de servicios de estudios); la cuenta de 12 que figuraba antes era errónea (corregido el 05-12-2026). De todas se ha leído al menos el resumen; la URL leída va
 en cada ficha. Ninguna cambia una cifra ni una clasificación.
 
 ## Cómo se ordena

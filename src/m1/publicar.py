@@ -55,15 +55,21 @@ def bloques(texto: str) -> str:
     tabla = ["| Sentido | " + " | ".join(tb.columns) + " | Total |", "|---|" + "---|" * (len(tb.columns) + 1)]
     tabla += [f"| {i} | " + " | ".join(str(int(v)) for v in f) + f" | {int(f.sum())} |" for i, f in tb.iterrows()]
     tabla += ["| Total | " + " | ".join(str(int(v)) for v in tb.sum()) + f" | {int(tb.values.sum())} |"]
-    return (texto.replace("{{TABLA_AFIRMACIONES}}", "\n".join(filas)).replace("{{TEXTO_BALANCE}}", bal)
-            .replace("{{TABLA_BALANCE}}", "\n".join(tabla)))
+    texto = (texto.replace("{{TABLA_AFIRMACIONES}}", "\n".join(filas)).replace("{{TEXTO_BALANCE}}", bal)
+             .replace("{{TABLA_BALANCE}}", "\n".join(tabla)))
+    if "{{TABLA_LO_QUE_SE_SABE}}" in texto:   # ronda 8 (D26): lo establecido de cada pregunta NO ESTIMABLE (output/r8, src/m1/r8_1_saber.py)
+        import r8_1_saber
+        texto = texto.replace("{{TABLA_LO_QUE_SE_SABE}}", r8_1_saber.tabla_markdown())
+    return texto
 
 
 def afirmaciones_md() -> str:
     """afirmaciones.md publicado: las fichas de la fase 6 y, desde la ronda 7 (B-M7), las de A2.6 y A4.9 con el balance único."""
     r7 = OUT / "r7" / "afirmaciones_ampliaciones.md"
     texto = (OUT / "f6" / "afirmaciones.md").read_text(encoding="utf-8")
-    return texto + (r7.read_text(encoding="utf-8") if r7.exists() else "")
+    texto = texto + (r7.read_text(encoding="utf-8") if r7.exists() else "")
+    import r8_1_saber   # ronda 8 (D26): «Lo que se sabe» antes de cada veredicto «no se puede saber»
+    return r8_1_saber.con_lo_que_se_sabe(texto, cmod.consolidar())
 
 
 def main() -> int:

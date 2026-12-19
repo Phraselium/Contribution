@@ -71,7 +71,8 @@ a:hover{text-decoration-color:currentColor}
 .ex-num{display:block;font-size:13px;font-weight:600;color:var(--azul);margin-bottom:6px;letter-spacing:.01em}
 .ex-tit{display:block;font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.32;color:var(--tinta);max-width:880px}
 .ex-sub{display:block;font-size:14px;color:var(--tinta2);margin-top:8px}
-.lienzo{overflow-x:auto;padding:4px 0}.lienzo svg{width:100%;height:auto;display:block}.mapa .lienzo svg{max-width:640px}
+.pa{border-top:1px solid var(--regla);padding:22px 0 6px}.pa h3{font-size:19px;margin:0 0 4px}.pa dl{margin:12px 0 0}.pa-f{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;padding:8px 0;border-top:1px dotted var(--regla)}.pa-f dt{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--tinta2)}.pa-f dd{margin:0}.pa-lim dt{color:var(--marino)}.agenda table{font-size:14.5px}
+.lienzo{overflow-x:auto;padding:4px 0}.desliza{display:none}.lienzo svg{width:100%;height:auto;display:block}.mapa .lienzo svg{max-width:640px}
 .ex-nota{font-size:13px;line-height:1.55;color:var(--tinta3);border-top:1px solid var(--regla);padding-top:10px;margin:10px 0 0}
 .ex-nota a{color:var(--tinta2)}
 .cap-cab{padding:36px 0 44px;border-bottom:1px solid var(--regla)}
@@ -153,6 +154,7 @@ hr{border:0;border-top:1px solid var(--regla);margin:32px 0}
  .pie-g,.docum{grid-template-columns:1fr;gap:0}.pie-g{gap:28px}
  .capitulos a{grid-template-columns:44px minmax(0,1fr)}.c-nom,.c-sin,.c-meta{grid-column:2}.c-nom{padding-top:0}
  .glosario{grid-template-columns:1fr}
+ .pa-f{grid-template-columns:1fr;gap:2px}
 }
 @media (max-width:640px){
  body{font-size:16px}.marco{padding:0 18px}
@@ -166,6 +168,9 @@ hr{border:0;border-top:1px solid var(--regla);margin:32px 0}
  .implicaciones{padding:22px 20px}
  .filtros label{flex:1 1 100%}.filtros select{min-width:0;width:100%}.filtros output{margin-left:0}
  #t-afirmaciones td.af{min-width:260px}
+ .desliza{display:block;margin:4px 0 0;font-size:12.5px;color:var(--tinta3)}
+ .nav{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:28px}
+ .agenda table,.agenda tbody,.agenda tr,.agenda th,.agenda td{display:block;width:auto}.agenda thead{display:none}.agenda tr{border-top:1px solid var(--regla);padding:10px 0}.agenda th,.agenda td{border:0;padding:2px 0}.agenda td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--tinta2)}
 }
 @media print{.cabecera,.caps,.indice,.pie,.progreso,.filtros,.prevnext,.saltar,.migas{display:none!important}
  body{font-size:11pt}.cap-g,.sec-g{display:block}.lienzo{overflow:visible}.lienzo svg{min-width:0!important}a{color:inherit;text-decoration:none}

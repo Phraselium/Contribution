@@ -132,11 +132,17 @@ def ticks(lo: float, hi: float, n: int = 5) -> list[float]:
     return out
 
 
+_N_SVG = [0]
+
+
 def svg_abre(w: int, h: int, titulo: str, desc: str, minw: int = 560, fijo: bool = False) -> str:
+    """Abre un SVG accesible con identificadores únicos de título y descripción (ronda 8, C-4)."""
     minw = minw if fijo else max(minw, int(w * 0.78))
-    return (f'<svg viewBox="0 0 {w} {h}" role="img" aria-labelledby="t d" style="min-width:{minw}px" '
+    _N_SVG[0] += 1
+    n = _N_SVG[0]
+    return (f'<svg viewBox="0 0 {w} {h}" role="img" aria-labelledby="g{n}t g{n}d" style="min-width:{minw}px" '
             f'xmlns="http://www.w3.org/2000/svg" font-family="Inter, system-ui, sans-serif">'
-            f"<title>{esc(titulo)}</title><desc>{esc(desc)}</desc>")
+            f'<title id="g{n}t">{esc(titulo)}</title><desc id="g{n}d">{esc(desc)}</desc>')
 
 
 def txt(x, y, s, size=13, fill=TINTA2, anchor="start", weight=400, extra="") -> str:
@@ -166,7 +172,7 @@ def eje_x(esc_x, valores, y0, y1, fmt=lambda v: num(v), unidad="") -> str:
     return "".join(out)
 
 
-def g_rangos(filas, series, lo, hi, unidad, titulo, desc, etiqueta_rango=True, ancho=760, marca_punto=True, margen_der=150):
+def g_rangos(filas, series, lo, hi, unidad, titulo, desc, etiqueta_rango=True, ancho=760, marca_punto=True, margen_der=150, ref=None):
     """Rango (barra) y punto por fila y serie. filas: [(etiqueta, {serie: (v, inf, sup, nota)})]."""
     alto_serie, hueco = 20, 18
     top = 46
@@ -177,7 +183,11 @@ def g_rangos(filas, series, lo, hi, unidad, titulo, desc, etiqueta_rango=True, a
     fmt = lambda v: num(v, dec)  # noqa: E731
     out = [svg_abre(ancho, h, titulo, desc), leyenda([(s, col) for s, col in series], izq, 22)]
     y = top
-    out.append(eje_x(x, ticks(lo, hi, 6), top - 6, h - 46, unidad=unidad))
+    tk = ticks(lo, hi, 6)
+    dec_t = 1 if any(abs(t - round(t)) > 1e-9 for t in tk) else 0
+    out.append(eje_x(x, tk, top - 6, h - 46, fmt=lambda v: num(v, dec_t), unidad=unidad))
+    if ref is not None:
+        out.append(f'<line x1="{x(ref):.1f}" x2="{x(ref):.1f}" y1="{top - 6}" y2="{h - 46}" stroke="{TINTA}" stroke-width="1.4" stroke-dasharray="4 3"/>')
     for etiqueta, vals in filas:
         partes = etiqueta.split("|")
         out.append(txt(izq - 12, y + 14, partes[0], 13, TINTA, "end", 600))
@@ -338,7 +348,7 @@ def graf_vivienda(c):
     return "".join(out), ids
 
 
-def g_lineas(series, titulo, desc, unidad, ymin=0, ymax=None, ancho=760, alto=320, fmt_y=lambda v: num(v, 1), fin_label=True):
+def g_lineas(series, titulo, desc, unidad, ymin=0, ymax=None, ancho=760, alto=320, fmt_y=lambda v: num(v, 1), fin_label=True, x_fmt=None):
     """series: [(etiqueta, [(x, y)], color, ancho_linea)]. Etiquetas directas al final de cada línea."""
     xs = [p[0] for s in series for p in s[1]]
     ys = [p[1] for s in series for p in s[1]]
@@ -353,13 +363,13 @@ def g_lineas(series, titulo, desc, unidad, ymin=0, ymax=None, ancho=760, alto=32
     años = sorted(set(xs))
     paso = max(1, len(años) // 7)
     for a in años[::paso]:
-        out.append(txt(X(a), base + 20, str(int(a)), 13, TINTA2, "middle"))
+        out.append(txt(X(a), base + 20, x_fmt(a) if x_fmt else str(int(a)), 13, TINTA2, "middle"))
     usados = []
     for et, pts, col, lw in series:
         d = " ".join(f"{'M' if i == 0 else 'L'}{X(px):.1f},{Y(py):.1f}" for i, (px, py) in enumerate(pts))
         out.append(f'<path d="{d}" fill="none" stroke="{col}" stroke-width="{lw}" stroke-linejoin="round"/>')
         for px, py in pts:
-            out.append(f'<circle cx="{X(px):.1f}" cy="{Y(py):.1f}" r="7" fill="transparent"><title>{esc(et)}, {int(px)}: {fmt_y(py)}</title></circle>')
+            out.append(f'<circle cx="{X(px):.1f}" cy="{Y(py):.1f}" r="7" fill="transparent"><title>{esc(et)}, {x_fmt(px) if x_fmt else int(px)}: {fmt_y(py)}</title></circle>')
         lx, ly = pts[-1]
         yy = Y(ly) + 4
         while any(abs(yy - u) < 16 for u in usados):
@@ -432,14 +442,14 @@ def graf_salarios_dfl(c):
 
 def graf_balance(c):
     t = pd.read_csv(OUT / "r7" / "afirmaciones_29.csv")
-    orden = ["no se puede saber", "engañosa", "se sostiene con matices", "se sostiene", "incorrecta"]
-    colores = {"no se puede saber": GRIS, "engañosa": CIAN, "se sostiene con matices": CLARO, "se sostiene": AZUL, "incorrecta": MARINO}
-    ancho, izq, der = 760, 190, 720
+    orden = ["se sostiene", "se sostiene con matices", "no se puede saber", "engañosa", "incorrecta"]  # escala ordinal (C-15)
+    colores = {"se sostiene": MARINO, "se sostiene con matices": AZUL, "no se puede saber": GRIS, "engañosa": CLARO, "incorrecta": CLARISIMO}
+    ancho, izq, der = 780, 262, 760
     X = Escala(0, 15, izq, der)
     out = [svg_abre(ancho, 200, "Veredictos de las 29 afirmaciones por dirección", "Número de afirmaciones por veredicto", 560),
            leyenda([(v, colores[v]) for v in orden if v in set(t.veredicto)], 20, 20)]
     y = 46
-    for s, et in (("desfavorable", "Desfavorables"), ("favorable", "Favorables"), ("sin dirección", "Sin dirección")):
+    for s, et in (("desfavorable", "Desfavorables a la inmigración"), ("favorable", "Favorables a la inmigración"), ("sin dirección", "Sin dirección")):
         x = t[t.sentido == s].veredicto.value_counts()
         out.append(txt(izq - 10, y + 20, f"{et} ({int(x.sum())})", 13, TINTA, "end", 600))
         x0 = izq
@@ -455,6 +465,142 @@ def graf_balance(c):
     out.append(txt(izq, y + 12, "Número de afirmaciones (sección 7, A2.6 y A4.9)", 12.5, TINTA2))
     out.append("</svg>")
     return "".join(out), ["R7_BM7_N_TOTAL", "R7_BM7_DESFAV_N", "R7_BM7_FAV_N"]
+
+
+def graf_lecturas_control(c):
+    """Ronda 8 (E-C13): las tres lecturas del control de cuotas, con la mediana y el rango de las 32 especificaciones de cada una."""
+    hip = [("P1-H1|tasa de empleo", "P1_H1"), ("P1-H2|tasa de paro", "P1_H2"), ("P1-E3a|empleo, estudios bajos", "P1_E3a")]
+    lect = [("Corregida (principal)", "BHJ", AZUL), ("Cuota de 1998", "CUOTA_1998", GRIS), ("Lectura original, con el error", "ORIGINAL", CLARO)]
+    filas, ids = [], []
+    for et, h in hip:
+        d = {}
+        for n, k, _ in lect:
+            i = f"F5V_CURVA_{h}_{k}"
+            v, a, b = v_id(c, i)
+            d[n] = (v, a, b, "")
+            ids.append(i)
+        filas.append((et, d))
+    return g_rangos(filas, [(n, col) for n, _, col in lect], -1.2, 0.8, "pp por pp de aumento de la población nacida fuera",
+                    "Tres lecturas del control de cuotas", "Punto: mediana de 32 especificaciones; barra: mínimo y máximo.", etiqueta_rango=False), ids
+
+
+def graf_salud_forest(c):
+    """Ronda 8 (C-9, E-C8): razón de uso por persona (nacidos fuera / nacidos en España), 15 y más años, por servicio, encuesta y nivel."""
+    serv = [("Consultas", "CONSULTAS"), ("Urgencias", "URG"), ("Medicamentos", "FAR"), ("Días de hospital", "HOSP")]
+    niveles = [("Bruto", "BRUTO", GRIS), ("Edad y sexo", "EDADSEXO", AZUL), ("Completo", "COMPLETO", MARINO)]
+    filas, ids = [], []
+    for et, s in serv:
+        for enc, lab in (("EESE", "EESE 2020"), ("ENSE", "ENSE 2017")):
+            d = {}
+            for n, k, _ in niveles:
+                i = f"A3_B6_{enc}_RAZON_{s}_15MAS_{k}"
+                if i in c.index:
+                    v, a, b = v_id(c, i)
+                    d[n] = (v, a, b, "")
+                    ids.append(i)
+            filas.append((f"{et}|{lab}", d))
+    svg = g_rangos(filas, [(n, col) for n, _, col in niveles], 0.3, 2.1, "razón de uso por persona (nacidos en España = 1)",
+                   "Uso sanitario relativo por servicio, encuesta y nivel de ajuste",
+                   "Punto: razón de uso por persona de los nacidos fuera frente a los nacidos en España; barra: intervalo del 95 %. "
+                   "La línea vertical en 1 marca el uso de los nativos.", etiqueta_rango=False, ref=1.0)
+    return svg, ids
+
+
+def graf_delincuencia_desc(c):
+    """Ronda 8 (D26): descomposición contable de la variación de la tasa total de condenados (R8_DEL_*)."""
+    comp = [("Peso de los extranjeros", "COMPOSICION", AZUL), ("Tasa de los españoles", "TASA_ESP", GRIS), ("Tasa de los extranjeros", "TASA_EXT", CLARO)]
+    ancho, izq, der = 760, 200, 700
+    X = Escala(-0.6, 1.8, izq, der)
+    out = [svg_abre(ancho, 260, "Descomposición de la variación de la tasa total de condenados",
+                    "Puntos por 1.000 adultos: composición por nacionalidad y tasas de cada grupo, 2013-2025 y 2019-2025", 520),
+           leyenda([(n, col) for n, _, col in comp], izq, 20)]
+    for t in ticks(-0.6, 1.8, 6):
+        out.append(f'<line x1="{X(t):.1f}" x2="{X(t):.1f}" y1="40" y2="210" stroke="{TINTA if abs(t) < 1e-9 else REJILLA}"/>')
+        out.append(txt(X(t), 228, num(t, 1), 13, TINTA2, "middle"))
+    ids, y = [], 52
+    for per, et in (("2013_2025", "2013-2025"), ("2019_2025", "2019-2025")):
+        tot = float(c.loc[f"R8_DEL_DTOTAL_{per}", "valor"])
+        out.append(txt(izq - 12, y + 16, et, 13, TINTA, "end", 600))
+        out.append(txt(izq - 12, y + 32, f"variación total {num(tot, 2)}", 13, TINTA2, "end"))
+        for n, k, col in comp:
+            i = f"R8_DEL_{k}_{per}"
+            v = float(c.loc[i, "valor"])
+            x0, x1 = sorted((X(0), X(v)))
+            out.append(f'<rect x="{x0:.1f}" y="{y:.1f}" width="{max(x1 - x0, 1.5):.1f}" height="18" rx="2" fill="{col}">'
+                       f"<title>{esc(et)} · {esc(n)}: {num(v, 2)} puntos</title></rect>")
+            out.append(txt((x1 + 6) if v >= 0 else (x0 - 6), y + 14, num(v, 2), 13, TINTA, "start" if v >= 0 else "end", 600))
+            ids.append(i)
+            y += 22
+        y += 16
+    out.append(txt(izq, 252, "Puntos de la tasa total por 1.000 residentes de 18 y más; contabilidad, no un efecto", 12.5, TINTA2))
+    out.append("</svg>")
+    return "".join(out), ids + ["R8_DEL_DTOTAL_2013_2025", "R8_DEL_DTOTAL_2019_2025"]
+
+
+def graf_perfil_edad(c):
+    """Ronda 8 (C-6): perfil de la contribución neta por edad, la figura canónica de la contabilidad generacional."""
+    p = pd.read_csv(OUT / "f4" / "perfil_edad_2024.csv")
+    cols = {"España": ("Nacidos en España", MARINO, 2.5), "Resto UE": ("Resto de la UE", CIAN, 2), "Resto del mundo": ("Resto del mundo", AZUL, 2.5)}
+    series = []
+    for g, (n, col, lw) in cols.items():
+        x = p[(p.grupo == g) & (p.n_muestral >= 50)].dropna(subset=["neta"]).sort_values("e")
+        series.append((n, list(zip(x.e, x.neta / 1000)), col, lw))
+    return (g_lineas(series, "Contribución neta por persona según la edad, escenario principal",
+                     "Miles de euros por persona y año, 2024, por grupo de edad de cinco años y lugar de nacimiento", "Miles de € por persona y año, 2024 (edad en el eje horizontal)",
+                     -25, 15, fmt_y=lambda v: num(v, 0), x_fmt=lambda v: f"{int(v)}-{int(v) + 4}" if v < 85 else "85+"),
+            ["F4_NETA_PC_RANGO_SUPUESTOS_España_2024", "F4_NETA_PC_RANGO_SUPUESTOS_Resto_UE_2024", "F4_NETA_PC_RANGO_SUPUESTOS_Resto_del_mundo_2024"])
+
+
+def graf_poblacion_serie(c):
+    """Ronda 8 (C-10): serie de la proporción de población nacida fuera (padrón 1998-2022; ECP 2002-2026)."""
+    p = pd.read_csv(OUT / "f3" / "poblacion_padron_nacional.csv")
+    q = p[p.origen_def == "nacimiento"]
+    tot = q.groupby("anio").valor.sum()
+    fue = q[q.grupo != "España"].groupby("anio").valor.sum()
+    e = pd.read_csv(OUT / "f3" / "poblacion_ecp_nacional.csv")
+    series = [("ECP", list(zip(e.anio, 100 * e.Extranjero / e.Total)), AZUL, 2.5),
+              ("Padrón", list(zip(tot.index, 100 * fue / tot)), GRIS, 2)]
+    return (g_lineas(series, "Población nacida fuera de España, % de los residentes",
+                     "Padrón continuo (1998-2022) y Estadística Continua de Población (2002-2026), INE", "% de la población residente nacida en el extranjero",
+                     0, 25, fmt_y=lambda v: num(v, 1)),
+            ["F3_POB_FUERA_PADRON_1998", "F3_POB_FUERA_PADRON_2022", "F3_POB_FUERA_ECP_2026"])
+
+
+def graf_europa(c):
+    """Ronda 8 (C-18): mancuernas por país, tasa de empleo 20-64 de nacidos en el país y nacidos fuera, último año (Eurostat)."""
+    e = pd.read_csv(OUT / "f3" / "empleo_europa.csv")
+    a = int(e.anio.max())
+    w = e[(e.anio == a) & e.c_birth.isin(["NAT", "FOR"])].pivot_table(index="geo", columns="c_birth", values="valor").dropna()
+    ue = ["AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "EL", "ES", "FI", "FR", "HR", "HU", "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL",
+          "PT", "RO", "SE", "SI", "SK"]
+    w = w[w.index.isin(ue)]
+    w["dif"] = w.FOR - w.NAT
+    w = w.sort_values("dif")
+    nombres = {"AT": "Austria", "BE": "Bélgica", "BG": "Bulgaria", "CY": "Chipre", "CZ": "Chequia", "DE": "Alemania", "DK": "Dinamarca",
+               "EE": "Estonia", "EL": "Grecia", "ES": "España", "FI": "Finlandia", "FR": "Francia", "HR": "Croacia", "HU": "Hungría",
+               "IE": "Irlanda", "IT": "Italia", "LT": "Lituania", "LU": "Luxemburgo", "LV": "Letonia", "MT": "Malta", "NL": "Países Bajos",
+               "PL": "Polonia", "PT": "Portugal", "RO": "Rumanía", "SE": "Suecia", "SI": "Eslovenia", "SK": "Eslovaquia"}
+    ancho, izq, der, top = 760, 150, 690, 40
+    h = top + 22 * len(w) + 40
+    X = Escala(50, 95, izq, der)
+    out = [svg_abre(ancho, h, f"Tasa de empleo de 20 a 64 años por lugar de nacimiento, países de la UE, {a}",
+                    "Mancuernas: nacidos en el país (gris) y nacidos fuera (azul); ordenados por la diferencia", 480),
+           leyenda([("Nacidos en el país", GRIS), ("Nacidos fuera", AZUL)], izq, 20)]
+    for t in ticks(50, 95, 9):
+        out.append(f'<line x1="{X(t):.1f}" x2="{X(t):.1f}" y1="{top - 6}" y2="{h - 34}" stroke="{REJILLA}"/>')
+        out.append(txt(X(t), h - 16, num(t, 0), 13, TINTA2, "middle"))
+    y = top
+    for g, r in w.iterrows():
+        es = g == "ES"
+        out.append(txt(izq - 10, y + 5, nombres.get(g, g), 13, TINTA if es else TINTA2, "end", 700 if es else 400))
+        out.append(f'<line x1="{X(r.NAT):.1f}" x2="{X(r.FOR):.1f}" y1="{y}" y2="{y}" stroke="{TINTA if es else REGLA}" stroke-width="{2 if es else 1.5}"/>')
+        tip = f"{nombres.get(g, g)}: nacidos en el país {num(r.NAT, 1)} %, nacidos fuera {num(r.FOR, 1)} %"
+        out.append(f'<circle cx="{X(r.NAT):.1f}" cy="{y}" r="5" fill="{GRIS}"><title>{esc(tip)}</title></circle>')
+        out.append(f'<circle cx="{X(r.FOR):.1f}" cy="{y}" r="5" fill="{AZUL}"><title>{esc(tip)}</title></circle>')
+        y += 22
+    out.append(txt(der, h - 2, "% de la población de 20 a 64 años", 12.5, TINTA2, "end"))
+    out.append("</svg>")
+    return "".join(out), [i for i in (f"F3_EMP_EU_ES_BRECHA_{a}", f"F3_EMP_EU_UE27_BRECHA_{a}") if i in c.index]
 
 
 # ── mapas ──
@@ -591,9 +737,33 @@ GRAFICOS = {
     "dependencia": (graf_dependencia, "En las proyecciones de EUROPOP2023, la tasa de dependencia es mayor cuanto menor es la migración supuesta",
                     "Eurostat, EUROPOP2023 (proj_23np), España, 2022-2070. Son escenarios de proyección; el efecto en el gasto en pensiones es NO ESTIMABLE.",
                     "C2", "metodologia.html#capas", "Personas de 65 y más años por cada 100 de 20 a 64; escenarios de Eurostat, 2022-2070"),
-    "balance": (graf_balance, "La mayoría de las afirmaciones del debate no es verificable con datos públicos, en las dos direcciones",
+    "balance": (graf_balance, "En la mayoría de las afirmaciones el núcleo contrafactual no es verificable; cada ficha expone antes lo establecido",
                 "Elaboración del estudio, output/r7/afirmaciones_29.csv: las 12 de la sección 7, las 9 de A2.6 y las 8 de A4.9.", "C4 (veredictos)",
                 "afirmaciones.html#criterio", "Número de afirmaciones por dirección y veredicto"),
+    "lecturas_control": (graf_lecturas_control, "Con el control de cuotas corregido, la asociación con el empleo de los nativos se centra en cero",
+                         "Padrón, ECP y EPA (INE), 50 provincias, 2005-2022; 32 especificaciones por lectura; verificación a posteriori (F5V). "
+                         "El tamaño de la barra mide la sensibilidad a la especificación, no la incertidumbre muestral.", "C4 · ASOCIACIÓN",
+                         "metodologia.html#efectos", "Mediana y rango de β en 32 especificaciones por lectura; pp por pp de población nacida fuera"),
+    "salud_forest": (graf_salud_forest, "A igual edad y sexo, ningún servicio muestra más uso por los nacidos fuera que por los nativos",
+                     "EESE 2020 y ENSE 2017 (INE), población de 15 y más años, con pesos muestrales; intervalos del 95 % sin estratos publicados.",
+                     "C1 (bruto) · C4 (ajustados)", "metodologia.html#niveles",
+                     "Razón de uso por persona, nacidos fuera frente a nacidos en España (= 1), por servicio, encuesta y nivel de ajuste"),
+    "delincuencia_desc": (graf_delincuencia_desc, "El mayor peso de los extranjeros corresponde a una quinta parte de la subida de la tasa desde 2013",
+                          "INE, Estadística de la Población Condenada (tabla 25645) y ECP; descomposición de Shapley con dos grupos (ronda 8). "
+                          "Contabilidad de la tasa, no un efecto: la diferencia de tasas por nacionalidad sigue siendo NO ESTIMABLE como efecto.",
+                          "C1 (tasas) · C2 (descomposición)", "metodologia.html#niveles",
+                          "Puntos de la tasa total de condenados por 1.000 residentes de 18 y más, 2013-2025 y 2019-2025"),
+    "perfil_edad": (graf_perfil_edad, "La contribución neta sigue el ciclo vital: negativa en la infancia y la vejez, positiva en edad de trabajar",
+                    "ECV, EPF y ENSE (INE) y cuentas de las AAPP (Eurostat), 2024; escenario principal (coste medio); se omiten los tramos "
+                    "con menos de 50 observaciones.", "C2", "metodologia.html#convenciones",
+                    "Contribución neta por persona según la edad; miles de € por persona y año, 2024"),
+    "poblacion_serie": (graf_poblacion_serie, "La población nacida en el extranjero pasa de menos del 3 % a más del 20 % en un cuarto de siglo",
+                        "INE, padrón continuo (1998-2022, por país de nacimiento) y Estadística Continua de Población (2002-2026).", "C1",
+                        "metodologia.html#capas", "Porcentaje de la población residente nacida fuera de España, 1998-2026"),
+    "europa": (graf_europa, "La brecha de empleo de los nacidos fuera es menor en España que en la media de la UE-27",
+               "Eurostat, lfsa_ergacob, población de 20 a 64 años; último año disponible; definición de Eurostat, distinta de la de la EPA "
+               "usada en el resto del capítulo.", "C1", "metodologia.html#capas",
+               "Tasa de empleo de 20 a 64 años por lugar de nacimiento, países de la UE-27; %"),
     "mapa_poblacion": (graf_mapa_poblacion, "La proporción de población nacida en el extranjero oscila entre el 3,9 % y el 24,7 % según la provincia",
                        "Padrón (INE), 2022.", "C1", "metodologia.html#capas", "Porcentaje de la población empadronada nacida fuera de España, 2022"),
     "mapa_empleo": (graf_mapa_empleo, "La brecha bruta de empleo de los nacidos en el extranjero es negativa en la mayoría de las provincias y positiva en algunas",
@@ -897,7 +1067,8 @@ class Figuras:
         return (f'<figure class="{cls}" id="g-{clave}" data-cifra="{esc(" ".join(ids))}">'
                 f'<figcaption><span class="ex-num">Gráfico {reg[clave]}</span><span class="ex-tit">{esc(titulo)}</span>'
                 f'<span class="ex-sub">{esc(sub)}</span></figcaption>'
-                f'<div class="lienzo">{svg}</div>'
+                f'<div class="lienzo" tabindex="0" role="group" aria-label="Gráfico {reg[clave]}">{svg}</div>'
+                f'<p class="desliza" aria-hidden="true">Desplace el gráfico en horizontal para verlo completo →</p>'
                 f'<p class="ex-nota">Fuente: {inline(fuente, None)} Capa de evidencia: {esc(capa)}. '
                 f'<a href="{metodo}">Método</a> · <a href="datos.html#cifras">Cifras</a></p></figure>')
 
@@ -906,13 +1077,50 @@ def kpi(c, i, etiqueta, unidad, fuente) -> str:
     r = c.loc[i]
     v = float(r.valor)
     dec = 0 if abs(v) >= 100 else 1
+    ic = ""
+    if not (pd.isna(r.ic_inf) or pd.isna(r.ic_sup)):  # E-C5: intervalo del 95 % junto a la cifra
+        ic = f" · IC 95 %: [{num(float(r.ic_inf), dec)}; {num(float(r.ic_sup), dec)}]"
     return (f'<div class="kpi" data-cifra="{esc(i)}"><p class="kpi-v">{num(v, dec)}<span>{esc(unidad)}</span></p>'
-            f'<p class="kpi-e">{etiqueta}</p><p class="kpi-f">{esc(fuente)} · Capa {esc(r.capa)}</p></div>')
+            f'<p class="kpi-e">{etiqueta}</p><p class="kpi-f">{esc(fuente)}{ic} · Capa {esc(r.capa)}</p></div>')
 
 
 def _partes(s: str, n: int) -> list[str]:
     p = [x.strip() for x in s.split("|")]
     return p + [""] * (n - len(p))
+
+
+def preguntas_abiertas(c, ctx) -> str:
+    """Ronda 8 (D26): cada pregunta NO ESTIMABLE o «no se puede saber», con lo establecido antes del límite y el dato que la resolvería
+    (output/r8/lo_que_se_sabe.csv, marcadores sustituidos con output/cifras_clave.csv)."""
+    from f6_afirmaciones import render
+    f = OUT / "r8" / "lo_que_se_sabe.csv"
+    if not f.exists():
+        return ""
+    t = pd.read_csv(f, keep_default_na=False)
+    c = c.reset_index() if "id" not in c.columns else c
+    filas, fichas = [], []
+    for r in t.itertuples():
+        a = f"p-{slug(r.clave)}"
+        nb = PAG_A_BLOQUE.get(r.pagina)
+        cap = f'<a href="{r.pagina}.html">Capítulo {nb}. {esc(CORTO[nb])}</a>' if nb else ""
+        filas.append(f'<tr><th scope="row"><a href="#{a}">{esc(r.pregunta)}</a></th><td data-l="Dato que la resolvería">{inline(render(r.dato, c), ctx)}</td>'
+                     f'<td data-l="Custodio">{esc(r.custodio)}</td><td data-l="Acceso">{esc(r.acceso)}</td></tr>')
+        partes = [("Hechos", r.hechos), ("Cotas y orden de magnitud", r.cotas), ("Signo de lo estimado", r.signo)]
+        if r.literatura.strip() not in ("", "—"):
+            partes.append(("Otros estudios", r.literatura))
+        partes += [("Fuera del alcance de los datos públicos", r.no_afirmable), ("Dato que la resolvería", f"{r.dato} Custodio: {r.custodio}. Acceso: {r.acceso}.")]
+        dl = "".join(f'<div class="pa-f{" pa-lim" if k.startswith("Fuera") else ""}"><dt>{esc(k)}</dt><dd>{inline(render(v, c), ctx)}</dd></div>' for k, v in partes)
+        fichas.append(f'<article class="pa" id="{a}"><h3>{esc(r.pregunta)}</h3><p class="meta">{esc(r.clase)} · afirmaciones {esc(r.afirmaciones)}'
+                      f'{" · " + cap if cap else ""}</p><dl>{dl}</dl></article>')
+    n_p = len(t)
+    return (f'<section class="arg" id="preguntas-abiertas"><h2><span class="arg-n">10.A</span>Las {n_p} preguntas abiertas tienen hechos '
+            f"establecidos y cotas; cerrarlas exige datos hoy restringidos, no tabulables o aún no incorporados</h2>"
+            f"<p>Para cada pregunta, primero lo que los datos públicos establecen (hechos en tres niveles, cotas con supuestos explícitos, el signo de "
+            f"lo ya estimado y la evidencia de otros países con su nivel) y después el límite y el dato concreto que lo levantaría. La clase de "
+            f"evidencia no cambia: ninguna pasa a efecto identificado.</p>"
+            f'<div class="tabla agenda" tabindex="0" role="region" aria-label="Datos que resolverían cada pregunta"><table><thead><tr>'
+            f'<th scope="col">Pregunta</th><th scope="col">Dato que la resolvería</th><th scope="col">Custodio</th><th scope="col">Acceso</th></tr></thead>'
+            f'<tbody>{"".join(filas)}</tbody></table></div>{"".join(fichas)}</section>')
 
 
 def pagina_bloque(n: int, b: dict, ej: dict, ctx: Contexto, c) -> str:
@@ -932,6 +1140,8 @@ def pagina_bloque(n: int, b: dict, ej: dict, ctx: Contexto, c) -> str:
         args.append(f'<section class="arg" id="a{k}"><h2><span class="arg-n">{n}.{k}</span>{inline(tit, None)}</h2>{lado}'
                     f"<p>{inline(texto, ctx)}</p>{figs}</section>")
     extra = "".join(fig(g.strip()) for g in ej.get("graficos", "").split(",") if g.strip())
+    if n == 10:
+        extra += preguntas_abiertas(c, ctx)
     cuerpo_doc = md_a_html(md_cuerpo, ctx, 0, fig)
     pn = ""
     if n > 1:
@@ -943,8 +1153,9 @@ def pagina_bloque(n: int, b: dict, ej: dict, ctx: Contexto, c) -> str:
     if args:
         sintesis = "".join(args) + extra + (f'<aside class="implicaciones" id="implicaciones"><h2>Implicaciones</h2>'
                                            f'<p>{inline(ej.get("implicaciones", ""), ctx)}</p></aside>')
+    toc_pa = '<li><a href="#preguntas-abiertas">Preguntas abiertas</a></li>' if n == 10 else ""
     indice = (f'<nav class="indice" aria-label="Índice del capítulo"><p class="indice-t">{esc(nombre)}</p>'
-              + (f'<ol>{"".join(toc_ej)}<li><a href="#implicaciones">Implicaciones</a></li></ol><p class="indice-t indice-t2">Texto íntegro</p>' if args else "")
+              + (f'<ol>{"".join(toc_ej)}{toc_pa}<li><a href="#implicaciones">Implicaciones</a></li></ol><p class="indice-t indice-t2">Texto íntegro</p>' if args else "")
               + f"<ol>{toc_doc}</ol></nav>")
     titulo = ej.get("titulo", nombre)
     num_cap = f"Capítulo {n}" if n <= 10 else "Anexo"
@@ -972,7 +1183,7 @@ def pagina_portada(ej: dict, bloques_ej: dict, c, ctx) -> str:
 
     def lado(x, rot):
         return (f'<div class="par-c"><p class="par-r">{rot}</p><p class="par-t">{esc(x[0])}</p><p>{inline(x[1], ctx)}</p>'
-                f'<p class="meta">Capa {esc(x[2])} · <a href="cuentas-publicas.html#r6-m2">R6-M2</a></p></div>')
+                f'<p class="meta">Capa {esc(x[2])} · <a href="cuentas-publicas.html#g-convenciones">Las tres convenciones, gráfico</a></p></div>')
     items = []
     for k, h in enumerate(ej.get("hallazgo", []), 1):
         par = ""
@@ -1050,10 +1261,13 @@ def pagina_afirmaciones(afirm_md: str, ctx, c) -> str:
         pg, an = lugar.get(r.origen, ("debate", ""))
         filas.append(f'<tr data-sentido="{esc(r.sentido)}" data-veredicto="{esc(r.veredicto)}"><th scope="row"><a href="#{slug("f-" + r.id)}">{esc(r.id)}</a></th>'
                      f"<td class=\"af\">«{esc(r.afirmacion.rstrip('.'))}»</td><td>{esc(r.sentido)}</td><td><span class=\"ver v-{slug(r.veredicto)}\">{esc(r.veredicto)}</span>{conf}</td>"
-                     f'<td><a href="{pg}.html#{an}">{esc(r.origen)}</a></td></tr>')
+                     f'<td><a href="{pg}.html#{an}">{esc(CORTO[PAG_A_BLOQUE[pg]])} · {esc(r.origen)}</a></td></tr>')
     sentidos = "".join(f'<option value="{esc(s)}">{esc(s)}</option>' for s in ("desfavorable", "favorable", "sin dirección"))
     veredictos = "".join(f'<option value="{esc(v)}">{esc(v)}</option>' for v in ("no se puede saber", "engañosa", "se sostiene con matices", "se sostiene", "incorrecta")
                          if v in set(t.veredicto))
+    import r8_1_saber
+    afirm_md = r8_1_saber.con_lo_que_se_sabe(afirm_md, c.reset_index() if "id" not in c.columns else c)
+    afirm_md = afirm_md.replace("- **Lo que se sabe:**", "- **Establecido con datos públicos:**")
     fichas = re.sub(r"(?m)^## ([A-Z][\w-]*) · ", lambda m: f"### {m.group(1)} · ", afirm_md)
     fichas = re.sub(r"(?m)^# ", "## ", fichas)
     fichas_html = md_a_html(fichas, ctx)
@@ -1139,6 +1353,7 @@ def pagina_fuentes(ctx) -> str:
     filas = "".join(f'<tr><th scope="row" id="{slug("org-" + o)}">{esc(o)}</th><td class="num">{r.n}</td><td>{esc(r.desde)} a {esc(r.hasta)}</td>'
                     f'<td>{esc(str(r.lic)[:110])}</td><td><a href="{esc(r.url)}">Ejemplo</a></td></tr>' for o, r in g.iterrows())
     bib = (DOCS / "bibliografia_autoridad.md").read_text(encoding="utf-8")
+    bib = re.sub(r"\*\*([^*]+?)\*\*", lambda m: "**" + m.group(1).replace("\n", " ") + "**", bib)  # negritas partidas en dos líneas (E-C17)
     bib = re.sub(r"(?m)^# .*$", "", bib, count=1)
     bib_html = md_a_html(bib, ctx, 0)
 
@@ -1283,7 +1498,8 @@ a:hover{text-decoration-color:currentColor}
 .ex-num{display:block;font-size:13px;font-weight:600;color:var(--azul);margin-bottom:6px;letter-spacing:.01em}
 .ex-tit{display:block;font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.32;color:var(--tinta);max-width:880px}
 .ex-sub{display:block;font-size:14px;color:var(--tinta2);margin-top:8px}
-.lienzo{overflow-x:auto;padding:4px 0}.lienzo svg{width:100%;height:auto;display:block}.mapa .lienzo svg{max-width:640px}
+.pa{border-top:1px solid var(--regla);padding:22px 0 6px}.pa h3{font-size:19px;margin:0 0 4px}.pa dl{margin:12px 0 0}.pa-f{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;padding:8px 0;border-top:1px dotted var(--regla)}.pa-f dt{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--tinta2)}.pa-f dd{margin:0}.pa-lim dt{color:var(--marino)}.agenda table{font-size:14.5px}
+.lienzo{overflow-x:auto;padding:4px 0}.desliza{display:none}.lienzo svg{width:100%;height:auto;display:block}.mapa .lienzo svg{max-width:640px}
 .ex-nota{font-size:13px;line-height:1.55;color:var(--tinta3);border-top:1px solid var(--regla);padding-top:10px;margin:10px 0 0}
 .ex-nota a{color:var(--tinta2)}
 .cap-cab{padding:36px 0 44px;border-bottom:1px solid var(--regla)}
@@ -1365,6 +1581,7 @@ hr{border:0;border-top:1px solid var(--regla);margin:32px 0}
  .pie-g,.docum{grid-template-columns:1fr;gap:0}.pie-g{gap:28px}
  .capitulos a{grid-template-columns:44px minmax(0,1fr)}.c-nom,.c-sin,.c-meta{grid-column:2}.c-nom{padding-top:0}
  .glosario{grid-template-columns:1fr}
+ .pa-f{grid-template-columns:1fr;gap:2px}
 }
 @media (max-width:640px){
  body{font-size:16px}.marco{padding:0 18px}
@@ -1378,6 +1595,9 @@ hr{border:0;border-top:1px solid var(--regla);margin:32px 0}
  .implicaciones{padding:22px 20px}
  .filtros label{flex:1 1 100%}.filtros select{min-width:0;width:100%}.filtros output{margin-left:0}
  #t-afirmaciones td.af{min-width:260px}
+ .desliza{display:block;margin:4px 0 0;font-size:12.5px;color:var(--tinta3)}
+ .nav{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:28px}
+ .agenda table,.agenda tbody,.agenda tr,.agenda th,.agenda td{display:block;width:auto}.agenda thead{display:none}.agenda tr{border-top:1px solid var(--regla);padding:10px 0}.agenda th,.agenda td{border:0;padding:2px 0}.agenda td::before{content:attr(data-l);display:block;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--tinta2)}
 }
 @media print{.cabecera,.caps,.indice,.pie,.progreso,.filtros,.prevnext,.saltar,.migas{display:none!important}
  body{font-size:11pt}.cap-g,.sec-g{display:block}.lienzo{overflow:visible}.lienzo svg{min-width:0!important}a{color:inherit;text-decoration:none}

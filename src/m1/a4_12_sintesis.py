@@ -43,13 +43,16 @@ FILAS: list[tuple[str, ...]] = [
           "posteriori, ronda 6).",
      "Reducción con la residencia: no estimada con la EES (sin años de residencia)."),
     ("Impacto en nativos (empleo)", "Efecto en la tasa de empleo de los nativos de 16-64 años (P1-H1), puntos por punto (shift-share), con intervalo de Anderson-Rubin",
-     NA, NA, "F5V_AR_P1_H1", "C4", "sin signo determinado (intervalo que contiene el cero); señales no concluyentes en los dos "
+     NA, NA, "F5V_AR_P1_H1", "C4", "sin signo determinado (intervalo que contiene el cero; en la variante por nacionalidad, "
+     "con conjunto acotado, entre {{F5_P1_H1_NACIONALIDAD:inf}} y {{F5_P1_H1_NACIONALIDAD:sup}}); señales no concluyentes en los dos "
      "sentidos: desfavorable en el empleo con estudios bajos (P1-E3a, {{F5_P1_E3a_beta}}) y favorables en el paro (P1-H2, "
      "{{F5_P1_H2_beta}}) y en el empleo con estudios superiores (P1-E3c, {{F5_P1_E3c_beta}}); las pruebas de pretendencia y de "
      "ciclo de la construcción, aplicadas ahora a las tres, no son limpias (R6-M7 y R6-M8) (corregido a posteriori, ronda 6)", "ASOCIACIÓN (ningún efecto IDENTIFICADO ni "
-          "SUGESTIVO; AKM0 no acotado)",
-     "Es la dimensión que mide directamente el bienestar de los residentes previos en el mercado de trabajo, y no se puede conocer con "
-     "datos públicos.", "Efectos de equilibrio general (demanda, vivienda, servicios) incluidos en el diseño pero sin potencia.",
+     "SUGESTIVO; AKM0 no acotado)",
+     "Es la dimensión que mide directamente el bienestar de los residentes previos en el mercado de trabajo. Con datos públicos se conoce "
+     "el orden de magnitud compatible con los datos (variante por nacionalidad: entre {{F5_P1_H1_NACIONALIDAD:inf}} y "
+     "{{F5_P1_H1_NACIONALIDAD:sup}} puntos por punto, C4), no un efecto identificado (ronda 8).",
+     "Efectos de equilibrio general (demanda, vivienda, servicios) incluidos en el diseño pero sin potencia.",
      "Si hubiera un efecto, las señales apuntan en sentidos opuestos según el nivel de estudios; ninguna está identificada (corregido a posteriori, ronda 6).",
      "Corto plazo: no estimable; largo plazo: ajuste del capital no observado."),
     ("Cuentas públicas (estático)", "Diferencia de la contribución neta por persona con los nativos, €, 2024 (resto del mundo)",
@@ -123,8 +126,10 @@ FILAS: list[tuple[str, ...]] = [
      "Coste del delito para las víctimas y gasto en seguridad y justicia (no imputado por origen: NO ESTIMABLE).",
      "Externalidad negativa si el efecto causal existe; la literatura con diseño la liga al acceso al empleo legal.",
      "Las víctimas no se conocen por nacionalidad con datos tabulables (Interior).", "La literatura apunta a efectos de la política migratoria."),
-    ("Pensiones y demografía", "Efecto de la inmigración sobre el gasto en pensiones", NA, NA, NA, "—", "—",
-     "NO ESTIMABLE con datos públicos (anexo J)", "Las cotizaciones de hoy generan derechos de mañana.", "—",
+    ("Pensiones y demografía", "Efecto de la inmigración sobre el gasto en pensiones", NA, NA, NA, "C2",
+     "escenarios: más migración, menos gasto en pensiones sobre el PIB en 2050 (sin migración, +{{F4_PEN_DIF_SIN_MIGRACION_2050}} puntos con la "
+     "regla mecánica; {{F4_PEN_AR2024_DIF_MIGRACION_2050}} entre menos y más migración en el Ageing Report 2024)",
+     "NO ESTIMABLE como efecto con datos públicos; escenarios C2 (anexo J)", "Las cotizaciones de hoy generan derechos de mañana.", "—",
      "Entre generaciones.", "Muy largo plazo."),
 ]
 COLS = ["dimension", "indicador", "id_bruto", "id_edad_sexo", "id_completo", "capa", "direccion", "veredicto", "bienestar_residentes_previos",

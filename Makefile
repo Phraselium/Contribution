@@ -6,10 +6,10 @@ SEED := 20261019
 export PYTHONHASHSEED := 0
 
 
-.PHONY: m1_a2 m1_a2_descarga m1_a3 m1_a3_descarga m1_a4 m1_a4_descarga m1_r6 m1_r7
+.PHONY: m1_a2 m1_a2_descarga m1_a3 m1_a3_descarga m1_a4 m1_a4_descarga m1_r6 m1_r7 m1_r8
 .PHONY: all m1_f0 m1_f1 m1_f2 m1_f2_descarga m1_f3 m1_f4 m1_f5 m1_f6 m1_f7 check publicacion web cifras estado prereg
 
-all: m1_f0 m1_f1 m1_f2 m1_f3 m1_f4 m1_f5 m1_f6 m1_a2 m1_a3 m1_a4 m1_r6 m1_r7 m1_f7 publicacion web   ## Todo el pipeline en orden, sin red y sin borrar nada (solo por orden del autor); m1_a2, m1_a3 y m1_a4 = ampliaciones A2, A3 y A4, m1_r6 = ronda 6 y m1_r7 = ronda 7 (a posteriori)
+all: m1_f0 m1_f1 m1_f2 m1_f3 m1_f4 m1_f5 m1_f6 m1_a2 m1_a3 m1_a4 m1_r6 m1_r7 m1_r8 m1_f7 publicacion web   ## Todo el pipeline en orden, sin red y sin borrar nada (solo por orden del autor); m1_a2, m1_a3 y m1_a4 = ampliaciones A2, A3 y A4, m1_r6 = ronda 6, m1_r7 = ronda 7 y m1_r8 = ronda 8 (a posteriori)
 
 m1_f0:                ## Montaje e inventario de lo público (sin red)
 	$(PY) src/m1/fase.py 0
@@ -63,6 +63,9 @@ m1_r6:                ## Ronda 6 (a posteriori, D23): correcciones de mensaje (b
 
 m1_r7:                ## Ronda 7 (a posteriori, D25): cifras de las correcciones de mensaje (recuentos sobre CSV de output/, sin estimación nueva), fichas de afirmaciones y síntesis de A4 (sin red)
 	$(PY) src/m1/fase.py r7
+
+m1_r8:                ## Ronda 8 (a posteriori, D26): lo que se sabe de cada pregunta NO ESTIMABLE y de cada «no se puede saber» (aritmética sobre CSV de output/, sin estimación nueva; sin red)
+	$(PY) src/m1/fase.py r8
 
 cifras:
 	$(PY) src/m1/cifras.py
