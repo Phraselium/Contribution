@@ -1,0 +1,43 @@
+# Despliega la web del estudio M1 en GitHub Pages. No calcula nada: copia publicacion/web (generada con make sitio o make web)
+# y, dentro de descargas/, publicacion/documento_m1 (documento, afirmaciones, Excel, cifras clave y figuras).
+name: Web M1 (GitHub Pages)
+
+on:
+  push:
+    branches: [claude/m1-contribucion-origen]
+    paths:
+      - "publicacion/web/**"
+      - "publicacion/documento_m1/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  desplegar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Montar el sitio (solo copia)
+        run: |
+          mkdir -p _site
+          cp -R publicacion/web/. _site/
+          mkdir -p _site/descargas
+          cp -R publicacion/documento_m1/. _site/descargas/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: despliegue
+        uses: actions/deploy-pages@v4

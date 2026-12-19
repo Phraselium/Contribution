@@ -70,8 +70,11 @@ cifras:
 publicacion:          ## Genera publicacion/documento_m1 y su manifiesto
 	$(PY) src/m1/publicar.py
 
-web:                  ## Página HTML estática del documento en publicacion/web
+web:                  ## Publicación completa y web estática en publicacion/web (GitHub Pages)
 	$(PY) src/m1/publicar.py --web
+
+sitio:                ## Solo la web (publicacion/web) desde publicacion/documento_m1 y los CSV versionados, sin crudos
+	$(PY) src/m1/sitio.py
 
 prereg:               ## Estado de la puerta del pre-registro interno
 	$(PY) src/m1/etiquetas.py

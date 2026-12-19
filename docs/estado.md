@@ -256,3 +256,17 @@ Borja aprobó «todas las recomendadas» de la sección 3 de la síntesis de la 
 - **Siguiente (ordenador del autor).** `make check`, `make publicacion` y `make web` (publicacion/ no se ha tocado en la nube); comprobar
   en la metodología del INE si 2016 es una ruptura de serie en condenados (A-M7); pendientes de forma de D24 (A-F3, A-F8, A-F11, A-F16, A-F18).
 - **Tokens de subagentes.** Ninguno en esta tarea.
+
+## Web del estudio para GitHub Pages (19-12-2026, ronda 7)
+Encargo de Borja: «una web por estudio en GitHub», estilo ejecutivo (sistema de diseño común con la web de vivienda).
+- **Hecho.** src/m1/sitio.py (`make sitio`; también lo llama `make web` desde publicar.py) genera publicacion/web: 18 páginas (portada,
+  resumen, bloques 1-10, historial, afirmaciones filtrables, metodología, fuentes por autoridad y nivel, datos y reproducibilidad, glosario)
+  desde publicacion/documento_m1 y la capa ejecutiva docs/documento/sitio.md (mismos marcadores {{id}} y la misma función render).
+  13 gráficos SVG desde output/cifras_clave.csv y los CSV versionados que alimentan las figuras PNG; mapas con la geometría GISCO versionada.
+  Puertas propias: lenguaje causal y partidos en la capa ejecutiva, marcadores sin sustituir y enlaces internos rotos. Workflow
+  .github/workflows/pages.yml (solo copia publicacion/web y, en descargas/, publicacion/documento_m1).
+- **Cifras.** Ninguna cambia; publicacion/documento_m1 no se ha tocado (solo web/ y el MANIFIESTO).
+- **Comprobado.** check.py limpio salvo pytest (crudos grandes ausentes en la nube y linearmodels no instalado); sin desplazamiento lateral a 390 px.
+- **Pendiente del autor.** Activar Pages con origen «GitHub Actions» y permitir la rama claude/m1-contribucion-origen en el entorno
+  github-pages; en su PC, `make web` para regenerar la web con la publicación oficial (debe dar el mismo resultado).
+- **Tokens de subagentes.** Ninguno.

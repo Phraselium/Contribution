@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Datos y reproducibilidad · Estudio M1</title>
+<meta name="description" content="Descargas, cifras clave y cómo reproducir el estudio M1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+ <div class="marco cab">
+  <a class="marca" href="index.html"><strong>Estudio M1</strong><span>Contribución e impacto económico de la población según su origen</span></a>
+  <nav class="nav" aria-label="Principal"><a href="index.html">Inicio</a><a href="resumen.html">Resumen</a><a href="afirmaciones.html">Afirmaciones</a><a href="metodologia.html">Metodología</a><a href="fuentes.html">Fuentes</a><a href="datos.html" aria-current="page">Datos y reproducibilidad</a><a href="glosario.html">Glosario</a></nav>
+ </div>
+ <nav class="subnav" aria-label="Bloques del documento"><div class="marco"><a href="marco.html"><span>1</span>Marco</a><a href="poblacion.html"><span>2</span>Población</a><a href="trabajo.html"><span>3</span>Trabajo</a><a href="cuentas-publicas.html"><span>4</span>Cuentas públicas</a><a href="servicios.html"><span>5</span>Servicios</a><a href="vivienda.html"><span>6</span>Vivienda</a><a href="seguridad.html"><span>7</span>Seguridad</a><a href="debate.html"><span>8</span>Debate</a><a href="sintesis.html"><span>9</span>Síntesis</a><a href="limitaciones.html"><span>10</span>Limitaciones</a><a href="historial.html"><span>11</span>Historial</a></div></nav>
+</header>
+<main id="contenido">
+<div class="marco"><nav class="migas" aria-label="Migas de pan"><a href="index.html">Inicio</a> <span aria-hidden="true">›</span> <span>Datos y reproducibilidad</span></nav></div>
+
+<section class="cab-pagina"><div class="marco"><p class="antetitulo">Datos y reproducibilidad</p>
+<h1>Todo se reproduce sin red desde los datos versionados o con checksum, y cada cifra publicada sale de un único fichero</h1></div></section>
+<section class="marco doc"><h2 id="descargas">Descargas</h2><ul class="descargas"><li><a class="descarga" href="descargas/documento.md">Documento completo (Markdown)</a><br><span>Texto íntegro con los bloques 0-11 y todas las notas a posteriori.</span></li><li><a class="descarga" href="descargas/afirmaciones.md">Fichas de las afirmaciones (Markdown)</a><br><span>Las 29 fichas con veredicto, razón y balance único.</span></li><li><a class="descarga" href="descargas/tablas_m1.xlsx">Tablas (Excel)</a><br><span>Azul: dato introducido con su fuente; negro: calculado en la hoja; verde: de otra pestaña.</span></li><li><a class="descarga" href="descargas/cifras_clave.csv">Cifras clave (CSV)</a><br><span>2461 cifras con capa, clasificación, fuente, periodo, ámbito, grupo de origen y nivel de ajuste. Es la única fuente de cifras difundibles.</span></li></ul>
+<p>Las figuras PNG del documento están en <a href="descargas/figuras/">descargas/figuras/</a>.</p>
+<h2 id="cifras">Cifras clave por capa</h2>
+<div class="tabla" tabindex="0" role="region" aria-label="Cifras por capa"><table><thead><tr><th scope="col">Capa</th><th scope="col">Cifras</th></tr></thead><tbody><tr><th scope="row">C1</th><td>485</td></tr><tr><th scope="row">C2</th><td>715</td></tr><tr><th scope="row">C4</th><td>1261</td></tr></tbody></table></div>
+<p>Cada gráfico de esta web lleva en el atributo <code>data-cifra</code> los identificadores de output/cifras_clave.csv que usa; los mapas y las series salen de los CSV versionados de output/ que alimentan las figuras publicadas.</p>
+<h2 id="reproducir">Cómo reproducir</h2>
+<ol><li>Clonar el repositorio: <a href="https://github.com/Phraselium/Contribution/tree/claude/m1-contribucion-origen">https://github.com/Phraselium/Contribution</a>, rama claude/m1-contribucion-origen.</li>
+<li>Crear el entorno con requirements.lock (Python de .python-version).</li>
+<li>Descargar los crudos con los scripts versionados y comprobar sus sha256 (data/fuentes.csv); los ficheros de más de 50 MB no se versionan y se descargan con su script.</li>
+<li>Ejecutar por fases (<code>make m1_f0</code> … <code>make m1_f7</code>, y las ampliaciones) y después <code>make check</code>, <code>make publicacion</code> y <code>make web</code>. SEED=20261019 en todo lo aleatorio.</li>
+<li>Esta web se regenera sola con <code>make sitio</code> (python src/m1/sitio.py), que solo lee publicacion/documento_m1, output/ y docs/documento/sitio.md.</li></ol>
+<p>El despliegue en GitHub Pages (.github/workflows/pages.yml) solo copia publicacion/web y las descargas: no calcula nada en la nube.</p>
+</section>
+</main>
+<footer class="pie">
+ <div class="marco pie-g">
+  <div><strong>Estudio M1 · Documento de trabajo</strong><br>Contribución e impacto económico de la población según su origen: España por provincia y Europa por país y región, solo con información pública.</div>
+  <div>Autor: Borja Romero (firma individual e independiente).<br>Versión de trabajo del 19-12-2026, sin DOI. Formato de la serie Documentos de Trabajo del Banco de España; no es una publicación del Banco de España.</div>
+  <div>Repositorio: <a href="https://github.com/Phraselium/Contribution/tree/claude/m1-contribucion-origen">github.com/Phraselium/Contribution</a> (rama claude/m1-contribucion-origen).<br>Licencia: el repositorio no declara licencia; los datos de terceros conservan la suya (data/fuentes.csv). Web generada con src/m1/sitio.py.</div>
+ </div>
+</footer>
+
+</body>
+</html>
