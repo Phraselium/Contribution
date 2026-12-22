@@ -12,7 +12,7 @@ Ronda 13 (22-12-2026, D32): primer plano reducido a respuesta, cifra y consecuen
 muestra plegado, y «mas:» recoge lo que sale del primer plano y se lee en el texto íntegro del capítulo. -->
 
 @@ portada
-hilo_titulo: Uno de cada cinco residentes nació fuera de España. Su saldo fiscal frente a los nacidos aquí cambia de signo según cómo se reparta el gasto común.
+hilo_titulo: Depende: el saldo fiscal de los nacidos fuera frente a los nacidos aquí cambia de signo según cómo se reparta el gasto común.
 hilo_ent: Ningún dato público permite elegir ese reparto. Sí están medidas las diferencias de empleo, salario, vivienda, sanidad y condenas, y buena parte cambia al comparar personas de la misma edad.
 tarjeta: poblacion|Población|F3_POB_FUERA_ECP_2026| %|de los residentes nació en el extranjero (1 de enero de 2026)|Del {{F3_POB_FUERA_PADRON_1998}} % al {{F3_POB_FUERA_ECP_2026}} % en 28 años.|Tiene 65 o más años el {{F3_POB_65MAS_nacidos fuera_2026}} %, frente al {{F3_POB_65MAS_España_2026}} % de los nacidos en España. Sin igualar la edad, la comparación oculta la brecha de empleo y mejora el saldo fiscal.
 tarjeta: trabajo#a1|Empleo|A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025| pp|tasa de empleo de las mujeres nacidas fuera frente a las nacidas en España de igual edad (2025)|La brecha de empleo es de las mujeres; en los hombres no se distingue de cero a igual edad.|Igualando también estudios, residencia y región, ellos trabajan {{A3_B2_EMP_BRECHA_FUERA_H_completo_2025}} pp más que los nacidos en España y ellas {{A3_B2_EMP_BRECHA_FUERA_M_completo_2025:abs}} pp menos. Los nacidos fuera suman el {{F3_EMP_CONTRIB_FUERA_2014_2025}} % del aumento de la ocupación entre 2014 y 2025.

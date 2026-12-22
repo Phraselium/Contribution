@@ -410,7 +410,7 @@ def main() -> int:
     # Leyenda
     ws = wb.active
     ws.title = "Leyenda"
-    ws["A1"], ws["A1"].font = "tablas_m1.xlsx · Estudio M1 (solo información pública)", Font(bold=True, size=12)
+    ws["A1"], ws["A1"].font = "tablas_m1.xlsx · Inmigración en España: ¿suma o resta?", Font(bold=True, size=12)
     for i, (t, f) in enumerate([("Dato introducido (fuente en la nota de la celda)", AZUL), ("Calculado en la hoja", NEGRO),
                                 ("Viene de otra pestaña", VERDE)], 3):
         ws.cell(i, 1, t).font = f
