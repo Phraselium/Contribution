@@ -38,6 +38,7 @@ DOCPUB = PUB / "documento_m1"
 WEB = PUB / "web"
 REPO = "https://github.com/Phraselium/Contribution"
 RAMA = "claude/m1-contribucion-origen"
+URL_WEB = "https://phraselium.github.io/Contribution/"
 FECHA = "19-12-2026"
 AUTOR = "Borja Romero (firma individual e independiente)"
 FUENTES_GF = ("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&"
@@ -468,7 +469,7 @@ def graf_salarios_dfl(c):
 # Veredictos: se leen de los datos. Colores no valorativos (azules, cian y grises; nunca rojo/verde); las etiquetas que no estén en la
 # lista reciben un color de la paleta por defecto, en orden alfabético, para que un veredicto nuevo no rompa la web.
 # Orden de la escala de la ronda 9 (D27), de más a menos apoyo; «no se puede saber» al final.
-COLOR_VEREDICTO = {"se sostiene": AZUL, "se sostiene con matices": CLARO, "se sostiene en parte": "#5B86FF", "exagerada": "#7C6FD8",
+COLOR_VEREDICTO = {"se sostiene": AZUL, "se sostiene con matices": CLARO, "se sostiene en parte": "#5B86FF", "exagerada": "#6A5CC9",
                    "depende de supuestos": "#8FB8D8", "sin respaldo": "#6B7686", "engañosa": CIAN, "incorrecta": MARINO, "no se puede saber": GRIS}
 
 
@@ -640,10 +641,10 @@ def graf_europa(c):
     w = e[(e.anio == a) & e.c_birth.isin(["NAT", "FOR"])].pivot_table(index="geo", columns="c_birth", values="valor").dropna()
     ue = ["AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "EL", "ES", "FI", "FR", "HR", "HU", "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL",
           "PT", "RO", "SE", "SI", "SK"]
-    w = w[w.index.isin(ue)]
+    w = w[w.index.isin(ue + ["EU27_2020"])]
     w["dif"] = w.FOR - w.NAT
     w = w.sort_values("dif")
-    nombres = {"AT": "Austria", "BE": "Bélgica", "BG": "Bulgaria", "CY": "Chipre", "CZ": "Chequia", "DE": "Alemania", "DK": "Dinamarca",
+    nombres = {"EU27_2020": "UE-27 (media)", "AT": "Austria", "BE": "Bélgica", "BG": "Bulgaria", "CY": "Chipre", "CZ": "Chequia", "DE": "Alemania", "DK": "Dinamarca",
                "EE": "Estonia", "EL": "Grecia", "ES": "España", "FI": "Finlandia", "FR": "Francia", "HR": "Croacia", "HU": "Hungría",
                "IE": "Irlanda", "IT": "Italia", "LT": "Lituania", "LU": "Luxemburgo", "LV": "Letonia", "MT": "Malta", "NL": "Países Bajos",
                "PL": "Polonia", "PT": "Portugal", "RO": "Rumanía", "SE": "Suecia", "SI": "Eslovenia", "SK": "Eslovaquia"}
@@ -658,7 +659,7 @@ def graf_europa(c):
         out.append(txt(X(t), h - 16, num(t, 0), 13, TINTA2, "middle"))
     y = top
     for g, r in w.iterrows():
-        es = g == "ES"
+        es = g in ("ES", "EU27_2020")
         out.append(txt(izq - 10, y + 5, nombres.get(g, g), 13, TINTA if es else TINTA2, "end", 700 if es else 400))
         out.append(f'<line x1="{X(r.NAT):.1f}" x2="{X(r.FOR):.1f}" y1="{y}" y2="{y}" stroke="{TINTA if es else REGLA}" stroke-width="{2 if es else 1.5}"/>')
         tip = f"{nombres.get(g, g)}: nacidos en el país {num(r.NAT, 1)} %, nacidos fuera {num(r.FOR, 1)} %"
@@ -669,7 +670,7 @@ def graf_europa(c):
     out.append("</svg>")
     spec = {"tipo": "rangos", "lo": 50, "hi": 95, "dec": 1, "unidad": "% de la población de 20 a 64 años", "punto": True, "etq": False, "margen": 20,
             "series": [{"n": "Nacidos en el país", "c": GRIS}, {"n": "Nacidos fuera", "c": AZUL}],
-            "filas": [{"e": nombres.get(g, g), "s": "", "v": {"Nacidos en el país": [float(r.NAT), None, None, None, None],
+            "filas": [{"e": nombres.get(g, g), "s": "", "d": g in ("ES", "EU27_2020"), "v": {"Nacidos en el país": [float(r.NAT), None, None, None, None],
                                                          "Nacidos fuera": [float(r.FOR), None, None, f"diferencia {num(r.dif, 1)} pp", None]}}
                       for g, r in w.iterrows()]}
     return con_spec("".join(out), spec), [i for i in (f"F3_EMP_EU_ES_BRECHA_{a}", f"F3_EMP_EU_UE27_BRECHA_{a}") if i in c.index]
@@ -800,7 +801,7 @@ GRAFICOS = {
                  "Encuesta de Condiciones de Vida (INE), 2021-2025; solo distingue España, resto de la UE y resto del mundo.", "C1", "metodologia.html#capas",
                  "Porcentaje de personas por lugar de nacimiento, 2021-2025"),
     "fecundidad": (graf_fecundidad, "La fecundidad de las madres nacidas en el extranjero es algo superior a la de las nacidas en España y desciende desde 2009",
-                   "INE, Indicadores Demográficos Básicos (tabla 1407), 2009-2024; por país de nacimiento de la madre.", "C1", "metodologia.html#capas",
+                   "INE, Movimiento Natural de la Población (tablas 77169 y 58930) y Estadística Continua de Población (tabla 56937), 2009-2024; por país de nacimiento de la madre.", "C1", "metodologia.html#capas",
                    "Indicador coyuntural de fecundidad; hijos por mujer, 2009-2024"),
     "delincuencia": (graf_delincuencia, "A igual edad y sexo, la tasa de condenados de nacionalidad extranjera supera a la española, con un "
                      "cociente más bajo desde 2020", "INE, Estadística de la Población Condenada (tabla 25645) y ECP (tabla 56947), 2013-2025; por "
@@ -859,7 +860,7 @@ class Contexto:
 
 def enlace_ruta(r: str) -> str:
     destino = GITHUB_ARBOL if (r.endswith("/") or "*" in r or "." not in r.rsplit("/", 1)[-1]) else GITHUB_BLOB
-    r2 = r.split("*")[0].rstrip("/")
+    r2 = r.split("*")[0].rpartition("/")[0] if "*" in r else r.rstrip("/")   # un patrón («dir/x_*.csv») enlaza a su carpeta
     return f'<a class="repo" href="{destino}{esc(r2)}">{esc(r)}</a>'
 
 
@@ -1058,6 +1059,12 @@ def _cur(si: bool) -> str:
     return ' aria-current="page"' if si else ""
 
 
+def recorta_desc(d: str, n: int = 200) -> str:
+    """Descripción para buscadores: hasta n caracteres, sin cortar palabras."""
+    d = " ".join(d.split())
+    return d if len(d) <= n else d[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
 def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str, migas: list[tuple[str, str]] | None = None, bloque_activo: int | None = None) -> str:
     nav = "".join(f'<a href="{k}.html"{_cur(k == nombre)}>{esc(v)}</a>' for k, v in NAV)
     caps = "".join(f'<a href="{BLOQUES[n][0]}.html"{_cur(n == bloque_activo)}><span>{n}</span> {esc(CORTO[n])}</a>' for n in range(1, 11))
@@ -1073,7 +1080,12 @@ def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str, migas: list[
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>{esc(titulo)} · Estudio M1</title>
-<meta name="description" content="{esc(descripcion[:300])}">
+<meta name="description" content="{esc(recorta_desc(descripcion))}">
+<link rel="canonical" href="{URL_WEB}{'' if nombre == 'index' else nombre + '.html'}">
+<meta property="og:type" content="article"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Estudio M1">
+<meta property="og:title" content="{esc(titulo)} · Estudio M1"><meta property="og:description" content="{esc(recorta_desc(descripcion))}">
+<meta property="og:url" content="{URL_WEB}{'' if nombre == 'index' else nombre + '.html'}"><meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23051C2C'/%3E%3Cpath d='M7 24V13h5v11zm7 0V8h5v16zm7 0v-7h5v7z' fill='%2300A9F4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FUENTES_GF}">
 <link rel="stylesheet" href="assets/estilo.css">
@@ -1427,8 +1439,8 @@ def pagina_portada(ej: dict, bloques_ej: dict, c, ctx) -> str:
 <section class="franja" aria-label="Cifras clave"><div class="marco franja-g">{kpis}</div></section>
 <section class="marco seccion" id="resumen-ejecutivo"><div class="sec-g">
  <h2 class="sec-t">Resumen ejecutivo</h2>
- <div class="tesis-larga"><p class="h-tit">{inline(ej["titulo"], None)}</p><p>{inline(ej["entradilla"], None)}</p></div>
- <div><ol class="hallazgos">{"".join(items)}</ol>{fig("convenciones")}</div>
+ <div><div class="tesis-larga"><p class="h-tit">{inline(ej["titulo"], None)}</p><p>{inline(ej["entradilla"], None)}</p></div>
+ <ol class="hallazgos">{"".join(items)}</ol>{fig("convenciones")}</div>
 </div></section>
 <section class="marco seccion" id="capitulos"><div class="sec-g">
  <h2 class="sec-t">Capítulos</h2>
@@ -1635,7 +1647,7 @@ def pagina_datos(c) -> str:
 <div class="marco cap-g"><nav class="indice" aria-label="Datos"><p class="indice-t">Datos y reproducibilidad</p><ol><li><a href="#descargas">Descargas</a></li><li><a href="#cifras">Cifras clave por capa</a></li><li><a href="#reproducir">Reproducción</a></li></ol></nav>
 <article class="cuerpo integro sin-filete">
 <h2 id="descargas">Descargas</h2><dl class="docum una">{lista}</dl>
-<p>Las figuras PNG del documento se encuentran en <a href="descargas/figuras/">descargas/figuras/</a>.</p>
+<p>Las figuras PNG del documento se encuentran en la <a href="{REPO}/tree/{RAMA}/publicacion/documento_m1/figuras">carpeta de figuras del repositorio</a>.</p>
 <h2 id="cifras">Cifras clave por capa</h2>
 <div class="tabla estrecha" tabindex="0" role="region" aria-label="Cifras por capa"><table><thead><tr><th scope="col">Capa</th><th scope="col" class="num">Cifras</th></tr></thead><tbody>{filas}</tbody></table></div>
 <p>Para filtrar, ordenar y descargar subconjuntos de las cifras, use el <a href="explorar.html">explorador</a>.</p>
@@ -1832,7 +1844,7 @@ a:hover{text-decoration-color:currentColor}
 .caps{border-top:1px solid #EDF0F4}
 .caps .marco{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}.caps .marco::-webkit-scrollbar{display:none}
 .caps a{font-size:13px;color:var(--tinta2);text-decoration:none;padding:9px 0 8px;border-bottom:2px solid transparent}
-.caps a span{color:var(--gris);font-variant-numeric:tabular-nums}
+.caps a span{color:var(--tinta3);font-variant-numeric:tabular-nums}
 .caps a:hover{color:var(--tinta)}.caps a[aria-current]{color:var(--marino);border-bottom-color:var(--azul);font-weight:600}
 .migas{font-size:13px;color:var(--tinta3);padding-top:28px}.migas a{color:var(--tinta3);text-decoration:none}.migas a:hover{color:var(--azul)}
 .migas span[aria-hidden]{margin:0 8px;color:var(--regla)}
@@ -2116,7 +2128,7 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
 .prevnext a.sig-preg .sig-v small{display:block;font:400 13.5px/1.45 var(--sans);color:#9FB3CC;max-width:260px;margin:10px 0 0 auto;text-align:right;letter-spacing:0}
 .prevnext a.sig-preg .paso-ir{grid-area:ir;font:600 15px/1.4 var(--sans);color:var(--claro);margin-top:6px}
 .prevnext a.sig-preg:hover .sig-q{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
-.js .paso{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}.js .paso.visto{opacity:1;transform:none}
+.anim .paso{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}.anim .paso.visto{opacity:1;transform:none}
 @media (max-width:1080px){
  .paso-a{grid-template-columns:56px minmax(0,1fr);grid-template-areas:"n q" "n big" "n t" "n r" "n ir";column-gap:28px}
  .paso-n{width:56px;height:56px;font-size:16px}.hilo::before{left:27px}
@@ -2126,7 +2138,7 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
 @media (max-width:640px){
  .port-preg{grid-template-columns:1fr;margin-top:32px}.port-preg a{font-size:16.5px;padding:8px 0}
  .paso-a{grid-template-columns:1fr;grid-template-areas:"n" "q" "big" "t" "r" "ir";padding:44px 0}
- .hilo::before{display:none}.paso-n{width:auto;height:auto;border-radius:0;background:none;color:var(--claro);font:600 44px/1 var(--serif);justify-content:flex-start;margin-bottom:6px}
+ .hilo::before{display:none}.paso-n{width:auto;height:auto;border-radius:0;background:none;color:var(--azul);font:600 44px/1 var(--serif);justify-content:flex-start;margin-bottom:6px}
  .paso .big,.big-cab{padding-left:16px}.big-v{font-size:64px}
  .prevnext a.sig-preg{grid-template-columns:1fr;grid-template-areas:"k" "q" "v" "ir"}.prevnext a.sig-preg .sig-v{text-align:left}.prevnext a.sig-preg .sig-v small{text-align:left;margin-left:0}
  .boton{width:100%;justify-content:center}
@@ -2144,12 +2156,15 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
 .salv summary{cursor:pointer;font:600 14px/1.5 var(--sans);color:var(--tinta2);min-height:44px;display:flex;align-items:center;gap:10px;list-style:none}.salv summary::-webkit-details-marker{display:none}.salv summary::before{content:"+";font:400 22px/1 var(--sans);color:var(--azul);width:16px}.salv[open] summary::before{content:"\2212"}
 .salv .tesis-cap{border-top:0;padding-top:0;margin:10px 0}
 @media (max-width:900px){.porque ol{grid-template-columns:1fr}}
+@media (max-width:760px){html:not(.js) .cabecera{position:static}html:not(.js) .lienzo{overflow-x:auto}html:not(.js) .lienzo svg{min-width:640px}}
 @media (max-width:340px){.ex-filtros{grid-template-columns:1fr}}
 @media (max-width:420px){.marco{padding:0 16px}.kpi-v{font-size:40px}h1{font-size:28px}.tesis{font-size:28px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.cabecera,.caps,.indice,.pie,.progreso,.filtros,.prevnext,.saltar,.migas,.g-ctrl,.tip,.menu-b,.sim-f{display:none!important}
  body{font-size:11pt}.cap-g,.sec-g{display:block}.lienzo{overflow:visible}.lienzo svg{min-width:0!important}a{color:inherit;text-decoration:none}
- .exhibit,.hallazgo,tr{break-inside:avoid}.nota-margen{float:none;width:auto;margin:0 0 12px}.portada{padding:0 0 24px}}
+ .exhibit,.hallazgo,tr{break-inside:avoid}.nota-margen{float:none;width:auto;margin:0 0 12px}.portada{padding:0 0 24px}
+ .anim .paso{opacity:1!important;transform:none!important}.paso{break-inside:avoid}.port-cta,.port-preg{display:none}
+ .portada-h,.portada-h .tesis,.portada-h .port-ent,.portada-h .port-serie{background:none!important;color:#0B1A2E!important}}
 """
 
 FILTRO_JS = r"""/* M1 · filtro.js: filtros de la tabla de afirmaciones (dirección, veredicto, origen y texto) con recuentos que se actualizan.
@@ -2225,6 +2240,7 @@ function decDe(t){var d=0;t.forEach(function(x){var s=String(x),k=s.indexOf('.')
 function el(tag,at,par,txt){var e=D.createElementNS(NS,tag),k;for(k in at)if(at[k]!==null&&at[k]!==undefined)e.setAttribute(k,at[k]);if(txt!==undefined&&txt!==null)e.textContent=txt;if(par)par.appendChild(e);return e;}
 function texto(par,x,y,s,o){o=o||{};return el('text',{x:x.toFixed(1),y:y.toFixed(1),'font-size':o.size||13,fill:o.fill||C.tinta2,'text-anchor':o.anchor||'start','font-weight':o.weight||400},par,s);}
 function recorta(s,px,size){s=String(s);var maxc=Math.max(4,Math.floor(px/((size||13)*0.56)));return s.length>maxc?s.slice(0,maxc-1)+'\u2026':s;}
+function parte(s,px,size){var maxc=Math.max(8,Math.floor(px/((size||13)*0.54))),l=[],c='';String(s||'').split(' ').forEach(function(w){if(c&&(c+' '+w).length>maxc){l.push(c);c=w;}else c=c?c+' '+w:w;});if(c)l.push(c);return l;}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function escala(d0,d1,r0,r1){return function(v){return r0+(v-d0)/((d1-d0)||1)*(r1-r0);};}
 function svgNuevo(W,H,titulo){return el('svg',{viewBox:'0 0 '+W+' '+H,width:W,height:H,role:'group','aria-label':titulo||'Gráfico','font-family':'Inter, system-ui, sans-serif'});}
@@ -2303,24 +2319,25 @@ R.rangos=function(cont,spec,W){
   var vis=spec._vis||[],ser=spec.series.filter(function(s,i){return vis[i]!==false;});
   var movil=W<600,arriba=movil||spec.arriba,fs=movil?12:13;
   var etqDer=spec.etq&&!movil&&W>=720,margen=etqDer?Math.min(spec.margen||170,Math.round(W*0.36)):18;
-  var izq=arriba?8:Math.min(210,Math.round(W*0.28)),der=W-margen;
+  var izq=arriba?24:Math.min(210,Math.round(W*0.28)),der=W-margen;
+  var ul=spec.unidad?parte(spec.unidad,arriba?W-16:der-izq,fs):[],extra=Math.max(0,ul.length-1)*16;
   var altoS=20,hueco=arriba?14:18,cab=arriba?(spec.dosLineas?36:20):0;
   var filas=spec.filas.filter(function(f){return ser.some(function(s){return f.v[s.n];});});
   var H=10;filas.forEach(function(f){var n=ser.filter(function(s){return f.v[s.n];}).length;H+=cab+Math.max(n*altoS,(!arriba&&f.s)?34:0)+hueco;});
-  var ejeArriba=H>380,y0top=ejeArriba?24:0;H+=46+y0top;
+  var ejeArriba=H>380,y0top=ejeArriba?24:0;H+=46+extra+y0top;
   var lo=spec.lo,hi=spec.hi,X=escala(lo,hi,izq,der);
-  var svg=svgNuevo(W,H,spec.titulo),g=el('g',{},svg),tk=ticks(lo,hi,W<420?4:(W<700?5:6)),dec=spec.dec||0,y=10+y0top,base=H-40,dt=decDe(tk);
+  var svg=svgNuevo(W,H,spec.titulo),g=el('g',{},svg),tk=ticks(lo,hi,W<420?4:(W<700?5:6)),dec=spec.dec||0,y=10+y0top,base=H-40-extra,dt=decDe(tk);
   tk.forEach(function(t){var x=X(t),cero=Math.abs(t)<1e-9;
     el('line',{x1:x.toFixed(1),x2:x.toFixed(1),y1:6+y0top,y2:base,stroke:cero?C.tinta:C.rejilla,'stroke-width':cero?1.2:1},g);
     if(ejeArriba)texto(g,x,16,fmt(t,dt),{anchor:'middle',size:fs});
     texto(g,x,base+17,fmt(t,dt),{anchor:'middle',size:fs});});
   if(!nulo(spec.ref)&&spec.ref>=lo&&spec.ref<=hi)el('line',{x1:X(spec.ref).toFixed(1),x2:X(spec.ref).toFixed(1),y1:6+y0top,y2:base,stroke:C.tinta,'stroke-width':1.4,'stroke-dasharray':'4 3'},g);
-  if(spec.unidad)texto(g,arriba?izq:der,base+35,recorta(spec.unidad,arriba?W-16:der-izq,fs),{anchor:arriba?'start':'end',size:fs-0.5});
+  ul.forEach(function(u,k){texto(g,arriba?8:der,base+35+16*k,u,{anchor:arriba?'start':'end',size:fs-0.5});});
   filas.forEach(function(f){
     var titulo=(f.t||f.e)+(f.s?' ('+f.s+')':'');
-    if(arriba&&spec.dosLineas){texto(g,izq,y+14,recorta(f.e,W-16,fs),{fill:C.tinta,weight:600,size:fs});texto(g,izq,y+30,recorta(f.s||'',W-16,12),{size:12});y+=cab;}
-    else if(arriba){texto(g,izq,y+14,recorta(f.e+(f.s?' · '+f.s:''),W-16,fs),{fill:C.tinta,weight:600,size:fs});y+=cab;}
-    else{texto(g,izq-12,y+14,recorta(f.e,izq-16,13),{fill:C.tinta,weight:600,anchor:'end'});if(f.s)texto(g,izq-12,y+30,recorta(f.s,izq-16,12.5),{anchor:'end',size:12.5});}
+    if(arriba&&spec.dosLineas){texto(g,8,y+14,recorta(f.e,W-16,fs),{fill:C.tinta,weight:600,size:fs});texto(g,8,y+30,recorta(f.s||'',W-16,12),{size:12});y+=cab;}
+    else if(arriba){texto(g,8,y+14,recorta(f.e+(f.s?' · '+f.s:''),W-16,fs),{fill:C.tinta,weight:600,size:fs});y+=cab;}
+    else{texto(g,izq-12,y+14,recorta(f.e,izq-16,13),{fill:f.d?C.azul:C.tinta,weight:f.d?700:600,anchor:'end'});if(f.s)texto(g,izq-12,y+30,recorta(f.s,izq-16,12.5),{anchor:'end',size:12.5});}
     var y0=y;
     ser.forEach(function(s){
       var t=f.v[s.n];if(!t)return;
@@ -2329,7 +2346,7 @@ R.rangos=function(cont,spec,W){
              l:[(!spec.barra&&!nulo(a)&&!nulo(b))?'Intervalo: ['+fmt(a,dec+(spec.decTip||0))+', '+fmt(b,dec+(spec.decTip||0))+']':'',nota?String(nota).replace(/^· /,''):''],m:metaId(spec,id)};
       if(!nulo(a)&&!nulo(b)){
         var x0=Math.min(X(a),X(b)),x1=Math.max(X(a),X(b));
-        var r=el('rect',{x:x0.toFixed(1),y:(cy-5).toFixed(1),width:Math.max(x1-x0,3).toFixed(1),height:10,rx:4,fill:s.c,opacity:spec.punto===false?1:0.5},g);
+        var r=el('rect',{x:x0.toFixed(1),y:(cy-5).toFixed(1),width:Math.max(x1-x0,3).toFixed(1),height:10,rx:4,fill:s.c,opacity:spec.punto===false?1:0.72},g);
         if(spec.punto===false||nulo(v))marca(r,o);
         if(etqDer)texto(g,der+8,cy+4,recorta('['+fmt(a,dec)+', '+fmt(b,dec)+']'+(nota?' '+nota:''),margen-10,12.5),{size:12.5});
       }
@@ -2339,7 +2356,7 @@ R.rangos=function(cont,spec,W){
     });
     if(!arriba&&f.s&&y-y0<34)y=y0+34;
     y+=hueco;
-    el('line',{x1:arriba?izq:8,x2:W,y1:(y-hueco/2).toFixed(1),y2:(y-hueco/2).toFixed(1),stroke:C.rejilla},g);
+    el('line',{x1:8,x2:W,y1:(y-hueco/2).toFixed(1),y2:(y-hueco/2).toFixed(1),stroke:C.rejilla},g);
   });
   cont.appendChild(svg);
 };
@@ -2355,7 +2372,7 @@ R.lineas=function(cont,spec,W){
   var svg=svgNuevo(W,H,spec.titulo),g=el('g',{},svg),i;
   tk.forEach(function(t){el('line',{x1:izq,x2:der,y1:Y(t).toFixed(1),y2:Y(t).toFixed(1),stroke:Math.abs(t)<1e-9?C.tinta:C.rejilla},g);texto(g,izq-8,Y(t)+4,fmt(t,dt),{anchor:'end',size:fs});});
   var paso=1;while(paso<xs.length-1&&(X(xs[paso])-X(xs[0]))<(movil?46:52))paso++;
-  for(i=0;i<xs.length;i+=paso)texto(g,X(xs[i]),base+20,String(xs[i]),{anchor:'middle',size:fs});
+  for(i=0;i<xs.length;i+=paso){var xt=X(xs[i]);texto(g,Math.min(xt,W-17),base+20,String(xs[i]),{anchor:'middle',size:fs});}
   var usados=[];
   ser.forEach(function(s){
     var d=s.p.filter(function(p){return !nulo(p[1]);}).map(function(p,k){return (k?'L':'M')+X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1);}).join(' ');
@@ -2598,11 +2615,11 @@ window.M1G={fmt:fmt,ticks:ticks,marca:marca,el:el,texto:texto,recorta:recorta,ob
 })();
 
 avisoTablas();
-/* ── hilo de preguntas: aparición progresiva (sin JavaScript o con movimiento reducido, todo visible) ── */
+/* ── hilo de preguntas: aparición progresiva; la clase «anim», que oculta, solo se pone aquí: sin guion o con movimiento reducido, todo visible ── */
 (function(){
   var pasos=D.querySelectorAll('.paso');if(!pasos.length||!('IntersectionObserver' in window))return;
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  D.documentElement.classList.add('js');
+  D.documentElement.classList.add('anim');
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
   function barre(){[].forEach.call(pasos,function(p){if(p.getBoundingClientRect().top<window.innerHeight*0.95)p.classList.add('visto');});}
   [].forEach.call(pasos,function(p){io.observe(p);});barre();
@@ -2764,7 +2781,7 @@ def enlaces_rotos(dest: Path) -> list[str]:
     e = []
     for n, h in paginas.items():
         for href in re.findall(r'href="([^"]+)"', h):
-            if href.startswith(("http", "mailto:", "descargas/", "assets/")):
+            if href.startswith(("http", "mailto:", "data:", "descargas/", "assets/")):
                 continue
             pag, _, frag = href.partition("#")
             pag = pag or n
@@ -2811,6 +2828,13 @@ def construir(destino: Path, texto: str, afirm_md: str, c: pd.DataFrame | None =
     salida["glosario.html"] = pagina_glosario(glos, ctxf("glosario"))
     salida["explorar.html"], cifras_js = pagina_explorar(c)
     (destino / "assets" / "cifras.js").write_text(cifras_js, encoding="utf-8")
+    salida["404.html"] = pagina("404", "Página no encontrada", "La página solicitada no existe en la web del Estudio M1.",
+                                '<div class="marco seccion"><h1>Página no encontrada</h1><p>La dirección no existe o ha cambiado. '
+                                f'<a href="{URL_WEB}">Volver al inicio</a>.</p></div>').replace(
+        'href="assets/', f'href="{URL_WEB}assets/').replace('src="assets/', f'src="{URL_WEB}assets/')
+    urls = "".join(f"<url><loc>{URL_WEB}{'' if n == 'index.html' else n}</loc></url>" for n in salida if n != "404.html")
+    (destino / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                                         f"{urls}</urlset>\n", encoding="utf-8")
     for nombre, h in salida.items():
         if "[FALTA CIFRA" in h or "{{" in h:
             errores.append(f"{nombre}: marcador sin sustituir")
