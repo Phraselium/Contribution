@@ -309,6 +309,6 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 - **Mensaje (D28, aprobado por el autor el 22-12-2026).** Los 14 cambios y los tres veredictos, aplicados: docs/rondas/ronda_10_mensajes.md. Fase r10 (`make m1_r10`), cifras R10_*. El resumen ejecutivo cabe en una página; el anterior está en el bloque 11.
 - **Nube.** Con la red abierta a ine.es y ec.europa.eu, los crudos se descargan y las 12 comprobaciones pasan en la nube, sin el ordenador del autor. docs/crudos_descargables.csv tenía 12 checksums anteriores a D16; corregidos. Siete tablas de Eurostat tienen una edición posterior a la versionada; no se han adoptado.
 - **Publicación.** Aprobada por el autor el 22-12-2026 tras la vista previa (tarjeta: «Publicar y preparar los 2 añadidos»); make check 12/12.
-- **Ronda 11, en preparación.** Hogares por edad y solo la educación de los hijos, con vista previa antes de publicar.
+- **Ronda 11 (D29), aprobada y publicada el 22-12-2026.** Hogares por edad y educación de los hijos a cargo de los progenitores: docs/rondas/ronda_11_extensiones.md; fase `make m1_r11`, cifras R11_*. Siete tablas revisadas de Eurostat, medidas y no adoptadas.
 - **Pendiente del autor.** Extensiones: periodos A y C por separado, tercer nivel fiscal, renta por persona.
 - **Tokens de subagentes:** 1,59 millones (5 subagentes).

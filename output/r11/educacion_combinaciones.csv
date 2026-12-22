@@ -1,0 +1,1921 @@
+convencion,calibrar,sanidad,indirectos,capital,hijos,grupo,medida,valor
+medio,True,edad_sexo,epf,rentas,hijo,Resto UE,neta_pc,3397.59
+medio,True,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat,4801.19
+medio,True,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat_est,239.81
+medio,True,edad_sexo,epf,rentas,hijo,Resto del mundo,neta_pc,-190.80
+medio,True,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat,1212.79
+medio,True,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat_est,-1707.83
+medio,True,edad_sexo,epf,rentas,hijo,nacidos fuera,neta_pc,493.25
+medio,True,edad_sexo,epf,rentas,hijo,nacidos fuera,dif_nat,1896.84
+medio,True,edad_sexo,epf,rentas,todos,Resto UE,neta_pc,2415.83
+medio,True,edad_sexo,epf,rentas,todos,Resto UE,dif_nat,3577.57
+medio,True,edad_sexo,epf,rentas,todos,Resto UE,dif_nat_est,541.02
+medio,True,edad_sexo,epf,rentas,todos,Resto del mundo,neta_pc,-1275.90
+medio,True,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat,-114.16
+medio,True,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat_est,-1931.93
+medio,True,edad_sexo,epf,rentas,todos,nacidos fuera,neta_pc,-572.16
+medio,True,edad_sexo,epf,rentas,todos,nacidos fuera,dif_nat,589.58
+medio,True,edad_sexo,epf,rentas,solo_seggen,Resto UE,neta_pc,2392.99
+medio,True,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat,3544.94
+medio,True,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat_est,-579.45
+medio,True,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,neta_pc,-1323.84
+medio,True,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat,-171.90
+medio,True,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-2698.51
+medio,True,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,neta_pc,-615.31
+medio,True,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,dif_nat,536.64
+medio,True,edad_sexo,epf,rentas,hasta_24,Resto UE,neta_pc,2253.67
+medio,True,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat,3390.94
+medio,True,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat_est,510.48
+medio,True,edad_sexo,epf,rentas,hasta_24,Resto del mundo,neta_pc,-1370.86
+medio,True,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat,-233.59
+medio,True,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,-1995.57
+medio,True,edad_sexo,epf,rentas,hasta_24,nacidos fuera,neta_pc,-679.93
+medio,True,edad_sexo,epf,rentas,hasta_24,nacidos fuera,dif_nat,457.35
+medio,True,edad_sexo,epf,rentas,padres,Resto UE,neta_pc,1016.01
+medio,True,edad_sexo,epf,rentas,padres,Resto UE,dif_nat,1940.64
+medio,True,edad_sexo,epf,rentas,padres,Resto UE,dif_nat_est,231.48
+medio,True,edad_sexo,epf,rentas,padres,Resto del mundo,neta_pc,-2081.29
+medio,True,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat,-1156.66
+medio,True,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat_est,-1815.18
+medio,True,edad_sexo,epf,rentas,padres,nacidos fuera,neta_pc,-1490.34
+medio,True,edad_sexo,epf,rentas,padres,nacidos fuera,dif_nat,-565.71
+medio,True,edad_sexo,epf,persona,hijo,Resto UE,neta_pc,2977.37
+medio,True,edad_sexo,epf,persona,hijo,Resto UE,dif_nat,4443.89
+medio,True,edad_sexo,epf,persona,hijo,Resto UE,dif_nat_est,260.94
+medio,True,edad_sexo,epf,persona,hijo,Resto del mundo,neta_pc,250.64
+medio,True,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat,1717.15
+medio,True,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat_est,-1145.56
+medio,True,edad_sexo,epf,persona,hijo,nacidos fuera,neta_pc,770.43
+medio,True,edad_sexo,epf,persona,hijo,nacidos fuera,dif_nat,2236.94
+medio,True,edad_sexo,epf,persona,todos,Resto UE,neta_pc,1995.60
+medio,True,edad_sexo,epf,persona,todos,Resto UE,dif_nat,3220.27
+medio,True,edad_sexo,epf,persona,todos,Resto UE,dif_nat_est,562.15
+medio,True,edad_sexo,epf,persona,todos,Resto del mundo,neta_pc,-834.47
+medio,True,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat,390.20
+medio,True,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat_est,-1369.66
+medio,True,edad_sexo,epf,persona,todos,nacidos fuera,neta_pc,-294.98
+medio,True,edad_sexo,epf,persona,todos,nacidos fuera,dif_nat,929.69
+medio,True,edad_sexo,epf,persona,solo_seggen,Resto UE,neta_pc,1972.77
+medio,True,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat,3187.64
+medio,True,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat_est,-558.32
+medio,True,edad_sexo,epf,persona,solo_seggen,Resto del mundo,neta_pc,-882.40
+medio,True,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat,332.46
+medio,True,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,-2136.24
+medio,True,edad_sexo,epf,persona,solo_seggen,nacidos fuera,neta_pc,-338.13
+medio,True,edad_sexo,epf,persona,solo_seggen,nacidos fuera,dif_nat,876.74
+medio,True,edad_sexo,epf,persona,hasta_24,Resto UE,neta_pc,1833.45
+medio,True,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat,3033.64
+medio,True,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat_est,531.61
+medio,True,edad_sexo,epf,persona,hasta_24,Resto del mundo,neta_pc,-929.43
+medio,True,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat,270.77
+medio,True,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat_est,-1433.30
+medio,True,edad_sexo,epf,persona,hasta_24,nacidos fuera,neta_pc,-402.75
+medio,True,edad_sexo,epf,persona,hasta_24,nacidos fuera,dif_nat,797.45
+medio,True,edad_sexo,epf,persona,padres,Resto UE,neta_pc,866.12
+medio,True,edad_sexo,epf,persona,padres,Resto UE,dif_nat,1922.30
+medio,True,edad_sexo,epf,persona,padres,Resto UE,dif_nat_est,243.23
+medio,True,edad_sexo,epf,persona,padres,Resto del mundo,neta_pc,-1490.19
+medio,True,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat,-434.01
+medio,True,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat_est,-1223.82
+medio,True,edad_sexo,epf,persona,padres,nacidos fuera,neta_pc,-1040.62
+medio,True,edad_sexo,epf,persona,padres,nacidos fuera,dif_nat,15.56
+medio,True,edad_sexo,uniforme,rentas,hijo,Resto UE,neta_pc,3465.35
+medio,True,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat,4894.68
+medio,True,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat_est,298.32
+medio,True,edad_sexo,uniforme,rentas,hijo,Resto del mundo,neta_pc,-66.70
+medio,True,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat,1362.62
+medio,True,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,-1584.89
+medio,True,edad_sexo,uniforme,rentas,hijo,nacidos fuera,neta_pc,606.60
+medio,True,edad_sexo,uniforme,rentas,hijo,nacidos fuera,dif_nat,2035.93
+medio,True,edad_sexo,uniforme,rentas,todos,Resto UE,neta_pc,2483.58
+medio,True,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat,3671.06
+medio,True,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat_est,599.53
+medio,True,edad_sexo,uniforme,rentas,todos,Resto del mundo,neta_pc,-1151.81
+medio,True,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat,35.67
+medio,True,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat_est,-1808.99
+medio,True,edad_sexo,uniforme,rentas,todos,nacidos fuera,neta_pc,-458.80
+medio,True,edad_sexo,uniforme,rentas,todos,nacidos fuera,dif_nat,728.67
+medio,True,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,neta_pc,2460.75
+medio,True,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat,3638.42
+medio,True,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,-520.94
+medio,True,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,-1199.74
+medio,True,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,-22.07
+medio,True,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,-2575.57
+medio,True,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,-501.95
+medio,True,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,675.73
+medio,True,edad_sexo,uniforme,rentas,hasta_24,Resto UE,neta_pc,2321.42
+medio,True,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat,3484.43
+medio,True,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,568.99
+medio,True,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,-1246.77
+medio,True,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,-83.76
+medio,True,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,-1872.63
+medio,True,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,-566.57
+medio,True,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,596.44
+medio,True,edad_sexo,uniforme,rentas,padres,Resto UE,neta_pc,1082.48
+medio,True,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat,2034.59
+medio,True,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat_est,290.57
+medio,True,edad_sexo,uniforme,rentas,padres,Resto del mundo,neta_pc,-1980.88
+medio,True,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat,-1028.78
+medio,True,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat_est,-1679.42
+medio,True,edad_sexo,uniforme,rentas,padres,nacidos fuera,neta_pc,-1396.41
+medio,True,edad_sexo,uniforme,rentas,padres,nacidos fuera,dif_nat,-444.30
+medio,True,edad_sexo,uniforme,persona,hijo,Resto UE,neta_pc,3045.13
+medio,True,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat,4537.38
+medio,True,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat_est,319.45
+medio,True,edad_sexo,uniforme,persona,hijo,Resto del mundo,neta_pc,374.73
+medio,True,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat,1866.98
+medio,True,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat_est,-1022.62
+medio,True,edad_sexo,uniforme,persona,hijo,nacidos fuera,neta_pc,883.78
+medio,True,edad_sexo,uniforme,persona,hijo,nacidos fuera,dif_nat,2376.03
+medio,True,edad_sexo,uniforme,persona,todos,Resto UE,neta_pc,2063.36
+medio,True,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat,3313.76
+medio,True,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat_est,620.66
+medio,True,edad_sexo,uniforme,persona,todos,Resto del mundo,neta_pc,-710.37
+medio,True,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat,540.03
+medio,True,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat_est,-1246.72
+medio,True,edad_sexo,uniforme,persona,todos,nacidos fuera,neta_pc,-181.62
+medio,True,edad_sexo,uniforme,persona,todos,nacidos fuera,dif_nat,1068.78
+medio,True,edad_sexo,uniforme,persona,solo_seggen,Resto UE,neta_pc,2040.52
+medio,True,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat,3281.12
+medio,True,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,-499.81
+medio,True,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,-758.31
+medio,True,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,482.29
+medio,True,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,-2013.30
+medio,True,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,-224.77
+medio,True,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,1015.83
+medio,True,edad_sexo,uniforme,persona,hasta_24,Resto UE,neta_pc,1901.20
+medio,True,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat,3127.13
+medio,True,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat_est,590.12
+medio,True,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,neta_pc,-805.33
+medio,True,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat,420.60
+medio,True,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,-1310.36
+medio,True,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,neta_pc,-289.39
+medio,True,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,dif_nat,936.54
+medio,True,edad_sexo,uniforme,persona,padres,Resto UE,neta_pc,932.59
+medio,True,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat,2016.25
+medio,True,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat_est,302.32
+medio,True,edad_sexo,uniforme,persona,padres,Resto del mundo,neta_pc,-1389.79
+medio,True,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat,-306.12
+medio,True,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat_est,-1088.06
+medio,True,edad_sexo,uniforme,persona,padres,nacidos fuera,neta_pc,-946.69
+medio,True,edad_sexo,uniforme,persona,padres,nacidos fuera,dif_nat,136.97
+medio,True,observado,epf,rentas,hijo,Resto UE,neta_pc,3226.77
+medio,True,observado,epf,rentas,hijo,Resto UE,dif_nat,4614.87
+medio,True,observado,epf,rentas,hijo,Resto UE,dif_nat_est,107.79
+medio,True,observado,epf,rentas,hijo,Resto del mundo,neta_pc,-234.91
+medio,True,observado,epf,rentas,hijo,Resto del mundo,dif_nat,1153.19
+medio,True,observado,epf,rentas,hijo,Resto del mundo,dif_nat_est,-1835.17
+medio,True,observado,epf,rentas,hijo,nacidos fuera,neta_pc,424.99
+medio,True,observado,epf,rentas,hijo,nacidos fuera,dif_nat,1813.08
+medio,True,observado,epf,rentas,todos,Resto UE,neta_pc,2245.00
+medio,True,observado,epf,rentas,todos,Resto UE,dif_nat,3391.25
+medio,True,observado,epf,rentas,todos,Resto UE,dif_nat_est,409.01
+medio,True,observado,epf,rentas,todos,Resto del mundo,neta_pc,-1320.01
+medio,True,observado,epf,rentas,todos,Resto del mundo,dif_nat,-173.76
+medio,True,observado,epf,rentas,todos,Resto del mundo,dif_nat_est,-2059.27
+medio,True,observado,epf,rentas,todos,nacidos fuera,neta_pc,-640.42
+medio,True,observado,epf,rentas,todos,nacidos fuera,dif_nat,505.83
+medio,True,observado,epf,rentas,solo_seggen,Resto UE,neta_pc,2222.17
+medio,True,observado,epf,rentas,solo_seggen,Resto UE,dif_nat,3358.62
+medio,True,observado,epf,rentas,solo_seggen,Resto UE,dif_nat_est,-711.46
+medio,True,observado,epf,rentas,solo_seggen,Resto del mundo,neta_pc,-1367.95
+medio,True,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat,-231.50
+medio,True,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-2825.85
+medio,True,observado,epf,rentas,solo_seggen,nacidos fuera,neta_pc,-683.57
+medio,True,observado,epf,rentas,solo_seggen,nacidos fuera,dif_nat,452.88
+medio,True,observado,epf,rentas,hasta_24,Resto UE,neta_pc,2082.85
+medio,True,observado,epf,rentas,hasta_24,Resto UE,dif_nat,3204.63
+medio,True,observado,epf,rentas,hasta_24,Resto UE,dif_nat_est,378.47
+medio,True,observado,epf,rentas,hasta_24,Resto del mundo,neta_pc,-1414.97
+medio,True,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat,-293.19
+medio,True,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,-2122.91
+medio,True,observado,epf,rentas,hasta_24,nacidos fuera,neta_pc,-748.19
+medio,True,observado,epf,rentas,hasta_24,nacidos fuera,dif_nat,373.59
+medio,True,observado,epf,rentas,padres,Resto UE,neta_pc,876.14
+medio,True,observado,epf,rentas,padres,Resto UE,dif_nat,1784.37
+medio,True,observado,epf,rentas,padres,Resto UE,dif_nat_est,78.32
+medio,True,observado,epf,rentas,padres,Resto del mundo,neta_pc,-2117.57
+medio,True,observado,epf,rentas,padres,Resto del mundo,dif_nat,-1209.34
+medio,True,observado,epf,rentas,padres,Resto del mundo,dif_nat_est,-1967.25
+medio,True,observado,epf,rentas,padres,nacidos fuera,neta_pc,-1546.39
+medio,True,observado,epf,rentas,padres,nacidos fuera,dif_nat,-638.16
+medio,True,observado,epf,persona,hijo,Resto UE,neta_pc,2806.55
+medio,True,observado,epf,persona,hijo,Resto UE,dif_nat,4257.57
+medio,True,observado,epf,persona,hijo,Resto UE,dif_nat_est,128.92
+medio,True,observado,epf,persona,hijo,Resto del mundo,neta_pc,206.53
+medio,True,observado,epf,persona,hijo,Resto del mundo,dif_nat,1657.55
+medio,True,observado,epf,persona,hijo,Resto del mundo,dif_nat_est,-1272.90
+medio,True,observado,epf,persona,hijo,nacidos fuera,neta_pc,702.17
+medio,True,observado,epf,persona,hijo,nacidos fuera,dif_nat,2153.19
+medio,True,observado,epf,persona,todos,Resto UE,neta_pc,1824.78
+medio,True,observado,epf,persona,todos,Resto UE,dif_nat,3033.95
+medio,True,observado,epf,persona,todos,Resto UE,dif_nat_est,430.14
+medio,True,observado,epf,persona,todos,Resto del mundo,neta_pc,-878.57
+medio,True,observado,epf,persona,todos,Resto del mundo,dif_nat,330.60
+medio,True,observado,epf,persona,todos,Resto del mundo,dif_nat_est,-1497.00
+medio,True,observado,epf,persona,todos,nacidos fuera,neta_pc,-363.24
+medio,True,observado,epf,persona,todos,nacidos fuera,dif_nat,845.93
+medio,True,observado,epf,persona,solo_seggen,Resto UE,neta_pc,1801.95
+medio,True,observado,epf,persona,solo_seggen,Resto UE,dif_nat,3001.32
+medio,True,observado,epf,persona,solo_seggen,Resto UE,dif_nat_est,-690.33
+medio,True,observado,epf,persona,solo_seggen,Resto del mundo,neta_pc,-926.51
+medio,True,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat,272.86
+medio,True,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,-2263.58
+medio,True,observado,epf,persona,solo_seggen,nacidos fuera,neta_pc,-406.39
+medio,True,observado,epf,persona,solo_seggen,nacidos fuera,dif_nat,792.98
+medio,True,observado,epf,persona,hasta_24,Resto UE,neta_pc,1662.62
+medio,True,observado,epf,persona,hasta_24,Resto UE,dif_nat,2847.33
+medio,True,observado,epf,persona,hasta_24,Resto UE,dif_nat_est,399.60
+medio,True,observado,epf,persona,hasta_24,Resto del mundo,neta_pc,-973.53
+medio,True,observado,epf,persona,hasta_24,Resto del mundo,dif_nat,211.17
+medio,True,observado,epf,persona,hasta_24,Resto del mundo,dif_nat_est,-1560.64
+medio,True,observado,epf,persona,hasta_24,nacidos fuera,neta_pc,-471.01
+medio,True,observado,epf,persona,hasta_24,nacidos fuera,dif_nat,713.69
+medio,True,observado,epf,persona,padres,Resto UE,neta_pc,726.25
+medio,True,observado,epf,persona,padres,Resto UE,dif_nat,1766.04
+medio,True,observado,epf,persona,padres,Resto UE,dif_nat_est,90.06
+medio,True,observado,epf,persona,padres,Resto del mundo,neta_pc,-1526.48
+medio,True,observado,epf,persona,padres,Resto del mundo,dif_nat,-486.69
+medio,True,observado,epf,persona,padres,Resto del mundo,dif_nat_est,-1375.88
+medio,True,observado,epf,persona,padres,nacidos fuera,neta_pc,-1096.67
+medio,True,observado,epf,persona,padres,nacidos fuera,dif_nat,-56.88
+medio,True,observado,uniforme,rentas,hijo,Resto UE,neta_pc,3294.53
+medio,True,observado,uniforme,rentas,hijo,Resto UE,dif_nat,4708.36
+medio,True,observado,uniforme,rentas,hijo,Resto UE,dif_nat_est,166.30
+medio,True,observado,uniforme,rentas,hijo,Resto del mundo,neta_pc,-110.81
+medio,True,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat,1303.02
+medio,True,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,-1712.22
+medio,True,observado,uniforme,rentas,hijo,nacidos fuera,neta_pc,538.34
+medio,True,observado,uniforme,rentas,hijo,nacidos fuera,dif_nat,1952.17
+medio,True,observado,uniforme,rentas,todos,Resto UE,neta_pc,2312.76
+medio,True,observado,uniforme,rentas,todos,Resto UE,dif_nat,3484.74
+medio,True,observado,uniforme,rentas,todos,Resto UE,dif_nat_est,467.52
+medio,True,observado,uniforme,rentas,todos,Resto del mundo,neta_pc,-1195.91
+medio,True,observado,uniforme,rentas,todos,Resto del mundo,dif_nat,-23.93
+medio,True,observado,uniforme,rentas,todos,Resto del mundo,dif_nat_est,-1936.32
+medio,True,observado,uniforme,rentas,todos,nacidos fuera,neta_pc,-527.06
+medio,True,observado,uniforme,rentas,todos,nacidos fuera,dif_nat,644.92
+medio,True,observado,uniforme,rentas,solo_seggen,Resto UE,neta_pc,2289.93
+medio,True,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat,3452.11
+medio,True,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,-652.95
+medio,True,observado,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,-1243.85
+medio,True,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,-81.67
+medio,True,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,-2702.90
+medio,True,observado,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,-570.21
+medio,True,observado,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,591.97
+medio,True,observado,uniforme,rentas,hasta_24,Resto UE,neta_pc,2150.60
+medio,True,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat,3298.11
+medio,True,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,436.98
+medio,True,observado,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,-1290.87
+medio,True,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,-143.36
+medio,True,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,-1999.96
+medio,True,observado,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,-634.83
+medio,True,observado,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,512.68
+medio,True,observado,uniforme,rentas,padres,Resto UE,neta_pc,942.61
+medio,True,observado,uniforme,rentas,padres,Resto UE,dif_nat,1878.33
+medio,True,observado,uniforme,rentas,padres,Resto UE,dif_nat_est,137.40
+medio,True,observado,uniforme,rentas,padres,Resto del mundo,neta_pc,-2017.17
+medio,True,observado,uniforme,rentas,padres,Resto del mundo,dif_nat,-1081.46
+medio,True,observado,uniforme,rentas,padres,Resto del mundo,dif_nat_est,-1831.48
+medio,True,observado,uniforme,rentas,padres,nacidos fuera,neta_pc,-1452.46
+medio,True,observado,uniforme,rentas,padres,nacidos fuera,dif_nat,-516.75
+medio,True,observado,uniforme,persona,hijo,Resto UE,neta_pc,2874.31
+medio,True,observado,uniforme,persona,hijo,Resto UE,dif_nat,4351.06
+medio,True,observado,uniforme,persona,hijo,Resto UE,dif_nat_est,187.44
+medio,True,observado,uniforme,persona,hijo,Resto del mundo,neta_pc,330.63
+medio,True,observado,uniforme,persona,hijo,Resto del mundo,dif_nat,1807.38
+medio,True,observado,uniforme,persona,hijo,Resto del mundo,dif_nat_est,-1149.95
+medio,True,observado,uniforme,persona,hijo,nacidos fuera,neta_pc,815.52
+medio,True,observado,uniforme,persona,hijo,nacidos fuera,dif_nat,2292.28
+medio,True,observado,uniforme,persona,todos,Resto UE,neta_pc,1892.54
+medio,True,observado,uniforme,persona,todos,Resto UE,dif_nat,3127.44
+medio,True,observado,uniforme,persona,todos,Resto UE,dif_nat_est,488.65
+medio,True,observado,uniforme,persona,todos,Resto del mundo,neta_pc,-754.47
+medio,True,observado,uniforme,persona,todos,Resto del mundo,dif_nat,480.43
+medio,True,observado,uniforme,persona,todos,Resto del mundo,dif_nat_est,-1374.05
+medio,True,observado,uniforme,persona,todos,nacidos fuera,neta_pc,-249.88
+medio,True,observado,uniforme,persona,todos,nacidos fuera,dif_nat,985.02
+medio,True,observado,uniforme,persona,solo_seggen,Resto UE,neta_pc,1869.70
+medio,True,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat,3094.81
+medio,True,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,-631.82
+medio,True,observado,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,-802.41
+medio,True,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,422.69
+medio,True,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,-2140.63
+medio,True,observado,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,-293.03
+medio,True,observado,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,932.07
+medio,True,observado,uniforme,persona,hasta_24,Resto UE,neta_pc,1730.38
+medio,True,observado,uniforme,persona,hasta_24,Resto UE,dif_nat,2940.82
+medio,True,observado,uniforme,persona,hasta_24,Resto UE,dif_nat_est,458.11
+medio,True,observado,uniforme,persona,hasta_24,Resto del mundo,neta_pc,-849.44
+medio,True,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat,361.00
+medio,True,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,-1437.69
+medio,True,observado,uniforme,persona,hasta_24,nacidos fuera,neta_pc,-357.65
+medio,True,observado,uniforme,persona,hasta_24,nacidos fuera,dif_nat,852.78
+medio,True,observado,uniforme,persona,padres,Resto UE,neta_pc,792.72
+medio,True,observado,uniforme,persona,padres,Resto UE,dif_nat,1859.99
+medio,True,observado,uniforme,persona,padres,Resto UE,dif_nat_est,149.15
+medio,True,observado,uniforme,persona,padres,Resto del mundo,neta_pc,-1426.07
+medio,True,observado,uniforme,persona,padres,Resto del mundo,dif_nat,-358.81
+medio,True,observado,uniforme,persona,padres,Resto del mundo,dif_nat_est,-1240.12
+medio,True,observado,uniforme,persona,padres,nacidos fuera,neta_pc,-1002.74
+medio,True,observado,uniforme,persona,padres,nacidos fuera,dif_nat,64.53
+medio,False,edad_sexo,epf,rentas,hijo,Resto UE,neta_pc,3655.02
+medio,False,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat,4819.36
+medio,False,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat_est,146.16
+medio,False,edad_sexo,epf,rentas,hijo,Resto del mundo,neta_pc,34.02
+medio,False,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat,1198.36
+medio,False,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat_est,-1754.26
+medio,False,edad_sexo,epf,rentas,hijo,nacidos fuera,neta_pc,724.28
+medio,False,edad_sexo,epf,rentas,hijo,nacidos fuera,dif_nat,1888.62
+medio,False,edad_sexo,epf,rentas,todos,Resto UE,neta_pc,2672.04
+medio,False,edad_sexo,epf,rentas,todos,Resto UE,dif_nat,3593.62
+medio,False,edad_sexo,epf,rentas,todos,Resto UE,dif_nat_est,448.08
+medio,False,edad_sexo,epf,rentas,todos,Resto del mundo,neta_pc,-1055.72
+medio,False,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat,-134.13
+medio,False,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat_est,-1979.98
+medio,False,edad_sexo,epf,rentas,todos,nacidos fuera,neta_pc,-345.10
+medio,False,edad_sexo,epf,rentas,todos,nacidos fuera,dif_nat,576.48
+medio,False,edad_sexo,epf,rentas,solo_seggen,Resto UE,neta_pc,2648.28
+medio,False,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat,3559.69
+medio,False,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat_est,-675.58
+medio,False,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,neta_pc,-1105.46
+medio,False,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat,-194.04
+medio,False,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-2751.47
+medio,False,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,neta_pc,-389.89
+medio,False,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,dif_nat,521.53
+medio,False,edad_sexo,epf,rentas,hasta_24,Resto UE,neta_pc,2497.10
+medio,False,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat,3391.53
+medio,False,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat_est,421.07
+medio,False,edad_sexo,epf,rentas,hasta_24,Resto del mundo,neta_pc,-1162.33
+medio,False,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat,-267.90
+medio,False,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,-2055.66
+medio,False,edad_sexo,epf,rentas,hasta_24,nacidos fuera,neta_pc,-464.74
+medio,False,edad_sexo,epf,rentas,hasta_24,nacidos fuera,dif_nat,429.69
+medio,False,edad_sexo,epf,rentas,padres,Resto UE,neta_pc,1287.06
+medio,False,edad_sexo,epf,rentas,padres,Resto UE,dif_nat,1976.58
+medio,False,edad_sexo,epf,rentas,padres,Resto UE,dif_nat_est,192.06
+medio,False,edad_sexo,epf,rentas,padres,Resto del mundo,neta_pc,-1840.33
+medio,False,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat,-1150.81
+medio,False,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat_est,-1823.78
+medio,False,edad_sexo,epf,rentas,padres,nacidos fuera,neta_pc,-1243.64
+medio,False,edad_sexo,epf,rentas,padres,nacidos fuera,dif_nat,-554.12
+medio,False,edad_sexo,epf,persona,hijo,Resto UE,neta_pc,3234.80
+medio,False,edad_sexo,epf,persona,hijo,Resto UE,dif_nat,4462.06
+medio,False,edad_sexo,epf,persona,hijo,Resto UE,dif_nat_est,167.29
+medio,False,edad_sexo,epf,persona,hijo,Resto del mundo,neta_pc,475.45
+medio,False,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat,1702.72
+medio,False,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat_est,-1191.99
+medio,False,edad_sexo,epf,persona,hijo,nacidos fuera,neta_pc,1001.46
+medio,False,edad_sexo,epf,persona,hijo,nacidos fuera,dif_nat,2228.73
+medio,False,edad_sexo,epf,persona,todos,Resto UE,neta_pc,2251.82
+medio,False,edad_sexo,epf,persona,todos,Resto UE,dif_nat,3236.32
+medio,False,edad_sexo,epf,persona,todos,Resto UE,dif_nat_est,469.21
+medio,False,edad_sexo,epf,persona,todos,Resto del mundo,neta_pc,-614.28
+medio,False,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat,370.23
+medio,False,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat_est,-1417.71
+medio,False,edad_sexo,epf,persona,todos,nacidos fuera,neta_pc,-67.92
+medio,False,edad_sexo,epf,persona,todos,nacidos fuera,dif_nat,916.58
+medio,False,edad_sexo,epf,persona,solo_seggen,Resto UE,neta_pc,2228.05
+medio,False,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat,3202.40
+medio,False,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat_est,-654.45
+medio,False,edad_sexo,epf,persona,solo_seggen,Resto del mundo,neta_pc,-664.02
+medio,False,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat,310.32
+medio,False,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,-2189.20
+medio,False,edad_sexo,epf,persona,solo_seggen,nacidos fuera,neta_pc,-112.71
+medio,False,edad_sexo,epf,persona,solo_seggen,nacidos fuera,dif_nat,861.63
+medio,False,edad_sexo,epf,persona,hasta_24,Resto UE,neta_pc,2076.88
+medio,False,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat,3034.23
+medio,False,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat_est,442.20
+medio,False,edad_sexo,epf,persona,hasta_24,Resto del mundo,neta_pc,-720.89
+medio,False,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat,236.46
+medio,False,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat_est,-1493.39
+medio,False,edad_sexo,epf,persona,hasta_24,nacidos fuera,neta_pc,-187.56
+medio,False,edad_sexo,epf,persona,hasta_24,nacidos fuera,dif_nat,769.79
+medio,False,edad_sexo,epf,persona,padres,Resto UE,neta_pc,1137.17
+medio,False,edad_sexo,epf,persona,padres,Resto UE,dif_nat,1958.25
+medio,False,edad_sexo,epf,persona,padres,Resto UE,dif_nat_est,203.81
+medio,False,edad_sexo,epf,persona,padres,Resto del mundo,neta_pc,-1249.24
+medio,False,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat,-428.16
+medio,False,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat_est,-1232.42
+medio,False,edad_sexo,epf,persona,padres,nacidos fuera,neta_pc,-793.92
+medio,False,edad_sexo,epf,persona,padres,nacidos fuera,dif_nat,27.15
+medio,False,edad_sexo,uniforme,rentas,hijo,Resto UE,neta_pc,3722.78
+medio,False,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat,4912.85
+medio,False,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat_est,204.67
+medio,False,edad_sexo,uniforme,rentas,hijo,Resto del mundo,neta_pc,158.11
+medio,False,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat,1348.19
+medio,False,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,-1631.31
+medio,False,edad_sexo,uniforme,rentas,hijo,nacidos fuera,neta_pc,837.64
+medio,False,edad_sexo,uniforme,rentas,hijo,nacidos fuera,dif_nat,2027.71
+medio,False,edad_sexo,uniforme,rentas,todos,Resto UE,neta_pc,2739.79
+medio,False,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat,3687.11
+medio,False,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat_est,506.59
+medio,False,edad_sexo,uniforme,rentas,todos,Resto del mundo,neta_pc,-931.62
+medio,False,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat,15.70
+medio,False,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat_est,-1857.03
+medio,False,edad_sexo,uniforme,rentas,todos,nacidos fuera,neta_pc,-231.75
+medio,False,edad_sexo,uniforme,rentas,todos,nacidos fuera,dif_nat,715.57
+medio,False,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,neta_pc,2716.03
+medio,False,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat,3653.18
+medio,False,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,-617.07
+medio,False,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,-981.36
+medio,False,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,-44.21
+medio,False,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,-2628.53
+medio,False,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,-276.54
+medio,False,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,660.62
+medio,False,edad_sexo,uniforme,rentas,hasta_24,Resto UE,neta_pc,2564.86
+medio,False,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat,3485.02
+medio,False,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,479.58
+medio,False,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,-1038.23
+medio,False,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,-118.07
+medio,False,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,-1932.72
+medio,False,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,-351.38
+medio,False,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,568.78
+medio,False,edad_sexo,uniforme,rentas,padres,Resto UE,neta_pc,1353.54
+medio,False,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat,2070.54
+medio,False,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat_est,251.15
+medio,False,edad_sexo,uniforme,rentas,padres,Resto del mundo,neta_pc,-1739.93
+medio,False,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat,-1022.93
+medio,False,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat_est,-1688.02
+medio,False,edad_sexo,uniforme,rentas,padres,nacidos fuera,neta_pc,-1149.71
+medio,False,edad_sexo,uniforme,rentas,padres,nacidos fuera,dif_nat,-432.71
+medio,False,edad_sexo,uniforme,persona,hijo,Resto UE,neta_pc,3302.55
+medio,False,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat,4555.55
+medio,False,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat_est,225.80
+medio,False,edad_sexo,uniforme,persona,hijo,Resto del mundo,neta_pc,599.55
+medio,False,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat,1852.55
+medio,False,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat_est,-1069.04
+medio,False,edad_sexo,uniforme,persona,hijo,nacidos fuera,neta_pc,1114.82
+medio,False,edad_sexo,uniforme,persona,hijo,nacidos fuera,dif_nat,2367.82
+medio,False,edad_sexo,uniforme,persona,todos,Resto UE,neta_pc,2319.57
+medio,False,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat,3329.81
+medio,False,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat_est,527.72
+medio,False,edad_sexo,uniforme,persona,todos,Resto del mundo,neta_pc,-490.18
+medio,False,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat,520.06
+medio,False,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat_est,-1294.76
+medio,False,edad_sexo,uniforme,persona,todos,nacidos fuera,neta_pc,45.43
+medio,False,edad_sexo,uniforme,persona,todos,nacidos fuera,dif_nat,1055.67
+medio,False,edad_sexo,uniforme,persona,solo_seggen,Resto UE,neta_pc,2295.81
+medio,False,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat,3295.88
+medio,False,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,-595.94
+medio,False,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,-539.92
+medio,False,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,460.15
+medio,False,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,-2066.26
+medio,False,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,0.65
+medio,False,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,1000.72
+medio,False,edad_sexo,uniforme,persona,hasta_24,Resto UE,neta_pc,2144.64
+medio,False,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat,3127.72
+medio,False,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat_est,500.71
+medio,False,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,neta_pc,-596.80
+medio,False,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat,386.29
+medio,False,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,-1370.45
+medio,False,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,neta_pc,-74.20
+medio,False,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,dif_nat,908.88
+medio,False,edad_sexo,uniforme,persona,padres,Resto UE,neta_pc,1203.65
+medio,False,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat,2052.20
+medio,False,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat_est,262.89
+medio,False,edad_sexo,uniforme,persona,padres,Resto del mundo,neta_pc,-1148.83
+medio,False,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat,-300.28
+medio,False,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat_est,-1096.65
+medio,False,edad_sexo,uniforme,persona,padres,nacidos fuera,neta_pc,-699.99
+medio,False,edad_sexo,uniforme,persona,padres,nacidos fuera,dif_nat,148.56
+medio,False,observado,epf,rentas,hijo,Resto UE,neta_pc,3484.20
+medio,False,observado,epf,rentas,hijo,Resto UE,dif_nat,4633.05
+medio,False,observado,epf,rentas,hijo,Resto UE,dif_nat_est,14.15
+medio,False,observado,epf,rentas,hijo,Resto del mundo,neta_pc,-10.09
+medio,False,observado,epf,rentas,hijo,Resto del mundo,dif_nat,1138.76
+medio,False,observado,epf,rentas,hijo,Resto del mundo,dif_nat_est,-1881.59
+medio,False,observado,epf,rentas,hijo,nacidos fuera,neta_pc,656.02
+medio,False,observado,epf,rentas,hijo,nacidos fuera,dif_nat,1804.87
+medio,False,observado,epf,rentas,todos,Resto UE,neta_pc,2501.22
+medio,False,observado,epf,rentas,todos,Resto UE,dif_nat,3407.31
+medio,False,observado,epf,rentas,todos,Resto UE,dif_nat_est,316.07
+medio,False,observado,epf,rentas,todos,Resto del mundo,neta_pc,-1099.82
+medio,False,observado,epf,rentas,todos,Resto del mundo,dif_nat,-193.73
+medio,False,observado,epf,rentas,todos,Resto del mundo,dif_nat_est,-2107.31
+medio,False,observado,epf,rentas,todos,nacidos fuera,neta_pc,-413.37
+medio,False,observado,epf,rentas,todos,nacidos fuera,dif_nat,492.72
+medio,False,observado,epf,rentas,solo_seggen,Resto UE,neta_pc,2477.45
+medio,False,observado,epf,rentas,solo_seggen,Resto UE,dif_nat,3373.38
+medio,False,observado,epf,rentas,solo_seggen,Resto UE,dif_nat_est,-807.59
+medio,False,observado,epf,rentas,solo_seggen,Resto del mundo,neta_pc,-1149.56
+medio,False,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat,-253.64
+medio,False,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-2878.81
+medio,False,observado,epf,rentas,solo_seggen,nacidos fuera,neta_pc,-458.15
+medio,False,observado,epf,rentas,solo_seggen,nacidos fuera,dif_nat,437.77
+medio,False,observado,epf,rentas,hasta_24,Resto UE,neta_pc,2326.28
+medio,False,observado,epf,rentas,hasta_24,Resto UE,dif_nat,3205.21
+medio,False,observado,epf,rentas,hasta_24,Resto UE,dif_nat_est,289.06
+medio,False,observado,epf,rentas,hasta_24,Resto del mundo,neta_pc,-1206.44
+medio,False,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat,-327.50
+medio,False,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,-2183.00
+medio,False,observado,epf,rentas,hasta_24,nacidos fuera,neta_pc,-533.00
+medio,False,observado,epf,rentas,hasta_24,nacidos fuera,dif_nat,345.93
+medio,False,observado,epf,rentas,padres,Resto UE,neta_pc,1147.19
+medio,False,observado,epf,rentas,padres,Resto UE,dif_nat,1820.32
+medio,False,observado,epf,rentas,padres,Resto UE,dif_nat_est,38.90
+medio,False,observado,epf,rentas,padres,Resto del mundo,neta_pc,-1876.62
+medio,False,observado,epf,rentas,padres,Resto del mundo,dif_nat,-1203.49
+medio,False,observado,epf,rentas,padres,Resto del mundo,dif_nat_est,-1975.85
+medio,False,observado,epf,rentas,padres,nacidos fuera,neta_pc,-1299.69
+medio,False,observado,epf,rentas,padres,nacidos fuera,dif_nat,-626.57
+medio,False,observado,epf,persona,hijo,Resto UE,neta_pc,3063.98
+medio,False,observado,epf,persona,hijo,Resto UE,dif_nat,4275.75
+medio,False,observado,epf,persona,hijo,Resto UE,dif_nat_est,35.28
+medio,False,observado,epf,persona,hijo,Resto del mundo,neta_pc,431.35
+medio,False,observado,epf,persona,hijo,Resto del mundo,dif_nat,1643.12
+medio,False,observado,epf,persona,hijo,Resto del mundo,dif_nat_est,-1319.32
+medio,False,observado,epf,persona,hijo,nacidos fuera,neta_pc,933.20
+medio,False,observado,epf,persona,hijo,nacidos fuera,dif_nat,2144.97
+medio,False,observado,epf,persona,todos,Resto UE,neta_pc,2081.00
+medio,False,observado,epf,persona,todos,Resto UE,dif_nat,3050.01
+medio,False,observado,epf,persona,todos,Resto UE,dif_nat_est,337.20
+medio,False,observado,epf,persona,todos,Resto del mundo,neta_pc,-658.39
+medio,False,observado,epf,persona,todos,Resto del mundo,dif_nat,310.63
+medio,False,observado,epf,persona,todos,Resto del mundo,dif_nat_est,-1545.04
+medio,False,observado,epf,persona,todos,nacidos fuera,neta_pc,-136.18
+medio,False,observado,epf,persona,todos,nacidos fuera,dif_nat,832.83
+medio,False,observado,epf,persona,solo_seggen,Resto UE,neta_pc,2057.23
+medio,False,observado,epf,persona,solo_seggen,Resto UE,dif_nat,3016.08
+medio,False,observado,epf,persona,solo_seggen,Resto UE,dif_nat_est,-786.46
+medio,False,observado,epf,persona,solo_seggen,Resto del mundo,neta_pc,-708.13
+medio,False,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat,250.72
+medio,False,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,-2316.54
+medio,False,observado,epf,persona,solo_seggen,nacidos fuera,neta_pc,-180.97
+medio,False,observado,epf,persona,solo_seggen,nacidos fuera,dif_nat,777.87
+medio,False,observado,epf,persona,hasta_24,Resto UE,neta_pc,1906.06
+medio,False,observado,epf,persona,hasta_24,Resto UE,dif_nat,2847.91
+medio,False,observado,epf,persona,hasta_24,Resto UE,dif_nat_est,310.19
+medio,False,observado,epf,persona,hasta_24,Resto del mundo,neta_pc,-765.00
+medio,False,observado,epf,persona,hasta_24,Resto del mundo,dif_nat,176.86
+medio,False,observado,epf,persona,hasta_24,Resto del mundo,dif_nat_est,-1620.73
+medio,False,observado,epf,persona,hasta_24,nacidos fuera,neta_pc,-255.82
+medio,False,observado,epf,persona,hasta_24,nacidos fuera,dif_nat,686.03
+medio,False,observado,epf,persona,padres,Resto UE,neta_pc,997.30
+medio,False,observado,epf,persona,padres,Resto UE,dif_nat,1801.98
+medio,False,observado,epf,persona,padres,Resto UE,dif_nat_est,50.64
+medio,False,observado,epf,persona,padres,Resto del mundo,neta_pc,-1285.52
+medio,False,observado,epf,persona,padres,Resto del mundo,dif_nat,-480.84
+medio,False,observado,epf,persona,padres,Resto del mundo,dif_nat_est,-1384.48
+medio,False,observado,epf,persona,padres,nacidos fuera,neta_pc,-849.97
+medio,False,observado,epf,persona,padres,nacidos fuera,dif_nat,-45.29
+medio,False,observado,uniforme,rentas,hijo,Resto UE,neta_pc,3551.96
+medio,False,observado,uniforme,rentas,hijo,Resto UE,dif_nat,4726.54
+medio,False,observado,uniforme,rentas,hijo,Resto UE,dif_nat_est,72.66
+medio,False,observado,uniforme,rentas,hijo,Resto del mundo,neta_pc,114.01
+medio,False,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat,1288.59
+medio,False,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,-1758.65
+medio,False,observado,uniforme,rentas,hijo,nacidos fuera,neta_pc,769.38
+medio,False,observado,uniforme,rentas,hijo,nacidos fuera,dif_nat,1943.96
+medio,False,observado,uniforme,rentas,todos,Resto UE,neta_pc,2568.97
+medio,False,observado,uniforme,rentas,todos,Resto UE,dif_nat,3500.80
+medio,False,observado,uniforme,rentas,todos,Resto UE,dif_nat_est,374.58
+medio,False,observado,uniforme,rentas,todos,Resto del mundo,neta_pc,-975.73
+medio,False,observado,uniforme,rentas,todos,Resto del mundo,dif_nat,-43.90
+medio,False,observado,uniforme,rentas,todos,Resto del mundo,dif_nat_est,-1984.37
+medio,False,observado,uniforme,rentas,todos,nacidos fuera,neta_pc,-300.01
+medio,False,observado,uniforme,rentas,todos,nacidos fuera,dif_nat,631.81
+medio,False,observado,uniforme,rentas,solo_seggen,Resto UE,neta_pc,2545.21
+medio,False,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat,3466.87
+medio,False,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,-749.08
+medio,False,observado,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,-1025.47
+medio,False,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,-103.81
+medio,False,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,-2755.86
+medio,False,observado,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,-344.80
+medio,False,observado,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,576.86
+medio,False,observado,uniforme,rentas,hasta_24,Resto UE,neta_pc,2394.04
+medio,False,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat,3298.70
+medio,False,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,347.57
+medio,False,observado,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,-1082.34
+medio,False,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,-177.67
+medio,False,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,-2060.05
+medio,False,observado,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,-419.65
+medio,False,observado,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,485.02
+medio,False,observado,uniforme,rentas,padres,Resto UE,neta_pc,1213.67
+medio,False,observado,uniforme,rentas,padres,Resto UE,dif_nat,1914.27
+medio,False,observado,uniforme,rentas,padres,Resto UE,dif_nat_est,97.98
+medio,False,observado,uniforme,rentas,padres,Resto del mundo,neta_pc,-1776.21
+medio,False,observado,uniforme,rentas,padres,Resto del mundo,dif_nat,-1075.61
+medio,False,observado,uniforme,rentas,padres,Resto del mundo,dif_nat_est,-1840.08
+medio,False,observado,uniforme,rentas,padres,nacidos fuera,neta_pc,-1205.76
+medio,False,observado,uniforme,rentas,padres,nacidos fuera,dif_nat,-505.16
+medio,False,observado,uniforme,persona,hijo,Resto UE,neta_pc,3131.73
+medio,False,observado,uniforme,persona,hijo,Resto UE,dif_nat,4369.24
+medio,False,observado,uniforme,persona,hijo,Resto UE,dif_nat_est,93.79
+medio,False,observado,uniforme,persona,hijo,Resto del mundo,neta_pc,555.45
+medio,False,observado,uniforme,persona,hijo,Resto del mundo,dif_nat,1792.95
+medio,False,observado,uniforme,persona,hijo,Resto del mundo,dif_nat_est,-1196.38
+medio,False,observado,uniforme,persona,hijo,nacidos fuera,neta_pc,1046.56
+medio,False,observado,uniforme,persona,hijo,nacidos fuera,dif_nat,2284.06
+medio,False,observado,uniforme,persona,todos,Resto UE,neta_pc,2148.75
+medio,False,observado,uniforme,persona,todos,Resto UE,dif_nat,3143.50
+medio,False,observado,uniforme,persona,todos,Resto UE,dif_nat_est,395.71
+medio,False,observado,uniforme,persona,todos,Resto del mundo,neta_pc,-534.29
+medio,False,observado,uniforme,persona,todos,Resto del mundo,dif_nat,460.45
+medio,False,observado,uniforme,persona,todos,Resto del mundo,dif_nat_est,-1422.10
+medio,False,observado,uniforme,persona,todos,nacidos fuera,neta_pc,-22.83
+medio,False,observado,uniforme,persona,todos,nacidos fuera,dif_nat,971.92
+medio,False,observado,uniforme,persona,solo_seggen,Resto UE,neta_pc,2124.99
+medio,False,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat,3109.57
+medio,False,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,-727.95
+medio,False,observado,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,-584.03
+medio,False,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,400.55
+medio,False,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,-2193.59
+medio,False,observado,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,-67.62
+medio,False,observado,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,916.96
+medio,False,observado,uniforme,persona,hasta_24,Resto UE,neta_pc,1973.81
+medio,False,observado,uniforme,persona,hasta_24,Resto UE,dif_nat,2941.40
+medio,False,observado,uniforme,persona,hasta_24,Resto UE,dif_nat_est,368.70
+medio,False,observado,uniforme,persona,hasta_24,Resto del mundo,neta_pc,-640.90
+medio,False,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat,326.68
+medio,False,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,-1497.78
+medio,False,observado,uniforme,persona,hasta_24,nacidos fuera,neta_pc,-142.46
+medio,False,observado,uniforme,persona,hasta_24,nacidos fuera,dif_nat,825.12
+medio,False,observado,uniforme,persona,padres,Resto UE,neta_pc,1063.78
+medio,False,observado,uniforme,persona,padres,Resto UE,dif_nat,1895.94
+medio,False,observado,uniforme,persona,padres,Resto UE,dif_nat_est,109.73
+medio,False,observado,uniforme,persona,padres,Resto del mundo,neta_pc,-1185.12
+medio,False,observado,uniforme,persona,padres,Resto del mundo,dif_nat,-352.96
+medio,False,observado,uniforme,persona,padres,Resto del mundo,dif_nat_est,-1248.72
+medio,False,observado,uniforme,persona,padres,nacidos fuera,neta_pc,-756.04
+medio,False,observado,uniforme,persona,padres,nacidos fuera,dif_nat,76.12
+marginal,True,edad_sexo,epf,rentas,hijo,Resto UE,neta_pc,5590.19
+marginal,True,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat,7491.51
+marginal,True,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat_est,2930.13
+marginal,True,edad_sexo,epf,rentas,hijo,Resto del mundo,neta_pc,2001.79
+marginal,True,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat,3903.12
+marginal,True,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat_est,982.49
+marginal,True,edad_sexo,epf,rentas,hijo,nacidos fuera,neta_pc,2685.84
+marginal,True,edad_sexo,epf,rentas,hijo,nacidos fuera,dif_nat,4587.17
+marginal,True,edad_sexo,epf,rentas,todos,Resto UE,neta_pc,4608.42
+marginal,True,edad_sexo,epf,rentas,todos,Resto UE,dif_nat,6267.89
+marginal,True,edad_sexo,epf,rentas,todos,Resto UE,dif_nat_est,3231.35
+marginal,True,edad_sexo,epf,rentas,todos,Resto del mundo,neta_pc,916.69
+marginal,True,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat,2576.16
+marginal,True,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat_est,758.39
+marginal,True,edad_sexo,epf,rentas,todos,nacidos fuera,neta_pc,1620.43
+marginal,True,edad_sexo,epf,rentas,todos,nacidos fuera,dif_nat,3279.91
+marginal,True,edad_sexo,epf,rentas,solo_seggen,Resto UE,neta_pc,4585.58
+marginal,True,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat,6235.26
+marginal,True,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat_est,2110.88
+marginal,True,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,neta_pc,868.75
+marginal,True,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat,2518.43
+marginal,True,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-8.19
+marginal,True,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,neta_pc,1577.28
+marginal,True,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,dif_nat,3226.96
+marginal,True,edad_sexo,epf,rentas,hasta_24,Resto UE,neta_pc,4446.26
+marginal,True,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat,6081.27
+marginal,True,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat_est,3200.80
+marginal,True,edad_sexo,epf,rentas,hasta_24,Resto del mundo,neta_pc,821.73
+marginal,True,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat,2456.74
+marginal,True,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,694.75
+marginal,True,edad_sexo,epf,rentas,hasta_24,nacidos fuera,neta_pc,1512.66
+marginal,True,edad_sexo,epf,rentas,hasta_24,nacidos fuera,dif_nat,3147.67
+marginal,True,edad_sexo,epf,rentas,padres,Resto UE,neta_pc,2715.57
+marginal,True,edad_sexo,epf,rentas,padres,Resto UE,dif_nat,4137.93
+marginal,True,edad_sexo,epf,rentas,padres,Resto UE,dif_nat_est,2585.76
+marginal,True,edad_sexo,epf,rentas,padres,Resto del mundo,neta_pc,-379.36
+marginal,True,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat,1043.01
+marginal,True,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat_est,615.29
+marginal,True,edad_sexo,epf,rentas,padres,nacidos fuera,neta_pc,211.14
+marginal,True,edad_sexo,epf,rentas,padres,nacidos fuera,dif_nat,1633.50
+marginal,True,edad_sexo,epf,persona,hijo,Resto UE,neta_pc,5169.96
+marginal,True,edad_sexo,epf,persona,hijo,Resto UE,dif_nat,7134.21
+marginal,True,edad_sexo,epf,persona,hijo,Resto UE,dif_nat_est,2951.26
+marginal,True,edad_sexo,epf,persona,hijo,Resto del mundo,neta_pc,2443.23
+marginal,True,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat,4407.48
+marginal,True,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat_est,1544.76
+marginal,True,edad_sexo,epf,persona,hijo,nacidos fuera,neta_pc,2963.02
+marginal,True,edad_sexo,epf,persona,hijo,nacidos fuera,dif_nat,4927.27
+marginal,True,edad_sexo,epf,persona,todos,Resto UE,neta_pc,4188.20
+marginal,True,edad_sexo,epf,persona,todos,Resto UE,dif_nat,5910.59
+marginal,True,edad_sexo,epf,persona,todos,Resto UE,dif_nat_est,3252.48
+marginal,True,edad_sexo,epf,persona,todos,Resto del mundo,neta_pc,1358.13
+marginal,True,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat,3080.52
+marginal,True,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat_est,1320.66
+marginal,True,edad_sexo,epf,persona,todos,nacidos fuera,neta_pc,1897.62
+marginal,True,edad_sexo,epf,persona,todos,nacidos fuera,dif_nat,3620.01
+marginal,True,edad_sexo,epf,persona,solo_seggen,Resto UE,neta_pc,4165.36
+marginal,True,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat,5877.96
+marginal,True,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat_est,2132.01
+marginal,True,edad_sexo,epf,persona,solo_seggen,Resto del mundo,neta_pc,1310.19
+marginal,True,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat,3022.79
+marginal,True,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,554.08
+marginal,True,edad_sexo,epf,persona,solo_seggen,nacidos fuera,neta_pc,1854.46
+marginal,True,edad_sexo,epf,persona,solo_seggen,nacidos fuera,dif_nat,3567.06
+marginal,True,edad_sexo,epf,persona,hasta_24,Resto UE,neta_pc,4026.04
+marginal,True,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat,5723.97
+marginal,True,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat_est,3221.93
+marginal,True,edad_sexo,epf,persona,hasta_24,Resto del mundo,neta_pc,1263.16
+marginal,True,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat,2961.10
+marginal,True,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat_est,1257.02
+marginal,True,edad_sexo,epf,persona,hasta_24,nacidos fuera,neta_pc,1789.84
+marginal,True,edad_sexo,epf,persona,hasta_24,nacidos fuera,dif_nat,3487.78
+marginal,True,edad_sexo,epf,persona,padres,Resto UE,neta_pc,2565.68
+marginal,True,edad_sexo,epf,persona,padres,Resto UE,dif_nat,4119.60
+marginal,True,edad_sexo,epf,persona,padres,Resto UE,dif_nat_est,2597.51
+marginal,True,edad_sexo,epf,persona,padres,Resto del mundo,neta_pc,211.74
+marginal,True,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat,1765.66
+marginal,True,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat_est,1206.65
+marginal,True,edad_sexo,epf,persona,padres,nacidos fuera,neta_pc,660.86
+marginal,True,edad_sexo,epf,persona,padres,nacidos fuera,dif_nat,2214.78
+marginal,True,edad_sexo,uniforme,rentas,hijo,Resto UE,neta_pc,5657.94
+marginal,True,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat,7585.00
+marginal,True,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat_est,2988.64
+marginal,True,edad_sexo,uniforme,rentas,hijo,Resto del mundo,neta_pc,2125.89
+marginal,True,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat,4052.95
+marginal,True,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,1105.44
+marginal,True,edad_sexo,uniforme,rentas,hijo,nacidos fuera,neta_pc,2799.19
+marginal,True,edad_sexo,uniforme,rentas,hijo,nacidos fuera,dif_nat,4726.26
+marginal,True,edad_sexo,uniforme,rentas,todos,Resto UE,neta_pc,4676.17
+marginal,True,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat,6361.38
+marginal,True,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat_est,3289.86
+marginal,True,edad_sexo,uniforme,rentas,todos,Resto del mundo,neta_pc,1040.79
+marginal,True,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat,2725.99
+marginal,True,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat_est,881.34
+marginal,True,edad_sexo,uniforme,rentas,todos,nacidos fuera,neta_pc,1733.79
+marginal,True,edad_sexo,uniforme,rentas,todos,nacidos fuera,dif_nat,3419.00
+marginal,True,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,neta_pc,4653.34
+marginal,True,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat,6328.75
+marginal,True,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,2169.39
+marginal,True,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,992.85
+marginal,True,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,2668.26
+marginal,True,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,114.76
+marginal,True,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,1690.64
+marginal,True,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,3366.05
+marginal,True,edad_sexo,uniforme,rentas,hasta_24,Resto UE,neta_pc,4514.01
+marginal,True,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat,6174.76
+marginal,True,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,3259.32
+marginal,True,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,945.82
+marginal,True,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,2606.57
+marginal,True,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,817.70
+marginal,True,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,1626.02
+marginal,True,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,3286.76
+marginal,True,edad_sexo,uniforme,rentas,padres,Resto UE,neta_pc,2782.05
+marginal,True,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat,4231.89
+marginal,True,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat_est,2644.85
+marginal,True,edad_sexo,uniforme,rentas,padres,Resto del mundo,neta_pc,-278.95
+marginal,True,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat,1170.89
+marginal,True,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat_est,751.05
+marginal,True,edad_sexo,uniforme,rentas,padres,nacidos fuera,neta_pc,305.07
+marginal,True,edad_sexo,uniforme,rentas,padres,nacidos fuera,dif_nat,1754.91
+marginal,True,edad_sexo,uniforme,persona,hijo,Resto UE,neta_pc,5237.72
+marginal,True,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat,7227.70
+marginal,True,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat_est,3009.77
+marginal,True,edad_sexo,uniforme,persona,hijo,Resto del mundo,neta_pc,2567.33
+marginal,True,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat,4557.31
+marginal,True,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat_est,1667.71
+marginal,True,edad_sexo,uniforme,persona,hijo,nacidos fuera,neta_pc,3076.38
+marginal,True,edad_sexo,uniforme,persona,hijo,nacidos fuera,dif_nat,5066.36
+marginal,True,edad_sexo,uniforme,persona,todos,Resto UE,neta_pc,4255.95
+marginal,True,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat,6004.08
+marginal,True,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat_est,3310.99
+marginal,True,edad_sexo,uniforme,persona,todos,Resto del mundo,neta_pc,1482.22
+marginal,True,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat,3230.35
+marginal,True,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat_est,1443.61
+marginal,True,edad_sexo,uniforme,persona,todos,nacidos fuera,neta_pc,2010.97
+marginal,True,edad_sexo,uniforme,persona,todos,nacidos fuera,dif_nat,3759.10
+marginal,True,edad_sexo,uniforme,persona,solo_seggen,Resto UE,neta_pc,4233.12
+marginal,True,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat,5971.45
+marginal,True,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,2190.52
+marginal,True,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,1434.29
+marginal,True,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,3172.62
+marginal,True,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,677.03
+marginal,True,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,1967.82
+marginal,True,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,3706.15
+marginal,True,edad_sexo,uniforme,persona,hasta_24,Resto UE,neta_pc,4093.79
+marginal,True,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat,5817.46
+marginal,True,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat_est,3280.45
+marginal,True,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,neta_pc,1387.26
+marginal,True,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat,3110.92
+marginal,True,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,1379.97
+marginal,True,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,neta_pc,1903.20
+marginal,True,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,dif_nat,3626.86
+marginal,True,edad_sexo,uniforme,persona,padres,Resto UE,neta_pc,2632.16
+marginal,True,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat,4213.55
+marginal,True,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat_est,2656.60
+marginal,True,edad_sexo,uniforme,persona,padres,Resto del mundo,neta_pc,312.14
+marginal,True,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat,1893.54
+marginal,True,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat_est,1342.42
+marginal,True,edad_sexo,uniforme,persona,padres,nacidos fuera,neta_pc,754.79
+marginal,True,edad_sexo,uniforme,persona,padres,nacidos fuera,dif_nat,2336.18
+marginal,True,observado,epf,rentas,hijo,Resto UE,neta_pc,5419.36
+marginal,True,observado,epf,rentas,hijo,Resto UE,dif_nat,7305.20
+marginal,True,observado,epf,rentas,hijo,Resto UE,dif_nat_est,2798.12
+marginal,True,observado,epf,rentas,hijo,Resto del mundo,neta_pc,1957.69
+marginal,True,observado,epf,rentas,hijo,Resto del mundo,dif_nat,3843.52
+marginal,True,observado,epf,rentas,hijo,Resto del mundo,dif_nat_est,855.16
+marginal,True,observado,epf,rentas,hijo,nacidos fuera,neta_pc,2617.58
+marginal,True,observado,epf,rentas,hijo,nacidos fuera,dif_nat,4503.41
+marginal,True,observado,epf,rentas,todos,Resto UE,neta_pc,4437.60
+marginal,True,observado,epf,rentas,todos,Resto UE,dif_nat,6081.57
+marginal,True,observado,epf,rentas,todos,Resto UE,dif_nat_est,3099.33
+marginal,True,observado,epf,rentas,todos,Resto del mundo,neta_pc,872.58
+marginal,True,observado,epf,rentas,todos,Resto del mundo,dif_nat,2516.56
+marginal,True,observado,epf,rentas,todos,Resto del mundo,dif_nat_est,631.06
+marginal,True,observado,epf,rentas,todos,nacidos fuera,neta_pc,1552.17
+marginal,True,observado,epf,rentas,todos,nacidos fuera,dif_nat,3196.15
+marginal,True,observado,epf,rentas,solo_seggen,Resto UE,neta_pc,4414.76
+marginal,True,observado,epf,rentas,solo_seggen,Resto UE,dif_nat,6048.94
+marginal,True,observado,epf,rentas,solo_seggen,Resto UE,dif_nat_est,1978.86
+marginal,True,observado,epf,rentas,solo_seggen,Resto del mundo,neta_pc,824.65
+marginal,True,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat,2458.83
+marginal,True,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-135.52
+marginal,True,observado,epf,rentas,solo_seggen,nacidos fuera,neta_pc,1509.02
+marginal,True,observado,epf,rentas,solo_seggen,nacidos fuera,dif_nat,3143.20
+marginal,True,observado,epf,rentas,hasta_24,Resto UE,neta_pc,4275.44
+marginal,True,observado,epf,rentas,hasta_24,Resto UE,dif_nat,5894.95
+marginal,True,observado,epf,rentas,hasta_24,Resto UE,dif_nat_est,3068.79
+marginal,True,observado,epf,rentas,hasta_24,Resto del mundo,neta_pc,777.62
+marginal,True,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat,2397.13
+marginal,True,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,567.42
+marginal,True,observado,epf,rentas,hasta_24,nacidos fuera,neta_pc,1444.40
+marginal,True,observado,epf,rentas,hasta_24,nacidos fuera,dif_nat,3063.92
+marginal,True,observado,epf,rentas,padres,Resto UE,neta_pc,2575.70
+marginal,True,observado,epf,rentas,padres,Resto UE,dif_nat,3981.67
+marginal,True,observado,epf,rentas,padres,Resto UE,dif_nat_est,2432.60
+marginal,True,observado,epf,rentas,padres,Resto del mundo,neta_pc,-415.64
+marginal,True,observado,epf,rentas,padres,Resto del mundo,dif_nat,990.32
+marginal,True,observado,epf,rentas,padres,Resto del mundo,dif_nat_est,463.22
+marginal,True,observado,epf,rentas,padres,nacidos fuera,neta_pc,155.09
+marginal,True,observado,epf,rentas,padres,nacidos fuera,dif_nat,1561.05
+marginal,True,observado,epf,persona,hijo,Resto UE,neta_pc,4999.14
+marginal,True,observado,epf,persona,hijo,Resto UE,dif_nat,6947.90
+marginal,True,observado,epf,persona,hijo,Resto UE,dif_nat_est,2819.25
+marginal,True,observado,epf,persona,hijo,Resto del mundo,neta_pc,2399.12
+marginal,True,observado,epf,persona,hijo,Resto del mundo,dif_nat,4347.88
+marginal,True,observado,epf,persona,hijo,Resto del mundo,dif_nat_est,1417.43
+marginal,True,observado,epf,persona,hijo,nacidos fuera,neta_pc,2894.76
+marginal,True,observado,epf,persona,hijo,nacidos fuera,dif_nat,4843.51
+marginal,True,observado,epf,persona,todos,Resto UE,neta_pc,4017.38
+marginal,True,observado,epf,persona,todos,Resto UE,dif_nat,5724.28
+marginal,True,observado,epf,persona,todos,Resto UE,dif_nat_est,3120.46
+marginal,True,observado,epf,persona,todos,Resto del mundo,neta_pc,1314.02
+marginal,True,observado,epf,persona,todos,Resto del mundo,dif_nat,3020.92
+marginal,True,observado,epf,persona,todos,Resto del mundo,dif_nat_est,1193.33
+marginal,True,observado,epf,persona,todos,nacidos fuera,neta_pc,1829.35
+marginal,True,observado,epf,persona,todos,nacidos fuera,dif_nat,3536.26
+marginal,True,observado,epf,persona,solo_seggen,Resto UE,neta_pc,3994.54
+marginal,True,observado,epf,persona,solo_seggen,Resto UE,dif_nat,5691.64
+marginal,True,observado,epf,persona,solo_seggen,Resto UE,dif_nat_est,1999.99
+marginal,True,observado,epf,persona,solo_seggen,Resto del mundo,neta_pc,1266.08
+marginal,True,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat,2963.19
+marginal,True,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,426.75
+marginal,True,observado,epf,persona,solo_seggen,nacidos fuera,neta_pc,1786.20
+marginal,True,observado,epf,persona,solo_seggen,nacidos fuera,dif_nat,3483.31
+marginal,True,observado,epf,persona,hasta_24,Resto UE,neta_pc,3855.22
+marginal,True,observado,epf,persona,hasta_24,Resto UE,dif_nat,5537.65
+marginal,True,observado,epf,persona,hasta_24,Resto UE,dif_nat_est,3089.92
+marginal,True,observado,epf,persona,hasta_24,Resto del mundo,neta_pc,1219.06
+marginal,True,observado,epf,persona,hasta_24,Resto del mundo,dif_nat,2901.49
+marginal,True,observado,epf,persona,hasta_24,Resto del mundo,dif_nat_est,1129.69
+marginal,True,observado,epf,persona,hasta_24,nacidos fuera,neta_pc,1721.58
+marginal,True,observado,epf,persona,hasta_24,nacidos fuera,dif_nat,3404.02
+marginal,True,observado,epf,persona,padres,Resto UE,neta_pc,2425.81
+marginal,True,observado,epf,persona,padres,Resto UE,dif_nat,3963.33
+marginal,True,observado,epf,persona,padres,Resto UE,dif_nat_est,2444.34
+marginal,True,observado,epf,persona,padres,Resto del mundo,neta_pc,175.45
+marginal,True,observado,epf,persona,padres,Resto del mundo,dif_nat,1712.98
+marginal,True,observado,epf,persona,padres,Resto del mundo,dif_nat_est,1054.59
+marginal,True,observado,epf,persona,padres,nacidos fuera,neta_pc,604.81
+marginal,True,observado,epf,persona,padres,nacidos fuera,dif_nat,2142.33
+marginal,True,observado,uniforme,rentas,hijo,Resto UE,neta_pc,5487.12
+marginal,True,observado,uniforme,rentas,hijo,Resto UE,dif_nat,7398.68
+marginal,True,observado,uniforme,rentas,hijo,Resto UE,dif_nat_est,2856.63
+marginal,True,observado,uniforme,rentas,hijo,Resto del mundo,neta_pc,2081.78
+marginal,True,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat,3993.35
+marginal,True,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,978.10
+marginal,True,observado,uniforme,rentas,hijo,nacidos fuera,neta_pc,2730.93
+marginal,True,observado,uniforme,rentas,hijo,nacidos fuera,dif_nat,4642.50
+marginal,True,observado,uniforme,rentas,todos,Resto UE,neta_pc,4505.35
+marginal,True,observado,uniforme,rentas,todos,Resto UE,dif_nat,6175.06
+marginal,True,observado,uniforme,rentas,todos,Resto UE,dif_nat_est,3157.85
+marginal,True,observado,uniforme,rentas,todos,Resto del mundo,neta_pc,996.68
+marginal,True,observado,uniforme,rentas,todos,Resto del mundo,dif_nat,2666.39
+marginal,True,observado,uniforme,rentas,todos,Resto del mundo,dif_nat_est,754.00
+marginal,True,observado,uniforme,rentas,todos,nacidos fuera,neta_pc,1665.53
+marginal,True,observado,uniforme,rentas,todos,nacidos fuera,dif_nat,3335.24
+marginal,True,observado,uniforme,rentas,solo_seggen,Resto UE,neta_pc,4482.52
+marginal,True,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat,6142.43
+marginal,True,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,2037.38
+marginal,True,observado,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,948.74
+marginal,True,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,2608.66
+marginal,True,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,-12.58
+marginal,True,observado,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,1622.38
+marginal,True,observado,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,3282.29
+marginal,True,observado,uniforme,rentas,hasta_24,Resto UE,neta_pc,4343.19
+marginal,True,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat,5988.44
+marginal,True,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,3127.30
+marginal,True,observado,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,901.72
+marginal,True,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,2546.96
+marginal,True,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,690.36
+marginal,True,observado,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,1557.76
+marginal,True,observado,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,3203.00
+marginal,True,observado,uniforme,rentas,padres,Resto UE,neta_pc,2642.18
+marginal,True,observado,uniforme,rentas,padres,Resto UE,dif_nat,4075.62
+marginal,True,observado,uniforme,rentas,padres,Resto UE,dif_nat_est,2491.68
+marginal,True,observado,uniforme,rentas,padres,Resto del mundo,neta_pc,-315.24
+marginal,True,observado,uniforme,rentas,padres,Resto del mundo,dif_nat,1118.21
+marginal,True,observado,uniforme,rentas,padres,Resto del mundo,dif_nat_est,598.99
+marginal,True,observado,uniforme,rentas,padres,nacidos fuera,neta_pc,249.02
+marginal,True,observado,uniforme,rentas,padres,nacidos fuera,dif_nat,1682.46
+marginal,True,observado,uniforme,persona,hijo,Resto UE,neta_pc,5066.90
+marginal,True,observado,uniforme,persona,hijo,Resto UE,dif_nat,7041.39
+marginal,True,observado,uniforme,persona,hijo,Resto UE,dif_nat_est,2877.76
+marginal,True,observado,uniforme,persona,hijo,Resto del mundo,neta_pc,2523.22
+marginal,True,observado,uniforme,persona,hijo,Resto del mundo,dif_nat,4497.71
+marginal,True,observado,uniforme,persona,hijo,Resto del mundo,dif_nat_est,1540.37
+marginal,True,observado,uniforme,persona,hijo,nacidos fuera,neta_pc,3008.11
+marginal,True,observado,uniforme,persona,hijo,nacidos fuera,dif_nat,4982.60
+marginal,True,observado,uniforme,persona,todos,Resto UE,neta_pc,4085.13
+marginal,True,observado,uniforme,persona,todos,Resto UE,dif_nat,5817.76
+marginal,True,observado,uniforme,persona,todos,Resto UE,dif_nat_est,3178.98
+marginal,True,observado,uniforme,persona,todos,Resto del mundo,neta_pc,1438.12
+marginal,True,observado,uniforme,persona,todos,Resto del mundo,dif_nat,3170.75
+marginal,True,observado,uniforme,persona,todos,Resto del mundo,dif_nat_est,1316.27
+marginal,True,observado,uniforme,persona,todos,nacidos fuera,neta_pc,1942.71
+marginal,True,observado,uniforme,persona,todos,nacidos fuera,dif_nat,3675.34
+marginal,True,observado,uniforme,persona,solo_seggen,Resto UE,neta_pc,4062.30
+marginal,True,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat,5785.13
+marginal,True,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,2058.51
+marginal,True,observado,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,1390.18
+marginal,True,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,3113.02
+marginal,True,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,549.69
+marginal,True,observado,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,1899.56
+marginal,True,observado,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,3622.40
+marginal,True,observado,uniforme,persona,hasta_24,Resto UE,neta_pc,3922.97
+marginal,True,observado,uniforme,persona,hasta_24,Resto UE,dif_nat,5631.14
+marginal,True,observado,uniforme,persona,hasta_24,Resto UE,dif_nat_est,3148.43
+marginal,True,observado,uniforme,persona,hasta_24,Resto del mundo,neta_pc,1343.16
+marginal,True,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat,3051.32
+marginal,True,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,1252.63
+marginal,True,observado,uniforme,persona,hasta_24,nacidos fuera,neta_pc,1834.94
+marginal,True,observado,uniforme,persona,hasta_24,nacidos fuera,dif_nat,3543.11
+marginal,True,observado,uniforme,persona,padres,Resto UE,neta_pc,2492.29
+marginal,True,observado,uniforme,persona,padres,Resto UE,dif_nat,4057.29
+marginal,True,observado,uniforme,persona,padres,Resto UE,dif_nat_est,2503.43
+marginal,True,observado,uniforme,persona,padres,Resto del mundo,neta_pc,275.86
+marginal,True,observado,uniforme,persona,padres,Resto del mundo,dif_nat,1840.86
+marginal,True,observado,uniforme,persona,padres,Resto del mundo,dif_nat_est,1190.35
+marginal,True,observado,uniforme,persona,padres,nacidos fuera,neta_pc,698.74
+marginal,True,observado,uniforme,persona,padres,nacidos fuera,dif_nat,2263.74
+marginal,False,edad_sexo,epf,rentas,hijo,Resto UE,neta_pc,5847.61
+marginal,False,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat,7509.69
+marginal,False,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat_est,2836.49
+marginal,False,edad_sexo,epf,rentas,hijo,Resto del mundo,neta_pc,2226.61
+marginal,False,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat,3888.69
+marginal,False,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat_est,936.07
+marginal,False,edad_sexo,epf,rentas,hijo,nacidos fuera,neta_pc,2916.87
+marginal,False,edad_sexo,epf,rentas,hijo,nacidos fuera,dif_nat,4578.95
+marginal,False,edad_sexo,epf,rentas,todos,Resto UE,neta_pc,4864.63
+marginal,False,edad_sexo,epf,rentas,todos,Resto UE,dif_nat,6283.95
+marginal,False,edad_sexo,epf,rentas,todos,Resto UE,dif_nat_est,3138.40
+marginal,False,edad_sexo,epf,rentas,todos,Resto del mundo,neta_pc,1136.87
+marginal,False,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat,2556.19
+marginal,False,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat_est,710.34
+marginal,False,edad_sexo,epf,rentas,todos,nacidos fuera,neta_pc,1847.49
+marginal,False,edad_sexo,epf,rentas,todos,nacidos fuera,dif_nat,3266.81
+marginal,False,edad_sexo,epf,rentas,solo_seggen,Resto UE,neta_pc,4840.87
+marginal,False,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat,6250.02
+marginal,False,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat_est,2014.74
+marginal,False,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,neta_pc,1087.13
+marginal,False,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat,2496.29
+marginal,False,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-61.15
+marginal,False,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,neta_pc,1802.70
+marginal,False,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,dif_nat,3211.85
+marginal,False,edad_sexo,epf,rentas,hasta_24,Resto UE,neta_pc,4689.69
+marginal,False,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat,6081.85
+marginal,False,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat_est,3111.39
+marginal,False,edad_sexo,epf,rentas,hasta_24,Resto del mundo,neta_pc,1030.26
+marginal,False,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat,2422.42
+marginal,False,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,634.66
+marginal,False,edad_sexo,epf,rentas,hasta_24,nacidos fuera,neta_pc,1727.85
+marginal,False,edad_sexo,epf,rentas,hasta_24,nacidos fuera,dif_nat,3120.01
+marginal,False,edad_sexo,epf,rentas,padres,Resto UE,neta_pc,2986.63
+marginal,False,edad_sexo,epf,rentas,padres,Resto UE,dif_nat,4173.88
+marginal,False,edad_sexo,epf,rentas,padres,Resto UE,dif_nat_est,2546.34
+marginal,False,edad_sexo,epf,rentas,padres,Resto del mundo,neta_pc,-138.40
+marginal,False,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat,1048.85
+marginal,False,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat_est,606.69
+marginal,False,edad_sexo,epf,rentas,padres,nacidos fuera,neta_pc,457.84
+marginal,False,edad_sexo,epf,rentas,padres,nacidos fuera,dif_nat,1645.09
+marginal,False,edad_sexo,epf,persona,hijo,Resto UE,neta_pc,5427.39
+marginal,False,edad_sexo,epf,persona,hijo,Resto UE,dif_nat,7152.39
+marginal,False,edad_sexo,epf,persona,hijo,Resto UE,dif_nat_est,2857.62
+marginal,False,edad_sexo,epf,persona,hijo,Resto del mundo,neta_pc,2668.05
+marginal,False,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat,4393.04
+marginal,False,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat_est,1498.34
+marginal,False,edad_sexo,epf,persona,hijo,nacidos fuera,neta_pc,3194.05
+marginal,False,edad_sexo,epf,persona,hijo,nacidos fuera,dif_nat,4919.05
+marginal,False,edad_sexo,epf,persona,todos,Resto UE,neta_pc,4444.41
+marginal,False,edad_sexo,epf,persona,todos,Resto UE,dif_nat,5926.65
+marginal,False,edad_sexo,epf,persona,todos,Resto UE,dif_nat_est,3159.53
+marginal,False,edad_sexo,epf,persona,todos,Resto del mundo,neta_pc,1578.31
+marginal,False,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat,3060.55
+marginal,False,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat_est,1272.61
+marginal,False,edad_sexo,epf,persona,todos,nacidos fuera,neta_pc,2124.67
+marginal,False,edad_sexo,epf,persona,todos,nacidos fuera,dif_nat,3606.91
+marginal,False,edad_sexo,epf,persona,solo_seggen,Resto UE,neta_pc,4420.65
+marginal,False,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat,5892.72
+marginal,False,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat_est,2035.87
+marginal,False,edad_sexo,epf,persona,solo_seggen,Resto del mundo,neta_pc,1528.57
+marginal,False,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat,3000.65
+marginal,False,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,501.12
+marginal,False,edad_sexo,epf,persona,solo_seggen,nacidos fuera,neta_pc,2079.88
+marginal,False,edad_sexo,epf,persona,solo_seggen,nacidos fuera,dif_nat,3551.95
+marginal,False,edad_sexo,epf,persona,hasta_24,Resto UE,neta_pc,4269.47
+marginal,False,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat,5724.55
+marginal,False,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat_est,3132.52
+marginal,False,edad_sexo,epf,persona,hasta_24,Resto del mundo,neta_pc,1471.70
+marginal,False,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat,2926.78
+marginal,False,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat_est,1196.93
+marginal,False,edad_sexo,epf,persona,hasta_24,nacidos fuera,neta_pc,2005.03
+marginal,False,edad_sexo,epf,persona,hasta_24,nacidos fuera,dif_nat,3460.11
+marginal,False,edad_sexo,epf,persona,padres,Resto UE,neta_pc,2836.73
+marginal,False,edad_sexo,epf,persona,padres,Resto UE,dif_nat,4155.54
+marginal,False,edad_sexo,epf,persona,padres,Resto UE,dif_nat_est,2558.09
+marginal,False,edad_sexo,epf,persona,padres,Resto del mundo,neta_pc,452.70
+marginal,False,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat,1771.51
+marginal,False,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat_est,1198.05
+marginal,False,edad_sexo,epf,persona,padres,nacidos fuera,neta_pc,907.56
+marginal,False,edad_sexo,epf,persona,padres,nacidos fuera,dif_nat,2226.37
+marginal,False,edad_sexo,uniforme,rentas,hijo,Resto UE,neta_pc,5915.37
+marginal,False,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat,7603.18
+marginal,False,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat_est,2895.00
+marginal,False,edad_sexo,uniforme,rentas,hijo,Resto del mundo,neta_pc,2350.71
+marginal,False,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat,4038.51
+marginal,False,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,1059.01
+marginal,False,edad_sexo,uniforme,rentas,hijo,nacidos fuera,neta_pc,3030.23
+marginal,False,edad_sexo,uniforme,rentas,hijo,nacidos fuera,dif_nat,4718.04
+marginal,False,edad_sexo,uniforme,rentas,todos,Resto UE,neta_pc,4932.38
+marginal,False,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat,6377.44
+marginal,False,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat_est,3196.92
+marginal,False,edad_sexo,uniforme,rentas,todos,Resto del mundo,neta_pc,1260.97
+marginal,False,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat,2706.02
+marginal,False,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat_est,833.29
+marginal,False,edad_sexo,uniforme,rentas,todos,nacidos fuera,neta_pc,1960.84
+marginal,False,edad_sexo,uniforme,rentas,todos,nacidos fuera,dif_nat,3405.89
+marginal,False,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,neta_pc,4908.62
+marginal,False,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat,6343.51
+marginal,False,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,2073.25
+marginal,False,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,1211.23
+marginal,False,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,2646.12
+marginal,False,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,61.80
+marginal,False,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,1916.06
+marginal,False,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,3350.94
+marginal,False,edad_sexo,uniforme,rentas,hasta_24,Resto UE,neta_pc,4757.45
+marginal,False,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat,6175.34
+marginal,False,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,3169.90
+marginal,False,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,1154.36
+marginal,False,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,2572.25
+marginal,False,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,757.61
+marginal,False,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,1841.21
+marginal,False,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,3259.10
+marginal,False,edad_sexo,uniforme,rentas,padres,Resto UE,neta_pc,3053.10
+marginal,False,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat,4267.83
+marginal,False,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat_est,2605.43
+marginal,False,edad_sexo,uniforme,rentas,padres,Resto del mundo,neta_pc,-38.00
+marginal,False,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat,1176.74
+marginal,False,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat_est,742.45
+marginal,False,edad_sexo,uniforme,rentas,padres,nacidos fuera,neta_pc,551.77
+marginal,False,edad_sexo,uniforme,rentas,padres,nacidos fuera,dif_nat,1766.50
+marginal,False,edad_sexo,uniforme,persona,hijo,Resto UE,neta_pc,5495.15
+marginal,False,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat,7245.88
+marginal,False,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat_est,2916.13
+marginal,False,edad_sexo,uniforme,persona,hijo,Resto del mundo,neta_pc,2792.14
+marginal,False,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat,4542.87
+marginal,False,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat_est,1621.28
+marginal,False,edad_sexo,uniforme,persona,hijo,nacidos fuera,neta_pc,3307.41
+marginal,False,edad_sexo,uniforme,persona,hijo,nacidos fuera,dif_nat,5058.14
+marginal,False,edad_sexo,uniforme,persona,todos,Resto UE,neta_pc,4512.16
+marginal,False,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat,6020.14
+marginal,False,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat_est,3218.05
+marginal,False,edad_sexo,uniforme,persona,todos,Resto del mundo,neta_pc,1702.41
+marginal,False,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat,3210.38
+marginal,False,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat_est,1395.56
+marginal,False,edad_sexo,uniforme,persona,todos,nacidos fuera,neta_pc,2238.02
+marginal,False,edad_sexo,uniforme,persona,todos,nacidos fuera,dif_nat,3746.00
+marginal,False,edad_sexo,uniforme,persona,solo_seggen,Resto UE,neta_pc,4488.40
+marginal,False,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat,5986.21
+marginal,False,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,2094.38
+marginal,False,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,1652.67
+marginal,False,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,3150.47
+marginal,False,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,624.07
+marginal,False,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,2193.24
+marginal,False,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,3691.04
+marginal,False,edad_sexo,uniforme,persona,hasta_24,Resto UE,neta_pc,4337.23
+marginal,False,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat,5818.04
+marginal,False,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat_est,3191.03
+marginal,False,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,neta_pc,1595.80
+marginal,False,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat,3076.61
+marginal,False,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,1319.88
+marginal,False,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,neta_pc,2118.39
+marginal,False,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,dif_nat,3599.20
+marginal,False,edad_sexo,uniforme,persona,padres,Resto UE,neta_pc,2903.21
+marginal,False,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat,4249.50
+marginal,False,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat_est,2617.18
+marginal,False,edad_sexo,uniforme,persona,padres,Resto del mundo,neta_pc,553.10
+marginal,False,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat,1899.39
+marginal,False,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat_est,1333.82
+marginal,False,edad_sexo,uniforme,persona,padres,nacidos fuera,neta_pc,1001.49
+marginal,False,edad_sexo,uniforme,persona,padres,nacidos fuera,dif_nat,2347.77
+marginal,False,observado,epf,rentas,hijo,Resto UE,neta_pc,5676.79
+marginal,False,observado,epf,rentas,hijo,Resto UE,dif_nat,7323.37
+marginal,False,observado,epf,rentas,hijo,Resto UE,dif_nat_est,2704.47
+marginal,False,observado,epf,rentas,hijo,Resto del mundo,neta_pc,2182.50
+marginal,False,observado,epf,rentas,hijo,Resto del mundo,dif_nat,3829.08
+marginal,False,observado,epf,rentas,hijo,Resto del mundo,dif_nat_est,808.73
+marginal,False,observado,epf,rentas,hijo,nacidos fuera,neta_pc,2848.61
+marginal,False,observado,epf,rentas,hijo,nacidos fuera,dif_nat,4495.19
+marginal,False,observado,epf,rentas,todos,Resto UE,neta_pc,4693.81
+marginal,False,observado,epf,rentas,todos,Resto UE,dif_nat,6097.63
+marginal,False,observado,epf,rentas,todos,Resto UE,dif_nat_est,3006.39
+marginal,False,observado,epf,rentas,todos,Resto del mundo,neta_pc,1092.77
+marginal,False,observado,epf,rentas,todos,Resto del mundo,dif_nat,2496.59
+marginal,False,observado,epf,rentas,todos,Resto del mundo,dif_nat_est,583.01
+marginal,False,observado,epf,rentas,todos,nacidos fuera,neta_pc,1779.23
+marginal,False,observado,epf,rentas,todos,nacidos fuera,dif_nat,3183.05
+marginal,False,observado,epf,rentas,solo_seggen,Resto UE,neta_pc,4670.05
+marginal,False,observado,epf,rentas,solo_seggen,Resto UE,dif_nat,6063.70
+marginal,False,observado,epf,rentas,solo_seggen,Resto UE,dif_nat_est,1882.73
+marginal,False,observado,epf,rentas,solo_seggen,Resto del mundo,neta_pc,1043.03
+marginal,False,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat,2436.68
+marginal,False,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-188.48
+marginal,False,observado,epf,rentas,solo_seggen,nacidos fuera,neta_pc,1734.44
+marginal,False,observado,epf,rentas,solo_seggen,nacidos fuera,dif_nat,3128.09
+marginal,False,observado,epf,rentas,hasta_24,Resto UE,neta_pc,4518.87
+marginal,False,observado,epf,rentas,hasta_24,Resto UE,dif_nat,5895.54
+marginal,False,observado,epf,rentas,hasta_24,Resto UE,dif_nat_est,2979.38
+marginal,False,observado,epf,rentas,hasta_24,Resto del mundo,neta_pc,986.16
+marginal,False,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat,2362.82
+marginal,False,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,507.33
+marginal,False,observado,epf,rentas,hasta_24,nacidos fuera,neta_pc,1659.59
+marginal,False,observado,epf,rentas,hasta_24,nacidos fuera,dif_nat,3036.25
+marginal,False,observado,epf,rentas,padres,Resto UE,neta_pc,2846.76
+marginal,False,observado,epf,rentas,padres,Resto UE,dif_nat,4017.62
+marginal,False,observado,epf,rentas,padres,Resto UE,dif_nat_est,2393.18
+marginal,False,observado,epf,rentas,padres,Resto del mundo,neta_pc,-174.69
+marginal,False,observado,epf,rentas,padres,Resto del mundo,dif_nat,996.17
+marginal,False,observado,epf,rentas,padres,Resto del mundo,dif_nat_est,454.63
+marginal,False,observado,epf,rentas,padres,nacidos fuera,neta_pc,401.79
+marginal,False,observado,epf,rentas,padres,nacidos fuera,dif_nat,1572.64
+marginal,False,observado,epf,persona,hijo,Resto UE,neta_pc,5256.57
+marginal,False,observado,epf,persona,hijo,Resto UE,dif_nat,6966.07
+marginal,False,observado,epf,persona,hijo,Resto UE,dif_nat_est,2725.60
+marginal,False,observado,epf,persona,hijo,Resto del mundo,neta_pc,2623.94
+marginal,False,observado,epf,persona,hijo,Resto del mundo,dif_nat,4333.44
+marginal,False,observado,epf,persona,hijo,Resto del mundo,dif_nat_est,1371.00
+marginal,False,observado,epf,persona,hijo,nacidos fuera,neta_pc,3125.79
+marginal,False,observado,epf,persona,hijo,nacidos fuera,dif_nat,4835.29
+marginal,False,observado,epf,persona,todos,Resto UE,neta_pc,4273.59
+marginal,False,observado,epf,persona,todos,Resto UE,dif_nat,5740.33
+marginal,False,observado,epf,persona,todos,Resto UE,dif_nat_est,3027.52
+marginal,False,observado,epf,persona,todos,Resto del mundo,neta_pc,1534.21
+marginal,False,observado,epf,persona,todos,Resto del mundo,dif_nat,3000.95
+marginal,False,observado,epf,persona,todos,Resto del mundo,dif_nat_est,1145.28
+marginal,False,observado,epf,persona,todos,nacidos fuera,neta_pc,2056.41
+marginal,False,observado,epf,persona,todos,nacidos fuera,dif_nat,3523.15
+marginal,False,observado,epf,persona,solo_seggen,Resto UE,neta_pc,4249.83
+marginal,False,observado,epf,persona,solo_seggen,Resto UE,dif_nat,5706.40
+marginal,False,observado,epf,persona,solo_seggen,Resto UE,dif_nat_est,1903.86
+marginal,False,observado,epf,persona,solo_seggen,Resto del mundo,neta_pc,1484.47
+marginal,False,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat,2941.04
+marginal,False,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,373.79
+marginal,False,observado,epf,persona,solo_seggen,nacidos fuera,neta_pc,2011.62
+marginal,False,observado,epf,persona,solo_seggen,nacidos fuera,dif_nat,3468.20
+marginal,False,observado,epf,persona,hasta_24,Resto UE,neta_pc,4098.65
+marginal,False,observado,epf,persona,hasta_24,Resto UE,dif_nat,5538.24
+marginal,False,observado,epf,persona,hasta_24,Resto UE,dif_nat_est,3000.51
+marginal,False,observado,epf,persona,hasta_24,Resto del mundo,neta_pc,1427.59
+marginal,False,observado,epf,persona,hasta_24,Resto del mundo,dif_nat,2867.18
+marginal,False,observado,epf,persona,hasta_24,Resto del mundo,dif_nat_est,1069.60
+marginal,False,observado,epf,persona,hasta_24,nacidos fuera,neta_pc,1936.77
+marginal,False,observado,epf,persona,hasta_24,nacidos fuera,dif_nat,3376.36
+marginal,False,observado,epf,persona,padres,Resto UE,neta_pc,2696.87
+marginal,False,observado,epf,persona,padres,Resto UE,dif_nat,3999.28
+marginal,False,observado,epf,persona,padres,Resto UE,dif_nat_est,2404.92
+marginal,False,observado,epf,persona,padres,Resto del mundo,neta_pc,416.41
+marginal,False,observado,epf,persona,padres,Resto del mundo,dif_nat,1718.82
+marginal,False,observado,epf,persona,padres,Resto del mundo,dif_nat_est,1045.99
+marginal,False,observado,epf,persona,padres,nacidos fuera,neta_pc,851.51
+marginal,False,observado,epf,persona,padres,nacidos fuera,dif_nat,2153.92
+marginal,False,observado,uniforme,rentas,hijo,Resto UE,neta_pc,5744.55
+marginal,False,observado,uniforme,rentas,hijo,Resto UE,dif_nat,7416.86
+marginal,False,observado,uniforme,rentas,hijo,Resto UE,dif_nat_est,2762.99
+marginal,False,observado,uniforme,rentas,hijo,Resto del mundo,neta_pc,2306.60
+marginal,False,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat,3978.91
+marginal,False,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,931.68
+marginal,False,observado,uniforme,rentas,hijo,nacidos fuera,neta_pc,2961.97
+marginal,False,observado,uniforme,rentas,hijo,nacidos fuera,dif_nat,4634.28
+marginal,False,observado,uniforme,rentas,todos,Resto UE,neta_pc,4761.56
+marginal,False,observado,uniforme,rentas,todos,Resto UE,dif_nat,6191.12
+marginal,False,observado,uniforme,rentas,todos,Resto UE,dif_nat_est,3064.90
+marginal,False,observado,uniforme,rentas,todos,Resto del mundo,neta_pc,1216.86
+marginal,False,observado,uniforme,rentas,todos,Resto del mundo,dif_nat,2646.42
+marginal,False,observado,uniforme,rentas,todos,Resto del mundo,dif_nat_est,705.96
+marginal,False,observado,uniforme,rentas,todos,nacidos fuera,neta_pc,1892.58
+marginal,False,observado,uniforme,rentas,todos,nacidos fuera,dif_nat,3322.14
+marginal,False,observado,uniforme,rentas,solo_seggen,Resto UE,neta_pc,4737.80
+marginal,False,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat,6157.19
+marginal,False,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,1941.24
+marginal,False,observado,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,1167.13
+marginal,False,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,2586.51
+marginal,False,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,-65.54
+marginal,False,observado,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,1847.80
+marginal,False,observado,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,3267.18
+marginal,False,observado,uniforme,rentas,hasta_24,Resto UE,neta_pc,4586.63
+marginal,False,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat,5989.02
+marginal,False,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,3037.89
+marginal,False,observado,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,1110.25
+marginal,False,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,2512.65
+marginal,False,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,630.27
+marginal,False,observado,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,1772.95
+marginal,False,observado,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,3175.34
+marginal,False,observado,uniforme,rentas,padres,Resto UE,neta_pc,2913.23
+marginal,False,observado,uniforme,rentas,padres,Resto UE,dif_nat,4111.57
+marginal,False,observado,uniforme,rentas,padres,Resto UE,dif_nat_est,2452.26
+marginal,False,observado,uniforme,rentas,padres,Resto del mundo,neta_pc,-74.28
+marginal,False,observado,uniforme,rentas,padres,Resto del mundo,dif_nat,1124.05
+marginal,False,observado,uniforme,rentas,padres,Resto del mundo,dif_nat_est,590.39
+marginal,False,observado,uniforme,rentas,padres,nacidos fuera,neta_pc,495.72
+marginal,False,observado,uniforme,rentas,padres,nacidos fuera,dif_nat,1694.05
+marginal,False,observado,uniforme,persona,hijo,Resto UE,neta_pc,5324.33
+marginal,False,observado,uniforme,persona,hijo,Resto UE,dif_nat,7059.56
+marginal,False,observado,uniforme,persona,hijo,Resto UE,dif_nat_est,2784.12
+marginal,False,observado,uniforme,persona,hijo,Resto del mundo,neta_pc,2748.04
+marginal,False,observado,uniforme,persona,hijo,Resto del mundo,dif_nat,4483.27
+marginal,False,observado,uniforme,persona,hijo,Resto del mundo,dif_nat_est,1493.95
+marginal,False,observado,uniforme,persona,hijo,nacidos fuera,neta_pc,3239.15
+marginal,False,observado,uniforme,persona,hijo,nacidos fuera,dif_nat,4974.38
+marginal,False,observado,uniforme,persona,todos,Resto UE,neta_pc,4341.34
+marginal,False,observado,uniforme,persona,todos,Resto UE,dif_nat,5833.82
+marginal,False,observado,uniforme,persona,todos,Resto UE,dif_nat_est,3086.03
+marginal,False,observado,uniforme,persona,todos,Resto del mundo,neta_pc,1658.30
+marginal,False,observado,uniforme,persona,todos,Resto del mundo,dif_nat,3150.78
+marginal,False,observado,uniforme,persona,todos,Resto del mundo,dif_nat_est,1268.23
+marginal,False,observado,uniforme,persona,todos,nacidos fuera,neta_pc,2169.76
+marginal,False,observado,uniforme,persona,todos,nacidos fuera,dif_nat,3662.24
+marginal,False,observado,uniforme,persona,solo_seggen,Resto UE,neta_pc,4317.58
+marginal,False,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat,5799.89
+marginal,False,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,1962.37
+marginal,False,observado,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,1608.56
+marginal,False,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,3090.87
+marginal,False,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,496.73
+marginal,False,observado,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,2124.98
+marginal,False,observado,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,3607.29
+marginal,False,observado,uniforme,persona,hasta_24,Resto UE,neta_pc,4166.41
+marginal,False,observado,uniforme,persona,hasta_24,Resto UE,dif_nat,5631.73
+marginal,False,observado,uniforme,persona,hasta_24,Resto UE,dif_nat_est,3059.02
+marginal,False,observado,uniforme,persona,hasta_24,Resto del mundo,neta_pc,1551.69
+marginal,False,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat,3017.01
+marginal,False,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,1192.54
+marginal,False,observado,uniforme,persona,hasta_24,nacidos fuera,neta_pc,2050.13
+marginal,False,observado,uniforme,persona,hasta_24,nacidos fuera,dif_nat,3515.45
+marginal,False,observado,uniforme,persona,padres,Resto UE,neta_pc,2763.34
+marginal,False,observado,uniforme,persona,padres,Resto UE,dif_nat,4093.23
+marginal,False,observado,uniforme,persona,padres,Resto UE,dif_nat_est,2464.01
+marginal,False,observado,uniforme,persona,padres,Resto del mundo,neta_pc,516.81
+marginal,False,observado,uniforme,persona,padres,Resto del mundo,dif_nat,1846.70
+marginal,False,observado,uniforme,persona,padres,Resto del mundo,dif_nat_est,1181.75
+marginal,False,observado,uniforme,persona,padres,nacidos fuera,neta_pc,945.44
+marginal,False,observado,uniforme,persona,padres,nacidos fuera,dif_nat,2275.33
+congestion,True,edad_sexo,epf,rentas,hijo,Resto UE,neta_pc,1252.79
+congestion,True,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat,2169.51
+congestion,True,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat_est,-2391.88
+congestion,True,edad_sexo,epf,rentas,hijo,Resto del mundo,neta_pc,-2335.60
+congestion,True,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat,-1418.89
+congestion,True,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat_est,-4339.52
+congestion,True,edad_sexo,epf,rentas,hijo,nacidos fuera,neta_pc,-1651.55
+congestion,True,edad_sexo,epf,rentas,hijo,nacidos fuera,dif_nat,-734.84
+congestion,True,edad_sexo,epf,rentas,todos,Resto UE,neta_pc,271.03
+congestion,True,edad_sexo,epf,rentas,todos,Resto UE,dif_nat,945.88
+congestion,True,edad_sexo,epf,rentas,todos,Resto UE,dif_nat_est,-2090.66
+congestion,True,edad_sexo,epf,rentas,todos,Resto del mundo,neta_pc,-3420.70
+congestion,True,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat,-2745.84
+congestion,True,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat_est,-4563.62
+congestion,True,edad_sexo,epf,rentas,todos,nacidos fuera,neta_pc,-2716.96
+congestion,True,edad_sexo,epf,rentas,todos,nacidos fuera,dif_nat,-2042.10
+congestion,True,edad_sexo,epf,rentas,solo_seggen,Resto UE,neta_pc,248.19
+congestion,True,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat,913.25
+congestion,True,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat_est,-3211.13
+congestion,True,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,neta_pc,-3468.64
+congestion,True,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat,-2803.58
+congestion,True,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-5330.20
+congestion,True,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,neta_pc,-2760.11
+congestion,True,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,dif_nat,-2095.05
+congestion,True,edad_sexo,epf,rentas,hasta_24,Resto UE,neta_pc,108.87
+congestion,True,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat,759.26
+congestion,True,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat_est,-2121.20
+congestion,True,edad_sexo,epf,rentas,hasta_24,Resto del mundo,neta_pc,-3515.66
+congestion,True,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat,-2865.27
+congestion,True,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,-4627.26
+congestion,True,edad_sexo,epf,rentas,hasta_24,nacidos fuera,neta_pc,-2824.73
+congestion,True,edad_sexo,epf,rentas,hasta_24,nacidos fuera,dif_nat,-2174.34
+congestion,True,edad_sexo,epf,rentas,padres,Resto UE,neta_pc,-646.51
+congestion,True,edad_sexo,epf,rentas,padres,Resto UE,dif_nat,-208.76
+congestion,True,edad_sexo,epf,rentas,padres,Resto UE,dif_nat_est,-2071.48
+congestion,True,edad_sexo,epf,rentas,padres,Resto del mundo,neta_pc,-3746.12
+congestion,True,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat,-3308.37
+congestion,True,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat_est,-4192.68
+congestion,True,edad_sexo,epf,rentas,padres,nacidos fuera,neta_pc,-3154.73
+congestion,True,edad_sexo,epf,rentas,padres,nacidos fuera,dif_nat,-2716.99
+congestion,True,edad_sexo,epf,persona,hijo,Resto UE,neta_pc,832.57
+congestion,True,edad_sexo,epf,persona,hijo,Resto UE,dif_nat,1812.21
+congestion,True,edad_sexo,epf,persona,hijo,Resto UE,dif_nat_est,-2370.75
+congestion,True,edad_sexo,epf,persona,hijo,Resto del mundo,neta_pc,-1894.16
+congestion,True,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat,-914.53
+congestion,True,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat_est,-3777.25
+congestion,True,edad_sexo,epf,persona,hijo,nacidos fuera,neta_pc,-1374.37
+congestion,True,edad_sexo,epf,persona,hijo,nacidos fuera,dif_nat,-394.74
+congestion,True,edad_sexo,epf,persona,todos,Resto UE,neta_pc,-149.20
+congestion,True,edad_sexo,epf,persona,todos,Resto UE,dif_nat,588.58
+congestion,True,edad_sexo,epf,persona,todos,Resto UE,dif_nat_est,-2069.53
+congestion,True,edad_sexo,epf,persona,todos,Resto del mundo,neta_pc,-2979.26
+congestion,True,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat,-2241.48
+congestion,True,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat_est,-4001.35
+congestion,True,edad_sexo,epf,persona,todos,nacidos fuera,neta_pc,-2439.78
+congestion,True,edad_sexo,epf,persona,todos,nacidos fuera,dif_nat,-1702.00
+congestion,True,edad_sexo,epf,persona,solo_seggen,Resto UE,neta_pc,-172.03
+congestion,True,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat,555.95
+congestion,True,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat_est,-3190.00
+congestion,True,edad_sexo,epf,persona,solo_seggen,Resto del mundo,neta_pc,-3027.20
+congestion,True,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat,-2299.22
+congestion,True,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,-4767.93
+congestion,True,edad_sexo,epf,persona,solo_seggen,nacidos fuera,neta_pc,-2482.93
+congestion,True,edad_sexo,epf,persona,solo_seggen,nacidos fuera,dif_nat,-1754.94
+congestion,True,edad_sexo,epf,persona,hasta_24,Resto UE,neta_pc,-311.35
+congestion,True,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat,401.96
+congestion,True,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat_est,-2100.07
+congestion,True,edad_sexo,epf,persona,hasta_24,Resto del mundo,neta_pc,-3074.23
+congestion,True,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat,-2360.91
+congestion,True,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat_est,-4064.99
+congestion,True,edad_sexo,epf,persona,hasta_24,nacidos fuera,neta_pc,-2547.55
+congestion,True,edad_sexo,epf,persona,hasta_24,nacidos fuera,dif_nat,-1834.23
+congestion,True,edad_sexo,epf,persona,padres,Resto UE,neta_pc,-796.40
+congestion,True,edad_sexo,epf,persona,padres,Resto UE,dif_nat,-227.10
+congestion,True,edad_sexo,epf,persona,padres,Resto UE,dif_nat_est,-2059.74
+congestion,True,edad_sexo,epf,persona,padres,Resto del mundo,neta_pc,-3155.03
+congestion,True,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat,-2585.72
+congestion,True,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat_est,-3601.31
+congestion,True,edad_sexo,epf,persona,padres,nacidos fuera,neta_pc,-2705.01
+congestion,True,edad_sexo,epf,persona,padres,nacidos fuera,dif_nat,-2135.71
+congestion,True,edad_sexo,uniforme,rentas,hijo,Resto UE,neta_pc,1320.55
+congestion,True,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat,2262.99
+congestion,True,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat_est,-2333.37
+congestion,True,edad_sexo,uniforme,rentas,hijo,Resto del mundo,neta_pc,-2211.50
+congestion,True,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat,-1269.06
+congestion,True,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,-4216.57
+congestion,True,edad_sexo,uniforme,rentas,hijo,nacidos fuera,neta_pc,-1538.20
+congestion,True,edad_sexo,uniforme,rentas,hijo,nacidos fuera,dif_nat,-595.75
+congestion,True,edad_sexo,uniforme,rentas,todos,Resto UE,neta_pc,338.78
+congestion,True,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat,1039.37
+congestion,True,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat_est,-2032.15
+congestion,True,edad_sexo,uniforme,rentas,todos,Resto del mundo,neta_pc,-3296.61
+congestion,True,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat,-2596.01
+congestion,True,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat_est,-4440.67
+congestion,True,edad_sexo,uniforme,rentas,todos,nacidos fuera,neta_pc,-2603.60
+congestion,True,edad_sexo,uniforme,rentas,todos,nacidos fuera,dif_nat,-1903.01
+congestion,True,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,neta_pc,315.95
+congestion,True,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat,1006.74
+congestion,True,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,-3152.62
+congestion,True,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,-3344.54
+congestion,True,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,-2653.75
+congestion,True,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,-5207.25
+congestion,True,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,-2646.75
+congestion,True,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,-1955.96
+congestion,True,edad_sexo,uniforme,rentas,hasta_24,Resto UE,neta_pc,176.62
+congestion,True,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat,852.75
+congestion,True,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,-2062.69
+congestion,True,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,-3391.57
+congestion,True,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,-2715.44
+congestion,True,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,-4504.31
+congestion,True,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,-2711.37
+congestion,True,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,-2035.25
+congestion,True,edad_sexo,uniforme,rentas,padres,Resto UE,neta_pc,-580.04
+congestion,True,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat,-114.81
+congestion,True,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat_est,-2012.40
+congestion,True,edad_sexo,uniforme,rentas,padres,Resto del mundo,neta_pc,-3645.72
+congestion,True,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat,-3180.49
+congestion,True,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat_est,-4056.91
+congestion,True,edad_sexo,uniforme,rentas,padres,nacidos fuera,neta_pc,-3060.80
+congestion,True,edad_sexo,uniforme,rentas,padres,nacidos fuera,dif_nat,-2595.58
+congestion,True,edad_sexo,uniforme,persona,hijo,Resto UE,neta_pc,900.33
+congestion,True,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat,1905.69
+congestion,True,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat_est,-2312.24
+congestion,True,edad_sexo,uniforme,persona,hijo,Resto del mundo,neta_pc,-1770.07
+congestion,True,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat,-764.70
+congestion,True,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat_est,-3654.30
+congestion,True,edad_sexo,uniforme,persona,hijo,nacidos fuera,neta_pc,-1261.01
+congestion,True,edad_sexo,uniforme,persona,hijo,nacidos fuera,dif_nat,-255.65
+congestion,True,edad_sexo,uniforme,persona,todos,Resto UE,neta_pc,-81.44
+congestion,True,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat,682.07
+congestion,True,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat_est,-2011.02
+congestion,True,edad_sexo,uniforme,persona,todos,Resto del mundo,neta_pc,-2855.17
+congestion,True,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat,-2091.66
+congestion,True,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat_est,-3878.40
+congestion,True,edad_sexo,uniforme,persona,todos,nacidos fuera,neta_pc,-2326.42
+congestion,True,edad_sexo,uniforme,persona,todos,nacidos fuera,dif_nat,-1562.91
+congestion,True,edad_sexo,uniforme,persona,solo_seggen,Resto UE,neta_pc,-104.27
+congestion,True,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat,649.44
+congestion,True,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,-3131.49
+congestion,True,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,-2903.11
+congestion,True,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,-2149.39
+congestion,True,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,-4644.98
+congestion,True,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,-2369.57
+congestion,True,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,-1615.85
+congestion,True,edad_sexo,uniforme,persona,hasta_24,Resto UE,neta_pc,-243.60
+congestion,True,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat,495.45
+congestion,True,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat_est,-2041.56
+congestion,True,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,neta_pc,-2950.13
+congestion,True,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat,-2211.08
+congestion,True,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,-3942.04
+congestion,True,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,neta_pc,-2434.19
+congestion,True,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,dif_nat,-1695.14
+congestion,True,edad_sexo,uniforme,persona,padres,Resto UE,neta_pc,-729.93
+congestion,True,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat,-133.15
+congestion,True,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat_est,-2000.65
+congestion,True,edad_sexo,uniforme,persona,padres,Resto del mundo,neta_pc,-3054.62
+congestion,True,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat,-2457.84
+congestion,True,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat_est,-3465.55
+congestion,True,edad_sexo,uniforme,persona,padres,nacidos fuera,neta_pc,-2611.08
+congestion,True,edad_sexo,uniforme,persona,padres,nacidos fuera,dif_nat,-2014.30
+congestion,True,observado,epf,rentas,hijo,Resto UE,neta_pc,1081.97
+congestion,True,observado,epf,rentas,hijo,Resto UE,dif_nat,1983.19
+congestion,True,observado,epf,rentas,hijo,Resto UE,dif_nat_est,-2523.89
+congestion,True,observado,epf,rentas,hijo,Resto del mundo,neta_pc,-2379.71
+congestion,True,observado,epf,rentas,hijo,Resto del mundo,dif_nat,-1478.49
+congestion,True,observado,epf,rentas,hijo,Resto del mundo,dif_nat_est,-4466.85
+congestion,True,observado,epf,rentas,hijo,nacidos fuera,neta_pc,-1719.81
+congestion,True,observado,epf,rentas,hijo,nacidos fuera,dif_nat,-818.60
+congestion,True,observado,epf,rentas,todos,Resto UE,neta_pc,100.21
+congestion,True,observado,epf,rentas,todos,Resto UE,dif_nat,759.57
+congestion,True,observado,epf,rentas,todos,Resto UE,dif_nat_est,-2222.67
+congestion,True,observado,epf,rentas,todos,Resto del mundo,neta_pc,-3464.81
+congestion,True,observado,epf,rentas,todos,Resto del mundo,dif_nat,-2805.45
+congestion,True,observado,epf,rentas,todos,Resto del mundo,dif_nat_est,-4690.95
+congestion,True,observado,epf,rentas,todos,nacidos fuera,neta_pc,-2785.22
+congestion,True,observado,epf,rentas,todos,nacidos fuera,dif_nat,-2125.86
+congestion,True,observado,epf,rentas,solo_seggen,Resto UE,neta_pc,77.37
+congestion,True,observado,epf,rentas,solo_seggen,Resto UE,dif_nat,726.94
+congestion,True,observado,epf,rentas,solo_seggen,Resto UE,dif_nat_est,-3343.14
+congestion,True,observado,epf,rentas,solo_seggen,Resto del mundo,neta_pc,-3512.75
+congestion,True,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat,-2863.18
+congestion,True,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-5457.53
+congestion,True,observado,epf,rentas,solo_seggen,nacidos fuera,neta_pc,-2828.37
+congestion,True,observado,epf,rentas,solo_seggen,nacidos fuera,dif_nat,-2178.80
+congestion,True,observado,epf,rentas,hasta_24,Resto UE,neta_pc,-61.95
+congestion,True,observado,epf,rentas,hasta_24,Resto UE,dif_nat,572.94
+congestion,True,observado,epf,rentas,hasta_24,Resto UE,dif_nat_est,-2253.22
+congestion,True,observado,epf,rentas,hasta_24,Resto del mundo,neta_pc,-3559.77
+congestion,True,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat,-2924.87
+congestion,True,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,-4754.59
+congestion,True,observado,epf,rentas,hasta_24,nacidos fuera,neta_pc,-2892.99
+congestion,True,observado,epf,rentas,hasta_24,nacidos fuera,dif_nat,-2258.09
+congestion,True,observado,epf,rentas,padres,Resto UE,neta_pc,-786.38
+congestion,True,observado,epf,rentas,padres,Resto UE,dif_nat,-365.03
+congestion,True,observado,epf,rentas,padres,Resto UE,dif_nat_est,-2224.65
+congestion,True,observado,epf,rentas,padres,Resto del mundo,neta_pc,-3782.41
+congestion,True,observado,epf,rentas,padres,Resto del mundo,dif_nat,-3361.06
+congestion,True,observado,epf,rentas,padres,Resto del mundo,dif_nat_est,-4344.74
+congestion,True,observado,epf,rentas,padres,nacidos fuera,neta_pc,-3210.78
+congestion,True,observado,epf,rentas,padres,nacidos fuera,dif_nat,-2789.43
+congestion,True,observado,epf,persona,hijo,Resto UE,neta_pc,661.75
+congestion,True,observado,epf,persona,hijo,Resto UE,dif_nat,1625.89
+congestion,True,observado,epf,persona,hijo,Resto UE,dif_nat_est,-2502.76
+congestion,True,observado,epf,persona,hijo,Resto del mundo,neta_pc,-1938.27
+congestion,True,observado,epf,persona,hijo,Resto del mundo,dif_nat,-974.13
+congestion,True,observado,epf,persona,hijo,Resto del mundo,dif_nat_est,-3904.58
+congestion,True,observado,epf,persona,hijo,nacidos fuera,neta_pc,-1442.63
+congestion,True,observado,epf,persona,hijo,nacidos fuera,dif_nat,-478.50
+congestion,True,observado,epf,persona,todos,Resto UE,neta_pc,-320.02
+congestion,True,observado,epf,persona,todos,Resto UE,dif_nat,402.27
+congestion,True,observado,epf,persona,todos,Resto UE,dif_nat_est,-2201.54
+congestion,True,observado,epf,persona,todos,Resto del mundo,neta_pc,-3023.37
+congestion,True,observado,epf,persona,todos,Resto del mundo,dif_nat,-2301.09
+congestion,True,observado,epf,persona,todos,Resto del mundo,dif_nat_est,-4128.68
+congestion,True,observado,epf,persona,todos,nacidos fuera,neta_pc,-2508.04
+congestion,True,observado,epf,persona,todos,nacidos fuera,dif_nat,-1785.75
+congestion,True,observado,epf,persona,solo_seggen,Resto UE,neta_pc,-342.85
+congestion,True,observado,epf,persona,solo_seggen,Resto UE,dif_nat,369.64
+congestion,True,observado,epf,persona,solo_seggen,Resto UE,dif_nat_est,-3322.01
+congestion,True,observado,epf,persona,solo_seggen,Resto del mundo,neta_pc,-3071.31
+congestion,True,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat,-2358.82
+congestion,True,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,-4895.26
+congestion,True,observado,epf,persona,solo_seggen,nacidos fuera,neta_pc,-2551.19
+congestion,True,observado,epf,persona,solo_seggen,nacidos fuera,dif_nat,-1838.70
+congestion,True,observado,epf,persona,hasta_24,Resto UE,neta_pc,-482.18
+congestion,True,observado,epf,persona,hasta_24,Resto UE,dif_nat,215.64
+congestion,True,observado,epf,persona,hasta_24,Resto UE,dif_nat_est,-2232.08
+congestion,True,observado,epf,persona,hasta_24,Resto del mundo,neta_pc,-3118.33
+congestion,True,observado,epf,persona,hasta_24,Resto del mundo,dif_nat,-2420.51
+congestion,True,observado,epf,persona,hasta_24,Resto del mundo,dif_nat_est,-4192.32
+congestion,True,observado,epf,persona,hasta_24,nacidos fuera,neta_pc,-2615.81
+congestion,True,observado,epf,persona,hasta_24,nacidos fuera,dif_nat,-1917.99
+congestion,True,observado,epf,persona,padres,Resto UE,neta_pc,-936.27
+congestion,True,observado,epf,persona,padres,Resto UE,dif_nat,-383.37
+congestion,True,observado,epf,persona,padres,Resto UE,dif_nat_est,-2212.90
+congestion,True,observado,epf,persona,padres,Resto del mundo,neta_pc,-3191.31
+congestion,True,observado,epf,persona,padres,Resto del mundo,dif_nat,-2638.41
+congestion,True,observado,epf,persona,padres,Resto del mundo,dif_nat_est,-3753.38
+congestion,True,observado,epf,persona,padres,nacidos fuera,neta_pc,-2761.06
+congestion,True,observado,epf,persona,padres,nacidos fuera,dif_nat,-2208.16
+congestion,True,observado,uniforme,rentas,hijo,Resto UE,neta_pc,1149.73
+congestion,True,observado,uniforme,rentas,hijo,Resto UE,dif_nat,2076.68
+congestion,True,observado,uniforme,rentas,hijo,Resto UE,dif_nat_est,-2465.38
+congestion,True,observado,uniforme,rentas,hijo,Resto del mundo,neta_pc,-2255.61
+congestion,True,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat,-1328.66
+congestion,True,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,-4343.91
+congestion,True,observado,uniforme,rentas,hijo,nacidos fuera,neta_pc,-1606.46
+congestion,True,observado,uniforme,rentas,hijo,nacidos fuera,dif_nat,-679.51
+congestion,True,observado,uniforme,rentas,todos,Resto UE,neta_pc,167.96
+congestion,True,observado,uniforme,rentas,todos,Resto UE,dif_nat,853.06
+congestion,True,observado,uniforme,rentas,todos,Resto UE,dif_nat_est,-2164.16
+congestion,True,observado,uniforme,rentas,todos,Resto del mundo,neta_pc,-3340.71
+congestion,True,observado,uniforme,rentas,todos,Resto del mundo,dif_nat,-2655.62
+congestion,True,observado,uniforme,rentas,todos,Resto del mundo,dif_nat_est,-4568.00
+congestion,True,observado,uniforme,rentas,todos,nacidos fuera,neta_pc,-2671.86
+congestion,True,observado,uniforme,rentas,todos,nacidos fuera,dif_nat,-1986.77
+congestion,True,observado,uniforme,rentas,solo_seggen,Resto UE,neta_pc,145.13
+congestion,True,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat,820.42
+congestion,True,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,-3284.63
+congestion,True,observado,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,-3388.65
+congestion,True,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,-2713.35
+congestion,True,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,-5334.59
+congestion,True,observado,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,-2715.01
+congestion,True,observado,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,-2039.71
+congestion,True,observado,uniforme,rentas,hasta_24,Resto UE,neta_pc,5.80
+congestion,True,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat,666.43
+congestion,True,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,-2194.70
+congestion,True,observado,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,-3435.67
+congestion,True,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,-2775.04
+congestion,True,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,-4631.64
+congestion,True,observado,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,-2779.63
+congestion,True,observado,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,-2119.00
+congestion,True,observado,uniforme,rentas,padres,Resto UE,neta_pc,-719.90
+congestion,True,observado,uniforme,rentas,padres,Resto UE,dif_nat,-271.08
+congestion,True,observado,uniforme,rentas,padres,Resto UE,dif_nat_est,-2165.56
+congestion,True,observado,uniforme,rentas,padres,Resto del mundo,neta_pc,-3682.00
+congestion,True,observado,uniforme,rentas,padres,Resto del mundo,dif_nat,-3233.17
+congestion,True,observado,uniforme,rentas,padres,Resto del mundo,dif_nat_est,-4208.98
+congestion,True,observado,uniforme,rentas,padres,nacidos fuera,neta_pc,-3116.85
+congestion,True,observado,uniforme,rentas,padres,nacidos fuera,dif_nat,-2668.02
+congestion,True,observado,uniforme,persona,hijo,Resto UE,neta_pc,729.51
+congestion,True,observado,uniforme,persona,hijo,Resto UE,dif_nat,1719.38
+congestion,True,observado,uniforme,persona,hijo,Resto UE,dif_nat_est,-2444.25
+congestion,True,observado,uniforme,persona,hijo,Resto del mundo,neta_pc,-1814.17
+congestion,True,observado,uniforme,persona,hijo,Resto del mundo,dif_nat,-824.30
+congestion,True,observado,uniforme,persona,hijo,Resto del mundo,dif_nat_est,-3781.64
+congestion,True,observado,uniforme,persona,hijo,nacidos fuera,neta_pc,-1329.28
+congestion,True,observado,uniforme,persona,hijo,nacidos fuera,dif_nat,-339.41
+congestion,True,observado,uniforme,persona,todos,Resto UE,neta_pc,-252.26
+congestion,True,observado,uniforme,persona,todos,Resto UE,dif_nat,495.76
+congestion,True,observado,uniforme,persona,todos,Resto UE,dif_nat_est,-2143.03
+congestion,True,observado,uniforme,persona,todos,Resto del mundo,neta_pc,-2899.27
+congestion,True,observado,uniforme,persona,todos,Resto del mundo,dif_nat,-2151.26
+congestion,True,observado,uniforme,persona,todos,Resto del mundo,dif_nat_est,-4005.73
+congestion,True,observado,uniforme,persona,todos,nacidos fuera,neta_pc,-2394.68
+congestion,True,observado,uniforme,persona,todos,nacidos fuera,dif_nat,-1646.66
+congestion,True,observado,uniforme,persona,solo_seggen,Resto UE,neta_pc,-275.10
+congestion,True,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat,463.13
+congestion,True,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,-3263.50
+congestion,True,observado,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,-2947.21
+congestion,True,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,-2208.99
+congestion,True,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,-4772.32
+congestion,True,observado,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,-2437.83
+congestion,True,observado,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,-1699.61
+congestion,True,observado,uniforme,persona,hasta_24,Resto UE,neta_pc,-414.42
+congestion,True,observado,uniforme,persona,hasta_24,Resto UE,dif_nat,309.13
+congestion,True,observado,uniforme,persona,hasta_24,Resto UE,dif_nat_est,-2173.57
+congestion,True,observado,uniforme,persona,hasta_24,Resto del mundo,neta_pc,-2994.24
+congestion,True,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat,-2270.68
+congestion,True,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,-4069.37
+congestion,True,observado,uniforme,persona,hasta_24,nacidos fuera,neta_pc,-2502.45
+congestion,True,observado,uniforme,persona,hasta_24,nacidos fuera,dif_nat,-1778.90
+congestion,True,observado,uniforme,persona,padres,Resto UE,neta_pc,-869.80
+congestion,True,observado,uniforme,persona,padres,Resto UE,dif_nat,-289.41
+congestion,True,observado,uniforme,persona,padres,Resto UE,dif_nat_est,-2153.81
+congestion,True,observado,uniforme,persona,padres,Resto del mundo,neta_pc,-3090.91
+congestion,True,observado,uniforme,persona,padres,Resto del mundo,dif_nat,-2510.52
+congestion,True,observado,uniforme,persona,padres,Resto del mundo,dif_nat_est,-3617.61
+congestion,True,observado,uniforme,persona,padres,nacidos fuera,neta_pc,-2667.13
+congestion,True,observado,uniforme,persona,padres,nacidos fuera,dif_nat,-2086.75
+congestion,False,edad_sexo,epf,rentas,hijo,Resto UE,neta_pc,1510.22
+congestion,False,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat,2187.68
+congestion,False,edad_sexo,epf,rentas,hijo,Resto UE,dif_nat_est,-2485.52
+congestion,False,edad_sexo,epf,rentas,hijo,Resto del mundo,neta_pc,-2110.78
+congestion,False,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat,-1433.32
+congestion,False,edad_sexo,epf,rentas,hijo,Resto del mundo,dif_nat_est,-4385.94
+congestion,False,edad_sexo,epf,rentas,hijo,nacidos fuera,neta_pc,-1420.52
+congestion,False,edad_sexo,epf,rentas,hijo,nacidos fuera,dif_nat,-743.06
+congestion,False,edad_sexo,epf,rentas,todos,Resto UE,neta_pc,527.24
+congestion,False,edad_sexo,epf,rentas,todos,Resto UE,dif_nat,961.94
+congestion,False,edad_sexo,epf,rentas,todos,Resto UE,dif_nat_est,-2183.60
+congestion,False,edad_sexo,epf,rentas,todos,Resto del mundo,neta_pc,-3200.52
+congestion,False,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat,-2765.82
+congestion,False,edad_sexo,epf,rentas,todos,Resto del mundo,dif_nat_est,-4611.66
+congestion,False,edad_sexo,epf,rentas,todos,nacidos fuera,neta_pc,-2489.90
+congestion,False,edad_sexo,epf,rentas,todos,nacidos fuera,dif_nat,-2055.20
+congestion,False,edad_sexo,epf,rentas,solo_seggen,Resto UE,neta_pc,503.48
+congestion,False,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat,928.01
+congestion,False,edad_sexo,epf,rentas,solo_seggen,Resto UE,dif_nat_est,-3307.26
+congestion,False,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,neta_pc,-3250.26
+congestion,False,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat,-2825.72
+congestion,False,edad_sexo,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-5383.16
+congestion,False,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,neta_pc,-2534.69
+congestion,False,edad_sexo,epf,rentas,solo_seggen,nacidos fuera,dif_nat,-2110.16
+congestion,False,edad_sexo,epf,rentas,hasta_24,Resto UE,neta_pc,352.30
+congestion,False,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat,759.85
+congestion,False,edad_sexo,epf,rentas,hasta_24,Resto UE,dif_nat_est,-2210.62
+congestion,False,edad_sexo,epf,rentas,hasta_24,Resto del mundo,neta_pc,-3307.13
+congestion,False,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat,-2899.59
+congestion,False,edad_sexo,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,-4687.35
+congestion,False,edad_sexo,epf,rentas,hasta_24,nacidos fuera,neta_pc,-2609.54
+congestion,False,edad_sexo,epf,rentas,hasta_24,nacidos fuera,dif_nat,-2202.00
+congestion,False,edad_sexo,epf,rentas,padres,Resto UE,neta_pc,-375.46
+congestion,False,edad_sexo,epf,rentas,padres,Resto UE,dif_nat,-172.82
+congestion,False,edad_sexo,epf,rentas,padres,Resto UE,dif_nat_est,-2110.91
+congestion,False,edad_sexo,epf,rentas,padres,Resto del mundo,neta_pc,-3505.16
+congestion,False,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat,-3302.53
+congestion,False,edad_sexo,epf,rentas,padres,Resto del mundo,dif_nat_est,-4201.28
+congestion,False,edad_sexo,epf,rentas,padres,nacidos fuera,neta_pc,-2908.04
+congestion,False,edad_sexo,epf,rentas,padres,nacidos fuera,dif_nat,-2705.40
+congestion,False,edad_sexo,epf,persona,hijo,Resto UE,neta_pc,1090.00
+congestion,False,edad_sexo,epf,persona,hijo,Resto UE,dif_nat,1830.38
+congestion,False,edad_sexo,epf,persona,hijo,Resto UE,dif_nat_est,-2464.39
+congestion,False,edad_sexo,epf,persona,hijo,Resto del mundo,neta_pc,-1669.34
+congestion,False,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat,-928.96
+congestion,False,edad_sexo,epf,persona,hijo,Resto del mundo,dif_nat_est,-3823.67
+congestion,False,edad_sexo,epf,persona,hijo,nacidos fuera,neta_pc,-1143.34
+congestion,False,edad_sexo,epf,persona,hijo,nacidos fuera,dif_nat,-402.96
+congestion,False,edad_sexo,epf,persona,todos,Resto UE,neta_pc,107.02
+congestion,False,edad_sexo,epf,persona,todos,Resto UE,dif_nat,604.64
+congestion,False,edad_sexo,epf,persona,todos,Resto UE,dif_nat_est,-2162.47
+congestion,False,edad_sexo,epf,persona,todos,Resto del mundo,neta_pc,-2759.08
+congestion,False,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat,-2261.46
+congestion,False,edad_sexo,epf,persona,todos,Resto del mundo,dif_nat_est,-4049.39
+congestion,False,edad_sexo,epf,persona,todos,nacidos fuera,neta_pc,-2212.72
+congestion,False,edad_sexo,epf,persona,todos,nacidos fuera,dif_nat,-1715.10
+congestion,False,edad_sexo,epf,persona,solo_seggen,Resto UE,neta_pc,83.25
+congestion,False,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat,570.71
+congestion,False,edad_sexo,epf,persona,solo_seggen,Resto UE,dif_nat_est,-3286.13
+congestion,False,edad_sexo,epf,persona,solo_seggen,Resto del mundo,neta_pc,-2808.82
+congestion,False,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat,-2321.36
+congestion,False,edad_sexo,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,-4820.89
+congestion,False,edad_sexo,epf,persona,solo_seggen,nacidos fuera,neta_pc,-2257.51
+congestion,False,edad_sexo,epf,persona,solo_seggen,nacidos fuera,dif_nat,-1770.05
+congestion,False,edad_sexo,epf,persona,hasta_24,Resto UE,neta_pc,-67.92
+congestion,False,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat,402.55
+congestion,False,edad_sexo,epf,persona,hasta_24,Resto UE,dif_nat_est,-2189.48
+congestion,False,edad_sexo,epf,persona,hasta_24,Resto del mundo,neta_pc,-2865.69
+congestion,False,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat,-2395.23
+congestion,False,edad_sexo,epf,persona,hasta_24,Resto del mundo,dif_nat_est,-4125.08
+congestion,False,edad_sexo,epf,persona,hasta_24,nacidos fuera,neta_pc,-2332.36
+congestion,False,edad_sexo,epf,persona,hasta_24,nacidos fuera,dif_nat,-1861.89
+congestion,False,edad_sexo,epf,persona,padres,Resto UE,neta_pc,-525.35
+congestion,False,edad_sexo,epf,persona,padres,Resto UE,dif_nat,-191.15
+congestion,False,edad_sexo,epf,persona,padres,Resto UE,dif_nat_est,-2099.16
+congestion,False,edad_sexo,epf,persona,padres,Resto del mundo,neta_pc,-2914.07
+congestion,False,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat,-2579.88
+congestion,False,edad_sexo,epf,persona,padres,Resto del mundo,dif_nat_est,-3609.91
+congestion,False,edad_sexo,epf,persona,padres,nacidos fuera,neta_pc,-2458.32
+congestion,False,edad_sexo,epf,persona,padres,nacidos fuera,dif_nat,-2124.12
+congestion,False,edad_sexo,uniforme,rentas,hijo,Resto UE,neta_pc,1577.98
+congestion,False,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat,2281.17
+congestion,False,edad_sexo,uniforme,rentas,hijo,Resto UE,dif_nat_est,-2427.01
+congestion,False,edad_sexo,uniforme,rentas,hijo,Resto del mundo,neta_pc,-1986.69
+congestion,False,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat,-1283.49
+congestion,False,edad_sexo,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,-4262.99
+congestion,False,edad_sexo,uniforme,rentas,hijo,nacidos fuera,neta_pc,-1307.16
+congestion,False,edad_sexo,uniforme,rentas,hijo,nacidos fuera,dif_nat,-603.97
+congestion,False,edad_sexo,uniforme,rentas,todos,Resto UE,neta_pc,594.99
+congestion,False,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat,1055.43
+congestion,False,edad_sexo,uniforme,rentas,todos,Resto UE,dif_nat_est,-2125.09
+congestion,False,edad_sexo,uniforme,rentas,todos,Resto del mundo,neta_pc,-3076.42
+congestion,False,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat,-2615.99
+congestion,False,edad_sexo,uniforme,rentas,todos,Resto del mundo,dif_nat_est,-4488.72
+congestion,False,edad_sexo,uniforme,rentas,todos,nacidos fuera,neta_pc,-2376.55
+congestion,False,edad_sexo,uniforme,rentas,todos,nacidos fuera,dif_nat,-1916.11
+congestion,False,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,neta_pc,571.23
+congestion,False,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat,1021.50
+congestion,False,edad_sexo,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,-3248.75
+congestion,False,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,-3126.16
+congestion,False,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,-2675.89
+congestion,False,edad_sexo,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,-5260.21
+congestion,False,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,-2421.33
+congestion,False,edad_sexo,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,-1971.07
+congestion,False,edad_sexo,uniforme,rentas,hasta_24,Resto UE,neta_pc,420.06
+congestion,False,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat,853.33
+congestion,False,edad_sexo,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,-2152.10
+congestion,False,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,-3183.03
+congestion,False,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,-2749.76
+congestion,False,edad_sexo,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,-4564.40
+congestion,False,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,-2496.18
+congestion,False,edad_sexo,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,-2062.91
+congestion,False,edad_sexo,uniforme,rentas,padres,Resto UE,neta_pc,-308.98
+congestion,False,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat,-78.87
+congestion,False,edad_sexo,uniforme,rentas,padres,Resto UE,dif_nat_est,-2051.82
+congestion,False,edad_sexo,uniforme,rentas,padres,Resto del mundo,neta_pc,-3404.76
+congestion,False,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat,-3174.65
+congestion,False,edad_sexo,uniforme,rentas,padres,Resto del mundo,dif_nat_est,-4065.51
+congestion,False,edad_sexo,uniforme,rentas,padres,nacidos fuera,neta_pc,-2814.10
+congestion,False,edad_sexo,uniforme,rentas,padres,nacidos fuera,dif_nat,-2583.99
+congestion,False,edad_sexo,uniforme,persona,hijo,Resto UE,neta_pc,1157.76
+congestion,False,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat,1923.87
+congestion,False,edad_sexo,uniforme,persona,hijo,Resto UE,dif_nat_est,-2405.88
+congestion,False,edad_sexo,uniforme,persona,hijo,Resto del mundo,neta_pc,-1545.25
+congestion,False,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat,-779.13
+congestion,False,edad_sexo,uniforme,persona,hijo,Resto del mundo,dif_nat_est,-3700.72
+congestion,False,edad_sexo,uniforme,persona,hijo,nacidos fuera,neta_pc,-1029.98
+congestion,False,edad_sexo,uniforme,persona,hijo,nacidos fuera,dif_nat,-263.87
+congestion,False,edad_sexo,uniforme,persona,todos,Resto UE,neta_pc,174.77
+congestion,False,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat,698.13
+congestion,False,edad_sexo,uniforme,persona,todos,Resto UE,dif_nat_est,-2103.96
+congestion,False,edad_sexo,uniforme,persona,todos,Resto del mundo,neta_pc,-2634.98
+congestion,False,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat,-2111.63
+congestion,False,edad_sexo,uniforme,persona,todos,Resto del mundo,dif_nat_est,-3926.45
+congestion,False,edad_sexo,uniforme,persona,todos,nacidos fuera,neta_pc,-2099.37
+congestion,False,edad_sexo,uniforme,persona,todos,nacidos fuera,dif_nat,-1576.01
+congestion,False,edad_sexo,uniforme,persona,solo_seggen,Resto UE,neta_pc,151.01
+congestion,False,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat,664.20
+congestion,False,edad_sexo,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,-3227.62
+congestion,False,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,-2684.72
+congestion,False,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,-2171.53
+congestion,False,edad_sexo,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,-4697.94
+congestion,False,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,-2144.15
+congestion,False,edad_sexo,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,-1630.96
+congestion,False,edad_sexo,uniforme,persona,hasta_24,Resto UE,neta_pc,-0.16
+congestion,False,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat,496.03
+congestion,False,edad_sexo,uniforme,persona,hasta_24,Resto UE,dif_nat_est,-2130.97
+congestion,False,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,neta_pc,-2741.60
+congestion,False,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat,-2245.40
+congestion,False,edad_sexo,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,-4002.13
+congestion,False,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,neta_pc,-2219.00
+congestion,False,edad_sexo,uniforme,persona,hasta_24,nacidos fuera,dif_nat,-1722.80
+congestion,False,edad_sexo,uniforme,persona,padres,Resto UE,neta_pc,-458.87
+congestion,False,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat,-97.20
+congestion,False,edad_sexo,uniforme,persona,padres,Resto UE,dif_nat_est,-2040.07
+congestion,False,edad_sexo,uniforme,persona,padres,Resto del mundo,neta_pc,-2813.67
+congestion,False,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat,-2451.99
+congestion,False,edad_sexo,uniforme,persona,padres,Resto del mundo,dif_nat_est,-3474.15
+congestion,False,edad_sexo,uniforme,persona,padres,nacidos fuera,neta_pc,-2364.39
+congestion,False,edad_sexo,uniforme,persona,padres,nacidos fuera,dif_nat,-2002.71
+congestion,False,observado,epf,rentas,hijo,Resto UE,neta_pc,1339.40
+congestion,False,observado,epf,rentas,hijo,Resto UE,dif_nat,2001.36
+congestion,False,observado,epf,rentas,hijo,Resto UE,dif_nat_est,-2617.53
+congestion,False,observado,epf,rentas,hijo,Resto del mundo,neta_pc,-2154.89
+congestion,False,observado,epf,rentas,hijo,Resto del mundo,dif_nat,-1492.92
+congestion,False,observado,epf,rentas,hijo,Resto del mundo,dif_nat_est,-4513.28
+congestion,False,observado,epf,rentas,hijo,nacidos fuera,neta_pc,-1488.78
+congestion,False,observado,epf,rentas,hijo,nacidos fuera,dif_nat,-826.82
+congestion,False,observado,epf,rentas,todos,Resto UE,neta_pc,356.42
+congestion,False,observado,epf,rentas,todos,Resto UE,dif_nat,775.62
+congestion,False,observado,epf,rentas,todos,Resto UE,dif_nat_est,-2315.62
+congestion,False,observado,epf,rentas,todos,Resto del mundo,neta_pc,-3244.62
+congestion,False,observado,epf,rentas,todos,Resto del mundo,dif_nat,-2825.42
+congestion,False,observado,epf,rentas,todos,Resto del mundo,dif_nat_est,-4739.00
+congestion,False,observado,epf,rentas,todos,nacidos fuera,neta_pc,-2558.17
+congestion,False,observado,epf,rentas,todos,nacidos fuera,dif_nat,-2138.96
+congestion,False,observado,epf,rentas,solo_seggen,Resto UE,neta_pc,332.66
+congestion,False,observado,epf,rentas,solo_seggen,Resto UE,dif_nat,741.69
+congestion,False,observado,epf,rentas,solo_seggen,Resto UE,dif_nat_est,-3439.28
+congestion,False,observado,epf,rentas,solo_seggen,Resto del mundo,neta_pc,-3294.36
+congestion,False,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat,-2885.32
+congestion,False,observado,epf,rentas,solo_seggen,Resto del mundo,dif_nat_est,-5510.49
+congestion,False,observado,epf,rentas,solo_seggen,nacidos fuera,neta_pc,-2602.95
+congestion,False,observado,epf,rentas,solo_seggen,nacidos fuera,dif_nat,-2193.91
+congestion,False,observado,epf,rentas,hasta_24,Resto UE,neta_pc,181.48
+congestion,False,observado,epf,rentas,hasta_24,Resto UE,dif_nat,573.53
+congestion,False,observado,epf,rentas,hasta_24,Resto UE,dif_nat_est,-2342.63
+congestion,False,observado,epf,rentas,hasta_24,Resto del mundo,neta_pc,-3351.24
+congestion,False,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat,-2959.19
+congestion,False,observado,epf,rentas,hasta_24,Resto del mundo,dif_nat_est,-4814.68
+congestion,False,observado,epf,rentas,hasta_24,nacidos fuera,neta_pc,-2677.80
+congestion,False,observado,epf,rentas,hasta_24,nacidos fuera,dif_nat,-2285.75
+congestion,False,observado,epf,rentas,padres,Resto UE,neta_pc,-515.33
+congestion,False,observado,epf,rentas,padres,Resto UE,dif_nat,-329.08
+congestion,False,observado,epf,rentas,padres,Resto UE,dif_nat_est,-2264.07
+congestion,False,observado,epf,rentas,padres,Resto del mundo,neta_pc,-3541.45
+congestion,False,observado,epf,rentas,padres,Resto del mundo,dif_nat,-3355.21
+congestion,False,observado,epf,rentas,padres,Resto del mundo,dif_nat_est,-4353.34
+congestion,False,observado,epf,rentas,padres,nacidos fuera,neta_pc,-2964.08
+congestion,False,observado,epf,rentas,padres,nacidos fuera,dif_nat,-2777.84
+congestion,False,observado,epf,persona,hijo,Resto UE,neta_pc,919.18
+congestion,False,observado,epf,persona,hijo,Resto UE,dif_nat,1644.06
+congestion,False,observado,epf,persona,hijo,Resto UE,dif_nat_est,-2596.40
+congestion,False,observado,epf,persona,hijo,Resto del mundo,neta_pc,-1713.45
+congestion,False,observado,epf,persona,hijo,Resto del mundo,dif_nat,-988.56
+congestion,False,observado,epf,persona,hijo,Resto del mundo,dif_nat_est,-3951.01
+congestion,False,observado,epf,persona,hijo,nacidos fuera,neta_pc,-1211.60
+congestion,False,observado,epf,persona,hijo,nacidos fuera,dif_nat,-486.71
+congestion,False,observado,epf,persona,todos,Resto UE,neta_pc,-63.80
+congestion,False,observado,epf,persona,todos,Resto UE,dif_nat,418.32
+congestion,False,observado,epf,persona,todos,Resto UE,dif_nat_est,-2294.48
+congestion,False,observado,epf,persona,todos,Resto del mundo,neta_pc,-2803.19
+congestion,False,observado,epf,persona,todos,Resto del mundo,dif_nat,-2321.06
+congestion,False,observado,epf,persona,todos,Resto del mundo,dif_nat_est,-4176.73
+congestion,False,observado,epf,persona,todos,nacidos fuera,neta_pc,-2280.98
+congestion,False,observado,epf,persona,todos,nacidos fuera,dif_nat,-1798.86
+congestion,False,observado,epf,persona,solo_seggen,Resto UE,neta_pc,-87.57
+congestion,False,observado,epf,persona,solo_seggen,Resto UE,dif_nat,384.40
+congestion,False,observado,epf,persona,solo_seggen,Resto UE,dif_nat_est,-3418.15
+congestion,False,observado,epf,persona,solo_seggen,Resto del mundo,neta_pc,-2852.93
+congestion,False,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat,-2380.96
+congestion,False,observado,epf,persona,solo_seggen,Resto del mundo,dif_nat_est,-4948.22
+congestion,False,observado,epf,persona,solo_seggen,nacidos fuera,neta_pc,-2325.77
+congestion,False,observado,epf,persona,solo_seggen,nacidos fuera,dif_nat,-1853.81
+congestion,False,observado,epf,persona,hasta_24,Resto UE,neta_pc,-238.74
+congestion,False,observado,epf,persona,hasta_24,Resto UE,dif_nat,216.23
+congestion,False,observado,epf,persona,hasta_24,Resto UE,dif_nat_est,-2321.50
+congestion,False,observado,epf,persona,hasta_24,Resto del mundo,neta_pc,-2909.80
+congestion,False,observado,epf,persona,hasta_24,Resto del mundo,dif_nat,-2454.83
+congestion,False,observado,epf,persona,hasta_24,Resto del mundo,dif_nat_est,-4252.41
+congestion,False,observado,epf,persona,hasta_24,nacidos fuera,neta_pc,-2400.62
+congestion,False,observado,epf,persona,hasta_24,nacidos fuera,dif_nat,-1945.65
+congestion,False,observado,epf,persona,padres,Resto UE,neta_pc,-665.22
+congestion,False,observado,epf,persona,padres,Resto UE,dif_nat,-347.42
+congestion,False,observado,epf,persona,padres,Resto UE,dif_nat_est,-2252.32
+congestion,False,observado,epf,persona,padres,Resto del mundo,neta_pc,-2950.36
+congestion,False,observado,epf,persona,padres,Resto del mundo,dif_nat,-2632.56
+congestion,False,observado,epf,persona,padres,Resto del mundo,dif_nat_est,-3761.98
+congestion,False,observado,epf,persona,padres,nacidos fuera,neta_pc,-2514.37
+congestion,False,observado,epf,persona,padres,nacidos fuera,dif_nat,-2196.57
+congestion,False,observado,uniforme,rentas,hijo,Resto UE,neta_pc,1407.16
+congestion,False,observado,uniforme,rentas,hijo,Resto UE,dif_nat,2094.85
+congestion,False,observado,uniforme,rentas,hijo,Resto UE,dif_nat_est,-2559.02
+congestion,False,observado,uniforme,rentas,hijo,Resto del mundo,neta_pc,-2030.79
+congestion,False,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat,-1343.09
+congestion,False,observado,uniforme,rentas,hijo,Resto del mundo,dif_nat_est,-4390.33
+congestion,False,observado,uniforme,rentas,hijo,nacidos fuera,neta_pc,-1375.42
+congestion,False,observado,uniforme,rentas,hijo,nacidos fuera,dif_nat,-687.73
+congestion,False,observado,uniforme,rentas,todos,Resto UE,neta_pc,424.17
+congestion,False,observado,uniforme,rentas,todos,Resto UE,dif_nat,869.11
+congestion,False,observado,uniforme,rentas,todos,Resto UE,dif_nat_est,-2257.10
+congestion,False,observado,uniforme,rentas,todos,Resto del mundo,neta_pc,-3120.53
+congestion,False,observado,uniforme,rentas,todos,Resto del mundo,dif_nat,-2675.59
+congestion,False,observado,uniforme,rentas,todos,Resto del mundo,dif_nat_est,-4616.05
+congestion,False,observado,uniforme,rentas,todos,nacidos fuera,neta_pc,-2444.81
+congestion,False,observado,uniforme,rentas,todos,nacidos fuera,dif_nat,-1999.87
+congestion,False,observado,uniforme,rentas,solo_seggen,Resto UE,neta_pc,400.41
+congestion,False,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat,835.18
+congestion,False,observado,uniforme,rentas,solo_seggen,Resto UE,dif_nat_est,-3380.77
+congestion,False,observado,uniforme,rentas,solo_seggen,Resto del mundo,neta_pc,-3170.27
+congestion,False,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat,-2735.49
+congestion,False,observado,uniforme,rentas,solo_seggen,Resto del mundo,dif_nat_est,-5387.54
+congestion,False,observado,uniforme,rentas,solo_seggen,nacidos fuera,neta_pc,-2489.60
+congestion,False,observado,uniforme,rentas,solo_seggen,nacidos fuera,dif_nat,-2054.82
+congestion,False,observado,uniforme,rentas,hasta_24,Resto UE,neta_pc,249.24
+congestion,False,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat,667.02
+congestion,False,observado,uniforme,rentas,hasta_24,Resto UE,dif_nat_est,-2284.12
+congestion,False,observado,uniforme,rentas,hasta_24,Resto del mundo,neta_pc,-3227.14
+congestion,False,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat,-2809.36
+congestion,False,observado,uniforme,rentas,hasta_24,Resto del mundo,dif_nat_est,-4691.73
+congestion,False,observado,uniforme,rentas,hasta_24,nacidos fuera,neta_pc,-2564.45
+congestion,False,observado,uniforme,rentas,hasta_24,nacidos fuera,dif_nat,-2146.66
+congestion,False,observado,uniforme,rentas,padres,Resto UE,neta_pc,-448.85
+congestion,False,observado,uniforme,rentas,padres,Resto UE,dif_nat,-235.13
+congestion,False,observado,uniforme,rentas,padres,Resto UE,dif_nat_est,-2204.98
+congestion,False,observado,uniforme,rentas,padres,Resto del mundo,neta_pc,-3441.05
+congestion,False,observado,uniforme,rentas,padres,Resto del mundo,dif_nat,-3227.33
+congestion,False,observado,uniforme,rentas,padres,Resto del mundo,dif_nat_est,-4217.58
+congestion,False,observado,uniforme,rentas,padres,nacidos fuera,neta_pc,-2870.15
+congestion,False,observado,uniforme,rentas,padres,nacidos fuera,dif_nat,-2656.43
+congestion,False,observado,uniforme,persona,hijo,Resto UE,neta_pc,986.93
+congestion,False,observado,uniforme,persona,hijo,Resto UE,dif_nat,1737.55
+congestion,False,observado,uniforme,persona,hijo,Resto UE,dif_nat_est,-2537.89
+congestion,False,observado,uniforme,persona,hijo,Resto del mundo,neta_pc,-1589.35
+congestion,False,observado,uniforme,persona,hijo,Resto del mundo,dif_nat,-838.73
+congestion,False,observado,uniforme,persona,hijo,Resto del mundo,dif_nat_est,-3828.06
+congestion,False,observado,uniforme,persona,hijo,nacidos fuera,neta_pc,-1098.24
+congestion,False,observado,uniforme,persona,hijo,nacidos fuera,dif_nat,-347.62
+congestion,False,observado,uniforme,persona,todos,Resto UE,neta_pc,3.95
+congestion,False,observado,uniforme,persona,todos,Resto UE,dif_nat,511.81
+congestion,False,observado,uniforme,persona,todos,Resto UE,dif_nat_est,-2235.97
+congestion,False,observado,uniforme,persona,todos,Resto del mundo,neta_pc,-2679.09
+congestion,False,observado,uniforme,persona,todos,Resto del mundo,dif_nat,-2171.23
+congestion,False,observado,uniforme,persona,todos,Resto del mundo,dif_nat_est,-4053.78
+congestion,False,observado,uniforme,persona,todos,nacidos fuera,neta_pc,-2167.63
+congestion,False,observado,uniforme,persona,todos,nacidos fuera,dif_nat,-1659.77
+congestion,False,observado,uniforme,persona,solo_seggen,Resto UE,neta_pc,-19.81
+congestion,False,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat,477.88
+congestion,False,observado,uniforme,persona,solo_seggen,Resto UE,dif_nat_est,-3359.63
+congestion,False,observado,uniforme,persona,solo_seggen,Resto del mundo,neta_pc,-2728.83
+congestion,False,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat,-2231.13
+congestion,False,observado,uniforme,persona,solo_seggen,Resto del mundo,dif_nat_est,-4825.27
+congestion,False,observado,uniforme,persona,solo_seggen,nacidos fuera,neta_pc,-2212.41
+congestion,False,observado,uniforme,persona,solo_seggen,nacidos fuera,dif_nat,-1714.72
+congestion,False,observado,uniforme,persona,hasta_24,Resto UE,neta_pc,-170.98
+congestion,False,observado,uniforme,persona,hasta_24,Resto UE,dif_nat,309.72
+congestion,False,observado,uniforme,persona,hasta_24,Resto UE,dif_nat_est,-2262.98
+congestion,False,observado,uniforme,persona,hasta_24,Resto del mundo,neta_pc,-2785.70
+congestion,False,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat,-2305.00
+congestion,False,observado,uniforme,persona,hasta_24,Resto del mundo,dif_nat_est,-4129.46
+congestion,False,observado,uniforme,persona,hasta_24,nacidos fuera,neta_pc,-2287.26
+congestion,False,observado,uniforme,persona,hasta_24,nacidos fuera,dif_nat,-1806.56
+congestion,False,observado,uniforme,persona,padres,Resto UE,neta_pc,-598.74
+congestion,False,observado,uniforme,persona,padres,Resto UE,dif_nat,-253.47
+congestion,False,observado,uniforme,persona,padres,Resto UE,dif_nat_est,-2193.23
+congestion,False,observado,uniforme,persona,padres,Resto del mundo,neta_pc,-2849.95
+congestion,False,observado,uniforme,persona,padres,Resto del mundo,dif_nat,-2504.68
+congestion,False,observado,uniforme,persona,padres,Resto del mundo,dif_nat_est,-3626.21
+congestion,False,observado,uniforme,persona,padres,nacidos fuera,neta_pc,-2420.43
+congestion,False,observado,uniforme,persona,padres,nacidos fuera,dif_nat,-2075.16

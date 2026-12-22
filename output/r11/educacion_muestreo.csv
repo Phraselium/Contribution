@@ -1,0 +1,25 @@
+convencion,grupo,medida,valor,p025,p975
+medio,Resto UE,neta_pc,2415.83,1490.93,3303.13
+medio,Resto UE,dif_nat,3577.57,2574.95,4475.27
+medio,Resto UE,dif_nat_est,541.02,-148.30,1461.99
+medio,Resto del mundo,neta_pc,-1275.90,-1649.31,-882.53
+medio,Resto del mundo,dif_nat,-114.16,-554.46,333.18
+medio,Resto del mundo,dif_nat_est,-1931.93,-2357.82,-1520.07
+medio,nacidos fuera,neta_pc,-572.16,-874.01,-228.82
+medio,nacidos fuera,dif_nat,589.58,212.81,996.60
+marginal,Resto UE,neta_pc,4608.42,3675.54,5503.02
+marginal,Resto UE,dif_nat,6267.89,5271.61,7176.22
+marginal,Resto UE,dif_nat_est,3231.35,2544.45,4148.10
+marginal,Resto del mundo,neta_pc,916.69,545.17,1308.60
+marginal,Resto del mundo,dif_nat,2576.16,2142.79,3040.80
+marginal,Resto del mundo,dif_nat_est,758.39,360.10,1176.58
+marginal,nacidos fuera,neta_pc,1620.43,1307.96,1962.79
+marginal,nacidos fuera,dif_nat,3279.91,2894.06,3703.02
+congestion,Resto UE,neta_pc,271.03,-641.87,1146.44
+congestion,Resto UE,dif_nat,945.88,-52.60,1856.11
+congestion,Resto UE,dif_nat_est,-2090.66,-2760.68,-1161.33
+congestion,Resto del mundo,neta_pc,-3420.70,-3795.97,-3028.05
+congestion,Resto del mundo,dif_nat,-2745.84,-3190.81,-2311.14
+congestion,Resto del mundo,dif_nat_est,-4563.62,-5006.39,-4159.74
+congestion,nacidos fuera,neta_pc,-2716.96,-3035.49,-2356.85
+congestion,nacidos fuera,dif_nat,-2042.10,-2417.42,-1617.54
