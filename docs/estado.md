@@ -323,4 +323,4 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 - **Hecho (D32), aprobada y publicada el 22-12-2026.** Portada, capítulos y resumen recortados a respuesta, cifra y consecuencia; nada se borra: docs/rondas/ronda_13_primer_plano.md, tests/test_r13.py.
 
 ## Nombre, enlaces compartidos y buscadores (22-12-2026)
-- **Hecho (D34), pendiente de la aprobación del autor.** Nombre nuevo, imagen para compartir, títulos, datos estructurados y descripciones de la web. Si cambia el titular de la portada, `make sitio` se detiene hasta regenerar la imagen con `python src/m1/imagen_compartir.py`.
+- **Hecho (D34), aprobado por el autor y publicado el 22-12-2026.** Nombre nuevo, imagen para compartir, títulos, datos estructurados y descripciones de la web. Si cambia el titular de la portada, `make sitio` se detiene hasta regenerar la imagen con `python src/m1/imagen_compartir.py`.
