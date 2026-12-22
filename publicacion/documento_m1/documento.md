@@ -1133,7 +1133,7 @@ El resto del mundo es negativo en las 64 combinaciones con los dos estimandos: s
 
 ### R12 A igual edad, sexo, educación y región (C4)
 
-*Añadido a posteriori (ronda 12, 22-12-2026; D30). Especificación fijada antes de estimar (docs/rondas/ronda_12_especificacion.md); ya se conocía el resultado por regresión a coste medio, que se deduce de A4.7 y A4.8.*
+*Añadido a posteriori (ronda 12, 22-12-2026; D31). Especificación fijada antes de estimar (docs/rondas/ronda_12_especificacion.md); ya se conocía el resultado por regresión a coste medio, que se deduce de A4.7 y A4.8.*
 
 **Igualar también la educación y la región apenas mueve la diferencia del resto del mundo con el reparto principal: pasa de −1.708 € a −1.621 €** (cambio de 87 €, IC 95 % [−209, 328]). Las dos correcciones se compensan. La educación acorta la distancia, porque el grupo tiene menos estudios superiores que los nativos; la región la alarga, porque vive más en comunidades con ingresos altos.
 
@@ -1788,7 +1788,7 @@ Fecha de la primera versión de cada sección y revisiones posteriores; cada not
 | Parte V. Ronda 6 (a posteriori, 08-12-2026): correcciones que cambian mensajes publicados | 11 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
 | R6-M1 Dos estimandos «a igual edad y sexo» (C4) | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
 | R6-M2 El signo a igual edad y sexo depende de la convención de bienes públicos (C2 y C4… | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
-| R12 A igual edad, sexo, educación y región (C4) | 4 | ronda 12, 22-12-2026 (D30) | sección nueva |
+| R12 A igual edad, sexo, educación y región (C4) | 4 | ronda 12, 22-12-2026 (D31) | sección nueva |
 | R6-M3 Ciclo vital: valor fiscal futuro, no «aporta más» (C2) | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
 | R6-M4 Escenarios de infradeclaración y remesas: recuento con la metodología de la ECV (… | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
 | R6-M5 Delincuencia registrada con el mismo estándar (C1, C2 y C4) | 7 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |

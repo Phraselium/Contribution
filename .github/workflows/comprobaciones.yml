@@ -1,0 +1,90 @@
+# Comprobaciones de make check en cada pull request y en cada subida a la rama de trabajo. No publica ni escribe nada.
+# Dos trabajos que juntos cubren todas las puertas de src/m1/check.py:
+#   puertas: todas las puertas y todas las pruebas, menos el cuadre fiscal.
+#   cuadre:  las pruebas de cuadre fiscal, que necesitan un fichero de Eurostat no versionado por su tamaño (132 MB).
+name: Comprobaciones
+
+on:
+  pull_request:
+  push:
+    branches: [claude/m1-contribucion-origen]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: comprobaciones-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  puertas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # la puerta de la fase 5 compara el pre-registro con el commit de su etiqueta
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          cache: pip
+          cache-dependency-path: requirements.lock
+      - run: pip install -r requirements.lock
+      - name: Pruebas
+        run: python -m pytest -q -p no:cacheprovider tests --ignore=tests/test_cuadre_fiscal.py
+      - name: Puertas de calidad
+        if: ${{ !cancelled() }}
+        env:
+          PYTHONPATH: src/m1
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          python - <<'PY'
+          import sys
+          import check
+          pasos = [p for p in check.pasos_previos() if p[0] != "pytest"] + [("publicacion generada", check.publicacion)]
+          sys.exit(0 if all([check.paso(n, f()) for n, f in pasos]) else 1)
+          PY
+      - name: El repositorio queda sin cambios
+        if: ${{ !cancelled() }}
+        run: |
+          git status --porcelain
+          test -z "$(git status --porcelain)"
+
+  cuadre:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CRUDO: data/raw/eurostat/grandes/gov_10a_exp.csv.gz
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          cache: pip
+          cache-dependency-path: requirements.lock
+      - run: pip install -r requirements.lock
+      - name: Leer la URL y la huella registradas
+        id: crudo
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import csv, os
+          f = next(x for x in csv.DictReader(open("docs/crudos_descargables.csv", encoding="utf-8")) if x["ruta"] == os.environ["CRUDO"])
+          print(f"url={f['url']}\nsha={f['sha256']}")
+          PY
+      - uses: actions/cache@v4
+        with:
+          path: ${{ env.CRUDO }}
+          key: crudo-${{ steps.crudo.outputs.sha }}
+      - name: Descargar el crudo si no está en caché y comprobar su huella
+        env:
+          URL: ${{ steps.crudo.outputs.url }}
+          SHA: ${{ steps.crudo.outputs.sha }}
+        run: |
+          mkdir -p "$(dirname "$CRUDO")"
+          test -f "$CRUDO" || curl -fsSL --retry 3 --max-time 600 -o "$CRUDO" "$URL"
+          if ! echo "$SHA  $CRUDO" | sha256sum -c -; then
+            echo "::error::Eurostat sirve otra edición de gov_10a_exp: no es un error del código. Hay que decidir si se adopta."
+            exit 1
+          fi
+      - run: python -m pytest -q -p no:cacheprovider tests/test_cuadre_fiscal.py

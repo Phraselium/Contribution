@@ -310,5 +310,11 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 - **Nube.** Con la red abierta a ine.es y ec.europa.eu, los crudos se descargan y las 12 comprobaciones pasan en la nube, sin el ordenador del autor. docs/crudos_descargables.csv tenía 12 checksums anteriores a D16; corregidos. Siete tablas de Eurostat tienen una edición posterior a la versionada; no se han adoptado.
 - **Publicación.** Aprobada por el autor el 22-12-2026 tras la vista previa (tarjeta: «Publicar y preparar los 2 añadidos»); make check 12/12.
 - **Ronda 11 (D29), aprobada y publicada el 22-12-2026.** Hogares por edad y educación de los hijos a cargo de los progenitores: docs/rondas/ronda_11_extensiones.md; fase `make m1_r11`, cifras R11_*. Siete tablas revisadas de Eurostat, medidas y no adoptadas.
-- **Pendiente del autor.** Extensiones: periodos A y C por separado, tercer nivel fiscal, renta por persona.
+- **Pendiente del autor.** Extensiones: periodos A y C por separado, renta por persona.
 - **Tokens de subagentes:** 1,59 millones (5 subagentes).
+
+## Portada, licencia y comprobaciones (22-12-2026)
+- **Hecho (D30, PR 2).** README como portada, LICENSE.md (CC BY 4.0 para textos y tablas), CITATION.cff y .github/workflows/comprobaciones.yml, que pasa las puertas en cada pull request y en cada subida.
+
+## Ronda 12 · nivel completo de las cuentas públicas (22-12-2026)
+- **Hecho (D31), sin publicar.** Contribución neta a igual edad, sexo, educación y región: docs/rondas/ronda_12_especificacion.md (antes de estimar) y ronda_12_nivel_completo.md; fase `make m1_r12`, cifras R12_*. Falta el visto bueno del autor.
