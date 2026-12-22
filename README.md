@@ -1,4 +1,8 @@
-# Contribución e impacto económico de la población según su origen
+# Inmigración en España: ¿suma o resta?
+
+**Empleo, cuentas públicas y vivienda, con datos oficiales.**
+
+En las cuentas públicas, depende: el saldo fiscal de los nacidos fuera frente a los nacidos aquí cambia de signo según cómo se reparta el gasto común.
 
 España por provincia y Europa por país y región, solo con información pública. Documento de trabajo de Borja Romero, economista (firma individual, independiente).
 
@@ -58,7 +62,7 @@ Las fases del estudio se ejecutan con `make m1_f0` a `make m1_f7`, y las ampliac
 
 ## Cómo citar
 
-> Romero, B. (2026). *Contribución e impacto económico de la población según su origen: España por provincia y Europa por país y región, solo con información pública*. Documento de trabajo. https://github.com/Phraselium/Contribution
+> Romero, B. (2026). *Inmigración en España: ¿suma o resta? Empleo, cuentas públicas y vivienda, con datos oficiales*. Documento de trabajo. https://github.com/Phraselium/Contribution
 
 ## Licencia
 

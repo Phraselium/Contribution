@@ -40,6 +40,8 @@ REPO = "https://github.com/Phraselium/Contribution"
 RAMA = "claude/m1-contribucion-origen"
 URL_WEB = "https://phraselium.github.io/Contribution/"
 FECHA = "22-12-2026"
+NOMBRE_SITIO = "Inmigración en España: ¿suma o resta?"   # único sitio donde se escribe el nombre de la web (D34)
+SUBTITULO = "Empleo, cuentas públicas y vivienda, con datos oficiales"
 AUTOR = "Borja Romero (firma individual e independiente)"
 FUENTES_GF = ("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&"
               "family=Source+Serif+4:opsz,wght@8..60,600&display=swap")
@@ -1046,9 +1048,7 @@ NAV = [("resumen", "Resumen"), ("afirmaciones", "Afirmaciones"), ("explorar", "E
        ("fuentes", "Fuentes"), ("datos", "Datos"), ("glosario", "Glosario")]
 # Scripts propios (sin librerías ni CDN): sitio.js en todas las páginas (menú, tooltips, gráficos, simulador); el resto, por página
 SCRIPTS = {"afirmaciones": ["filtro.js"], "explorar": ["cifras.js", "explorar.js"]}
-TITULO_ESTUDIO = "Contribución e impacto económico de la población según su origen"
-SUBTITULO_ESTUDIO = "España por provincia y Europa por país y región, solo con información pública"
-CITA = (f"Romero, B. (2026). <em>{TITULO_ESTUDIO}: {SUBTITULO_ESTUDIO}</em>. Documento de trabajo, versión de {FECHA}. "
+CITA = (f"Romero, B. (2026). <em>{NOMBRE_SITIO} {SUBTITULO}</em>. Documento de trabajo, versión de {FECHA}. "
         f'Repositorio: <a href="{REPO}">{REPO.split("//")[1]}</a>.')
 PAG_A_BLOQUE = {v[0]: k for k, v in BLOQUES.items()}
 
@@ -1063,7 +1063,54 @@ def recorta_desc(d: str, n: int = 200) -> str:
     return d if len(d) <= n else d[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 
+# ───────────────────────────── enlaces compartidos y buscadores ─────────────────────────────
+IMAGEN = DOCS / "documento" / "compartir" / "contribucion.png"   # la dibuja src/m1/imagen_compartir.py
+IMAGEN_TEXTOS = IMAGEN.with_name("textos.json")
+IMAGEN_MEDIDAS = (1200, 630)
+IMAGEN_WEB = "assets/compartir.png"
+# <title> de la portada y de los capítulos: el tema con las palabras con que se busca; el hallazgo va en la descripción
+TITULO_BUSCA = {
+    "index": f"{NOMBRE_SITIO} Empleo, cuentas públicas y vivienda",
+    "poblacion": "Población nacida fuera de España: cuánta es y cómo ha cambiado", "trabajo": "Inmigración, empleo y salarios en España",
+    "cuentas-publicas": "Inmigración y cuentas públicas: impuestos, gasto y pensiones", "servicios": "Inmigración y servicios públicos: sanidad, educación y gasto",
+    "vivienda": "Inmigración y vivienda en España: propiedad, alquiler y hogares", "seguridad": "Inmigración y delincuencia en España: condenas y tasas",
+    "afirmaciones": "Afirmaciones sobre la inmigración, contrastadas con datos",
+}
+
+
+def textos_imagen(respuesta: str) -> dict[str, str]:
+    """Lo que lleva escrito la imagen para compartir: el nombre y la respuesta de la portada («Depende: …»)."""
+    corta, _, resto = respuesta.partition(": ")
+    return {"tema": SUBTITULO, "titular": NOMBRE_SITIO, "respuesta": corta, "porque": resto[0].upper() + resto[1:].rstrip("."), "mapa": "Población nacida fuera de España, 2026 (%)"}
+
+
+def metas(nombre: str, titulo: str, descripcion: str) -> str:
+    """Tarjeta que muestran las redes y la mensajería al compartir la página, y datos estructurados (schema.org) para los buscadores."""
+    url = URL_WEB + ("" if nombre == "index" else f"{nombre}.html")
+    alt = json.loads(IMAGEN_TEXTOS.read_text(encoding="utf-8"))
+    autor = {"@type": "Person", "name": AUTOR.split(" (")[0], "url": REPO.rsplit("/", 1)[0]}
+    licencia = "https://creativecommons.org/licenses/by/4.0/"
+    pag = {"@type": "Report" if nombre == "index" else "Article", "headline": titulo, "description": descripcion, "url": url, "inLanguage": "es", "image": URL_WEB + IMAGEN_WEB,
+           "author": autor, "dateModified": "-".join(reversed(FECHA.split("-"))), "license": licencia, "isAccessibleForFree": True}
+    if nombre == "index":
+        g = [{"@type": "WebSite", "name": NOMBRE_SITIO, "url": URL_WEB, "inLanguage": "es"}, pag,
+             {"@type": "Dataset", "name": f"{NOMBRE_SITIO} Cifras clave del estudio", "url": URL_WEB + "datos.html", "creator": autor, "license": licencia, "inLanguage": "es",
+              "isAccessibleForFree": True, "spatialCoverage": "España",
+              "description": "Cifras de empleo, salarios, cuentas públicas, vivienda, servicios públicos y condenas en España según el lugar de nacimiento o la nacionalidad, cada una con su fuente, periodo, ámbito y nivel de ajuste.",
+              "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": URL_WEB + "descargas/cifras_clave.csv"}]}]
+    else:
+        g = [pag, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": URL_WEB},
+                                                                  {"@type": "ListItem", "position": 2, "name": titulo, "item": url}]}]
+    return f"""<link rel="canonical" href="{url}">
+<meta property="og:type" content="{"website" if nombre == "index" else "article"}"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="{esc(NOMBRE_SITIO)}">
+<meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(descripcion)}"><meta property="og:url" content="{url}">
+<meta property="og:image" content="{URL_WEB}{IMAGEN_WEB}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="{IMAGEN_MEDIDAS[0]}"><meta property="og:image:height" content="{IMAGEN_MEDIDAS[1]}">
+<meta property="og:image:alt" content="{esc(alt["titular"])} {esc(alt["respuesta"])}. {esc(alt["porque"])}. Mapa de la población nacida fuera por provincia."><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{json_html({"@context": "https://schema.org", "@graph": g})}</script>"""
+
+
 def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str, migas: list[tuple[str, str]] | None = None, bloque_activo: int | None = None) -> str:
+    titulo, descripcion = TITULO_BUSCA.get(nombre, titulo), recorta_desc(descripcion)
     nav = "".join(f'<a href="{k}.html"{_cur(k == nombre)}>{esc(v)}</a>' for k, v in NAV)
     caps = "".join(f'<a href="{BLOQUES[n][0]}.html"{_cur(n == bloque_activo)}><span>{n}</span> {esc(CORTO[n])}</a>' for n in range(1, 11))
     miga = ""
@@ -1077,12 +1124,9 @@ def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str, migas: list[
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
-<title>{esc(titulo)} · Estudio M1</title>
-<meta name="description" content="{esc(recorta_desc(descripcion))}">
-<link rel="canonical" href="{URL_WEB}{'' if nombre == 'index' else nombre + '.html'}">
-<meta property="og:type" content="article"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Estudio M1">
-<meta property="og:title" content="{esc(titulo)} · Estudio M1"><meta property="og:description" content="{esc(recorta_desc(descripcion))}">
-<meta property="og:url" content="{URL_WEB}{'' if nombre == 'index' else nombre + '.html'}"><meta name="twitter:card" content="summary">
+<title>{esc(titulo if nombre in TITULO_BUSCA else f"{titulo} · {NOMBRE_SITIO.split(':')[0]}")}</title>
+<meta name="description" content="{esc(descripcion)}">
+{'<meta name="robots" content="noindex">' if nombre == "404" else metas(nombre, titulo, descripcion)}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23051C2C'/%3E%3Cpath d='M7 24V13h5v11zm7 0V8h5v16zm7 0v-7h5v7z' fill='%2300A9F4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FUENTES_GF}">
@@ -1094,7 +1138,7 @@ def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str, migas: list[
 <div class="progreso" aria-hidden="true"></div>
 <header class="cabecera">
  <div class="marco cab">
-  <a class="marca" href="index.html"><span class="marca-n">Estudio M1</span><span class="marca-t">{esc(TITULO_ESTUDIO)}</span></a>
+  <a class="marca" href="index.html"><span class="marca-n">{NOMBRE_SITIO}</span></a>
   <button class="menu-b" type="button" aria-expanded="false" aria-controls="nav-principal nav-caps"><span class="menu-i" aria-hidden="true"></span>Menú</button>
   <nav class="nav" id="nav-principal" aria-label="Principal">{nav}</nav>
  </div>
@@ -1106,7 +1150,7 @@ def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str, migas: list[
 </main>
 <footer class="pie">
  <div class="marco pie-g">
-  <div><p class="pie-n">Estudio M1</p><p>{esc(TITULO_ESTUDIO)}: {esc(SUBTITULO_ESTUDIO)}.</p><p>Documento de trabajo. Versión de {FECHA}, sin DOI.</p></div>
+  <div><p class="pie-n">{NOMBRE_SITIO}</p><p>{esc(SUBTITULO)}.</p><p>Documento de trabajo. Versión de {FECHA}, sin DOI.</p></div>
   <div><p class="pie-r">Cita sugerida</p><p>{CITA}</p></div>
   <div><p class="pie-r">Autoría y licencia</p><p>{esc(AUTOR)}.</p><p>Textos y tablas: <a href="{GITHUB_BLOB}LICENSE.md">CC BY 4.0</a>. Código y figuras: derechos reservados. Los datos de terceros conservan su licencia (<a href="{GITHUB_BLOB}data/fuentes.csv">registro de fuentes</a>).</p>
   <p><a href="{REPO}/tree/{RAMA}">Repositorio</a> · <a href="datos.html">Reproducibilidad</a> · <a href="historial.html">Historial</a></p></div>
@@ -1403,7 +1447,8 @@ def pagina_portada(ej: dict, c, ctx) -> str:
     docum = "".join(f'<div><dt><a href="{h}">{esc(t)}</a></dt><dd>{esc(d)}</dd></div>' for h, t, d in accesos)
     cuerpo = f"""
 <header class="portada portada-h"><div class="marco">
- <h1 class="tesis">{inline(ej["hilo_titulo"], None)}</h1>
+ <h1 class="tesis">{esc(NOMBRE_SITIO)}</h1>
+ <p class="port-resp">{inline(ej["hilo_titulo"], None)}</p>
  <p class="port-ent">{inline(ej["hilo_ent"], None)}</p>
  <p class="port-cta"><a class="boton" href="resumen.html">Resumen en una página</a> <a class="boton b2" href="cuentas-publicas.html#simulador">Simulador fiscal</a></p>
 </div></header>
@@ -1429,7 +1474,7 @@ def pagina_resumen(intro: str, b0: dict, ctx, c) -> str:
  <section class="integro sin-filete">{md_a_html(ej.split(chr(10), 1)[1], ctx, 0, fig)}</section>
  <section class="otros-r" aria-label="Otros resúmenes">{otros}</section></article>
 </div>"""
-    return pagina("resumen", "Resumen en una página", "Resumen ejecutivo del estudio M1", cuerpo, [("Resumen", None)], 0)
+    return pagina("resumen", "Resumen en una página", "El estudio en una página: qué se sabe del empleo, las cuentas públicas, la vivienda y la seguridad según el lugar de nacimiento, y qué falta por saber.", cuerpo, [("Resumen", None)], 0)
 
 
 def pagina_afirmaciones(afirm_md: str, ctx, c) -> str:
@@ -1592,7 +1637,7 @@ def pagina_fuentes(ctx) -> str:
 <p>{len(r)} referencias de output/f1/referencias.csv; {ver} VERIFICADA (DOI en Crossref o DataCite). El estado lo asigna exclusivamente el verificador sin red (src/m1/verificar_referencias.py), nunca a mano.</p>
 <div class="tabla" tabindex="0" role="region" aria-label="Referencias"><table><thead><tr><th scope="col">Pregunta</th><th scope="col">Referencia</th><th scope="col">DOI</th><th scope="col">Estado</th></tr></thead><tbody>{filas_r}</tbody></table></div>
 </article></div>"""
-    return pagina("fuentes", "Fuentes por autoridad y nivel", "Fuentes de datos y bibliografía del estudio M1 ordenadas por autoridad y por nivel de evidencia", cuerpo, [("Fuentes", None)])
+    return pagina("fuentes", "Fuentes por autoridad y nivel", "Fuentes de datos y bibliografía del estudio, ordenadas por autoridad y por nivel de evidencia", cuerpo, [("Fuentes", None)])
 
 
 def pagina_datos(c) -> str:
@@ -1623,7 +1668,7 @@ def pagina_datos(c) -> str:
 <li>La web se regenera con <code>make sitio</code>, que solo lee publicacion/documento_m1, output/ y docs/documento/sitio.md.</li></ol>
 <p>El despliegue en GitHub Pages (.github/workflows/pages.yml) se limita a copiar publicacion/web y las descargas: no realiza ningún cálculo.</p>
 </article></div>"""
-    return pagina("datos", "Datos y reproducibilidad", "Descargas, cifras clave y reproducción del estudio M1", cuerpo, [("Datos y reproducibilidad", None)])
+    return pagina("datos", "Datos y reproducibilidad", "Descargas, cifras clave y reproducción del estudio", cuerpo, [("Datos y reproducibilidad", None)])
 
 
 def pagina_glosario(entradas, ctx) -> str:
@@ -1631,7 +1676,7 @@ def pagina_glosario(entradas, ctx) -> str:
     cuerpo = f"""
 {cabecera("Términos, siglas y convenciones del estudio", "La primera aparición de cada término en una página remite a su entrada.")}
 <section class="marco"><dl class="glosario">{items}</dl></section>"""
-    return pagina("glosario", "Glosario", "Glosario de términos y siglas del estudio M1", cuerpo, [("Glosario", None)])
+    return pagina("glosario", "Glosario", "Glosario de términos y siglas del estudio", cuerpo, [("Glosario", None)])
 
 
 # ───────────────────────────── explorador de cifras ─────────────────────────────
@@ -1717,7 +1762,7 @@ def pagina_explorar(c: pd.DataFrame) -> tuple[str, str]:
 </section>
 </div>"""
     js = "window.M1_CIFRAS=" + json_html(d) + ";\n"
-    return pagina("explorar", "Explorar las cifras", "Explorador interactivo de las cifras clave del estudio M1", cuerpo, [("Explorar", None)]), js
+    return pagina("explorar", "Explorar las cifras", "Explorador interactivo de las cifras clave del estudio, con filtros y descarga", cuerpo, [("Explorar", None)]), js
 
 
 # ───────────────────────────── simulador de supuestos fiscales ─────────────────────────────
@@ -1800,7 +1845,6 @@ a:hover{text-decoration-color:currentColor}
 .cab{display:flex;align-items:center;justify-content:space-between;gap:32px;height:58px}
 .marca{display:flex;align-items:baseline;gap:14px;text-decoration:none;color:var(--tinta);min-width:0}
 .marca-n{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--marino);white-space:nowrap;letter-spacing:-.01em}
-.marca-t{font-size:13px;color:var(--tinta2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:1px solid var(--regla);padding-left:14px}
 .nav{display:flex;gap:28px}
 .nav a{font-size:14px;color:var(--tinta);text-decoration:none;padding:18px 0 17px;border-bottom:2px solid transparent;white-space:nowrap}
 .nav a:hover{color:var(--azul)}.nav a[aria-current]{border-bottom-color:var(--marino);font-weight:600}
@@ -1924,7 +1968,7 @@ hr{border:0;border-top:1px solid var(--regla);margin:32px 0}
 .pie a{color:#fff;text-decoration-color:rgba(255,255,255,.4)}.pie-g{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:56px}
 .pie p{margin:0 0 10px}.pie-n{font-family:var(--serif);font-size:21px;color:#fff;margin-bottom:12px!important}
 .pie-r{font-size:13px;font-weight:600;color:#fff}
-@media (max-width:1180px){.marca-t{display:none}.cap-g{gap:48px}}
+@media (max-width:1180px){.cap-g{gap:48px}}
 @media (max-width:980px){
  .marco{padding:0 24px}.cabecera{position:static}
  .cab{height:auto;flex-direction:column;align-items:flex-start;gap:0;padding-top:12px}
@@ -2032,7 +2076,7 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
  html{scroll-padding-top:72px}
  .cabecera{position:sticky;top:0}
  .cab{flex-direction:row;flex-wrap:wrap;align-items:center;min-height:56px;padding-top:0;gap:0 12px}
- .marca-n{font-size:18px}
+ .marca{flex:1 1 0}.marca-n{font-size:16px;white-space:normal;line-height:1.2}
  .js .menu-b{display:inline-flex}
  .js .cabecera .nav,.js .cabecera .caps{display:none}
  .js .cabecera.abierto{max-height:100vh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain}
@@ -2053,6 +2097,7 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
 /* ── hilo conductor de preguntas (a posteriori, 19-12-2026): portada y cabeceras de capítulo ── */
 .portada-h{background:var(--marino);color:#fff;border-bottom:0;padding:clamp(48px,8vw,112px) 0 clamp(40px,6vw,80px)}
 .portada-h .port-serie{color:#9FB3CC}.portada-h .tesis{color:#fff;font-size:clamp(34px,5.4vw,72px);line-height:1.06;max-width:1100px;letter-spacing:-.02em}
+.port-resp{font-family:var(--serif);font-weight:600;font-size:clamp(23px,2.7vw,36px);line-height:1.25;color:#9CC3FF;max-width:900px;margin:0 0 26px}
 .portada-h .port-ent{color:#C9D6E6;font-size:clamp(17px,1.6vw,21px);max-width:760px}
 .port-cta{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 0}
 .boton{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;background:var(--azul);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--azul)}
@@ -2120,7 +2165,7 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
  body{font-size:11pt}.cap-g,.sec-g{display:block}.lienzo{overflow:visible}.lienzo svg{min-width:0!important}a{color:inherit;text-decoration:none}
  .exhibit,.hallazgo,tr{break-inside:avoid}.nota-margen{float:none;width:auto;margin:0 0 12px}.portada{padding:0 0 24px}
  .anim .paso{opacity:1!important;transform:none!important}.paso{break-inside:avoid}.port-cta{display:none}
- .portada-h,.portada-h .tesis,.portada-h .port-ent,.portada-h .port-serie{background:none!important;color:#0B1A2E!important}}
+ .portada-h,.portada-h .tesis,.portada-h .port-resp,.portada-h .port-ent,.portada-h .port-serie{background:none!important;color:#0B1A2E!important}}
 """
 
 FILTRO_JS = r"""/* M1 · filtro.js: filtros de la tabla de afirmaciones (dirección, veredicto, origen y texto) con recuentos que se actualizan.
@@ -2730,6 +2775,7 @@ def puertas(ej: dict) -> list[str]:
             else:
                 textos.append(str(v))
     textos += [g[1] + " " + g[2] + " " + g[5] for g in GRAFICOS.values()]
+    textos += list(TITULO_BUSCA.values())
     textos += [SIM_TEXTO, SIM_DETALLE] + [n for _, n, vals in SIM_EJES for n in [n] + [e for _, e in vals]]
     for t in textos:
         if check.CAUSAL.search(t) and not check.EXENTO.search(t):
@@ -2766,6 +2812,8 @@ def construir(destino: Path, texto: str, afirm_md: str, c: pd.DataFrame | None =
     glos = [tuple(x.split("|", 1)) for x in ej["glosario"]["argumentos"]]
     ej["metodologia"]["_glosario"] = glos
     errores = puertas(ej)
+    if json.loads(IMAGEN_TEXTOS.read_text(encoding="utf-8")) != textos_imagen(ej["portada"]["hilo_titulo"]):
+        errores.append("la imagen para compartir dice otra cosa que la portada: python src/m1/imagen_compartir.py")
     if errores:
         return errores
     pagina_afirmaciones.titulo = ej["bloque-8"]["titular"]
@@ -2779,6 +2827,7 @@ def construir(destino: Path, texto: str, afirm_md: str, c: pd.DataFrame | None =
     (destino / "assets" / "filtro.js").write_text(FILTRO_JS, encoding="utf-8")
     (destino / "assets" / "sitio.js").write_text(SITIO_JS, encoding="utf-8")
     (destino / "assets" / "explorar.js").write_text(EXPLORAR_JS, encoding="utf-8")
+    shutil.copy2(IMAGEN, destino / IMAGEN_WEB)
     (destino / ".nojekyll").write_text("", encoding="utf-8")
     ctxf = lambda p: Contexto(anclas, pat, p)  # noqa: E731
     Figuras.registro = {}
@@ -2794,7 +2843,7 @@ def construir(destino: Path, texto: str, afirm_md: str, c: pd.DataFrame | None =
     salida["glosario.html"] = pagina_glosario(glos, ctxf("glosario"))
     salida["explorar.html"], cifras_js = pagina_explorar(c)
     (destino / "assets" / "cifras.js").write_text(cifras_js, encoding="utf-8")
-    salida["404.html"] = pagina("404", "Página no encontrada", "La página solicitada no existe en la web del Estudio M1.",
+    salida["404.html"] = pagina("404", "Página no encontrada", "La página solicitada no existe en esta web.",
                                 '<div class="marco seccion"><h1>Página no encontrada</h1><p>La dirección no existe o ha cambiado. '
                                 f'<a href="{URL_WEB}">Volver al inicio</a>.</p></div>').replace(
         'href="assets/', f'href="{URL_WEB}assets/').replace('src="assets/', f'src="{URL_WEB}assets/')

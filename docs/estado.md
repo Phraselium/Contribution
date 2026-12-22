@@ -324,3 +324,6 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 
 ## Ronda 14 · datos más recientes (22-12-2026)
 - **Hecho (D33), aprobada y publicada el 22-12-2026.** Población y hogares a 2026, sanidad con la ESdE 2025 y salario anual 2024: docs/rondas/ronda_14_especificacion.md (antes de calcular) y ronda_14_actualizacion.md; fase `make m1_r14`, cifras R14_*.
+
+## Nombre, enlaces compartidos y buscadores (22-12-2026)
+- **Hecho (D34), aprobado por el autor y publicado el 22-12-2026.** Nombre nuevo, imagen para compartir, títulos, datos estructurados y descripciones de la web. Si cambia el titular de la portada, `make sitio` se detiene hasta regenerar la imagen con `python src/m1/imagen_compartir.py`.

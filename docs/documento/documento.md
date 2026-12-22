@@ -1,12 +1,14 @@
 ---
-titulo: "Contribución e impacto económico de la población según su origen: España por provincia y Europa por país y región (solo información pública)"
+titulo: "Inmigración en España: ¿suma o resta? Empleo, cuentas públicas y vivienda, con datos oficiales"
 serie: "Documento de trabajo M1 (formato de la serie Documentos de Trabajo del Banco de España; no es una publicación del Banco de España)"
 fecha: "octubre de 2026; ampliado y revisado a posteriori hasta el 22-12-2026"
 ---
 
-# Contribución e impacto económico de la población según su origen
+# Inmigración en España: ¿suma o resta?
 
-*España por provincia y Europa por país y región, solo con información pública*
+*Empleo, cuentas públicas y vivienda, con datos oficiales. España por provincia y Europa por país y región, solo con información pública*
+
+Hasta el 22-12-2026 este trabajo se tituló «Contribución e impacto económico de la población según su origen».
 
 Documento de trabajo M1 · octubre de 2026; ampliado y revisado a posteriori hasta el 22-12-2026 · Formato de la serie Documentos de Trabajo del Banco de España; no es una publicación del Banco de España ni ha pasado por su revisión.
 
