@@ -318,3 +318,6 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 
 ## Ronda 12 · nivel completo de las cuentas públicas (22-12-2026)
 - **Hecho (D31), aprobada y publicada el 22-12-2026.** Contribución neta a igual edad, sexo, educación y región: docs/rondas/ronda_12_especificacion.md (antes de estimar) y ronda_12_nivel_completo.md; fase `make m1_r12`, cifras R12_*.
+
+## Ronda 13 · primer plano de la web (22-12-2026)
+- **Hecho (D32), sin publicar.** Portada, capítulos y resumen recortados a respuesta, cifra y consecuencia; nada se borra: docs/rondas/ronda_13_primer_plano.md, tests/test_r13.py. Falta el visto bueno del autor.

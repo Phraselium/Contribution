@@ -18,13 +18,16 @@ Documento de trabajo M1 · octubre de 2026; ampliado y revisado a posteriori has
 
 ### Resumen ejecutivo
 
-**¿Qué aporta y qué recibe la población nacida fuera, y cómo afecta al resto?** Con datos públicos se miden bien las diferencias entre grupos. El saldo fiscal depende de cómo se repartan algunos gastos, y no se puede afirmar ni descartar un efecto sobre el empleo de los nacidos en España.
+**El saldo fiscal de los nacidos fuera frente a los nacidos en España cambia de signo según cómo se reparta el gasto común, y ningún dato público permite elegir el reparto.** Que la inmigración quite o cree empleo a los nacidos en España tampoco está probado ni descartado. Lo demás sí se puede medir:
 
-**Cuántos son.** El 20,3 % de los residentes (1 de enero de 2026), frente al 2,9 % en 1998. Es una población más joven: tiene 65 o más años el 9,5 %, frente al 24,0 % de los nacidos en España.
+- **Población.** El 20,3 % de los residentes nació fuera (1 de enero de 2026), frente al 2,9 % en 1998.
+- **Empleo.** A igual edad, la brecha es de −9,6 pp en las mujeres; en los hombres no se distingue de cero. Suman el 55,6 % del aumento de la ocupación de 2014-2025.
+- **Salarios.** Los extranjeros cobran por hora un 18,1 % menos; a igual edad, sexo, estudios y región, un 6,2 %.
+- **Vivienda.** Es propietario el 32,9 % de los nacidos fuera de la UE y el 81,9 % de los nacidos en España.
+- **Sanidad.** A igual edad y sexo, 0,99 veces las consultas de un nativo; 1,19 entre los 35 y los 54 años.
+- **Seguridad.** A igual edad y sexo, 1,80 veces la tasa de condenados de los españoles, entre 1,20 y 2,25 según la medida. Son condenas, no delitos, ni un efecto de la inmigración.
 
-**Trabajo.** Su tasa de empleo es parecida en bruto (67,3 % frente a 68,4 %). A igual edad y sexo es 5,3 puntos menor, sobre todo en las mujeres; igualando también estudios, residencia y región, 2,0. Los extranjeros cobran por hora un 18,1 % menos, y un 6,2 % menos a igual edad, sexo, estudios y región.
-
-**Cuentas públicas.** El signo de la diferencia con los nativos depende de cómo se reparta el coste de los servicios comunes y de a quién se asignen los hijos nacidos en España. Ningún dato permite elegir. El resultado favorable más sólido es el del resto de la UE en bruto; el desfavorable, el del resto del mundo a igual edad y sexo. Cada uno se mantiene con dos de los tres repartos.
+**Cuentas públicas: el mismo grupo suma o resta según el reparto**
 
 | Diferencia con los nativos, € por persona (2024) | Coste medio por habitante (principal) | Un residente más no añade coste | Los servicios congestionables cuestan el doble |
 |---|---|---|---|
@@ -33,17 +36,13 @@ Documento de trabajo M1 · octubre de 2026; ampliado y revisado a posteriori has
 | Resto del mundo, en bruto | −1.209 a 1.867 | 990 a 4.557 | −3.361 a −765 |
 | Resto del mundo, a igual edad y sexo | −1.976 a −1.023 | 455 a 1.668 | −4.513 a −3.466 |
 
-«A igual edad y sexo» usa aquí la estructura por edad de los nativos. Con la del propio grupo, el resto del mundo es negativo también cuando un residente más no añade coste, y el resto de la UE pasa a negativo con el reparto principal (R6-M1 y R6-M2, bloque 4). Igualar además educación y región apenas cambia el resultado: con el reparto principal, −1.621 € en el resto del mundo y 306 € en el resto de la UE, que no se distingue de cero (R12).
+A igual edad y sexo, el resto del mundo suma solo si cada residente añade menos de 0,70 veces el gasto común de un nativo. Eso vale con la estructura por edad de los nativos: con la del propio grupo resta en los tres repartos, y el resto de la UE también resta a coste medio (R6-M1). Igualar además educación y región apenas lo cambia: −1.621 € a coste medio (R12). Contar o no a los hijos nacidos en España también decide el signo del conjunto.
 
-**Efecto sobre los nacidos en España.** Su ocupación creció en 2,17 millones entre 2014 y 2025. La relación estimada entre inmigración y su tasa de empleo es de 0,06 puntos por punto, pero el diseño no permite acotarla: las 5 variantes con intervalo acotado admiten entre −2,67 y 1,14. Hay un indicio desfavorable, débil, en los nativos con estudios bajos, y otros favorables aún más débiles.
+**Empleo de los nacidos en España.** Su ocupación creció en 2,17 millones entre 2014 y 2025. La asociación estimada es de 0,06 puntos por punto, sin acotar; las 5 variantes acotadas van de −2,67 a 1,14. Hay un indicio desfavorable, débil, en los nativos con estudios bajos, y otros favorables aún más débiles.
 
-**Vivienda y sanidad.** Vive en propiedad el 32,9 % de los nacidos fuera de la UE, frente al 81,9 % de los nacidos en España. A igual edad y sexo, el uso de consultas médicas es parecido en conjunto (0,99 veces el de los nativos) y mayor entre los 35 y los 54 años (1,19 veces).
+**Debate.** Ninguna de las 29 afirmaciones evaluadas se sostiene sin reservas. Son incorrectas, engañosas o sin respaldo 5 de las 13 favorables a la inmigración y 5 de las 15 desfavorables.
 
-**Seguridad.** Por nacionalidad, hay 15,3 condenados por cada 1.000 adultos extranjeros y 6,1 por cada 1.000 españoles. A igual edad y sexo, la tasa es 1,80 veces la española (entre 1,20 y 2,25 según los supuestos de medida). Son condenas, no delitos, y no miden un efecto de la inmigración.
-
-**El debate.** De 29 afirmaciones evaluadas, ninguna se sostiene sin reservas. Resultan incorrectas, engañosas o sin respaldo 5 de las 13 favorables a la inmigración y 5 de las 15 desfavorables. El resto son exageradas, dependen de supuestos o se sostienen en parte o con matices.
-
-*Resumen reescrito a posteriori (ronda 10, 22-12-2026; D28). El anterior, con todas sus notas, se conserva en el bloque 11.*
+*Resumen recortado a posteriori (ronda 13, 22-12-2026; D32), sin cambiar cifras ni veredictos. Los anteriores se conservan en el bloque 11.*
 
 ### Resumen no técnico
 
@@ -1623,6 +1622,52 @@ Una ficha por pregunta NO ESTIMABLE o con veredicto «no se puede saber» hasta 
 ## Bloque 11. Historial de revisiones a posteriori
 
 *Procedencia y fecha de cada texto, las presentaciones originales de las Partes II a V y las conclusiones que las ampliaciones pusieron en duda (A3.8 y A4.11), con sus notas.*
+
+### Resumen ejecutivo de las rondas 10 a 12 (conservado; sustituido en la ronda 13)
+
+*Texto publicado hasta el 22-12-2026, sin cambios. Lo sustituye el resumen del bloque 0, más corto y con las mismas cifras (D32).*
+
+**¿Qué aporta y qué recibe la población nacida fuera, y cómo afecta al resto?** Con datos públicos se miden bien las diferencias entre grupos. El saldo fiscal depende de cómo se repartan algunos gastos, y no se puede afirmar ni descartar un efecto sobre el empleo de los nacidos en España.
+
+**Cuántos son.** El 20,3 % de los residentes (1 de enero de 2026), frente al 2,9 % en 1998. Es una población más joven: tiene 65 o más años el 9,5 %, frente al 24,0 % de los nacidos en España.
+
+**Trabajo.** Su tasa de empleo es parecida en bruto (67,3 % frente a 68,4 %). A igual edad y sexo es 5,3 puntos menor, sobre todo en las mujeres; igualando también estudios, residencia y región, 2,0. Los extranjeros cobran por hora un 18,1 % menos, y un 6,2 % menos a igual edad, sexo, estudios y región.
+
+**Cuentas públicas.** El signo de la diferencia con los nativos depende de cómo se reparta el coste de los servicios comunes y de a quién se asignen los hijos nacidos en España. Ningún dato permite elegir. El resultado favorable más sólido es el del resto de la UE en bruto; el desfavorable, el del resto del mundo a igual edad y sexo. Cada uno se mantiene con dos de los tres repartos.
+
+| Diferencia con los nativos, € por persona (2024) | Coste medio por habitante (principal) | Un residente más no añade coste | Los servicios congestionables cuestan el doble |
+|---|---|---|---|
+| Resto de la UE, en bruto | 1.766 a 4.913 | 3.963 a 7.603 | −383 a 2.281 |
+| Resto de la UE, a igual edad y sexo | 14 a 319 | 2.393 a 3.010 | −2.618 a −2.001 |
+| Resto del mundo, en bruto | −1.209 a 1.867 | 990 a 4.557 | −3.361 a −765 |
+| Resto del mundo, a igual edad y sexo | −1.976 a −1.023 | 455 a 1.668 | −4.513 a −3.466 |
+
+«A igual edad y sexo» usa aquí la estructura por edad de los nativos. Con la del propio grupo, el resto del mundo es negativo también cuando un residente más no añade coste, y el resto de la UE pasa a negativo con el reparto principal (R6-M1 y R6-M2, bloque 4). Igualar además educación y región apenas cambia el resultado: con el reparto principal, −1.621 € en el resto del mundo y 306 € en el resto de la UE, que no se distingue de cero (R12).
+
+**Efecto sobre los nacidos en España.** Su ocupación creció en 2,17 millones entre 2014 y 2025. La relación estimada entre inmigración y su tasa de empleo es de 0,06 puntos por punto, pero el diseño no permite acotarla: las 5 variantes con intervalo acotado admiten entre −2,67 y 1,14. Hay un indicio desfavorable, débil, en los nativos con estudios bajos, y otros favorables aún más débiles.
+
+**Vivienda y sanidad.** Vive en propiedad el 32,9 % de los nacidos fuera de la UE, frente al 81,9 % de los nacidos en España. A igual edad y sexo, el uso de consultas médicas es parecido en conjunto (0,99 veces el de los nativos) y mayor entre los 35 y los 54 años (1,19 veces).
+
+**Seguridad.** Por nacionalidad, hay 15,3 condenados por cada 1.000 adultos extranjeros y 6,1 por cada 1.000 españoles. A igual edad y sexo, la tasa es 1,80 veces la española (entre 1,20 y 2,25 según los supuestos de medida). Son condenas, no delitos, y no miden un efecto de la inmigración.
+
+**El debate.** De 29 afirmaciones evaluadas, ninguna se sostiene sin reservas. Resultan incorrectas, engañosas o sin respaldo 5 de las 13 favorables a la inmigración y 5 de las 15 desfavorables. El resto son exageradas, dependen de supuestos o se sostienen en parte o con matices.
+
+*Resumen reescrito a posteriori (ronda 10, 22-12-2026; D28). El anterior, con todas sus notas, se conserva en este bloque.*
+
+### Portada de la web hasta la ronda 12 (conservada; sustituida en la ronda 13)
+
+*Tesis, hallazgos y par de resultados fiscales que la portada mostraba hasta el 22-12-2026, sin cambios (D32).*
+
+**Los datos públicos establecen las diferencias de empleo, salario, vivienda y cuentas públicas entre la población nacida en el extranjero y la nacida en España; el signo del saldo fiscal depende de supuestos, y un efecto sobre los nativos no se puede afirmar ni descartar.** Los resultados establecidos son hechos y contabilidad. A igual edad y sexo, la población nacida en el extranjero registra una tasa de empleo inferior, concentrada en las mujeres, y un salario por hora más bajo; reside, además, en régimen de alquiler en una proporción muy superior. El signo del saldo fiscal lo determinan dos convenciones sin contraste empírico. La asociación estimada con la tasa de empleo de los nativos es de 0,06 puntos por punto, pero el diseño no permite acotarla: las 5 variantes con intervalo acotado admiten entre −2,67 y 1,14. Ninguna de las 29 afirmaciones del debate se sostiene sin reservas, en ninguna de las dos direcciones.
+
+- **El signo del saldo fiscal frente a los nativos depende de dos convenciones sin base empírica: la imputación de los bienes públicos y la asignación de los hijos nacidos en España.** El resultado más sólido en cada dirección se mantiene con dos de las tres convenciones de bienes públicos y no con la tercera; ambos se publican condicionados a cada convención (parada D).
+- **A igual edad y sexo, la tasa de empleo de los nacidos en el extranjero es inferior en 5,3 pp, con la brecha concentrada en las mujeres, y el salario por hora es menor.** Brecha de −9,6 pp en las mujeres y de −0,8 pp en los hombres, con intervalo que contiene el cero (EPA, 2025). El salario por hora de los extranjeros es un 18,1 % inferior en bruto y un 6,2 % con el ajuste completo; alrededor del 68,0 % de la brecha media corresponde a composición observable (EES, 2022).
+- **La tasa de propiedad de la vivienda es del 32,9 % entre los nacidos fuera de la UE, frente al 81,9 % de los nacidos en España.** La sobrecarga del gasto en vivienda afecta al 26,1 % de los nacidos fuera de la UE y al 4,9 % de los nacidos en España (ECV, 2021-2025). Se mide la situación residencial de cada grupo, no su incidencia en los precios.
+- **A igual edad y sexo, el uso de consultas médicas es parecido en conjunto al de los nativos; entre los 35 y los 54 años es mayor en consultas y en urgencias.** Consultas: 0,99 veces en conjunto y 1,19 [1,01, 1,40] entre los 35 y los 54 años. En bruto, la proporción de consultas y recetas que corresponde a los nacidos fuera es inferior a su peso en la población de 15 y más años (EESE 2020); en días de hospital la estimación carece de precisión. Los nacidos fuera de la UE reciben menos gasto público por persona y aportan menos ingresos, en bruto y a igual edad y sexo (2024). La espera y la calidad por centro no son observables con datos públicos (NO ESTIMABLE).
+- **Por nacionalidad, la tasa de condenados es de 15,3 por 1.000 adultos extranjeros y de 6,1 por 1.000 españoles; a igual edad y sexo, el cociente es 1,80.** Entre 1,20 y 2,25 con cotas de medida, con sesgos sin cuantificar en las dos direcciones; son agregados con variación interna amplia. En contabilidad, la tasa total sube 0,27 puntos por 1.000 entre 2016 y 2025: el mayor peso de los extranjeros en la población adulta añade 0,49 y la bajada de su tasa aporta −0,22. Ninguna de las dos series permite estimar una relación causal (NO ESTIMABLE con un diseño propio).
+- **Los datos públicos no permiten afirmar ni descartar un efecto sobre el empleo de los nativos, y ninguna afirmación del debate se sostiene sin reservas.** La ocupación de los nacidos en España creció en 2,17 millones entre 2014 y 2025; la estimación principal es 0,06 puntos por punto y las 5 variantes con intervalo acotado admiten entre −2,67 y 1,14. El F efectivo de la primera etapa (17,9) no alcanza el valor crítico (23,1) y el conjunto AKM0 de la principal no está acotado. Son incorrectas, engañosas o sin respaldo 5 de las 13 afirmaciones favorables a la inmigración y 5 de las 15 desfavorables.
+- **Resultado más sólido en la dirección favorable: Resto de la UE, diferencia bruta con los nativos.** Con bienes públicos a coste medio (principal), entre 1.766 y 4.913 € por persona y año en las 32 combinaciones, con un intervalo de muestreo por encima de cero en 32 de 32. Se mantiene con dos de las tres convenciones; con la de congestión, solo en 16 de 32. El signo cambia si un residente más supone entre 1,4 y 2,1 veces el gasto colectivo de un nativo, según los demás supuestos.
+- **Resultado más sólido en la dirección desfavorable: Resto del mundo, diferencia con los nativos a igual edad y sexo.** Con bienes públicos a coste medio (principal), entre −1.976 y −1.023 € por persona y año, con un intervalo de muestreo por debajo de cero en 32 de 32. Se mantiene con dos de las tres convenciones; con coste marginal cero, es positiva en las 32, solo si se usa la estructura por edad de los nativos. El signo cambia si un residente más supone entre 0,6 y 0,8 veces el gasto colectivo de un nativo.
 
 ### Resumen ejecutivo hasta la ronda 9 (conservado; sustituido en la ronda 10)
 

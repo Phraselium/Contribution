@@ -132,7 +132,7 @@ R.rangos=function(cont,spec,W){
         var x0=Math.min(X(a),X(b)),x1=Math.max(X(a),X(b));
         var r=el('rect',{x:x0.toFixed(1),y:(cy-5).toFixed(1),width:Math.max(x1-x0,3).toFixed(1),height:10,rx:4,fill:s.c,opacity:spec.punto===false?1:0.72},g);
         if(spec.punto===false||nulo(v))marca(r,o);
-        if(etqDer)texto(g,der+8,cy+4,recorta('['+fmt(a,dec)+', '+fmt(b,dec)+']'+(nota?' '+nota:''),margen-10,12.5),{size:12.5});
+        if(etqDer)texto(g,der+8,cy+4,recorta('['+fmt(a,dec)+', '+fmt(b,dec)+']',margen-10,12.5),{size:12.5});
       }
       if(spec.punto!==false&&!nulo(v)){marca(el('circle',{cx:X(v).toFixed(1),cy:cy.toFixed(1),r:movil?6:5,fill:s.c,stroke:'#fff','stroke-width':2},g),o);
         if(spec.valores){var xv=X(v),dcha=xv<W-70;texto(g,dcha?Math.max(xv,nulo(b)?xv:X(b))+9:Math.min(xv,nulo(a)?xv:X(a))-9,cy+4,fmt(v,dec+(spec.decTip||0)),{anchor:dcha?'start':'end',size:12,fill:C.tinta,weight:600});}}
@@ -399,6 +399,16 @@ window.M1G={fmt:fmt,ticks:ticks,marca:marca,el:el,texto:texto,recorta:recorta,ob
 })();
 
 avisoTablas();
+/* ── un enlace a una sección plegada la abre antes de desplazarse ── */
+function abrePlegado(){
+  var h=decodeURIComponent(location.hash.slice(1)),e=h&&D.getElementById(h);if(!e)return;
+  for(var p=e,q=false;p;p=p.parentElement)if(p.tagName==='DETAILS'&&!p.open){p.open=true;q=true;}
+  if(q){avisoTablas();e.scrollIntoView();}
+}
+window.addEventListener('hashchange',abrePlegado);abrePlegado();
+D.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)abrePlegado();});
+[].forEach.call(D.querySelectorAll('details'),function(d){d.addEventListener('toggle',avisoTablas);});
+window.addEventListener('beforeprint',function(){[].forEach.call(D.querySelectorAll('details'),function(d){d.open=true;});});
 /* ── hilo de preguntas: aparición progresiva; la clase «anim», que oculta, solo se pone aquí: sin guion o con movimiento reducido, todo visible ── */
 (function(){
   var pasos=D.querySelectorAll('.paso');if(!pasos.length||!('IntersectionObserver' in window))return;
