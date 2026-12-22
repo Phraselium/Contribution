@@ -77,7 +77,8 @@ def test_documento_veredictos_de_delincuencia_con_el_mismo_estandar():
     assert "| exagerada (corregido a posteriori, ronda 9; antes: no se puede saber" in fila["La llegada de inmigrantes ha disparado"]
     assert "no la apoya" not in fila["La llegada de inmigrantes ha disparado"]
     assert "| se sostiene en parte (corregido a posteriori, ronda 9; antes: no se puede saber" in fila["Dar estatus legal"]
-    assert "| engañosa" in fila["España tiene una proporción"]
+    # ronda 10 (D28): misma escala para las afirmaciones que la ronda 9 no tocaba
+    assert "| exagerada (corregido a posteriori, ronda 10; antes: engañosa" in fila["España tiene una proporción"]
 
 
 def test_documento_marca_las_correcciones_y_quita_las_frases():
@@ -89,7 +90,8 @@ def test_documento_marca_las_correcciones_y_quita_las_frases():
         assert viejo not in d, viejo
     assert "## Parte V. Ronda 6" in d
     # el resumen ejecutivo recoge las Partes II a IV
-    resumen = d.split("## Resumen ejecutivo")[1].split("## Resumen no técnico")[0]
+    # (desde la ronda 10, D28, en el resumen conservado en el bloque 11; el vigente cabe en una página)
+    resumen = d.split("### Resumen ejecutivo hasta la ronda 9")[1].split("### Procedencia y fecha")[0]
     for parte in ("*Parte II", "*Parte III", "*Parte IV"):
         assert parte in resumen
 

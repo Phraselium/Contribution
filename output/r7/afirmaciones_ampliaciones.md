@@ -49,7 +49,7 @@ Las nueve afirmaciones de A2.6 y las ocho de delincuencia de A4.9, con el mismo 
 
 ## D-3 · «La llegada de inmigrantes ha disparado la delincuencia»
 - Sentido: desfavorable.
-- **Veredicto: exagerada (corregido a posteriori, ronda 9; antes: no se puede saber, ronda 6).** Sin diseño propio. Es una afirmación sobre el nivel: la tasa total de condenados sube de 5,8 (2013) a 7,4 (2025) por 1.000 adultos, con el salto de la reforma penal de 2015; el cociente a igual edad y sexo es estable en 2013-2019 y más bajo desde 2020. Con las tasas de cada nacionalidad fijas, el mayor peso de los extranjeros en la población adulta corresponde a 0,35 de los 1,64 puntos de subida, y en 2019-2025 la tasa total no varía (C2, ronda 8). Ninguna serie dice qué habría pasado sin inmigración. Ronda 9: «disparado» choca con la serie reciente (ficha D-3).
+- **Veredicto: exagerada (corregido a posteriori, ronda 9; antes: no se puede saber, ronda 6).** Sin diseño propio. Es una afirmación sobre el nivel: la tasa total de condenados sube 0,27 puntos por 1.000 adultos entre 2016 y 2025, la serie homogénea: el mayor peso de los extranjeros en la población adulta añade 0,49, la bajada de su tasa resta 0,2 y la tasa de los españoles apenas cambia (0,01); en 2019-2025 la tasa total no varía (C2; corregido, ronda 10: antes comparaba 2013 con 2025, a los dos lados de una ruptura de serie). Ninguna serie dice qué habría pasado sin inmigración. Ronda 9: «disparado» choca con la serie reciente (ficha D-3).
 
 ## D-4 · «Los inmigrantes delinquen menos que los nativos»
 - Sentido: favorable.
@@ -57,11 +57,11 @@ Las nueve afirmaciones de A2.6 y las ocho de delincuencia de A4.9, con el mismo 
 
 ## D-5 · «Los extranjeros cometen sobre todo delitos graves y violentos»
 - Sentido: desfavorable.
-- **Veredicto: engañosa.** Los cocientes de homicidio (2,29), lesiones (2,69) y libertad sexual (2,85) son próximos al del total (2,53), el primero por debajo y los otros dos por encima; el mayor es el de falsedades (5,16); composición por tipo parecida.
+- **Veredicto: incorrecta (corregido a posteriori, ronda 10; antes: engañosa).** Los delitos violentos en sentido amplio son el 30,1 % de los delitos de los condenados extranjeros y el 30,8 % de los de los españoles (2025): ni mayoría ni una composición distinta. Los cocientes de homicidio (2,29), lesiones (2,69) y libertad sexual (2,85) son próximos al del total (2,53), el primero por debajo y los otros dos por encima; el mayor es el de falsedades (5,16); composición por tipo parecida.
 
 ## D-6 · «España tiene una proporción de extranjeros en prisión excepcional en Europa»
 - Sentido: desfavorable.
-- **Veredicto: engañosa (corregido a posteriori, ronda 6).** La proporción de extranjeros entre los reclusos (32,7 %) está por encima de la mediana europea (24,7 %; puesto 12 de 31), sin ser la mayor; el cociente de tasas de reclusión está en la mediana.
+- **Veredicto: exagerada (corregido a posteriori, ronda 10; antes: engañosa, ronda 6).** La proporción de extranjeros entre los reclusos (32,7 %) está por encima de la mediana europea (24,7 %; puesto 12 de 31), sin ser la mayor; el cociente de tasas de reclusión está en la mediana. La dirección tiene apoyo; «excepcional», no.
 
 ## D-7 · «Dar estatus legal a los inmigrantes reduce su delincuencia»
 - Sentido: favorable.

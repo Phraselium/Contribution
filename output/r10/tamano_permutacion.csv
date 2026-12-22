@@ -1,0 +1,7 @@
+errores,criterio,rechazo_pct,replicas,permutaciones
+independiente,fuera del 95 % central,20.0,1000,299
+independiente,"p recentrado ≤ 0,05",12.7,1000,299
+independiente,AKM0 (contraste),1.7,1000,299
+origen,fuera del 95 % central,34.3,1000,299
+origen,"p recentrado ≤ 0,05",30.2,1000,299
+origen,AKM0 (contraste),1.1,1000,299

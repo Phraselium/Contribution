@@ -1,0 +1,129 @@
+calibrar,sanidad,educ_hijos,indirectos,capital,medida,grupo,umbral
+False,edad_sexo,hijo,epf,persona,dif_nat,Resto UE,1.9947
+False,edad_sexo,hijo,epf,rentas,dif_nat,Resto UE,2.0905
+False,edad_sexo,hijo,uniforme,persona,dif_nat,Resto UE,2.0195
+False,edad_sexo,hijo,uniforme,rentas,dif_nat,Resto UE,2.1160
+False,edad_sexo,padres,epf,persona,dif_nat,Resto UE,1.4926
+False,edad_sexo,padres,epf,rentas,dif_nat,Resto UE,1.4976
+False,edad_sexo,padres,uniforme,persona,dif_nat,Resto UE,1.5185
+False,edad_sexo,padres,uniforme,rentas,dif_nat,Resto UE,1.5236
+False,observado,hijo,epf,persona,dif_nat,Resto UE,1.9459
+False,observado,hijo,epf,rentas,dif_nat,Resto UE,2.0402
+False,observado,hijo,uniforme,persona,dif_nat,Resto UE,1.9703
+False,observado,hijo,uniforme,rentas,dif_nat,Resto UE,2.0653
+False,observado,padres,epf,persona,dif_nat,Resto UE,1.4500
+False,observado,padres,epf,rentas,dif_nat,Resto UE,1.4550
+False,observado,padres,uniforme,persona,dif_nat,Resto UE,1.4755
+False,observado,padres,uniforme,rentas,dif_nat,Resto UE,1.4805
+True,edad_sexo,hijo,epf,persona,dif_nat,Resto UE,1.9900
+True,edad_sexo,hijo,epf,rentas,dif_nat,Resto UE,2.0855
+True,edad_sexo,hijo,uniforme,persona,dif_nat,Resto UE,2.0147
+True,edad_sexo,hijo,uniforme,rentas,dif_nat,Resto UE,2.1110
+True,edad_sexo,padres,epf,persona,dif_nat,Resto UE,1.4827
+True,edad_sexo,padres,epf,rentas,dif_nat,Resto UE,1.4877
+True,edad_sexo,padres,uniforme,persona,dif_nat,Resto UE,1.5085
+True,edad_sexo,padres,uniforme,rentas,dif_nat,Resto UE,1.5136
+True,observado,hijo,epf,persona,dif_nat,Resto UE,1.9412
+True,observado,hijo,epf,rentas,dif_nat,Resto UE,2.0353
+True,observado,hijo,uniforme,persona,dif_nat,Resto UE,1.9656
+True,observado,hijo,uniforme,rentas,dif_nat,Resto UE,2.0604
+True,observado,padres,epf,persona,dif_nat,Resto UE,1.4403
+True,observado,padres,epf,rentas,dif_nat,Resto UE,1.4452
+True,observado,padres,uniforme,persona,dif_nat,Resto UE,1.4657
+True,observado,padres,uniforme,rentas,dif_nat,Resto UE,1.4707
+False,edad_sexo,hijo,epf,persona,dif_nat,Resto del mundo,1.3408
+False,edad_sexo,hijo,epf,rentas,dif_nat,Resto del mundo,1.2355
+False,edad_sexo,hijo,uniforme,persona,dif_nat,Resto del mundo,1.3729
+False,edad_sexo,hijo,uniforme,rentas,dif_nat,Resto del mundo,1.2664
+False,edad_sexo,padres,epf,persona,dif_nat,Resto del mundo,0.9032
+False,edad_sexo,padres,epf,rentas,dif_nat,Resto del mundo,0.7474
+False,edad_sexo,padres,uniforme,persona,dif_nat,Resto del mundo,0.9317
+False,edad_sexo,padres,uniforme,rentas,dif_nat,Resto del mundo,0.7743
+False,observado,hijo,epf,persona,dif_nat,Resto del mundo,1.3282
+False,observado,hijo,epf,rentas,dif_nat,Resto del mundo,1.2233
+False,observado,hijo,uniforme,persona,dif_nat,Resto del mundo,1.3601
+False,observado,hijo,uniforme,rentas,dif_nat,Resto del mundo,1.2540
+False,observado,padres,epf,persona,dif_nat,Resto del mundo,0.8915
+False,observado,padres,epf,rentas,dif_nat,Resto del mundo,0.7364
+False,observado,padres,uniforme,persona,dif_nat,Resto del mundo,0.9199
+False,observado,padres,uniforme,rentas,dif_nat,Resto del mundo,0.7632
+True,edad_sexo,hijo,epf,persona,dif_nat,Resto del mundo,1.3439
+True,edad_sexo,hijo,epf,rentas,dif_nat,Resto del mundo,1.2384
+True,edad_sexo,hijo,uniforme,persona,dif_nat,Resto del mundo,1.3760
+True,edad_sexo,hijo,uniforme,rentas,dif_nat,Resto del mundo,1.2693
+True,edad_sexo,padres,epf,persona,dif_nat,Resto del mundo,0.9019
+True,edad_sexo,padres,epf,rentas,dif_nat,Resto del mundo,0.7462
+True,edad_sexo,padres,uniforme,persona,dif_nat,Resto del mundo,0.9304
+True,edad_sexo,padres,uniforme,rentas,dif_nat,Resto del mundo,0.7730
+True,observado,hijo,epf,persona,dif_nat,Resto del mundo,1.3312
+True,observado,hijo,epf,rentas,dif_nat,Resto del mundo,1.2262
+True,observado,hijo,uniforme,persona,dif_nat,Resto del mundo,1.3632
+True,observado,hijo,uniforme,rentas,dif_nat,Resto del mundo,1.2570
+True,observado,padres,epf,persona,dif_nat,Resto del mundo,0.8902
+True,observado,padres,epf,rentas,dif_nat,Resto del mundo,0.7352
+True,observado,padres,uniforme,persona,dif_nat,Resto del mundo,0.9186
+True,observado,padres,uniforme,rentas,dif_nat,Resto del mundo,0.7619
+False,edad_sexo,hijo,epf,persona,dif_nat_est,Resto UE,1.0317
+False,edad_sexo,hijo,epf,rentas,dif_nat_est,Resto UE,1.0277
+False,edad_sexo,hijo,uniforme,persona,dif_nat_est,Resto UE,1.0429
+False,edad_sexo,hijo,uniforme,rentas,dif_nat_est,Resto UE,1.0388
+False,edad_sexo,padres,epf,persona,dif_nat_est,Resto UE,1.0442
+False,edad_sexo,padres,epf,rentas,dif_nat_est,Resto UE,1.0416
+False,edad_sexo,padres,uniforme,persona,dif_nat_est,Resto UE,1.0572
+False,edad_sexo,padres,uniforme,rentas,dif_nat_est,Resto UE,1.0546
+False,observado,hijo,epf,persona,dif_nat_est,Resto UE,1.0067
+False,observado,hijo,epf,rentas,dif_nat_est,Resto UE,1.0027
+False,observado,hijo,uniforme,persona,dif_nat_est,Resto UE,1.0177
+False,observado,hijo,uniforme,rentas,dif_nat_est,Resto UE,1.0137
+False,observado,padres,epf,persona,dif_nat_est,Resto UE,1.0109
+False,observado,padres,epf,rentas,dif_nat_est,Resto UE,1.0084
+False,observado,padres,uniforme,persona,dif_nat_est,Resto UE,1.0237
+False,observado,padres,uniforme,rentas,dif_nat_est,Resto UE,1.0212
+True,edad_sexo,hijo,epf,persona,dif_nat_est,Resto UE,1.0496
+True,edad_sexo,hijo,epf,rentas,dif_nat_est,Resto UE,1.0455
+True,edad_sexo,hijo,uniforme,persona,dif_nat_est,Resto UE,1.0608
+True,edad_sexo,hijo,uniforme,rentas,dif_nat_est,Resto UE,1.0568
+True,edad_sexo,padres,epf,persona,dif_nat_est,Resto UE,1.0528
+True,edad_sexo,padres,epf,rentas,dif_nat_est,Resto UE,1.0503
+True,edad_sexo,padres,uniforme,persona,dif_nat_est,Resto UE,1.0658
+True,edad_sexo,padres,uniforme,rentas,dif_nat_est,Resto UE,1.0633
+True,observado,hijo,epf,persona,dif_nat_est,Resto UE,1.0244
+True,observado,hijo,epf,rentas,dif_nat_est,Resto UE,1.0204
+True,observado,hijo,uniforme,persona,dif_nat_est,Resto UE,1.0355
+True,observado,hijo,uniforme,rentas,dif_nat_est,Resto UE,1.0315
+True,observado,padres,epf,persona,dif_nat_est,Resto UE,1.0194
+True,observado,padres,epf,rentas,dif_nat_est,Resto UE,1.0169
+True,observado,padres,uniforme,persona,dif_nat_est,Resto UE,1.0323
+True,observado,padres,uniforme,rentas,dif_nat_est,Resto UE,1.0297
+False,edad_sexo,hijo,epf,persona,dif_nat_est,Resto del mundo,0.7845
+False,edad_sexo,hijo,epf,rentas,dif_nat_est,Resto del mundo,0.6887
+False,edad_sexo,hijo,uniforme,persona,dif_nat_est,Resto del mundo,0.8059
+False,edad_sexo,hijo,uniforme,rentas,dif_nat_est,Resto del mundo,0.7094
+False,edad_sexo,padres,epf,persona,dif_nat_est,Resto del mundo,0.7548
+False,edad_sexo,padres,epf,rentas,dif_nat_est,Resto del mundo,0.6449
+False,edad_sexo,padres,uniforme,persona,dif_nat_est,Resto del mundo,0.7807
+False,edad_sexo,padres,uniforme,rentas,dif_nat_est,Resto del mundo,0.6697
+False,observado,hijo,epf,persona,dif_nat_est,Resto del mundo,0.7625
+False,observado,hijo,epf,rentas,dif_nat_est,Resto del mundo,0.6675
+False,observado,hijo,uniforme,persona,dif_nat_est,Resto del mundo,0.7838
+False,observado,hijo,uniforme,rentas,dif_nat_est,Resto del mundo,0.6880
+False,observado,padres,epf,persona,dif_nat_est,Resto del mundo,0.7261
+False,observado,padres,epf,rentas,dif_nat_est,Resto del mundo,0.6174
+False,observado,padres,uniforme,persona,dif_nat_est,Resto del mundo,0.7517
+False,observado,padres,uniforme,rentas,dif_nat_est,Resto del mundo,0.6419
+True,edad_sexo,hijo,epf,persona,dif_nat_est,Resto del mundo,0.7926
+True,edad_sexo,hijo,epf,rentas,dif_nat_est,Resto del mundo,0.6965
+True,edad_sexo,hijo,uniforme,persona,dif_nat_est,Resto del mundo,0.8141
+True,edad_sexo,hijo,uniforme,rentas,dif_nat_est,Resto del mundo,0.7172
+True,edad_sexo,padres,epf,persona,dif_nat_est,Resto del mundo,0.7564
+True,edad_sexo,padres,epf,rentas,dif_nat_est,Resto del mundo,0.6464
+True,edad_sexo,padres,uniforme,persona,dif_nat_est,Resto del mundo,0.7824
+True,edad_sexo,padres,uniforme,rentas,dif_nat_est,Resto del mundo,0.6713
+True,observado,hijo,epf,persona,dif_nat_est,Resto del mundo,0.7705
+True,observado,hijo,epf,rentas,dif_nat_est,Resto del mundo,0.6752
+True,observado,hijo,uniforme,persona,dif_nat_est,Resto del mundo,0.7918
+True,observado,hijo,uniforme,rentas,dif_nat_est,Resto del mundo,0.6958
+True,observado,padres,epf,persona,dif_nat_est,Resto del mundo,0.7277
+True,observado,padres,epf,rentas,dif_nat_est,Resto del mundo,0.6189
+True,observado,padres,uniforme,persona,dif_nat_est,Resto del mundo,0.7533
+True,observado,padres,uniforme,rentas,dif_nat_est,Resto del mundo,0.6435

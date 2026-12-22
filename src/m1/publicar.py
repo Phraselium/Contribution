@@ -36,14 +36,14 @@ def bloques(texto: str) -> str:
     para las 29 afirmaciones del documento (sección 7, A2.6 y A4.9), leído de output/r7/afirmaciones_29.csv (src/m1/r7_1_mensaje.py)."""
     import pandas as pd
     a = pd.read_csv(OUT / "f6" / "afirmaciones.csv")
-    r9 = OUT / "r9" / "afirmaciones_29.csv"   # ronda 9 (D27): veredictos con la escala graduada; el anterior sigue visible
-    t = pd.read_csv(r9 if r9.exists() else OUT / "r7" / "afirmaciones_29.csv")
-    nuevo = t.set_index("id").veredicto
-    ant = t.set_index("id").veredicto_anterior if "veredicto_anterior" in t.columns else nuevo
+    import r10_2_veredictos   # escala graduada de la ronda 9 (D27) y correcciones de la ronda 10 (D28); el veredicto anterior sigue visible
+    t = r10_2_veredictos.tabla()
+    v29 = t.set_index("id")
 
     def celda(r):
-        v = nuevo.get(r.id, r.veredicto)
-        return f"{v} ({r.confianza})" if v == ant.get(r.id, v) else f"{v} (corregido a posteriori, ronda 9; antes: {ant[r.id]}, {r.confianza})"
+        x = v29.loc[r.id]
+        cambio = r10_2_veredictos.cambio(x)
+        return f"{x.veredicto} ({r.confianza})" if not cambio else f"{x.veredicto} (corregido a posteriori, {cambio}, {r.confianza})"
     filas = ["| id | Afirmación | Sentido | Veredicto |", "|---|---|---|---|"]
     filas += [f"| {r.id} | «{r.afirmacion}» | {r.sentido} | {celda(r)} |" for r in a.itertuples()]
     n_or = t.origen.value_counts()
@@ -78,8 +78,9 @@ def afirmaciones_md() -> str:
     texto = texto + (r7.read_text(encoding="utf-8") if r7.exists() else "")
     import r8_1_saber   # ronda 8 (D26): «Lo que se sabe» antes de cada veredicto «no se puede saber»
     import r9_1_veredictos   # ronda 9 (D27): veredicto de la escala graduada antes del anterior, que sigue visible
+    import r10_2_veredictos   # ronda 10 (D28): tres veredictos más, con la misma regla
     c = cmod.consolidar()
-    return r9_1_veredictos.aplicar_md(r8_1_saber.con_lo_que_se_sabe(texto, c), c)
+    return r10_2_veredictos.aplicar_md(r9_1_veredictos.aplicar_md(r8_1_saber.con_lo_que_se_sabe(texto, c), c), c)
 
 
 def main() -> int:

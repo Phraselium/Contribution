@@ -474,9 +474,9 @@ COLOR_VEREDICTO = {"se sostiene": AZUL, "se sostiene con matices": CLARO, "se so
 
 
 def afirmaciones_29() -> pd.DataFrame:
-    """Las 29 afirmaciones con el veredicto vigente: escala de la ronda 9 (output/r9) si existe; si no, la de la ronda 7."""
-    r9 = OUT / "r9" / "afirmaciones_29.csv"
-    return pd.read_csv(r9 if r9.exists() else OUT / "r7" / "afirmaciones_29.csv")
+    """Las 29 afirmaciones con el veredicto vigente: escala de la ronda 9 con las correcciones de la ronda 10."""
+    import r10_2_veredictos
+    return r10_2_veredictos.tabla()
 PALETA_EXTRA = ["#7C6FD8", "#2F6F8F", "#B7A6E8", "#5B86FF", "#6B7686", "#C9D3E3", "#3D4F8A", "#8FB8D8"]
 
 
@@ -567,23 +567,27 @@ def graf_salud_forest(c):
 
 
 def graf_delincuencia_desc(c):
-    """Ronda 8 (D26): descomposición contable de la variación de la tasa total de condenados (R8_DEL_*)."""
+    """Descomposición contable de la variación de la tasa total de condenados: 2016-2025, serie homogénea (R10_M5_*, D28), y 2019-2025 (R8_DEL_*, D26)."""
+    claves = {"2016_2025": {"DTOTAL": "R10_M5_DTOTAL", "COMPOSICION": "R10_M5_COMP", "TASA_ESP": "R10_M5_ESP", "TASA_EXT": "R10_M5_EXT"}}
+
+    def ident(k, per):
+        return f"{claves.get(per, {}).get(k, 'R8_DEL_' + k)}_{per}"
     comp = [("Peso de los extranjeros", "COMPOSICION", AZUL), ("Tasa de los españoles", "TASA_ESP", GRIS), ("Tasa de los extranjeros", "TASA_EXT", CLARO)]
     ancho, izq, der = 760, 200, 700
-    X = Escala(-0.6, 1.8, izq, der)
+    X = Escala(-0.6, 0.6, izq, der)
     out = [svg_abre(ancho, 260, "Descomposición de la variación de la tasa total de condenados",
-                    "Puntos por 1.000 adultos: composición por nacionalidad y tasas de cada grupo, 2013-2025 y 2019-2025", 520),
+                    "Puntos por 1.000 adultos: composición por nacionalidad y tasas de cada grupo, 2016-2025 y 2019-2025", 520),
            leyenda([(n, col) for n, _, col in comp], izq, 20)]
-    for t in ticks(-0.6, 1.8, 6):
+    for t in ticks(-0.6, 0.6, 6):
         out.append(f'<line x1="{X(t):.1f}" x2="{X(t):.1f}" y1="40" y2="210" stroke="{TINTA if abs(t) < 1e-9 else REJILLA}"/>')
         out.append(txt(X(t), 228, num(t, 1), 13, TINTA2, "middle"))
     ids, y = [], 52
-    for per, et in (("2013_2025", "2013-2025"), ("2019_2025", "2019-2025")):
-        tot = float(c.loc[f"R8_DEL_DTOTAL_{per}", "valor"])
+    for per, et in (("2016_2025", "2016-2025"), ("2019_2025", "2019-2025")):
+        tot = float(c.loc[ident("DTOTAL", per), "valor"])
         out.append(txt(izq - 12, y + 16, et, 13, TINTA, "end", 600))
         out.append(txt(izq - 12, y + 32, f"variación total {num(tot, 2)}", 13, TINTA2, "end"))
         for n, k, col in comp:
-            i = f"R8_DEL_{k}_{per}"
+            i = ident(k, per)
             v = float(c.loc[i, "valor"])
             x0, x1 = sorted((X(0), X(v)))
             out.append(f'<rect x="{x0:.1f}" y="{y:.1f}" width="{max(x1 - x0, 1.5):.1f}" height="18" rx="2" fill="{col}">'
@@ -595,14 +599,14 @@ def graf_delincuencia_desc(c):
     out.append(txt(izq, 252, "Puntos de la tasa total por 1.000 residentes de 18 y más; contabilidad, no un efecto", 12.5, TINTA2))
     out.append("</svg>")
     filas = []
-    for per, et in (("2013_2025", "2013-2025"), ("2019_2025", "2019-2025")):
-        tot = float(c.loc[f"R8_DEL_DTOTAL_{per}", "valor"])
+    for per, et in (("2016_2025", "2016-2025"), ("2019_2025", "2019-2025")):
+        tot = float(c.loc[ident("DTOTAL", per), "valor"])
         filas.append({"e": et, "s": f"variación total {num(tot, 2)}",
-                      "v": {n: [float(c.loc[f"R8_DEL_{k}_{per}", "valor"]), 0.0, float(c.loc[f"R8_DEL_{k}_{per}", "valor"]), None, f"R8_DEL_{k}_{per}"]
+                      "v": {n: [float(c.loc[ident(k, per), "valor"]), 0.0, float(c.loc[ident(k, per), "valor"]), None, ident(k, per)]
                             for n, k, _ in comp}})
-    spec = {"tipo": "rangos", "lo": -0.6, "hi": 1.8, "dec": 2, "unidad": "puntos por 1.000 adultos (contabilidad, no un efecto)", "punto": False,
+    spec = {"tipo": "rangos", "lo": -0.6, "hi": 0.6, "dec": 2, "unidad": "puntos por 1.000 adultos (contabilidad, no un efecto)", "punto": False,
             "barra": True, "etq": False, "margen": 20, "dosLineas": True, "series": [{"n": n, "c": col} for n, _, col in comp], "filas": filas}
-    return con_spec("".join(out), spec), ids + ["R8_DEL_DTOTAL_2013_2025", "R8_DEL_DTOTAL_2019_2025"]
+    return con_spec("".join(out), spec), ids + ["R10_M5_DTOTAL_2016_2025", "R8_DEL_DTOTAL_2019_2025"]
 
 
 def graf_perfil_edad(c):
@@ -803,29 +807,29 @@ GRAFICOS = {
     "fecundidad": (graf_fecundidad, "La fecundidad de las madres nacidas en el extranjero es algo superior a la de las nacidas en España y desciende desde 2009",
                    "INE, Movimiento Natural de la Población (tablas 77169 y 58930) y Estadística Continua de Población (tabla 56937), 2009-2024; por país de nacimiento de la madre.", "C1", "metodologia.html#capas",
                    "Indicador coyuntural de fecundidad; hijos por mujer, 2009-2024"),
-    "delincuencia": (graf_delincuencia, "A igual edad y sexo, la tasa de condenados de nacionalidad extranjera supera a la española, con un "
-                     "cociente más bajo desde 2020", "INE, Estadística de la Población Condenada (tabla 25645) y ECP (tabla 56947), 2013-2025; por "
+    "delincuencia": (graf_delincuencia, "A igual edad y sexo, la tasa de condenados de nacionalidad extranjera supera a la española "
+                     "en toda la serie", "INE, Estadística de la Población Condenada (tabla 25645) y ECP (tabla 56947), 2013-2025; por "
                      "nacionalidad; condenas firmes inscritas en el año, no delitos.", "C1 · C4", "metodologia.html#niveles",
                      "Condenados por 1.000 residentes de 18 y más años, tasa estandarizada por edad y sexo, 2013-2025"),
     "dependencia": (graf_dependencia, "En las proyecciones de EUROPOP2023, la tasa de dependencia es mayor cuanto menor es la migración supuesta",
                     "Eurostat, EUROPOP2023 (proj_23np), España, 2022-2070. Son escenarios de proyección; el efecto en el gasto en pensiones es NO ESTIMABLE.",
                     "C2", "metodologia.html#capas", "Personas de 65 y más años por cada 100 de 20 a 64; escenarios de Eurostat, 2022-2070"),
-    "balance": (graf_balance, "En la mayoría de las afirmaciones el núcleo contrafactual no es verificable; cada ficha expone antes lo establecido",
-                "Elaboración del estudio, output/r9/afirmaciones_29.csv (escala de la ronda 9): las 12 de la sección 7, las 9 de A2.6 y las 8 de A4.9.", "C4 (veredictos)",
+    "balance": (graf_balance, "Ninguna de las 29 afirmaciones se sostiene sin reservas, en ninguna de las dos direcciones",
+                "Elaboración del estudio, output/r10/afirmaciones_29.csv (escala de las rondas 9 y 10): las 12 de la sección 7, las 9 de A2.6 y las 8 de A4.9.", "C4 (veredictos)",
                 "afirmaciones.html#criterio", "Número de afirmaciones por dirección y veredicto"),
-    "lecturas_control": (graf_lecturas_control, "Con el control de cuotas corregido, la asociación con el empleo de los nativos se centra en cero",
+    "lecturas_control": (graf_lecturas_control, "Con el control de cuotas corregido, la mediana de la asociación con el empleo de los nativos queda cerca de cero, con un rango amplio",
                          "Padrón, ECP y EPA (INE), 50 provincias, 2005-2022; 32 especificaciones por lectura; verificación a posteriori (F5V). "
                          "El tamaño de la barra mide la sensibilidad a la especificación, no la incertidumbre muestral.", "C4 · ASOCIACIÓN",
                          "metodologia.html#efectos", "Mediana y rango de β en 32 especificaciones por lectura; pp por pp de población nacida fuera"),
-    "salud_forest": (graf_salud_forest, "A igual edad y sexo, ningún servicio muestra más uso por los nacidos fuera que por los nativos",
+    "salud_forest": (graf_salud_forest, "En el conjunto de 15 y más años, a igual edad y sexo, el uso de los nacidos fuera es parecido al de los nativos",
                      "EESE 2020 y ENSE 2017 (INE), población de 15 y más años, con pesos muestrales; intervalos del 95 % sin estratos publicados.",
                      "C1 (bruto) · C4 (ajustados)", "metodologia.html#niveles",
                      "Razón de uso por persona, nacidos fuera frente a nacidos en España (= 1), por servicio, encuesta y nivel de ajuste"),
-    "delincuencia_desc": (graf_delincuencia_desc, "El mayor peso de los extranjeros corresponde a una quinta parte de la subida de la tasa desde 2013",
-                          "INE, Estadística de la Población Condenada (tabla 25645) y ECP; descomposición de Shapley con dos grupos (ronda 8). "
+    "delincuencia_desc": (graf_delincuencia_desc, "Desde 2016, el mayor peso de los extranjeros sube la tasa total y la bajada de su propia tasa la frena",
+                          "INE, Estadística de la Población Condenada (tabla 25645) y ECP; descomposición de Shapley con dos grupos (rondas 8 y 10). "
                           "Contabilidad de la tasa, no un efecto: la diferencia de tasas por nacionalidad sigue siendo NO ESTIMABLE como efecto.",
                           "C1 (tasas) · C2 (descomposición)", "metodologia.html#niveles",
-                          "Puntos de la tasa total de condenados por 1.000 residentes de 18 y más, 2013-2025 y 2019-2025"),
+                          "Puntos de la tasa total de condenados por 1.000 residentes de 18 y más, 2016-2025 (serie homogénea) y 2019-2025"),
     "perfil_edad": (graf_perfil_edad, "La contribución neta sigue el ciclo vital: negativa en la infancia y la vejez, positiva en edad de trabajar",
                     "ECV, EPF y ENSE (INE) y cuentas de las AAPP (Eurostat), 2024; escenario principal (coste medio); se omiten los tramos "
                     "con menos de 50 observaciones.", "C2", "metodologia.html#convenciones",
@@ -1468,6 +1472,7 @@ def pagina_resumen(intro: str, b0: dict, ctx, c) -> str:
 
 
 def pagina_afirmaciones(afirm_md: str, ctx, c) -> str:
+    import r10_2_veredictos
     fig = Figuras(c)
     t = afirmaciones_29()
     f6 = pd.read_csv(OUT / "f6" / "afirmaciones.csv").set_index("id")
@@ -1482,7 +1487,7 @@ def pagina_afirmaciones(afirm_md: str, ctx, c) -> str:
                      f'<th scope="row"><a href="#{slug("f-" + r.id)}">{esc(r.id)}</a></th>'
                      f"<td class=\"af\">«{esc(r.afirmacion.rstrip('.'))}»</td><td>{esc(r.sentido)}</td>"
                      f'<td><span class="ver" style="--c:{colores[r.veredicto]}">{esc(r.veredicto)}</span>{conf}'
-                     + (f'<span class="conf">antes: {esc(r.veredicto_anterior)} (ronda 9)</span>' if getattr(r, "veredicto_anterior", r.veredicto) != r.veredicto else "")
+                     + (f'<span class="conf">{esc(r10_2_veredictos.cambio(r))}</span>' if r10_2_veredictos.cambio(r) else "")
                      + '</td>'
                      f'<td><a href="{pg}.html#{an}">{esc(r.origen)}</a></td></tr>')
     orden_s = [x for x in ("desfavorable", "favorable", "sin dirección") if x in set(t.sentido)] + sorted(set(t.sentido) - {"desfavorable", "favorable", "sin dirección"})
@@ -1503,7 +1508,7 @@ def pagina_afirmaciones(afirm_md: str, ctx, c) -> str:
     import r8_1_saber
     import r9_1_veredictos
     cc = c.reset_index() if "id" not in c.columns else c
-    afirm_md = r9_1_veredictos.aplicar_md(r8_1_saber.con_lo_que_se_sabe(afirm_md, cc), cc)
+    afirm_md = r10_2_veredictos.aplicar_md(r9_1_veredictos.aplicar_md(r8_1_saber.con_lo_que_se_sabe(afirm_md, cc), cc), cc)
     afirm_md = afirm_md.replace("- **Lo que se sabe:**", "- **Establecido con datos públicos:**")
     fichas = re.sub(r"(?m)^## ([A-Z][\w-]*) · ", lambda m: f"### {m.group(1)} · ", afirm_md)
     fichas = re.sub(r"(?m)^# ", "## ", fichas)
@@ -1512,7 +1517,7 @@ def pagina_afirmaciones(afirm_md: str, ctx, c) -> str:
     criterio = ("Cada afirmación se separa en su parte medible y su núcleo (contrafactual, causal o sobre preferencias). El núcleo se juzga con las cotas "
                 "que impone lo medido, la literatura identificada verificada (con país y periodo) y los indicios propios con su fragilidad, con la misma "
                 "regla en las dos direcciones: «se sostiene en parte», «exagerada», «depende de supuestos» o «sin respaldo»; «no se puede saber» queda para "
-                "cuando no hay nada medible ni evidencia aplicable (ronda 9, D27; el veredicto anterior sigue visible). El veredicto se refiere a la "
+                "cuando no hay nada medible ni evidencia aplicable (rondas 9 y 10, D27 y D28; el veredicto anterior sigue visible). El veredicto se refiere a la "
                 "afirmación, nunca a quien la formula.")
     cuerpo = f"""
 {cabecera(inline(pagina_afirmaciones.titulo, None), "", '<p class="meta">Capa C4 · Veredictos con el mismo estándar en las dos direcciones · Bloque 8, A2.6 y A4.9</p>')}
@@ -1761,7 +1766,7 @@ def pagina_explorar(c: pd.DataFrame) -> tuple[str, str]:
 SIM_EJES = [
     ("bienes", "Bienes públicos puros", [("medio", "Coste medio (principal)"), ("marginal", "Coste marginal cero para los nacidos fuera"),
                                          ("congestion", "Congestión (coste marginal doble en servicios congestionables)")]),
-    ("educ_hijos", "Educación de los hijos nacidos en España", [("hijo", "Al hijo (principal)"), ("padres", "A los padres")]),
+    ("educ_hijos", "Hijos nacidos en España, con sus ingresos y gastos", [("hijo", "Contados como nativos (principal)"), ("padres", "Contados con sus padres")]),
     ("sanidad", "Uso sanitario", [("edad_sexo", "Igual uso a igual edad y sexo (principal)"), ("observado", "Uso observado por origen")]),
     ("indirectos", "Impuestos indirectos", [("epf", "Por origen y quintil, EPF (principal)"), ("uniforme", "Tasa uniforme")]),
     ("capital", "Sociedades y capital", [("rentas", "Según rentas del capital (principal)"), ("persona", "Por persona")]),

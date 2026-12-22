@@ -43,15 +43,14 @@ FILAS: list[tuple[str, ...]] = [
           "posteriori, ronda 6).",
      "Reducción con la residencia: no estimada con la EES (sin años de residencia)."),
     ("Impacto en nativos (empleo)", "Efecto en la tasa de empleo de los nativos de 16-64 años (P1-H1), puntos por punto (shift-share), con intervalo de Anderson-Rubin",
-     NA, NA, "F5V_AR_P1_H1", "C4", "sin signo determinado (intervalo que contiene el cero; en la variante por nacionalidad, "
-     "con conjunto acotado, entre {{F5_P1_H1_NACIONALIDAD:inf}} y {{F5_P1_H1_NACIONALIDAD:sup}}); señales no concluyentes en los dos "
+     NA, NA, "F5V_AR_P1_H1", "C4", "sin signo determinado ni cota (las {{R10_M1_H1_N_ACOTADAS:d0}} variantes con conjunto "
+     "acotado admiten entre {{R10_M1_H1_ENVOLVENTE:inf}} y {{R10_M1_H1_ENVOLVENTE:sup}}; corregido, ronda 10); señales no concluyentes en los dos "
      "sentidos: desfavorable en el empleo con estudios bajos (P1-E3a, {{F5_P1_E3a_beta}}) y favorables en el paro (P1-H2, "
      "{{F5_P1_H2_beta}}) y en el empleo con estudios superiores (P1-E3c, {{F5_P1_E3c_beta}}); las pruebas de pretendencia y de "
      "ciclo de la construcción, aplicadas ahora a las tres, no son limpias (R6-M7 y R6-M8) (corregido a posteriori, ronda 6)", "ASOCIACIÓN (ningún efecto IDENTIFICADO ni "
      "SUGESTIVO; AKM0 no acotado)",
-     "Es la dimensión que mide directamente el bienestar de los residentes previos en el mercado de trabajo. Con datos públicos se conoce "
-     "el orden de magnitud compatible con los datos (variante por nacionalidad: entre {{F5_P1_H1_NACIONALIDAD:inf}} y "
-     "{{F5_P1_H1_NACIONALIDAD:sup}} puntos por punto, C4), no un efecto identificado (ronda 8).",
+     "Es la dimensión que mide directamente el bienestar de los residentes previos en el mercado de trabajo. Con datos públicos no se "
+     "puede acotar ni identificar el efecto (corregido, ronda 10: antes daba como orden de magnitud el de la variante más estrecha).",
      "Efectos de equilibrio general (demanda, vivienda, servicios) incluidos en el diseño pero sin potencia.",
      "Si hubiera un efecto, las señales apuntan en sentidos opuestos según el nivel de estudios; ninguna está identificada (corregido a posteriori, ronda 6).",
      "Corto plazo: no estimable; largo plazo: ajuste del capital no observado."),
@@ -65,7 +64,7 @@ FILAS: list[tuple[str, ...]] = [
      "Transferencia fiscal neta hacia o desde los residentes previos en un año.", ("Bienes públicos puros: coste medio o marginal cero (supuesto que mueve el signo); "
      "corregido a posteriori (ronda 6; nota de la ronda 7): "
      "también la variante de servicios congestionables; la convención mueve el signo (parada D)."),
-     "Depende de imputar a los padres la educación de sus hijos nacidos en España.", "Un año; no dice nada del ciclo vital."),
+     "Depende de contar con los padres a sus hijos nacidos en España, con todos sus ingresos y gastos.", "Un año; no dice nada del ciclo vital."),
     ("Ciclo vital", "Diferencia de valor actual con un nativo de la misma edad, llegada a los 30, miles de € (tasas de salida por edad, A4)",
      "A4_B2_VA_DIF_NAT_Resto_del_mundo_LLEGADA_30", NA, NA, "C2",
      "intervalo que contiene el cero a los 30 sin convergencia; depende de la edad de llegada (corregido a posteriori, ronda 6)", "cotas de supuestos (C2)",
@@ -118,10 +117,9 @@ FILAS: list[tuple[str, ...]] = [
      "con progenitor de nacionalidad extranjera, el subgrupo principal, {{A4_B1_CONTRIB_SEGGEN_EXT_BRUTO}} %, con intervalos que contienen el cero."), "Largo plazo."),
     ("Delincuencia registrada", "Cociente extranjeros/españoles de condenados por 1.000 residentes de 18 y más (2025; «completo» solo añade la provincia de condena)",
      "A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025", "A4_B11_COCIENTE_EST_EXTRANJERA_2025", "A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025",
-     "C1/C4", "mayor que 1 en los tres niveles y reducido a la mitad del exceso por edad y sexo; a igual edad y sexo, estable en "
-     "2013-2019 ({{R6_M5_COCIENTE_EST_2013_2019}}), más bajo en 2020-2022 ({{R6_M5_COCIENTE_EST_2020_2022}}); la tasa total de "
-     "condenados pasa de {{R6_M5_TASA_TOTAL_2013}} a {{R6_M5_TASA_TOTAL_2025}} por 1.000, con toda la subida en el salto de 2016 (reforma "
-     "penal de 2015), y no sube en 2019-2025, cuando baja el cociente (corregido a posteriori, ronda 6; ronda 7: antes «la tasa total de condenados sube»)",
+     "C1/C4", "mayor que 1 en los tres niveles y reducido a la mitad del exceso por edad y sexo; su bajada reciente a igual edad y sexo "
+     "depende de cómo se mida la población (R6-M5); la tasa total de condenados sube {{R10_M5_DTOTAL_2016_2025:d2}} puntos por 1.000 en 2016-2025, la "
+     "serie homogénea, y no sube en 2019-2025 (corregido, ronda 10; corregido a posteriori, ronda 6; ronda 7: antes «la tasa total de condenados sube»)",
      "hecho (C1) y exploratorio (C4); efecto causal NO ESTIMABLE",
      "Coste del delito para las víctimas y gasto en seguridad y justicia (no imputado por origen: NO ESTIMABLE).",
      "Externalidad negativa si el efecto causal existe; la literatura con diseño la liga al acceso al empleo legal.",

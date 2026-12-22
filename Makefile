@@ -6,10 +6,10 @@ SEED := 20261019
 export PYTHONHASHSEED := 0
 
 
-.PHONY: m1_a2 m1_a2_descarga m1_a3 m1_a3_descarga m1_a4 m1_a4_descarga m1_r6 m1_r7 m1_r8 m1_r9
+.PHONY: m1_a2 m1_a2_descarga m1_a3 m1_a3_descarga m1_a4 m1_a4_descarga m1_r6 m1_r7 m1_r8 m1_r9 m1_r10
 .PHONY: all m1_f0 m1_f1 m1_f2 m1_f2_descarga m1_f3 m1_f4 m1_f5 m1_f6 m1_f7 check publicacion web cifras estado prereg
 
-all: m1_f0 m1_f1 m1_f2 m1_f3 m1_f4 m1_f5 m1_f6 m1_a2 m1_a3 m1_a4 m1_r6 m1_r7 m1_r8 m1_r9 m1_f7 publicacion web   ## Todo el pipeline en orden, sin red y sin borrar nada (solo por orden del autor); m1_a2, m1_a3 y m1_a4 = ampliaciones A2, A3 y A4, m1_r6 = ronda 6, m1_r7 = ronda 7, m1_r8 = ronda 8 y m1_r9 = ronda 9 (a posteriori)
+all: m1_f0 m1_f1 m1_f2 m1_f3 m1_f4 m1_f5 m1_f6 m1_a2 m1_a3 m1_a4 m1_r6 m1_r7 m1_r8 m1_r9 m1_r10 m1_f7 publicacion web   ## Todo el pipeline en orden, sin red y sin borrar nada (solo por orden del autor); m1_a2, m1_a3 y m1_a4 = ampliaciones A2, A3 y A4, m1_r6 = ronda 6, m1_r7 = ronda 7, m1_r8 = ronda 8 , m1_r9 = ronda 9 y m1_r10 = ronda 10 (a posteriori)
 
 m1_f0:                ## Montaje e inventario de lo público (sin red)
 	$(PY) src/m1/fase.py 0
@@ -69,6 +69,9 @@ m1_r8:                ## Ronda 8 (a posteriori, D26): lo que se sabe de cada pre
 
 m1_r9:                ## Ronda 9 (a posteriori, D27): escala graduada de veredictos en lugar de «no se puede saber» (recuentos sobre CSV de output/, sin estimación nueva; sin red)
 	$(PY) src/m1/fase.py r9
+
+m1_r10:               ## Ronda 10 (a posteriori, D28): cifras de las correcciones de mensaje y tres veredictos (aritmética sobre CSV de output/) y dos comprobaciones de la fase 5 (r10_3: usa la EPA procesada; sin red)
+	$(PY) src/m1/fase.py r10
 
 cifras:
 	$(PY) src/m1/cifras.py

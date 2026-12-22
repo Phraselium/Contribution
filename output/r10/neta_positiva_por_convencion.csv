@@ -1,0 +1,10 @@
+grupo,conv,positivas,n,minimo,maximo
+Resto UE,congestion,16,32,-936.27,1577.98
+Resto UE,marginal,32,32,2425.81,5915.37
+Resto UE,medio,32,32,726.25,3722.78
+Resto del mundo,congestion,0,32,-3782.41,-1545.25
+Resto del mundo,marginal,24,32,-415.64,2792.14
+Resto del mundo,medio,11,32,-2117.57,599.55
+nacidos fuera,congestion,0,32,-3210.78,-1029.98
+nacidos fuera,marginal,32,32,155.09,3307.41
+nacidos fuera,medio,16,32,-1546.39,1114.82

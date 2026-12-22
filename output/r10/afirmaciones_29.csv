@@ -1,0 +1,30 @@
+id,origen,afirmacion,sentido,veredicto,veredicto_anterior,ronda9,veredicto_ronda9,ronda10
+A1,sección 7,Los inmigrantes viven de las ayudas: reciben más prestaciones que los nacidos en España.,desfavorable,engañosa,engañosa,False,engañosa,False
+A2,sección 7,La inmigración quita empleo a los españoles.,desfavorable,sin respaldo,no se puede saber,True,sin respaldo,False
+A3,sección 7,La inmigración hunde los salarios de los españoles.,desfavorable,sin respaldo,no se puede saber,True,sin respaldo,False
+A4,sección 7,Los inmigrantes colapsan la sanidad pública.,desfavorable,sin respaldo,no se puede saber,True,sin respaldo,False
+A5,sección 7,Los inmigrantes suponen un coste fiscal neto para España.,desfavorable,depende de supuestos,no se puede saber,True,depende de supuestos,False
+A6,sección 7,La inmigración es la causa de la subida del precio de la vivienda.,desfavorable,exagerada,no se puede saber,True,exagerada,False
+F1,sección 7,Los inmigrantes pagan nuestras pensiones.,favorable,exagerada,no se puede saber,True,exagerada,False
+F2,sección 7,Sin inmigrantes no habría crecido el empleo.,favorable,exagerada,no se puede saber,True,sin respaldo,True
+F3,sección 7,Los inmigrantes aportan más de lo que reciben.,favorable,depende de supuestos,no se puede saber,True,depende de supuestos,False
+F4,sección 7,Los inmigrantes trabajan tanto como los españoles.,favorable,engañosa,engañosa,False,engañosa,False
+F5,sección 7,A los inmigrantes se les paga menos por el mismo trabajo.,favorable,se sostiene con matices,se sostiene con matices,False,se sostiene con matices,False
+F6,sección 7,Los inmigrantes hacen los trabajos que los españoles no quieren.,favorable,exagerada,no se puede saber,True,exagerada,False
+A2-1,A2.6,"Los nativos no quieren esos trabajos, a ningún salario.",favorable,incorrecta,incorrecta,False,incorrecta,False
+A2-1c,A2.6,Los nativos volverían a esos sectores si los salarios subieran.,desfavorable,depende de supuestos,no se puede saber,True,depende de supuestos,False
+A2-2,A2.6,Los sectores intensivos en inmigración son de baja productividad y frenan la productividad agregada.,desfavorable,se sostiene en parte,no se puede saber,True,se sostiene en parte,False
+A2-2c,A2.6,Esos sectores sostienen actividades que de otro modo no existirían o se deslocalizarían.,favorable,sin respaldo,no se puede saber,True,sin respaldo,False
+A2-3,A2.6,La automatización puede sustituir a la mano de obra inmigrante en esos sectores.,desfavorable,se sostiene en parte,no se puede saber,True,se sostiene en parte,False
+A2-3c,A2.6,"No hay sustituto técnico a medio plazo para esos trabajos (cuidados, hostelería).",favorable,se sostiene en parte,no se puede saber,True,se sostiene en parte,False
+A2-4,A2.6,No hay nativos suficientes en edad de trabajar para cubrir esos puestos.,favorable,depende de supuestos,no se puede saber,True,depende de supuestos,False
+A2-4c,A2.6,Hay una reserva de nativos parados o inactivos suficiente.,desfavorable,depende de supuestos,no se puede saber,True,depende de supuestos,False
+A2-5,A2.6,Que los nativos vuelvan a esos sectores aportaría más valor a largo plazo.,sin dirección,sin respaldo,no se puede saber,True,sin respaldo,False
+D-1,A4.9,Los extranjeros están sobrerrepresentados entre los condenados,desfavorable,se sostiene con matices,se sostiene con matices,False,se sostiene con matices,False
+D-2,A4.9,La diferencia se explica solo por la edad y el sexo,favorable,incorrecta,incorrecta,False,incorrecta,False
+D-3,A4.9,La llegada de inmigrantes ha disparado la delincuencia,desfavorable,exagerada,no se puede saber,True,exagerada,False
+D-4,A4.9,Los inmigrantes delinquen menos que los nativos,favorable,incorrecta,incorrecta,False,incorrecta,False
+D-5,A4.9,Los extranjeros cometen sobre todo delitos graves y violentos,desfavorable,incorrecta,engañosa,False,engañosa,True
+D-6,A4.9,España tiene una proporción de extranjeros en prisión excepcional en Europa,desfavorable,exagerada,engañosa,False,engañosa,True
+D-7,A4.9,Dar estatus legal a los inmigrantes reduce su delincuencia,favorable,se sostiene en parte,no se puede saber,True,se sostiene en parte,False
+D-8,A4.9,Los menores extranjeros tienen tasas de condena mucho mayores,desfavorable,se sostiene con matices,se sostiene con matices,False,se sostiene con matices,False

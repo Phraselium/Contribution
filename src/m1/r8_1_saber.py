@@ -40,11 +40,12 @@ PREGUNTAS = [
         pregunta="Efecto de la inmigración sobre el empleo de los nacidos en España",
         clase="NO ESTIMABLE como efecto (ASOCIACIÓN en la fase 5)", afirmaciones="A2, F2",
         hechos="La ocupación media aumentó en {{F3_EMP_AUMENTO_OCUPADOS_2014_2025}} millones entre 2014 y 2025: el {{F3_EMP_CONTRIB_FUERA_2014_2025}} % "
-               "corresponde a nacidos fuera y la de los nacidos en España también creció, en {{R8_EMP_AUM_NACIDOS_ESPANA_2014_2025}} millones (C1, EPA). "
+               "corresponde a nacidos fuera y la de los nacidos en España también creció, en {{R8_EMP_AUM_NACIDOS_ESPANA_2014_2025}} millones "
+               "(C1, EPA). "
                "Tasa de empleo de 16-64 años de los nacidos en España: {{F3_EMP_TASA_España_2025}} % en 2025.",
-        cotas="En la variante por nacionalidad, cuyo conjunto AKM0 está acotado, la asociación con la tasa de empleo de los nativos queda entre "
-              "{{F5_P1_H1_NACIONALIDAD:inf}} y {{F5_P1_H1_NACIONALIDAD:sup}} puntos por punto de aumento de la población extranjera (otra "
-              "escala de tratamiento que la principal); el "
+        cotas="Las {{R10_M1_H1_N_ACOTADAS:d0}} variantes con conjunto AKM0 acotado admiten, para la asociación con la tasa de empleo de los nativos, "
+              "entre {{R10_M1_H1_ENVOLVENTE:inf}} y {{R10_M1_H1_ENVOLVENTE:sup}} puntos por punto (corregido, ronda 10: antes citaba solo la más "
+              "estrecha); el conjunto de la principal no está acotado; el "
               "intervalo de Anderson-Rubin de la principal, con inferencia agrupada por provincia, que en shift-share tiende a rechazar de más, "
               "queda entre {{F5V_AR_P1_H1:inf}} y {{F5V_AR_P1_H1:sup}} (C4). En Europa (NUTS2 de la UE-27, 2021-2024), "
               "{{F5_P5_beta}} [{{F5_P5_beta:inf}}, {{F5_P5_beta:sup}}].",
@@ -81,11 +82,12 @@ PREGUNTAS = [
         pregunta="Relación de la inmigración con los precios de la vivienda",
         clase="NO ESTIMABLE en M1 (P4 se trata en el estudio de vivienda)", afirmaciones="A6",
         hechos="Propiedad del {{F3_VIV_propietario_Resto_del_mundo_2021_2025}} % entre los nacidos fuera de la UE frente al "
-               "{{F3_VIV_propietario_España_2021_2025}} % de los nacidos en España; diferencia de {{F3_VIV_propietario_BRECHA_COMPLETO_Resto_del_mundo}} pp "
+               "{{F3_VIV_propietario_España_2021_2025}} % de los nacidos en España; diferencia de "
+               "{{F3_VIV_propietario_BRECHA_COMPLETO_Resto_del_mundo}} pp "
                "con el ajuste completo (ECV 2021-2025).",
         cotas="A tasa de jefatura constante, el aumento de población de 2015-2022 implica {{F3_VIV_DEMANDA_FUERA_2015_2022}} mil hogares de nacidos "
-              "fuera y {{F3_VIV_DEMANDA_ESPANA_2015_2022}} mil de nacidos en España (C2; sin la formación de hogares por envejecimiento): el "
-              "componente demográfico de la demanda de hogares de ese periodo procede de la población nacida fuera.",
+              "fuera (C2; una sola tasa para todas las edades, sin la formación de hogares por envejecimiento). La cifra equivalente de los "
+              "nacidos en España no se destaca hasta recalcularla por edad (ronda 10).",
         signo="La contabilidad de hogares apunta a más demanda; su traslado a precios no está estimado en M1.",
         literatura="Metaanálisis internacional (revista, E1: Larkin y otros 2019): la inmigración eleva los precios, más a escala de provincia que de "
                    "ciudad. España (revista, E2): González y Ortega (2013) atribuyen a la inmigración una parte de la subida de 2000-2010. El "
@@ -107,8 +109,10 @@ PREGUNTAS = [
                "[{{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO:inf}}, {{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO:sup}}]) y en medicamentos "
                "({{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO}}).",
         cotas="Como el intervalo de la razón bruta queda por debajo de 1 en consultas y medicamentos (EESE 2020), la proporción de esas consultas y "
-              "recetas que corresponde a los nacidos fuera es menor que su proporción en la población de 15 y más años. En urgencias, el uso por persona puede ser "
-              "hasta un {{R8_SAN_URG_SUP_PCT:d0}} % mayor (extremo superior del intervalo bruto). Educación: la asociación con la ratio de alumnos por "
+              "recetas que corresponde a los nacidos fuera es menor que su proporción en la población de 15 y más años. En urgencias, el uso por "
+              "persona puede ser "
+              "hasta un {{R8_SAN_URG_SUP_PCT:d0}} % mayor (extremo superior del intervalo bruto). Educación: la asociación con la ratio de "
+              "alumnos por "
               "profesor es {{F5_P3_EDUC_beta}} [{{F5_P3_EDUC_beta:inf}}, {{F5_P3_EDUC_beta:sup}}] (C4).",
         signo="A igual edad y sexo, ningún servicio con intervalo por encima de 1 en las dos encuestas; dos por debajo con la ENSE.",
         literatura="Inglaterra (revista, E2: Giuntella, Nicodemo y Vargas-Silva 2018): la inmigración se asocia a menos espera en consultas externas y a "
@@ -124,15 +128,19 @@ PREGUNTAS = [
         clase="NO ESTIMABLE con un diseño propio", afirmaciones="D-3, D-7",
         hechos="Condenados por 1.000 adultos (2025, por nacionalidad): {{A4_B11_TASA_BRUTA_EXTRANJERA_2025}} extranjeros y "
                "{{A4_B11_TASA_BRUTA_ESPANOLA_2025}} españoles; cociente {{A4_B11_COCIENTE_BRUTO_EXTRANJERA_2025}} en bruto, "
-               "{{A4_B11_COCIENTE_EST_EXTRANJERA_2025}} a igual edad y sexo y {{A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025}} con provincia. Tasa total: "
+               "{{A4_B11_COCIENTE_EST_EXTRANJERA_2025}} a igual edad y sexo y {{A4_B11_COCIENTE_COMPLETO_EXTRANJERA_2025}} con provincia. Tasa "
+               "total: "
                "{{R6_M5_TASA_TOTAL_2013}} en 2013, {{R6_M5_TASA_TOTAL_2019}} en 2019 y {{R6_M5_TASA_TOTAL_2025}} en 2025.",
-        cotas="Con las tasas de cada nacionalidad fijas, el aumento del peso de los extranjeros en la población adulta explica por composición "
-              "{{R8_DEL_COMPOSICION_2013_2025:d2}} de los {{R8_DEL_DTOTAL_2013_2025:d2}} puntos que sube la tasa total entre 2013 y 2025 (un "
-              "{{R8_DEL_COMPOSICION_PCT_2013_2025:d0}} %); el resto es la subida de la tasa de los españoles ({{R8_DEL_TASA_ESP_2013_2025:d2}} puntos, "
-              "con el salto de la reforma penal de 2015). Entre 2019 y 2025 la composición añadiría {{R8_DEL_COMPOSICION_2019_2025:d2}} puntos y, sin "
-              "embargo, la tasa total no varía ({{R8_DEL_DTOTAL_2019_2025:d2}}), porque bajan la de los extranjeros ({{R8_DEL_TASA_EXT_2019_2025:d2}}) y la de "
+        cotas="Con las tasas de cada nacionalidad fijas, el aumento del peso de los extranjeros en la población adulta añade por composición "
+              "{{R10_M5_COMP_2016_2025:d2}} puntos por 1.000 entre 2016 y 2025, la serie homogénea; la bajada de la tasa de los extranjeros resta "
+              "{{R10_M5_EXT_2016_2025:abs}} y la total sube {{R10_M5_DTOTAL_2016_2025:d2}} (corregido, ronda 10: antes comparaba 2013 con 2025, "
+              "a los "
+              "dos lados de una ruptura de serie). Entre 2019 y 2025 la composición añadiría {{R8_DEL_COMPOSICION_2019_2025:d2}} puntos y, sin "
+              "embargo, la tasa total no varía ({{R8_DEL_DTOTAL_2019_2025:d2}}), porque bajan la de los extranjeros "
+              "({{R8_DEL_TASA_EXT_2019_2025:d2}}) y la de "
               "los españoles ({{R8_DEL_TASA_ESP_2019_2025:d2}}) (C2, contabilidad).",
-        signo="El cociente a igual edad y sexo es estable en 2013-2019 y más bajo desde 2020; las cotas de medida lo sitúan entre "
+        signo="El cociente a igual edad y sexo es mayor que 1. Su bajada reciente depende de cómo se mida la población (con dos años de desfase "
+              "desaparece: {{R10_M6_COCIENTE_DESF2_2015_2019:d2}} y {{R10_M6_COCIENTE_DESF2_2023_2025:d2}}); las cotas de medida lo sitúan entre "
               "{{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:inf}} y {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:sup}}.",
         literatura="Síntesis (revista, E1: Ousey y Kubrin 2018): asociación media negativa y muy débil, muy variable por diseño. Reino Unido (E2: Bell, "
                    "Fasani y Machin 2013): aumento modesto de delitos contra la propiedad con la llegada de solicitantes de asilo y efecto pequeño "
@@ -149,8 +157,10 @@ PREGUNTAS = [
         hechos="En 2024 los nacidos fuera aportan el {{F6_TRABAJO_CUOTA_FUERA}} % del IRPF del trabajo y las cotizaciones y son el "
                "{{F6_POB_CUOTA_FUERA_ECV}} % de la población de la ECV; el gasto en pensiones es el {{F4_PEN_GASTO_PIB_2024}} % del PIB.",
         cotas="Regla mecánica sobre EUROPOP2023: sin migración, el gasto de 2050 sería {{F4_PEN_DIF_SIN_MIGRACION_2050}} puntos de PIB mayor que en la "
-              "variante base ({{F4_PEN_DIF_SIN_MIGRACION_KAPPA_2050:inf}} si los nuevos residentes tienen el empleo y el salario relativos observados). "
-              "Ageing Report 2024: {{F4_PEN_AR2024_MAS_MIGRACION_2050}} % del PIB con un tercio más de migración y {{F4_PEN_AR2024_MENOS_MIGRACION_2050}} % "
+              "variante base ({{F4_PEN_DIF_SIN_MIGRACION_KAPPA_2050:inf}} si los nuevos residentes tienen el empleo y el salario relativos "
+              "observados). "
+              "Ageing Report 2024: {{F4_PEN_AR2024_MAS_MIGRACION_2050}} % del PIB con un tercio más de migración y "
+              "{{F4_PEN_AR2024_MENOS_MIGRACION_2050}} % "
               "con un tercio menos.",
         signo="Las {{R8_PEN_COMPARACIONES_N:d0}} comparaciones de escenarios publicadas (regla mecánica y Ageing Report 2024) dan el mismo signo: "
               "más migración, menos gasto en pensiones sobre el PIB en 2050 ({{R8_PEN_COMPARACIONES_MISMO_SIGNO:d0}} de {{R8_PEN_COMPARACIONES_N:d0}}).",
@@ -166,7 +176,9 @@ PREGUNTAS = [
                "{{F4_NETA_PC_RANGO_SUPUESTOS_España_2024:sup}}] €; resto de la UE [{{F4_NETA_PC_RANGO_SUPUESTOS_Resto_UE_2024:inf}}, "
                "{{F4_NETA_PC_RANGO_SUPUESTOS_Resto_UE_2024:sup}}] €; resto del mundo [{{F4_NETA_PC_RANGO_SUPUESTOS_Resto_del_mundo_2024:inf}}, "
                "{{F4_NETA_PC_RANGO_SUPUESTOS_Resto_del_mundo_2024:sup}}] €.",
-        cotas="El conjunto de nacidos fuera tiene saldo positivo en {{F4_NETA_PC_FUERA_POSITIVAS}} de 64 combinaciones (intervalo "
+        cotas="El conjunto de nacidos fuera tiene saldo positivo en {{R10_M2_POS_nacidos_fuera_MARGINAL}} de 32 combinaciones "
+              "a coste marginal cero, en {{R10_M2_POS_nacidos_fuera_MEDIO}} de 32 a coste medio y en {{R10_M2_POS_nacidos_fuera_CONGESTION}} de "
+              "32 con congestión (intervalo de las dos primeras "
               "[{{F4_NETA_PC_FUERA_2024:inf}}, {{F4_NETA_PC_FUERA_2024:sup}}] €); el resto de la UE, por encima de los nativos en las 64 en bruto.",
         signo="Con bienes públicos a coste medio (principal), la diferencia del resto del mundo con los nativos a igual edad y sexo es negativa en "
               "{{R6_M2_MEDIO_DIF_NAT_EST_Resto_del_mundo_IC_NEG}} de 32 combinaciones; con coste marginal cero, positiva en las 32; con congestión, "
@@ -183,7 +195,8 @@ PREGUNTAS = [
         clase="«exagerada» (F6) y «depende de supuestos» (A2-1c) desde la ronda 9; antes «no se puede saber» (preferencias no observadas)", afirmaciones="F6, A2-1c",
         hechos="Ocupados en ocupaciones elementales: {{F3_EMP_OCUP_ELEMENTALES_FUERA_2025}} % de los nacidos fuera y "
                "{{F3_EMP_OCUP_ELEMENTALES_España_2025}} % de los nacidos en España (2025); titulados superiores en puestos que no lo requieren: "
-               "{{F3_EMP_SOBRECUALIFICACION_FUERA_2025}} % y {{F3_EMP_SOBRECUALIFICACION_España_2025}} %. En las cinco ramas con más nacidos fuera, los "
+               "{{F3_EMP_SOBRECUALIFICACION_FUERA_2025}} % y {{F3_EMP_SOBRECUALIFICACION_España_2025}} %. En las cinco ramas con más nacidos "
+               "fuera, los "
                "nacidos en España son mayoría a los salarios actuales (A2-1, «incorrecta»).",
         cotas="La reserva nativa que desea trabajar (parados e inactivos que lo desean) equivale a menos de lo que ocupan los nacidos fuera en esas "
               "ramas (estos son el {{A2_ESC_RATIO_FUERA_RESERVA_ESTRECHA}} % de aquella); la reserva amplia, a más (el {{A2_ESC_RATIO_FUERA_RESERVA_AMPLIA}} %).",
@@ -213,7 +226,8 @@ PREGUNTAS = [
         pregunta="Motivo de la subida del paro registrado de extranjeros desde julio de 2026",
         clase="NO ESTIMABLE (sin contrafactual público)", afirmaciones="—",
         hechos="En noviembre de 2026 el paro registrado de extranjeros aumenta en {{A3_B1_PARO_EXT_VAR_ABS_2026_11}} personas interanuales mientras el de "
-               "españoles baja un {{A3_B1_PARO_ESP_VAR_2026_11:abs}} %; el {{A3_B1_PARO_EXT_SEA_CONTRIB_2026_11}} % del aumento son personas sin empleo anterior, "
+               "españoles baja un {{A3_B1_PARO_ESP_VAR_2026_11:abs}} %; el {{A3_B1_PARO_EXT_SEA_CONTRIB_2026_11}} % del aumento son personas sin "
+               "empleo anterior, "
                "y la afiliación de extranjeros crece un {{A3_B1_AFI_EXT_VAR_ULTIMO}} % (C1).",
         cotas="El patrón (sin empleo anterior, fuera de la UE, en {{A3_B1_PARO_EXT_PROV_SUBEN_2026_11}} de 52 provincias y desde el mes en que se abre "
               "la regularización) es compatible con la inscripción de personas que antes no constaban.",
@@ -240,29 +254,37 @@ PREGUNTAS = [
 # Línea «Lo que se sabe» de cada afirmación con veredicto «no se puede saber» (la clase no cambia; se dice primero lo establecido)
 AFIRMACIONES = {
     "A2": ("empleo", "La ocupación de los nacidos en España también aumentó en 2014-2025 ({{R8_EMP_AUM_NACIDOS_ESPANA_2014_2025}} millones, C1). La "
-           "estimación propia está cerca de cero ({{F5_P1_H1_beta}}) y, donde el conjunto está acotado, entre {{F5_P1_H1_NACIONALIDAD:inf}} y "
-           "{{F5_P1_H1_NACIONALIDAD:sup}} puntos por punto; la literatura española no halla en general efectos negativos significativos. Hay un "
+           "estimación propia es de {{F5_P1_H1_beta}} puntos por punto, sin poder acotarla: las {{R10_M1_H1_N_ACOTADAS:d0}} variantes acotadas "
+           "admiten entre {{R10_M1_H1_ENVOLVENTE:inf}} y {{R10_M1_H1_ENVOLVENTE:sup}}; la literatura española no halla en general efectos "
+           "negativos significativos. Hay un "
            "indicio desfavorable para los nativos con estudios bajos ({{F5_P1_E3a_beta}}), sin superar la corrección por multiplicidad."),
     "A3": ("salarios", "La brecha entre grupos es del {{F3_SAL_BRECHA_completo_2022}} % con el ajuste completo; la estimación por celdas para los "
            "nativos es {{F5_P1_E4_beta}} y no distinguible de cero, y las síntesis internacionales hallan efectos medios pequeños."),
-    "A4": ("sanidad", "A igual edad y sexo, ningún servicio sanitario tiene un uso por persona con intervalo por encima de los nativos, y con la "
-           "ENSE el uso es menor en consultas ({{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO}}) y en medicamentos ({{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO}}). "
+    "A4": ("sanidad", "A igual edad y sexo, el uso de consultas es parecido en conjunto ({{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO}} veces) y "
+    "mayor "
+           "entre los 35 y los 54 años ({{A3_B6_EESE_RAZON_CONSULTAS_35_54_EDADSEXO}}), igual que en urgencias; con la ENSE 2017 el uso es menor "
+           "en consultas ({{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO}}) y en medicamentos ({{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO}}). "
            "En bruto, la proporción de consultas y recetas de los nacidos fuera es menor que su peso en la población; en urgencias, el uso por "
            "persona puede ser hasta un {{R8_SAN_URG_SUP_PCT:d0}} % mayor."),
     "A5": ("fiscal", "Para el resto de la UE el saldo supera al de los nativos en las 64 combinaciones en bruto; el conjunto de nacidos fuera es "
-           "positivo en {{F4_NETA_PC_FUERA_POSITIVAS}} de 64. El signo del resto del mundo a igual edad y sexo lo fija la convención de bienes "
+           "positivo en {{R10_M2_POS_nacidos_fuera_MARGINAL}} de 32 combinaciones a coste marginal cero, en {{R10_M2_POS_nacidos_fuera_MEDIO}} "
+           "de 32 a coste medio y en {{R10_M2_POS_nacidos_fuera_CONGESTION}} de 32 con congestión. El signo del resto del mundo a igual edad y "
+           "sexo lo fija la convención de bienes "
            "públicos: negativo con coste medio, positivo con coste marginal cero."),
-    "A6": ("vivienda", "El componente demográfico de la demanda de hogares de 2015-2022 procede de la población nacida fuera "
-           "({{F3_VIV_DEMANDA_FUERA_2015_2022}} mil hogares frente a {{F3_VIV_DEMANDA_ESPANA_2015_2022}} mil de los nacidos en España, C2), y la "
+    "A6": ("vivienda", "El componente demográfico de la demanda de hogares de 2015-2022 procede sobre todo de la población nacida fuera "
+           "({{F3_VIV_DEMANDA_FUERA_2015_2022}} mil hogares, a tasa de jefatura constante, C2), y la "
            "literatura internacional halla que la inmigración eleva los precios; su peso en la subida reciente en España no está estimado."),
     "F1": ("pensiones", "Los nacidos fuera aportan el {{F6_TRABAJO_CUOTA_FUERA}} % de los impuestos sobre el trabajo y las cotizaciones, y en las "
            "{{R8_PEN_COMPARACIONES_N:d0}} comparaciones de escenarios publicadas más migración va con menos gasto en pensiones sobre el PIB en 2050 "
            "(entre {{F4_PEN_AR2024_DIF_MIGRACION_2050}} y {{F4_PEN_MEC_DIF_LMIGR_HMIGR_2050}} puntos entre menos y más migración)."),
-    "F2": ("empleo", "El {{F3_EMP_CONTRIB_FUERA_2014_2025}} % del aumento de la ocupación de 2014-2025 y el {{F3_EMP_CONTRIB_HORAS_FUERA_2014_2025}} % "
+    "F2": ("empleo", "El {{F3_EMP_CONTRIB_FUERA_2014_2025}} % del aumento de la ocupación de 2014-2025 y el "
+    "{{F3_EMP_CONTRIB_HORAS_FUERA_2014_2025}} % "
            "del de las horas corresponden a nacidos fuera (C1); la ocupación de los nacidos en España también creció "
            "({{R8_EMP_AUM_NACIDOS_ESPANA_2014_2025}} millones)."),
     "F3": ("fiscal", "En bruto, el saldo por persona de los nacidos en el resto de la UE supera al de los nativos en las 64 combinaciones; el del "
-           "conjunto de nacidos fuera es positivo en {{F4_NETA_PC_FUERA_POSITIVAS}} de 64 y su intervalo de supuestos va de "
+           "conjunto de nacidos fuera es positivo en {{R10_M2_POS_nacidos_fuera_MARGINAL}} de 32 combinaciones "
+           "a coste marginal cero, en {{R10_M2_POS_nacidos_fuera_MEDIO}} de 32 a coste medio y en {{R10_M2_POS_nacidos_fuera_CONGESTION}} de 32 "
+           "con congestión; su intervalo en las dos primeras va de "
            "{{F4_NETA_PC_FUERA_2024:inf}} a {{F4_NETA_PC_FUERA_2024:sup}} € por persona y año."),
     "F6": ("ocupaciones", "Los nacidos fuera se concentran en ocupaciones elementales ({{F3_EMP_OCUP_ELEMENTALES_FUERA_2025}} % frente a "
            "{{F3_EMP_OCUP_ELEMENTALES_España_2025}} %), pero en esas ramas los nacidos en España son mayoría a los salarios actuales (A2-1)."),
@@ -281,9 +303,9 @@ AFIRMACIONES = {
               "sobre todo por personas con estudios bajos dedicadas a las labores del hogar."),
     "A2-5": ("productividad", "La especialización por tareas documentada en España y en otros países llevó a los nativos hacia tareas menos "
              "manuales y mejor pagadas."),
-    "D-3": ("delincuencia", "La tasa total de condenados sube de {{R6_M5_TASA_TOTAL_2013}} a {{R6_M5_TASA_TOTAL_2025}} por 1.000 adultos entre "
-            "2013 y 2025, y {{R8_DEL_COMPOSICION_2013_2025:d2}} puntos de esa subida (el {{R8_DEL_COMPOSICION_PCT_2013_2025:d0}} %) corresponden por "
-            "composición al mayor peso de los extranjeros en la población adulta; entre 2019 y 2025 la tasa total no sube y la de los extranjeros baja."),
+    "D-3": ("delincuencia", "En la serie homogénea, 2016-2025, la tasa total de condenados sube {{R10_M5_DTOTAL_2016_2025:d2}} puntos por 1.000 "
+            "adultos: el mayor peso de los extranjeros en la población adulta añade {{R10_M5_COMP_2016_2025:d2}} y la bajada de su tasa resta "
+            "{{R10_M5_EXT_2016_2025:abs}}; entre 2019 y 2025 la tasa total no sube y la de los extranjeros baja."),
     "D-7": ("delincuencia", "La evidencia con diseño (Italia, revista, E2) halla que la legalización reduce los delitos de los afectados; en España "
             "no hay datos públicos por situación administrativa."),
 }

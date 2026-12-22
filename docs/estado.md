@@ -306,6 +306,7 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 ## Ronda 10 · revisión completa (22-12-2026)
 - **Encargo de Borja:** revisar todo y llevarlo al máximo con Opus 5.6 y Sonnet 5.6. Cinco revisiones de solo lectura en /mnt/project-files/contribucion/ronda_10/ (F fiscal, C causal, L lógica, T trazabilidad, W web).
 - **Hecho (rama local claude/m1-ronda-10, sin subir).** Forma y errores que no cambian el mensaje: docs/rondas/ronda_10_correcciones.md. Ruptura de 2016 en condenados confirmada con el INE. Desviaciones 28 y 29. tests/test_r10.py.
-- **Pendiente del autor.** Los cambios de mensaje (portada de empleo, cuentas públicas, sanidad y seguridad, tres veredictos, resumen de una página, umbrales de signo).
-- **Pendiente de crudos.** `make check`, `make publicacion` y `make web`: publicacion/ no se ha tocado.
+- **Mensaje (D28, aprobado por el autor el 22-12-2026).** Los 14 cambios y los tres veredictos, aplicados: docs/rondas/ronda_10_mensajes.md. Fase r10 (`make m1_r10`), cifras R10_*. El resumen ejecutivo cabe en una página; el anterior está en el bloque 11.
+- **Nube.** Con la red abierta a ine.es y ec.europa.eu, los crudos se descargan y las 12 comprobaciones pasan en la nube, sin el ordenador del autor. docs/crudos_descargables.csv tenía 12 checksums anteriores a D16; corregidos. Siete tablas de Eurostat tienen una edición posterior a la versionada; no se han adoptado.
+- **Pendiente del autor.** Publicar (push a la rama por defecto) tras la vista previa. Extensiones: hogares por edad, solo la educación de los hijos, periodos A y C por separado, tercer nivel fiscal, renta por persona.
 - **Tokens de subagentes:** 1,59 millones (5 subagentes).
