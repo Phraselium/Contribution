@@ -317,4 +317,4 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 - **Hecho (D30, PR 2).** README como portada, LICENSE.md (CC BY 4.0 para textos y tablas), CITATION.cff y .github/workflows/comprobaciones.yml, que pasa las puertas en cada pull request y en cada subida.
 
 ## Ronda 12 · nivel completo de las cuentas públicas (22-12-2026)
-- **Hecho (D31), sin publicar.** Contribución neta a igual edad, sexo, educación y región: docs/rondas/ronda_12_especificacion.md (antes de estimar) y ronda_12_nivel_completo.md; fase `make m1_r12`, cifras R12_*. Falta el visto bueno del autor.
+- **Hecho (D31), aprobada y publicada el 22-12-2026.** Contribución neta a igual edad, sexo, educación y región: docs/rondas/ronda_12_especificacion.md (antes de estimar) y ronda_12_nivel_completo.md; fase `make m1_r12`, cifras R12_*.
