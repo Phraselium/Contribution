@@ -1,6 +1,6 @@
 # Ronda 11 · Hogares por edad y educación de los hijos (a posteriori, 22-12-2026; D29)
 
-Encargo del autor (22-12-2026, tarjeta «¿Publico esta versión…?» → «Publicar y preparar los 2 añadidos»). Preparado en rama aparte, con vista previa. **Pendiente de su visto bueno para publicar.** Ninguna cifra publicada cambia de valor; las nuevas llevan ids R11_*. Ningún veredicto cambia.
+Encargo del autor (22-12-2026, tarjeta «¿Publico esta versión…?» → «Publicar y preparar los 2 añadidos»). Preparado en rama aparte, con vista previa. Publicación aprobada por el autor el 22-12-2026 (tarjeta: «Publicar los dos añadidos»). Ninguna cifra publicada cambia de valor; las nuevas llevan ids R11_*. Ningún veredicto cambia.
 
 ## Qué cambia
 
