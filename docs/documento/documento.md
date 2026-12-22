@@ -22,9 +22,9 @@ Documento de trabajo M1 · octubre de 2026; ampliado y revisado a posteriori has
 
 - **Población.** El {{F3_POB_FUERA_ECP_2026}} % de los residentes nació fuera (1 de enero de 2026), frente al {{F3_POB_FUERA_PADRON_1998}} % en 1998.
 - **Empleo.** A igual edad, la brecha es de {{A3_B2_EMP_BRECHA_FUERA_M_edad_y_sexo_2025}} pp en las mujeres; en los hombres no se distingue de cero. Suman el {{F3_EMP_CONTRIB_FUERA_2014_2025}} % del aumento de la ocupación de 2014-2025.
-- **Salarios.** Los extranjeros cobran por hora un {{F3_SAL_BRECHA_bruto_2022:abs}} % menos; a igual edad, sexo, estudios y región, un {{F3_SAL_BRECHA_completo_2022:abs}} %.
+- **Salarios.** Los extranjeros cobran por hora un {{F3_SAL_BRECHA_bruto_2022:abs}} % menos; a igual edad, sexo, estudios y región, un {{F3_SAL_BRECHA_completo_2022:abs}} % (2022, última encuesta con ese detalle).
 - **Vivienda.** Es propietario el {{F3_VIV_propietario_Resto_del_mundo_2021_2025}} % de los nacidos fuera de la UE y el {{F3_VIV_propietario_España_2021_2025}} % de los nacidos en España.
-- **Sanidad.** A igual edad y sexo, {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO}} veces las consultas de un nativo; {{A3_B6_EESE_RAZON_CONSULTAS_35_54_EDADSEXO}} entre los 35 y los 54 años.
+- **Sanidad.** A igual edad y sexo, {{R14_ESDE2025_RAZON_CONSULTAS_15MAS_EDADSEXO}} veces las consultas de un nativo y {{R14_ESDE2025_RAZON_URG_15MAS_EDADSEXO}} veces las visitas a urgencias (2025-2026).
 - **Seguridad.** A igual edad y sexo, {{A4_B11_COCIENTE_EST_EXTRANJERA_2025:d2}} veces la tasa de condenados de los españoles, entre {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:inf}} y {{R6_M5_COCIENTE_COTAS_DOS_DIRECCIONES:sup}} según la medida. Son condenas, no delitos, ni un efecto de la inmigración.
 
 **Cuentas públicas: el mismo grupo suma o resta según el reparto**
@@ -222,7 +222,7 @@ Qué cambia: las cifras de población de la ECP pasan al 1-1-2026 (nacidos fuera
 
 La población nacida fuera pasó del {{F3_POB_FUERA_PADRON_1998}} % en 1998 al {{F3_POB_FUERA_PADRON_2022}} % en 2022. Por grupos, en 2022: América Latina {{F3_POB_CUOTA_América Latina_2022}} %, UE-13 y otros de Europa {{F3_POB_CUOTA_UE-13 y otros de Europa_2022}} %, UE-14 {{F3_POB_CUOTA_UE-14_2022}} %, Magreb {{F3_POB_CUOTA_Magreb_2022}} %, Asia {{F3_POB_CUOTA_Asia_2022}} % y resto de África {{F3_POB_CUOTA_Resto de África_2022}} %.
 
-Por provincias va del {{F3_POB_FUERA_PROV_MIN_2022}} % al {{F3_POB_FUERA_PROV_MAX_2022}} % (mapa 1).
+Por provincias va del {{R14_POB_FUERA_PROV_MIN_2026}} % al {{R14_POB_FUERA_PROV_MAX_2026}} % a 1 de enero de 2026 (ECP, mapa 1); con el padrón de 2022 iba del {{F3_POB_FUERA_PROV_MIN_2022}} % al {{F3_POB_FUERA_PROV_MAX_2022}} %. En 2022 las dos fuentes difieren como mucho en {{R14_POB_PROV_DIF_FUENTE_2022}} pp. El dato nacional más reciente, provisional, es del {{R14_POB_FUERA_ECP_OCT2026}} % a 1 de octubre de 2026.
 
 Entre 2021 y 2024 el saldo migratorio exterior de los nacidos fuera fue de {{F3_POB_SALDO_EXTERIOR_FUERA_2021_2024}} millones, y el de los nacidos en España de {{F3_POB_SALDO_EXTERIOR_ESPANA_2021_2024}} millones.
 
@@ -334,6 +334,8 @@ Tasas de empleo de 16 a 64 años en 2025 (gráfico 1):
 **Por percentiles**, la brecha es de {{F3_SAL_BRECHA_P10_2022}} % en el 10, {{F3_SAL_BRECHA_P50_2022}} % en la mediana y {{F3_SAL_BRECHA_P90_2022}} % en el 90. La reponderación DFL atribuye a la composición el {{F3_SAL_COMPOSICION_P10_2022}} %, el {{F3_SAL_COMPOSICION_P50_2022}} % y el {{F3_SAL_COMPOSICION_P90_2022}} % de la brecha en esos percentiles (gráfico 2; C4). Las cuotas de composición no llevan intervalo de confianza, y la de Oaxaca-Blinder usa como referencia la regresión agrupada; con otra referencia cambian.
 
 **Segunda fuente.** Con la ECV, la mediana de los rendimientos del trabajo de los asalariados a jornada completa es un {{F3_SAL_ECV_BRECHA_Resto_del_mundo_2024:abs}} % menor para los nacidos fuera de la UE.
+
+*A posteriori (ronda 14, 22-12-2026; D33).* **Dato más reciente, sin ajustar.** La Encuesta Anual de Estructura Salarial da en 2024 una ganancia media de {{R14_SAL_ANUAL_EXTRANJERA_2024}} € al año para los extranjeros y de {{R14_SAL_ANUAL_ESPANOLA_2024}} € para los españoles (C1): un {{R14_SAL_ANUAL_BRECHA_2024:abs}} % menos, frente al {{R14_SAL_ANUAL_BRECHA_2022:abs}} % de 2022 ({{R14_SAL_ANUAL_BRECHA_MUJERES_2024:abs}} % entre las mujeres y {{R14_SAL_ANUAL_BRECHA_HOMBRES_2024:abs}} % entre los hombres en 2024). Es ganancia al año y no por hora, así que incluye la diferencia de jornada y de meses trabajados. La brecha por hora con ajuste sigue siendo la de 2022: la encuesta que la permite es cuatrienal y la siguiente se refiere a 2026.
 
 **Convergencia salarial con los años de residencia: NO ESTIMABLE con datos públicos, con dos referencias.** La EPA sí permite comparar a los nacidos fuera con 10 a 19 años de residencia: su brecha de empleo con el ajuste completo es de {{F3_EMP_BRECHA_FUERA_completo_2025}} pp, frente a {{F3_EMP_BRECHA_FUERA_edad_y_sexo_2025}} pp a igual edad y sexo; y la literatura española (Izquierdo, Lacuesta y Vegas, 2009, revista) documenta un cierre parcial de la brecha salarial en los primeros años tras la llegada. Por eso el ciclo vital se publica con convergencia nula, parcial y una prueba de estrés con divergencia. La senda salarial individual no se observa: ni la EES ni la ECV tienen años de residencia; haría falta la MCVL (acceso restringido).
 
@@ -1268,6 +1270,19 @@ Uso relativo de los nacidos fuera, 15 años y más (nacidos en España = 1):
 - **Segunda generación.** Son los nacidos en España con al menos un progenitor nacido fuera; hay {{A3_B6_EESE_SEGGEN_N}} en la muestra, que incluye a hijos de emigrantes españoles. A igual edad y sexo, sus intervalos contienen el 1 en los cuatro servicios.
 - **Lectura.** A igual edad y sexo, ni la EESE ni la ENSE muestran un uso por persona claramente mayor. La EESE da razones algo más altas que la ENSE, dentro de intervalos que se solapan. La variante «observado» de la Parte I usa la ENSE 2017 y no se ha recalculado.
 
+*A posteriori (ronda 14, 22-12-2026; D33): Encuesta de Salud de España 2025.* Recogida de abril de 2025 a marzo de 2026; {{R14_ESDE2025_N_NACIDOS_FUERA}} nacidos fuera en la muestra. Las preguntas y el cálculo son los mismos. Cambia el modo de recogida: primero por internet y después en persona.
+
+| Servicio, 15 años y más (nacidos en España = 1) | ESdE 2025 bruto | ESdE 2025 igual edad y sexo | ESdE 2025 completo | ESdE 2023 igual edad y sexo |
+|---|---|---|---|---|
+| Consultas | {{R14_ESDE2025_RAZON_CONSULTAS_15MAS_BRUTO}} | {{R14_ESDE2025_RAZON_CONSULTAS_15MAS_EDADSEXO}} [{{R14_ESDE2025_RAZON_CONSULTAS_15MAS_EDADSEXO:inf}}, {{R14_ESDE2025_RAZON_CONSULTAS_15MAS_EDADSEXO:sup}}] | {{R14_ESDE2025_RAZON_CONSULTAS_15MAS_COMPLETO}} | {{R14_ESDE2023_RAZON_CONSULTAS_15MAS_EDADSEXO}} [{{R14_ESDE2023_RAZON_CONSULTAS_15MAS_EDADSEXO:inf}}, {{R14_ESDE2023_RAZON_CONSULTAS_15MAS_EDADSEXO:sup}}] |
+| Días de hospital | {{R14_ESDE2025_RAZON_HOSP_15MAS_BRUTO}} | {{R14_ESDE2025_RAZON_HOSP_15MAS_EDADSEXO}} [{{R14_ESDE2025_RAZON_HOSP_15MAS_EDADSEXO:inf}}, {{R14_ESDE2025_RAZON_HOSP_15MAS_EDADSEXO:sup}}] | {{R14_ESDE2025_RAZON_HOSP_15MAS_COMPLETO}} | {{R14_ESDE2023_RAZON_HOSP_15MAS_EDADSEXO}} [{{R14_ESDE2023_RAZON_HOSP_15MAS_EDADSEXO:inf}}, {{R14_ESDE2023_RAZON_HOSP_15MAS_EDADSEXO:sup}}] |
+| Urgencias | {{R14_ESDE2025_RAZON_URG_15MAS_BRUTO}} | {{R14_ESDE2025_RAZON_URG_15MAS_EDADSEXO}} [{{R14_ESDE2025_RAZON_URG_15MAS_EDADSEXO:inf}}, {{R14_ESDE2025_RAZON_URG_15MAS_EDADSEXO:sup}}] | {{R14_ESDE2025_RAZON_URG_15MAS_COMPLETO}} | {{R14_ESDE2023_RAZON_URG_15MAS_EDADSEXO}} [{{R14_ESDE2023_RAZON_URG_15MAS_EDADSEXO:inf}}, {{R14_ESDE2023_RAZON_URG_15MAS_EDADSEXO:sup}}] |
+| Fármacos recetados | {{R14_ESDE2025_RAZON_FAR_15MAS_BRUTO}} | {{R14_ESDE2025_RAZON_FAR_15MAS_EDADSEXO}} [{{R14_ESDE2025_RAZON_FAR_15MAS_EDADSEXO:inf}}, {{R14_ESDE2025_RAZON_FAR_15MAS_EDADSEXO:sup}}] | {{R14_ESDE2025_RAZON_FAR_15MAS_COMPLETO}} | {{R14_ESDE2023_RAZON_FAR_15MAS_EDADSEXO}} [{{R14_ESDE2023_RAZON_FAR_15MAS_EDADSEXO:inf}}, {{R14_ESDE2023_RAZON_FAR_15MAS_EDADSEXO:sup}}] |
+
+- **Lo que cambia.** El mayor uso entre los 35 y los 54 años que daba la EESE 2020 no aparece: consultas {{R14_ESDE2025_RAZON_CONSULTAS_35_54_EDADSEXO}} [{{R14_ESDE2025_RAZON_CONSULTAS_35_54_EDADSEXO:inf}}, {{R14_ESDE2025_RAZON_CONSULTAS_35_54_EDADSEXO:sup}}] y urgencias {{R14_ESDE2025_RAZON_URG_35_54_EDADSEXO}} [{{R14_ESDE2025_RAZON_URG_35_54_EDADSEXO:inf}}, {{R14_ESDE2025_RAZON_URG_35_54_EDADSEXO:sup}}]. En el conjunto, las consultas quedan por debajo de las de los nativos.
+- **Lo que no se puede decir.** Que el uso haya bajado desde 2020: aquella edición coincidió con la pandemia y no tenía cuestionario por internet. En 2023 la razón de consultas no se distinguía de 1.
+- **Consecuencia para las cuentas públicas.** El escenario principal supone el mismo uso sanitario a igual edad y sexo. Con la ESdE 2025 ese supuesto, si acaso, carga de más a los nacidos fuera. No se ha recalculado.
+
 ### A4.6 Servicios públicos: consumo y aporte (C2 y C4)
 
 **Consumo.** Gasto público recibido por persona, diferencia con los nacidos en España (euros, 2024):
@@ -1314,6 +1329,17 @@ Eurostat, como segunda fuente, da {{F3_VIV_EU_ilc_lvps16_NAT_ES_2025}} % para lo
 | Extremos al cambiar la edad adulta (16, 18 o 25 años) o la edición de la ECV | {{R11_HOG_EDAD_FUERA_RANGO:inf}} a {{R11_HOG_EDAD_FUERA_RANGO:sup}} | {{R11_HOG_EDAD_ESPANA_RANGO:inf}} a {{R11_HOG_EDAD_ESPANA_RANGO:sup}} |
 
 La tasa es la de 2021-2025 en los dos años: la cuenta no mide si ha cambiado la propensión a formar un hogar. *Corregido: la nota de la ronda 10 decía que la bajada de los nacidos en España era «sobre todo de menores de 30 años». La mayor bajada es la de 30 a 44 años (output/r11/hogares_por_edad.csv).*
+
+*A posteriori (ronda 14, 22-12-2026; D33).* La misma cuenta, con la misma tabla y la misma tasa, hasta el 1 de enero de 2026:
+
+| Hogares implicados con tasa por edad, ECP (miles) | Nacidos fuera | Nacidos en España |
+|---|---|---|
+| 2015-2022 (ronda 11) | {{R11_HOG_EDAD_FUERA}} | {{R11_HOG_EDAD_ESPANA}} |
+| 2022-2026 | {{R14_HOG_EDAD_FUERA_2022_2026}} | {{R14_HOG_EDAD_ESPANA_2022_2026}} |
+| **2015-2026** | **{{R14_HOG_EDAD_FUERA_2015_2026}}** [{{R14_HOG_EDAD_FUERA_2015_2026:inf}}, {{R14_HOG_EDAD_FUERA_2015_2026:sup}}] | **{{R14_HOG_EDAD_ESPANA_2015_2026}}** [{{R14_HOG_EDAD_ESPANA_2015_2026:inf}}, {{R14_HOG_EDAD_ESPANA_2015_2026:sup}}] |
+| Extremos al cambiar la edad adulta o la edición de la ECV, 2015-2026 | {{R14_HOG_EDAD_FUERA_2015_2026_RANGO:inf}} a {{R14_HOG_EDAD_FUERA_2015_2026_RANGO:sup}} | {{R14_HOG_EDAD_ESPANA_2015_2026_RANGO:inf}} a {{R14_HOG_EDAD_ESPANA_2015_2026_RANGO:sup}} |
+
+Entre los nacidos en España, la población de 25 a 44 años resta {{R14_HOG_EDAD_ESPANA_25_44_2015_2026:abs}} mil hogares y la de 45 y más suma {{R14_HOG_EDAD_ESPANA_45MAS_2015_2026}} mil. De 2022 a 2026 la suma de los dos efectos es pequeña y su signo cambia con la edad a la que se considera adulta a una persona (output/r14/hogares_sensibilidad.csv).
 
 ## Bloque 7. Convivencia y seguridad
 

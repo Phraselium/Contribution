@@ -1,0 +1,511 @@
+Nacionalidad,sexo,anio,ganancia,marca,brecha
+De Africa,hombres,2008,15635.32,,-37.32
+De Africa,hombres,2009,16333.93,,-36.37
+De Africa,hombres,2010,16019.59,,-38.85
+De Africa,hombres,2011,17070.84,,-35.24
+De Africa,hombres,2012,16182.09,,-38.47
+De Africa,hombres,2013,15632.20,,-40.56
+De Africa,hombres,2014,15680.46,,-40.23
+De Africa,hombres,2015,15689.62,,-40.92
+De Africa,hombres,2016,14961.12,,-43.64
+De Africa,hombres,2017,15694.59,,-42.00
+De Africa,hombres,2018,17435.89,,-36.14
+De Africa,hombres,2019,17580.74,,-36.29
+De Africa,hombres,2020,17566.16,,-37.96
+De Africa,hombres,2021,18250.74,,-37.16
+De Africa,hombres,2022,20060.24,,-33.26
+De Africa,hombres,2023,20097.04,,-35.50
+De Africa,hombres,2024,21158.08,,-35.62
+De Africa,mujeres,2008,,"-10.802,75",
+De Africa,mujeres,2009,,"-11.980,15",
+De Africa,mujeres,2010,,"-12.728,61",
+De Africa,mujeres,2011,,"-11.840,96",
+De Africa,mujeres,2012,,"-11.931,73",
+De Africa,mujeres,2013,,"-11.165,98",
+De Africa,mujeres,2014,,"-11.991,31",
+De Africa,mujeres,2015,,"-12.192,88",
+De Africa,mujeres,2016,,"-11.232,7",
+De Africa,mujeres,2017,,"-11.422,91",
+De Africa,mujeres,2018,,"-13.058,63",
+De Africa,mujeres,2019,13162.24,,-40.55
+De Africa,mujeres,2020,,"-13.840,89",
+De Africa,mujeres,2021,13519.70,,-42.77
+De Africa,mujeres,2022,14258.78,,-42.58
+De Africa,mujeres,2023,15025.37,,-42.39
+De Africa,mujeres,2024,16382.06,,-40.29
+De Africa,total,2008,14744.91,,-34.43
+De Africa,total,2009,15564.90,,-32.38
+De Africa,total,2010,15387.37,,-34.06
+De Africa,total,2011,15721.63,,-32.90
+De Africa,total,2012,14938.38,,-35.70
+De Africa,total,2013,14463.26,,-37.61
+De Africa,total,2014,14870.39,,-36.01
+De Africa,total,2015,14756.32,,-37.32
+De Africa,total,2016,14083.08,,-40.34
+De Africa,total,2017,14637.18,,-39.31
+De Africa,total,2018,16315.07,,-33.24
+De Africa,total,2019,16423.35,,-34.14
+De Africa,total,2020,16784.02,,-34.67
+De Africa,total,2021,17099.55,,-35.30
+De Africa,total,2022,18582.54,,-32.43
+De Africa,total,2023,18951.06,,-33.88
+De Africa,total,2024,20032.12,,-33.63
+De América,hombres,2008,15676.60,,-37.15
+De América,hombres,2009,15674.87,,-38.94
+De América,hombres,2010,16460.58,,-37.16
+De América,hombres,2011,16376.81,,-37.88
+De América,hombres,2012,16477.28,,-37.34
+De América,hombres,2013,15895.11,,-39.56
+De América,hombres,2014,16511.96,,-37.06
+De América,hombres,2015,16166.48,,-39.12
+De América,hombres,2016,16371.48,,-38.33
+De América,hombres,2017,16373.01,,-39.49
+De América,hombres,2018,18725.15,,-31.42
+De América,hombres,2019,,17.471,
+De América,hombres,2020,17929.05,,-36.67
+De América,hombres,2021,18770.85,,-35.36
+De América,hombres,2022,19842.20,,-33.99
+De América,hombres,2023,20529.03,,-34.11
+De América,hombres,2024,21878.14,,-33.43
+De América,mujeres,2008,11980.03,,-38.20
+De América,mujeres,2009,12468.24,,-37.26
+De América,mujeres,2010,13173.36,,-34.59
+De América,mujeres,2011,13139.78,,-34.84
+De América,mujeres,2012,12795.24,,-35.86
+De América,mujeres,2013,12473.03,,-37.28
+De América,mujeres,2014,13108.19,,-34.59
+De América,mujeres,2015,12872.62,,-36.89
+De América,mujeres,2016,12425.98,,-39.28
+De América,mujeres,2017,13922.24,,-33.48
+De América,mujeres,2018,13659.96,,-36.06
+De América,mujeres,2019,13934.03,,-37.06
+De América,mujeres,2020,14076.89,,-38.51
+De América,mujeres,2021,14536.49,,-38.46
+De América,mujeres,2022,16462.37,,-33.71
+De América,mujeres,2023,16887.68,,-35.24
+De América,mujeres,2024,17723.52,,-35.40
+De América,total,2008,13962.05,,-37.91
+De América,total,2009,14157.81,,-38.49
+De América,total,2010,14884.49,,-36.21
+De América,total,2011,14894.07,,-36.43
+De América,total,2012,14605.57,,-37.13
+De América,total,2013,14234.62,,-38.59
+De América,total,2014,15033.24,,-35.31
+De América,total,2015,14649.90,,-37.78
+De América,total,2016,14796.17,,-37.32
+De América,total,2017,15283.56,,-36.63
+De América,total,2018,16573.81,,-32.19
+De América,total,2019,15794.10,,-36.66
+De América,total,2020,16100.85,,-37.33
+De América,total,2021,16747.04,,-36.63
+De América,total,2022,18214.62,,-33.77
+De América,total,2023,18725.59,,-34.67
+De América,total,2024,19905.72,,-34.05
+Española,hombres,2008,24943.85,,0.00
+Española,hombres,2009,25670.73,,0.00
+Española,hombres,2010,26196.46,,0.00
+Española,hombres,2011,26361.30,,0.00
+Española,hombres,2012,26298.33,,0.00
+Española,hombres,2013,26299.66,,0.00
+Española,hombres,2014,26234.90,,0.00
+Española,hombres,2015,26555.82,,0.00
+Española,hombres,2016,26545.04,,0.00
+Española,hombres,2017,27059.95,,0.00
+Española,hombres,2018,27303.22,,0.00
+Española,hombres,2019,27594.47,,0.00
+Española,hombres,2020,28312.74,,0.00
+Española,hombres,2021,29041.13,,0.00
+Española,hombres,2022,30058.61,,0.00
+Española,hombres,2023,31157.39,,0.00
+Española,hombres,2024,32865.05,,0.00
+Española,mujeres,2008,19383.63,,0.00
+Española,mujeres,2009,19871.83,,0.00
+Española,mujeres,2010,20141.15,,0.00
+Española,mujeres,2011,20166.43,,0.00
+Española,mujeres,2012,19948.76,,0.00
+Española,mujeres,2013,19886.49,,0.00
+Española,mujeres,2014,20038.72,,0.00
+Española,mujeres,2015,20397.98,,0.00
+Española,mujeres,2016,20463.42,,0.00
+Española,mujeres,2017,20929.88,,0.00
+Española,mujeres,2018,21365.10,,0.00
+Española,mujeres,2019,22139.13,,0.00
+Española,mujeres,2020,22894.30,,0.00
+Española,mujeres,2021,23623.07,,0.00
+Española,mujeres,2022,24833.27,,0.00
+Española,mujeres,2023,26079.31,,0.00
+Española,mujeres,2024,27436.45,,0.00
+Española,total,2008,22485.64,,0.00
+Española,total,2009,23018.58,,0.00
+Española,total,2010,23335.39,,0.00
+Española,total,2011,23429.41,,0.00
+Española,total,2012,23232.42,,0.00
+Española,total,2013,23181.18,,0.00
+Española,total,2014,23237.94,,0.00
+Española,total,2015,23543.48,,0.00
+Española,total,2016,23605.82,,0.00
+Española,total,2017,24116.92,,0.00
+Española,total,2018,24440.21,,0.00
+Española,total,2019,24936.03,,0.00
+Española,total,2020,25690.74,,0.00
+Española,total,2021,26427.59,,0.00
+Española,total,2022,27500.25,,0.00
+Española,total,2023,28662.47,,0.00
+Española,total,2024,30181.14,,0.00
+Extranjera,hombres,2008,16382.59,,-34.32
+Extranjera,hombres,2009,16682.01,,-35.02
+Extranjera,hombres,2010,17878.29,,-31.75
+Extranjera,hombres,2011,17598.10,,-33.24
+Extranjera,hombres,2012,,17.489,
+Extranjera,hombres,2013,17325.48,,-34.12
+Extranjera,hombres,2014,19196.73,,-26.83
+Extranjera,hombres,2015,18274.16,,-31.19
+Extranjera,hombres,2016,18116.52,,-31.75
+Extranjera,hombres,2017,18561.32,,-31.41
+Extranjera,hombres,2018,20526.67,,-24.82
+Extranjera,hombres,2019,20091.50,,-27.19
+Extranjera,hombres,2020,20635.40,,-27.12
+Extranjera,hombres,2021,21473.21,,-26.06
+Extranjera,hombres,2022,23293.49,,-22.51
+Extranjera,hombres,2023,23506.81,,-24.55
+Extranjera,hombres,2024,25217.54,,-23.27
+Extranjera,mujeres,2008,12846.81,,-33.72
+Extranjera,mujeres,2009,13393.57,,-32.60
+Extranjera,mujeres,2010,14363.75,,-28.68
+Extranjera,mujeres,2011,13935.95,,-30.90
+Extranjera,mujeres,2012,13420.60,,-32.72
+Extranjera,mujeres,2013,13520.65,,-32.01
+Extranjera,mujeres,2014,14862.86,,-25.83
+Extranjera,mujeres,2015,14146.59,,-30.65
+Extranjera,mujeres,2016,14214.68,,-30.54
+Extranjera,mujeres,2017,15402.27,,-26.41
+Extranjera,mujeres,2018,15735.92,,-26.35
+Extranjera,mujeres,2019,15891.96,,-28.22
+Extranjera,mujeres,2020,16606.04,,-27.47
+Extranjera,mujeres,2021,17251.80,,-26.97
+Extranjera,mujeres,2022,19010.31,,-23.45
+Extranjera,mujeres,2023,20161.87,,-22.69
+Extranjera,mujeres,2024,21136.28,,-22.96
+Extranjera,total,2008,14986.01,,-33.35
+Extranjera,total,2009,15406.23,,-33.07
+Extranjera,total,2010,16409.57,,-29.68
+Extranjera,total,2011,16071.11,,-31.41
+Extranjera,total,2012,15637.80,,-32.69
+Extranjera,total,2013,15651.94,,-32.48
+Extranjera,total,2014,17374.57,,-25.23
+Extranjera,total,2015,16478.40,,-30.01
+Extranjera,total,2016,16564.71,,-29.83
+Extranjera,total,2017,17294.44,,-28.29
+Extranjera,total,2018,18578.75,,-23.98
+Extranjera,total,2019,18254.02,,-26.80
+Extranjera,total,2020,18957.17,,-26.21
+Extranjera,total,2021,19670.24,,-25.57
+Extranjera,total,2022,21438.73,,-22.04
+Extranjera,total,2023,22063.12,,-23.02
+Extranjera,total,2024,23450.90,,-22.30
+Otros países,hombres,2008,,"-12.774,99",
+Otros países,hombres,2009,,"-12.174,59",
+Otros países,hombres,2010,,"-14.229,75",
+Otros países,hombres,2011,,"-12.526,02",
+Otros países,hombres,2012,,"-12.887,57",
+Otros países,hombres,2013,,"-12.852,85",
+Otros países,hombres,2014,,"-14.562,14",
+Otros países,hombres,2015,,"-14.197,26",
+Otros países,hombres,2016,,"-14.957,77",
+Otros países,hombres,2017,,"-14.889,57",
+Otros países,hombres,2018,,"-16.852,76",
+Otros países,hombres,2019,,"-16.989,44",
+Otros países,hombres,2020,,"-16.774,91",
+Otros países,hombres,2021,,"-16.175,08",
+Otros países,hombres,2022,,"-18.879,69",
+Otros países,hombres,2023,19058.23,,-38.83
+Otros países,hombres,2024,20890.45,,-36.44
+Otros países,mujeres,2008,,"-9.921,45",
+Otros países,mujeres,2009,,..,
+Otros países,mujeres,2010,,"-13.145,77",
+Otros países,mujeres,2011,,"-11.355,96",
+Otros países,mujeres,2012,,"-11.486,4",
+Otros países,mujeres,2013,,"-10.073,56",
+Otros países,mujeres,2014,,"-11.108,65",
+Otros países,mujeres,2015,,"-9.269,16",
+Otros países,mujeres,2016,,"-9.459,96",
+Otros países,mujeres,2017,,"-11.144,56",
+Otros países,mujeres,2018,,"-15.127,93",
+Otros países,mujeres,2019,,"-14.444,86",
+Otros países,mujeres,2020,,"-15.742,51",
+Otros países,mujeres,2021,,"-16.023,17",
+Otros países,mujeres,2022,,"-16.600,19",
+Otros países,mujeres,2023,,"-17.942,59",
+Otros países,mujeres,2024,,"-19.930,42",
+Otros países,total,2008,,"-11.896,77",
+Otros países,total,2009,,"-11.868,31",
+Otros países,total,2010,,"-13.964,71",
+Otros países,total,2011,,"-12.268,55",
+Otros países,total,2012,,"-12.439,67",
+Otros países,total,2013,,"-11.960,85",
+Otros países,total,2014,,"-13.454,65",
+Otros países,total,2015,,"-12.519,6",
+Otros países,total,2016,,"-13.409,01",
+Otros países,total,2017,13873.92,,-42.47
+Otros países,total,2018,16443.13,,-32.72
+Otros países,total,2019,16060.84,,-35.59
+Otros países,total,2020,16433.04,,-36.04
+Otros países,total,2021,16128.56,,-38.97
+Otros países,total,2022,18232.42,,-33.70
+Otros países,total,2023,18720.87,,-34.69
+Otros países,total,2024,20568.14,,-31.85
+País de Europa menos UE27_2020,hombres,2008,,,
+País de Europa menos UE27_2020,hombres,2009,,,
+País de Europa menos UE27_2020,hombres,2010,,,
+País de Europa menos UE27_2020,hombres,2011,,,
+País de Europa menos UE27_2020,hombres,2012,,,
+País de Europa menos UE27_2020,hombres,2013,,,
+País de Europa menos UE27_2020,hombres,2014,,,
+País de Europa menos UE27_2020,hombres,2015,,,
+País de Europa menos UE27_2020,hombres,2016,,,
+País de Europa menos UE27_2020,hombres,2017,,,
+País de Europa menos UE27_2020,hombres,2018,,,
+País de Europa menos UE27_2020,hombres,2019,,,
+País de Europa menos UE27_2020,hombres,2020,24019.48,,-15.16
+País de Europa menos UE27_2020,hombres,2021,27912.98,,-3.88
+País de Europa menos UE27_2020,hombres,2022,32969.27,,9.68
+País de Europa menos UE27_2020,hombres,2023,30266.33,,-2.86
+País de Europa menos UE27_2020,hombres,2024,30008.53,,-8.69
+País de Europa menos UE27_2020,mujeres,2008,,,
+País de Europa menos UE27_2020,mujeres,2009,,,
+País de Europa menos UE27_2020,mujeres,2010,,,
+País de Europa menos UE27_2020,mujeres,2011,,,
+País de Europa menos UE27_2020,mujeres,2012,,,
+País de Europa menos UE27_2020,mujeres,2013,,,
+País de Europa menos UE27_2020,mujeres,2014,,,
+País de Europa menos UE27_2020,mujeres,2015,,,
+País de Europa menos UE27_2020,mujeres,2016,,,
+País de Europa menos UE27_2020,mujeres,2017,,,
+País de Europa menos UE27_2020,mujeres,2018,,,
+País de Europa menos UE27_2020,mujeres,2019,,,
+País de Europa menos UE27_2020,mujeres,2020,16516.17,,-27.86
+País de Europa menos UE27_2020,mujeres,2021,17839.79,,-24.48
+País de Europa menos UE27_2020,mujeres,2022,21852.36,,-12.00
+País de Europa menos UE27_2020,mujeres,2023,22151.66,,-15.06
+País de Europa menos UE27_2020,mujeres,2024,20817.51,,-24.12
+País de Europa menos UE27_2020,total,2008,,,
+País de Europa menos UE27_2020,total,2009,,,
+País de Europa menos UE27_2020,total,2010,,,
+País de Europa menos UE27_2020,total,2011,,,
+País de Europa menos UE27_2020,total,2012,,,
+País de Europa menos UE27_2020,total,2013,,,
+País de Europa menos UE27_2020,total,2014,,,
+País de Europa menos UE27_2020,total,2015,,,
+País de Europa menos UE27_2020,total,2016,,,
+País de Europa menos UE27_2020,total,2017,,,
+País de Europa menos UE27_2020,total,2018,,,
+País de Europa menos UE27_2020,total,2019,,,
+País de Europa menos UE27_2020,total,2020,20049.13,,-21.96
+País de Europa menos UE27_2020,total,2021,22599.11,,-14.49
+País de Europa menos UE27_2020,total,2022,26282.68,,-4.43
+País de Europa menos UE27_2020,total,2023,26572.36,,-7.29
+País de Europa menos UE27_2020,total,2024,25673.27,,-14.94
+País de Europa menos UE28,hombres,2008,,"-15.382,91",
+País de Europa menos UE28,hombres,2009,,"-16.187,64",
+País de Europa menos UE28,hombres,2010,,"-18.711,07",
+País de Europa menos UE28,hombres,2011,,"-19.415,56",
+País de Europa menos UE28,hombres,2012,,"-17.122,95",
+País de Europa menos UE28,hombres,2013,,"-17.199,4",
+País de Europa menos UE28,hombres,2014,,"-19.432,43",
+País de Europa menos UE28,hombres,2015,,"-19.183,27",
+País de Europa menos UE28,hombres,2016,,"-18.097,43",
+País de Europa menos UE28,hombres,2017,,"-18.987,7",
+País de Europa menos UE28,hombres,2018,,"-18.087,06",
+País de Europa menos UE28,hombres,2019,,"-18.994,99",
+País de Europa menos UE28,hombres,2020,,,
+País de Europa menos UE28,hombres,2021,,,
+País de Europa menos UE28,hombres,2022,,,
+País de Europa menos UE28,hombres,2023,,,
+País de Europa menos UE28,hombres,2024,,,
+País de Europa menos UE28,mujeres,2008,,"-13.298,04",
+País de Europa menos UE28,mujeres,2009,,"-12.457,92",
+País de Europa menos UE28,mujeres,2010,,"-14.241,35",
+País de Europa menos UE28,mujeres,2011,,"-14.663,64",
+País de Europa menos UE28,mujeres,2012,,"-12.525,75",
+País de Europa menos UE28,mujeres,2013,,"-13.724,98",
+País de Europa menos UE28,mujeres,2014,,"-12.122,48",
+País de Europa menos UE28,mujeres,2015,,"-12.930,82",
+País de Europa menos UE28,mujeres,2016,,"-13.110,17",
+País de Europa menos UE28,mujeres,2017,,"-14.029,89",
+País de Europa menos UE28,mujeres,2018,,"-15.698,68",
+País de Europa menos UE28,mujeres,2019,,"-15.802,93",
+País de Europa menos UE28,mujeres,2020,,,
+País de Europa menos UE28,mujeres,2021,,,
+País de Europa menos UE28,mujeres,2022,,,
+País de Europa menos UE28,mujeres,2023,,,
+País de Europa menos UE28,mujeres,2024,,,
+País de Europa menos UE28,total,2008,14330.03,,-36.27
+País de Europa menos UE28,total,2009,,"-14.137,08",
+País de Europa menos UE28,total,2010,16400.42,,-29.72
+País de Europa menos UE28,total,2011,16518.28,,-29.50
+País de Europa menos UE28,total,2012,,"-14.482,5",
+País de Europa menos UE28,total,2013,,"-14.994,68",
+País de Europa menos UE28,total,2014,,"-15.147,39",
+País de Europa menos UE28,total,2015,15367.60,,-34.73
+País de Europa menos UE28,total,2016,15948.73,,-32.44
+País de Europa menos UE28,total,2017,16325.34,,-32.31
+País de Europa menos UE28,total,2018,16788.31,,-31.31
+País de Europa menos UE28,total,2019,17258.29,,-30.79
+País de Europa menos UE28,total,2020,,,
+País de Europa menos UE28,total,2021,,,
+País de Europa menos UE28,total,2022,,,
+País de Europa menos UE28,total,2023,,,
+País de Europa menos UE28,total,2024,,,
+País de la UE27_2020 sin España,hombres,2008,,,
+País de la UE27_2020 sin España,hombres,2009,,,
+País de la UE27_2020 sin España,hombres,2010,,,
+País de la UE27_2020 sin España,hombres,2011,,,
+País de la UE27_2020 sin España,hombres,2012,,,
+País de la UE27_2020 sin España,hombres,2013,,,
+País de la UE27_2020 sin España,hombres,2014,,,
+País de la UE27_2020 sin España,hombres,2015,,,
+País de la UE27_2020 sin España,hombres,2016,,,
+País de la UE27_2020 sin España,hombres,2017,,,
+País de la UE27_2020 sin España,hombres,2018,,,
+País de la UE27_2020 sin España,hombres,2019,,,
+País de la UE27_2020 sin España,hombres,2020,24445.95,,-13.66
+País de la UE27_2020 sin España,hombres,2021,25442.41,,-12.39
+País de la UE27_2020 sin España,hombres,2022,27529.22,,-8.41
+País de la UE27_2020 sin España,hombres,2023,28007.86,,-10.11
+País de la UE27_2020 sin España,hombres,2024,30624.93,,-6.82
+País de la UE27_2020 sin España,mujeres,2008,,,
+País de la UE27_2020 sin España,mujeres,2009,,,
+País de la UE27_2020 sin España,mujeres,2010,,,
+País de la UE27_2020 sin España,mujeres,2011,,,
+País de la UE27_2020 sin España,mujeres,2012,,,
+País de la UE27_2020 sin España,mujeres,2013,,,
+País de la UE27_2020 sin España,mujeres,2014,,,
+País de la UE27_2020 sin España,mujeres,2015,,,
+País de la UE27_2020 sin España,mujeres,2016,,,
+País de la UE27_2020 sin España,mujeres,2017,,,
+País de la UE27_2020 sin España,mujeres,2018,,,
+País de la UE27_2020 sin España,mujeres,2019,,,
+País de la UE27_2020 sin España,mujeres,2020,18912.53,,-17.39
+País de la UE27_2020 sin España,mujeres,2021,19885.84,,-15.82
+País de la UE27_2020 sin España,mujeres,2022,21777.11,,-12.31
+País de la UE27_2020 sin España,mujeres,2023,23782.29,,-8.81
+País de la UE27_2020 sin España,mujeres,2024,24954.99,,-9.04
+País de la UE27_2020 sin España,total,2008,,,
+País de la UE27_2020 sin España,total,2009,,,
+País de la UE27_2020 sin España,total,2010,,,
+País de la UE27_2020 sin España,total,2011,,,
+País de la UE27_2020 sin España,total,2012,,,
+País de la UE27_2020 sin España,total,2013,,,
+País de la UE27_2020 sin España,total,2014,,,
+País de la UE27_2020 sin España,total,2015,,,
+País de la UE27_2020 sin España,total,2016,,,
+País de la UE27_2020 sin España,total,2017,,,
+País de la UE27_2020 sin España,total,2018,,,
+País de la UE27_2020 sin España,total,2019,,,
+País de la UE27_2020 sin España,total,2020,21936.27,,-14.61
+País de la UE27_2020 sin España,total,2021,22838.61,,-13.58
+País de la UE27_2020 sin España,total,2022,24865.29,,-9.58
+País de la UE27_2020 sin España,total,2023,25950.79,,-9.46
+País de la UE27_2020 sin España,total,2024,27845.92,,-7.74
+País de la UE28 sin España,hombres,2008,18354.43,,-26.42
+País de la UE28 sin España,hombres,2009,18641.89,,-27.38
+País de la UE28 sin España,hombres,2010,20843.77,,-20.43
+País de la UE28 sin España,hombres,2011,20159.89,,-23.52
+País de la UE28 sin España,hombres,2012,20102.74,,-23.56
+País de la UE28 sin España,hombres,2013,20528.19,,-21.95
+País de la UE28 sin España,hombres,2014,23417.97,,-10.74
+País de la UE28 sin España,hombres,2015,21873.31,,-17.63
+País de la UE28 sin España,hombres,2016,21361.12,,-19.53
+País de la UE28 sin España,hombres,2017,21835.66,,-19.31
+País de la UE28 sin España,hombres,2018,24203.64,,-11.35
+País de la UE28 sin España,hombres,2019,23614.73,,-14.42
+País de la UE28 sin España,hombres,2020,,,
+País de la UE28 sin España,hombres,2021,,,
+País de la UE28 sin España,hombres,2022,,,
+País de la UE28 sin España,hombres,2023,,,
+País de la UE28 sin España,hombres,2024,,,
+País de la UE28 sin España,mujeres,2008,14649.58,,-24.42
+País de la UE28 sin España,mujeres,2009,15089.04,,-24.07
+País de la UE28 sin España,mujeres,2010,15957.12,,-20.77
+País de la UE28 sin España,mujeres,2011,15165.30,,-24.80
+País de la UE28 sin España,mujeres,2012,14585.44,,-26.89
+País de la UE28 sin España,mujeres,2013,,15.207,
+País de la UE28 sin España,mujeres,2014,16911.69,,-15.60
+País de la UE28 sin España,mujeres,2015,16192.19,,-20.62
+País de la UE28 sin España,mujeres,2016,,16.061,
+País de la UE28 sin España,mujeres,2017,17603.79,,-15.89
+País de la UE28 sin España,mujeres,2018,17320.07,,-18.93
+País de la UE28 sin España,mujeres,2019,17734.72,,-19.89
+País de la UE28 sin España,mujeres,2020,,,
+País de la UE28 sin España,mujeres,2021,,,
+País de la UE28 sin España,mujeres,2022,,,
+País de la UE28 sin España,mujeres,2023,,,
+País de la UE28 sin España,mujeres,2024,,,
+País de la UE28 sin España,total,2008,16823.08,,-25.18
+País de la UE28 sin España,total,2009,17235.14,,-25.13
+País de la UE28 sin España,total,2010,18637.20,,-20.13
+País de la UE28 sin España,total,2011,17892.58,,-23.63
+País de la UE28 sin España,total,2012,17442.58,,-24.92
+País de la UE28 sin España,total,2013,17987.83,,-22.40
+País de la UE28 sin España,total,2014,20327.35,,-12.53
+País de la UE28 sin España,total,2015,19145.87,,-18.68
+País de la UE28 sin España,total,2016,18870.52,,-20.06
+País de la UE28 sin España,total,2017,19975.81,,-17.17
+País de la UE28 sin España,total,2018,20999.87,,-14.08
+País de la UE28 sin España,total,2019,20795.83,,-16.60
+País de la UE28 sin España,total,2020,,,
+País de la UE28 sin España,total,2021,,,
+País de la UE28 sin España,total,2022,,,
+País de la UE28 sin España,total,2023,,,
+País de la UE28 sin España,total,2024,,,
+Total,hombres,2008,24203.33,,-2.97
+Total,hombres,2009,25001.05,,-2.61
+Total,hombres,2010,25479.74,,-2.74
+Total,hombres,2011,25667.89,,-2.63
+Total,hombres,2012,25682.05,,-2.34
+Total,hombres,2013,25675.17,,-2.37
+Total,hombres,2014,25727.24,,-1.94
+Total,hombres,2015,25992.76,,-2.12
+Total,hombres,2016,25924.43,,-2.34
+Total,hombres,2017,26391.84,,-2.47
+Total,hombres,2018,26738.19,,-2.07
+Total,hombres,2019,26934.38,,-2.39
+Total,hombres,2020,27642.52,,-2.37
+Total,hombres,2021,28388.69,,-2.25
+Total,hombres,2022,29381.84,,-2.25
+Total,hombres,2023,30372.49,,-2.52
+Total,hombres,2024,32057.55,,-2.46
+Total,mujeres,2008,18910.62,,-2.44
+Total,mujeres,2009,19502.02,,-1.86
+Total,mujeres,2010,19735.22,,-2.02
+Total,mujeres,2011,19767.59,,-1.98
+Total,mujeres,2012,19537.33,,-2.06
+Total,mujeres,2013,19514.58,,-1.87
+Total,mujeres,2014,19744.82,,-1.47
+Total,mujeres,2015,20051.58,,-1.70
+Total,mujeres,2016,20131.41,,-1.62
+Total,mujeres,2017,20607.85,,-1.54
+Total,mujeres,2018,21011.89,,-1.65
+Total,mujeres,2019,21682.02,,-2.06
+Total,mujeres,2020,22467.48,,-1.86
+Total,mujeres,2021,23175.95,,-1.89
+Total,mujeres,2022,24359.82,,-1.91
+Total,mujeres,2023,25591.31,,-1.87
+Total,mujeres,2024,26904.90,,-1.94
+Total,total,2008,21883.42,,-2.68
+Total,total,2009,22511.47,,-2.20
+Total,total,2010,22790.20,,-2.34
+Total,total,2011,22899.35,,-2.26
+Total,total,2012,22726.44,,-2.18
+Total,total,2013,22697.86,,-2.08
+Total,total,2014,22858.17,,-1.63
+Total,total,2015,23106.30,,-1.86
+Total,total,2016,23156.34,,-1.90
+Total,total,2017,23646.50,,-1.95
+Total,total,2018,24009.12,,-1.76
+Total,total,2019,24395.98,,-2.17
+Total,total,2020,25165.51,,-2.04
+Total,total,2021,25896.82,,-2.01
+Total,total,2022,26948.87,,-2.00
+Total,total,2023,28049.94,,-2.14
+Total,total,2024,29540.26,,-2.12

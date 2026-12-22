@@ -550,10 +550,10 @@ def graf_salud_forest(c):
     niveles = [("Bruto", "BRUTO", GRIS), ("Edad y sexo", "EDADSEXO", AZUL), ("Completo", "COMPLETO", MARINO)]
     filas, ids = [], []
     for et, s in serv:
-        for enc, lab in (("EESE", "EESE 2020"), ("ENSE", "ENSE 2017")):
+        for enc, lab in (("R14_ESDE2025", "ESdE 2025"), ("A3_B6_EESE", "EESE 2020"), ("A3_B6_ENSE", "ENSE 2017")):
             d = {}
             for n, k, _ in niveles:
-                i = f"A3_B6_{enc}_RAZON_{s}_15MAS_{k}"
+                i = f"{enc}_RAZON_{s}_15MAS_{k}"
                 if i in c.index:
                     v, a, b = v_id(c, i)
                     d[n] = (v, a, b, "")
@@ -746,17 +746,16 @@ def _prov_a_nuts():
 
 def graf_mapa_poblacion(c):
     prov = _prov_a_nuts()
-    pr = pd.read_csv(OUT / "f3" / "poblacion_provincias.csv", dtype={"prov": str})
-    pr = pr[(pr.anio == 2022) & (pr.grupo != "España")].groupby("prov").cuota.sum()
+    pr = pd.read_csv(OUT / "r14" / "provincias_2026.csv", dtype={"prov": str}).set_index("prov").ecp_2026   # hasta la ronda 13, padrón de 2022
     val, nombres = {}, {}
     for p, v in pr.items():
         info = prov[p.zfill(2)]
         for n3 in info[3]:
-            val[n3] = 100 * v
+            val[n3] = v
             nombres[n3] = info[0]
-    svg = g_mapa(val, [8, 12, 16, 20], ["#DCE8FF", "#9CC3FF", "#5B86FF", AZUL, MARINO], "Población nacida fuera de España por provincia, 2022",
-                 "Porcentaje de la población empadronada nacida fuera de España, padrón 2022", "% de la población", nombres, lambda v: num(v, 0))
-    return svg, ["F3_POB_FUERA_PADRON_2022"]
+    svg = g_mapa(val, [10, 15, 20, 25], ["#DCE8FF", "#9CC3FF", "#5B86FF", AZUL, MARINO], "Población nacida fuera de España por provincia, 2026",
+                 "Porcentaje de la población residente nacida fuera de España, 1 de enero de 2026", "% de la población", nombres, lambda v: num(v, 0))
+    return svg, ["R14_POB_FUERA_PROV_MIN_2026", "R14_POB_FUERA_PROV_MAX_2026"]
 
 
 def graf_mapa_empleo(c):
@@ -816,8 +815,8 @@ GRAFICOS = {
                          "Padrón, ECP y EPA (INE), 50 provincias, 2005-2022; 32 especificaciones por lectura; verificación a posteriori (F5V). "
                          "El tamaño de la barra mide la sensibilidad a la especificación, no la incertidumbre muestral.", "C4 · ASOCIACIÓN",
                          "metodologia.html#efectos", "Mediana y rango de β en 32 especificaciones por lectura; pp por pp de población nacida fuera"),
-    "salud_forest": (graf_salud_forest, "En el conjunto de 15 y más años, a igual edad y sexo, el uso de los nacidos fuera es parecido al de los nativos",
-                     "EESE 2020 y ENSE 2017 (INE), población de 15 y más años, con pesos muestrales; intervalos del 95 % sin estratos publicados.",
+    "salud_forest": (graf_salud_forest, "A igual edad y sexo, los nacidos fuera hacen menos consultas y toman menos medicamentos recetados; en urgencias, un uso parecido",
+                     "ESdE 2025, EESE 2020 y ENSE 2017 (INE), población de 15 y más años, con pesos muestrales; intervalos del 95 % sin estratos publicados.",
                      "C1 (bruto) · C4 (ajustados)", "metodologia.html#niveles",
                      "Razón de uso por persona, nacidos fuera frente a nacidos en España (= 1), por servicio, encuesta y nivel de ajuste"),
     "delincuencia_desc": (graf_delincuencia_desc, "Desde 2016, el mayor peso de los extranjeros sube la tasa total y la bajada de su propia tasa la frena",
@@ -836,8 +835,8 @@ GRAFICOS = {
                "Eurostat, lfsa_ergacob, población de 20 a 64 años; último año disponible; definición de Eurostat, distinta de la de la EPA "
                "usada en el resto del capítulo.", "C1", "metodologia.html#capas",
                "Tasa de empleo de 20 a 64 años por lugar de nacimiento, países de la UE-27; %"),
-    "mapa_poblacion": (graf_mapa_poblacion, "La proporción de población nacida en el extranjero oscila entre el 3,9 % y el 24,7 % según la provincia",
-                       "Padrón (INE), 2022.", "C1", "metodologia.html#capas", "Porcentaje de la población empadronada nacida fuera de España, 2022"),
+    "mapa_poblacion": (graf_mapa_poblacion, "La proporción de población nacida en el extranjero oscila entre el 6,1 % y el 30,8 % según la provincia",
+                       "Estadística Continua de Población (INE, tabla 56948), 1 de enero de 2026.", "C1", "metodologia.html#capas", "Porcentaje de la población residente nacida fuera de España, 2026"),
     "mapa_empleo": (graf_mapa_empleo, "La brecha bruta de empleo de los nacidos en el extranjero es negativa en la mayoría de las provincias y positiva en algunas",
                     "EPA (INE), 2025; provincias con menos de 50 observaciones suprimidas (en gris claro).", "C4", "metodologia.html#supresion",
                     "Tasa de empleo de 16 a 64 años, nacidos fuera menos nacidos en España; puntos porcentuales, 2025"),

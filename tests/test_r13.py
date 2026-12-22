@@ -48,8 +48,13 @@ def test_resumen_anterior_conservado():
 
 
 def test_cifras_y_veredictos_intactos():
-    for f in ("output/cifras_clave.csv", "output/r10/afirmaciones_29.csv"):
-        assert _antes(f) == (RAIZ / f).read_text(encoding="utf-8")
+    """Ninguna cifra publicada cambia ni desaparece; las rondas posteriores solo añaden identificadores (la 14, los R14_*)."""
+    antes = _antes("output/cifras_clave.csv").splitlines()
+    ahora = (RAIZ / "output" / "cifras_clave.csv").read_text(encoding="utf-8").splitlines()
+    assert not set(antes) - set(ahora)
+    assert {x.split(",")[0][:4] for x in set(ahora) - set(antes)} <= {"R14_"}
+    f = "output/r10/afirmaciones_29.csv"
+    assert _antes(f) == (RAIZ / f).read_text(encoding="utf-8")
 
 
 def test_portada_da_el_signo_en_los_dos_sentidos():

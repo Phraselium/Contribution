@@ -27,9 +27,9 @@ GRUPOS = {"España": "España", "Extranjero": "nacidos fuera"}
 REPLICAS = 200
 
 
-def poblacion() -> pd.Series:
-    """Variación 2015-2022 por grupo y tramo de edad (índice: grupo, e5)."""
-    per = {"1 de enero de 2015": 2015, "1 de enero de 2022": 2022}
+def poblacion(anios: tuple[int, ...] = (2015, 2022)) -> pd.DataFrame:
+    """Población a 1 de enero de cada año por grupo y tramo de edad (índice: grupo, e5; columnas: años)."""
+    per = {f"1 de enero de {a}": a for a in anios}
     trozos = []
     for ch in pd.read_csv(RAW / "ine_tablas" / "grandes" / "t56948.csv", sep=";", dtype=str, chunksize=1_000_000, encoding="utf-8-sig"):
         ch.columns = ["prov", "edad", "nac", "sexo", "per", "v"]

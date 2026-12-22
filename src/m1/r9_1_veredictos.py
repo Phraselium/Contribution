@@ -49,7 +49,11 @@ R9_VEREDICTOS: dict[str, tuple[str, str]] = {
            "Frattini y "
            "Preston, 2013); en España no se documentan caídas generalizadas. «Hunde» no tiene apoyo; efectos pequeños en los salarios bajos no se descartan."),
     "A4": ("sin respaldo",
-           "A igual edad y sexo, el uso por persona es parecido al de los nativos (consultas {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO}}, fármacos "
+           "A igual edad y sexo, los nacidos fuera hacen menos consultas "
+               "({{R14_ESDE2025_RAZON_CONSULTAS_15MAS_EDADSEXO}}) y toman menos fármacos recetados "
+               "({{R14_ESDE2025_RAZON_FAR_15MAS_EDADSEXO}}), y en urgencias su uso es "
+           "parecido ({{R14_ESDE2025_RAZON_URG_15MAS_EDADSEXO}}; ESdE 2025). Con la encuesta anterior, el uso por persona era parecido al de los nativos (consultas "
+           "{{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO}}, fármacos "
            "{{A3_B6_EESE_RAZON_FAR_15MAS_EDADSEXO}}, días de hospital {{A3_B6_EESE_RAZON_HOSP_15MAS_EDADSEXO}} con un intervalo que contiene el "
            "1; EESE 2020, "
            "año de pandemia), y mayor entre los 35 y los 54 años en consultas ({{A3_B6_EESE_RAZON_CONSULTAS_35_54_EDADSEXO}}) y urgencias "
@@ -66,7 +70,8 @@ R9_VEREDICTOS: dict[str, tuple[str, str]] = {
            "del mundo a igual edad y sexo, el signo depende de la convención de bienes públicos (R6-M2)."),
     "A6": ("exagerada",
            "Con una tasa de jefatura por edad (C2, ronda 11), el aumento de la población nacida fuera implica "
-           "{{R11_HOG_EDAD_FUERA}} mil hogares en 2015-2022 y la variación de la nacida en España, {{R11_HOG_EDAD_ESPANA}} mil. Según la "
+           "{{R14_HOG_EDAD_FUERA_2015_2026}} mil hogares entre 2015 y 2026 y la variación de la nacida en España, {{R14_HOG_EDAD_ESPANA_2015_2026}} mil "
+           "(en 2015-2022, {{R11_HOG_EDAD_FUERA}} y {{R11_HOG_EDAD_ESPANA}} mil). Según la "
            "literatura identificada en España, de otro periodo, la inmigración explica en torno a una cuarta parte de la subida de precios de "
            "2000-2010 "
            "(González y Ortega, 2013) y +3,3 % de precio por punto de tasa de inmigración en 2001-2012 (Sanchis-Guarner, versión IEB de 2022); "

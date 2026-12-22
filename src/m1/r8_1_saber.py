@@ -85,8 +85,9 @@ PREGUNTAS = [
                "{{F3_VIV_propietario_España_2021_2025}} % de los nacidos en España; diferencia de "
                "{{F3_VIV_propietario_BRECHA_COMPLETO_Resto_del_mundo}} pp "
                "con el ajuste completo (ECV 2021-2025).",
-        cotas="Con una tasa de jefatura por tramo de edad, la variación de población de 2015-2022 implica {{R11_HOG_EDAD_FUERA}} mil hogares de "
-              "nacidos fuera y {{R11_HOG_EDAD_ESPANA}} mil de nacidos en España (C2; ronda 11).",
+        cotas="Con una tasa de jefatura por tramo de edad, la variación de población de 2015 a 2026 implica {{R14_HOG_EDAD_FUERA_2015_2026}} mil "
+              "hogares de nacidos fuera y {{R14_HOG_EDAD_ESPANA_2015_2026}} mil de nacidos en España; hasta 2022 eran {{R11_HOG_EDAD_FUERA}} y "
+              "{{R11_HOG_EDAD_ESPANA}} mil (C2; rondas 11 y 14).",
         signo="La contabilidad de hogares apunta a más demanda; su traslado a precios no está estimado en M1.",
         literatura="Metaanálisis internacional (revista, E1: Larkin y otros 2019): la inmigración eleva los precios, más a escala de provincia que de "
                    "ciudad. España (revista, E2): González y Ortega (2013) atribuyen a la inmigración una parte de la subida de 2000-2010. El "
@@ -100,7 +101,12 @@ PREGUNTAS = [
         clave="sanidad",
         pregunta="Congestión de los servicios sanitarios y educativos",
         clase="NO ESTIMABLE (sin uso ni espera por centro)", afirmaciones="A4",
-        hechos="Uso por persona, nacidos fuera frente a nacidos en España, 15 años y más (EESE 2020): consultas {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_BRUTO}} "
+        hechos="Con la encuesta más reciente (ESdE 2025), a igual edad y sexo: consultas "
+               "{{R14_ESDE2025_RAZON_CONSULTAS_15MAS_EDADSEXO}} [{{R14_ESDE2025_RAZON_CONSULTAS_15MAS_EDADSEXO:inf}}, "
+               "{{R14_ESDE2025_RAZON_CONSULTAS_15MAS_EDADSEXO:sup}}], medicamentos "
+               "{{R14_ESDE2025_RAZON_FAR_15MAS_EDADSEXO}} y urgencias {{R14_ESDE2025_RAZON_URG_15MAS_EDADSEXO}} "
+               "[{{R14_ESDE2025_RAZON_URG_15MAS_EDADSEXO:inf}}, {{R14_ESDE2025_RAZON_URG_15MAS_EDADSEXO:sup}}]. "
+               "Uso por persona, nacidos fuera frente a nacidos en España, 15 años y más (EESE 2020): consultas {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_BRUTO}} "
                "[{{A3_B6_EESE_RAZON_CONSULTAS_15MAS_BRUTO:inf}}, {{A3_B6_EESE_RAZON_CONSULTAS_15MAS_BRUTO:sup}}] en bruto y "
                "{{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO}} a igual edad y sexo; medicamentos {{A3_B6_EESE_RAZON_FAR_15MAS_BRUTO}} y "
                "{{A3_B6_EESE_RAZON_FAR_15MAS_EDADSEXO}}; urgencias {{A3_B6_EESE_RAZON_URG_15MAS_BRUTO}} y {{A3_B6_EESE_RAZON_URG_15MAS_EDADSEXO}}. "
@@ -261,7 +267,9 @@ AFIRMACIONES = {
            "indicio desfavorable para los nativos con estudios bajos ({{F5_P1_E3a_beta}}), sin superar la corrección por multiplicidad."),
     "A3": ("salarios", "La brecha entre grupos es del {{F3_SAL_BRECHA_completo_2022}} % con el ajuste completo; la estimación por celdas para los "
            "nativos es {{F5_P1_E4_beta}} y no distinguible de cero, y las síntesis internacionales hallan efectos medios pequeños."),
-    "A4": ("sanidad", "A igual edad y sexo, el uso de consultas es parecido en conjunto ({{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO}} veces) y "
+    "A4": ("sanidad", "A igual edad y sexo, los nacidos fuera hacen menos consultas ({{R14_ESDE2025_RAZON_CONSULTAS_15MAS_EDADSEXO}} veces las de un nativo) y en urgencias "
+           "su uso es parecido ({{R14_ESDE2025_RAZON_URG_15MAS_EDADSEXO}}; ESdE 2025). Con la EESE 2020, el uso de "
+               "consultas era parecido en conjunto ({{A3_B6_EESE_RAZON_CONSULTAS_15MAS_EDADSEXO}} veces) y "
     "mayor "
            "entre los 35 y los 54 años ({{A3_B6_EESE_RAZON_CONSULTAS_35_54_EDADSEXO}}), igual que en urgencias; con la ENSE 2017 el uso es menor "
            "en consultas ({{A3_B6_ENSE_RAZON_CONSULTAS_15MAS_EDADSEXO}}) y en medicamentos ({{A3_B6_ENSE_RAZON_FAR_15MAS_EDADSEXO}}). "
@@ -272,8 +280,8 @@ AFIRMACIONES = {
            "de 32 a coste medio y en {{R10_M2_POS_nacidos_fuera_CONGESTION}} de 32 con congestión. El signo del resto del mundo a igual edad y "
            "sexo lo fija la convención de bienes "
            "públicos: negativo con coste medio, positivo con coste marginal cero."),
-    "A6": ("vivienda", "El componente demográfico de la demanda de hogares de 2015-2022 procede sobre todo de la población nacida fuera "
-           "({{R11_HOG_EDAD_FUERA}} mil hogares, con una tasa de jefatura por edad, C2), y la "
+    "A6": ("vivienda", "El componente demográfico de la demanda de hogares de 2015 a 2026 procede sobre todo de la población nacida fuera "
+           "({{R14_HOG_EDAD_FUERA_2015_2026}} mil hogares, con una tasa de jefatura por edad, C2), y la "
            "literatura internacional halla que la inmigración eleva los precios; su peso en la subida reciente en España no está estimado."),
     "F1": ("pensiones", "Los nacidos fuera aportan el {{F6_TRABAJO_CUOTA_FUERA}} % de los impuestos sobre el trabajo y las cotizaciones, y en las "
            "{{R8_PEN_COMPARACIONES_N:d0}} comparaciones de escenarios publicadas más migración va con menos gasto en pensiones sobre el PIB en 2050 "

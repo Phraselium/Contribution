@@ -321,3 +321,6 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 
 ## Ronda 13 · primer plano de la web (22-12-2026)
 - **Hecho (D32), aprobada y publicada el 22-12-2026.** Portada, capítulos y resumen recortados a respuesta, cifra y consecuencia; nada se borra: docs/rondas/ronda_13_primer_plano.md, tests/test_r13.py.
+
+## Ronda 14 · datos más recientes (22-12-2026)
+- **Hecho (D33), sin publicar.** Población y hogares a 2026, sanidad con la ESdE 2025 y salario anual 2024: docs/rondas/ronda_14_especificacion.md (antes de calcular) y ronda_14_actualizacion.md; fase `make m1_r14`, cifras R14_*. Espera la aprobación del autor.

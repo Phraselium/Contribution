@@ -121,14 +121,13 @@ def main() -> int:
     ax.legend(frameon=False)
     fig.savefig(F / "fig4_dependencia.png", bbox_inches="tight")
     plt.close(fig)
-    # 5. mapa provincial: población nacida fuera (padrón 2022)
-    pr = pd.read_csv(OUT / "f3" / "poblacion_provincias.csv", dtype={"prov": str})
-    pr = pr[(pr.anio == 2022) & (pr.grupo != "España")].groupby("prov").cuota.sum()
+    # 5. mapa provincial: población nacida fuera (ECP a 1-1-2026; hasta la ronda 13, padrón de 2022)
+    pr = pd.read_csv(OUT / "r14" / "provincias_2026.csv", dtype={"prov": str}).set_index("prov").ecp_2026
     val = {}
     for prov, v in pr.items():
         for n3 in territorio.PROV[prov.zfill(2)][3]:
-            val[n3] = 100 * v
-    mapa(val, 3, "Población nacida fuera de España, 2022 (%)", "mapa1_provincias_nacidos_fuera.png", "%", extent=(-10, 5, 34, 44.5),
+            val[n3] = v
+    mapa(val, 3, "Población nacida fuera de España, 2026 (%)", "mapa1_provincias_nacidos_fuera.png", "%", extent=(-10, 5, 34, 44.5),
          canarias=True)
     # 6. mapa provincial: brecha de tasa de empleo (EPA 2025)
     ep = pd.read_csv(OUT / "f3" / "empleo_provincias.csv", dtype={"prov": str})

@@ -1,0 +1,13 @@
+encuesta,comparacion,tramo,servicio,nivel_ajuste,n_grupo,n_referencia,media_grupo,media_referencia,razon,ic_inf,ic_sup,suprimida
+ESDE2025,seg,15mas,consultas,bruto,506,17479,6.86898,8.68409,0.79098,0.63886,0.94267,False
+ESDE2025,seg,15mas,consultas,edad y sexo,506,17479,6.86898,8.68409,1.03936,0.85096,1.22324,False
+ESDE2025,seg,15mas,consultas,completo,506,17479,6.86898,8.68409,1.04239,0.85496,1.21079,False
+ESDE2025,seg,15mas,hosp,bruto,529,17926,0.21438,0.55553,0.38590,0.19742,0.68878,False
+ESDE2025,seg,15mas,hosp,edad y sexo,529,17926,0.21438,0.55553,0.93637,0.71534,1.20126,False
+ESDE2025,seg,15mas,hosp,completo,529,17926,0.21438,0.55553,0.93181,0.69514,1.22263,False
+ESDE2025,seg,15mas,urg,bruto,519,17766,0.78524,0.57941,1.35524,1.08208,1.65776,False
+ESDE2025,seg,15mas,urg,edad y sexo,519,17766,0.78524,0.57941,1.23460,0.97664,1.48438,False
+ESDE2025,seg,15mas,urg,completo,519,17766,0.78524,0.57941,1.25893,0.99633,1.54150,False
+ESDE2025,seg,15mas,far,bruto,530,18008,0.39800,0.61109,0.65129,0.57410,0.73096,False
+ESDE2025,seg,15mas,far,edad y sexo,530,18008,0.39800,0.61109,0.94764,0.87643,1.03288,False
+ESDE2025,seg,15mas,far,completo,530,18008,0.39800,0.61109,0.94887,0.86970,1.03989,False
