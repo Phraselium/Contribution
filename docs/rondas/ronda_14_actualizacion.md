@@ -1,6 +1,6 @@
 # Ronda 14 · Datos más recientes: antes y después (22-12-2026, D33)
 
-**Encargo.** «¿Los últimos datos disponibles son de 2022? ¿No hay nada más actualizado?». Especificación previa: docs/rondas/ronda_14_especificacion.md. Sin aprobar para publicar.
+**Encargo.** «¿Los últimos datos disponibles son de 2022? ¿No hay nada más actualizado?». Especificación previa: docs/rondas/ronda_14_especificacion.md. Publicación aprobada por el autor el 22-12-2026 («Publicar»), tras la vista previa.
 
 **Resultado.** Sí hay datos más recientes para tres de los cuatro bloques que se quedaban atrás. Uno cambia un mensaje: con la encuesta de salud de 2025, los nacidos fuera van menos al médico que los nativos de su edad y sexo, y no más entre los 35 y los 54 años. El salario por hora comparable sigue en 2022.
 
