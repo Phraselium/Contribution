@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si usa este trabajo, cítelo así. Condiciones de uso: LICENSE.md."
+type: dataset
+title: "Contribución e impacto económico de la población según su origen: España por provincia y Europa por país y región, solo con información pública"
+authors:
+  - family-names: Romero
+    given-names: Borja
+date-released: 2026-12-22
+url: "https://phraselium.github.io/Contribution/"
+repository-code: "https://github.com/Phraselium/Contribution"
+preferred-citation:
+  type: report
+  title: "Contribución e impacto económico de la población según su origen: España por provincia y Europa por país y región, solo con información pública"
+  authors:
+    - family-names: Romero
+      given-names: Borja
+  year: 2026
+  notes: "Documento de trabajo"
+  url: "https://github.com/Phraselium/Contribution"
