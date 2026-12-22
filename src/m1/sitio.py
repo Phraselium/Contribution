@@ -39,7 +39,7 @@ WEB = PUB / "web"
 REPO = "https://github.com/Phraselium/Contribution"
 RAMA = "claude/m1-contribucion-origen"
 URL_WEB = "https://phraselium.github.io/Contribution/"
-FECHA = "19-12-2026"
+FECHA = "22-12-2026"
 AUTOR = "Borja Romero (firma individual e independiente)"
 FUENTES_GF = ("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&"
               "family=Source+Serif+4:opsz,wght@8..60,600&display=swap")

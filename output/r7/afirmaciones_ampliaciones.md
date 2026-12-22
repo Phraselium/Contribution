@@ -49,7 +49,7 @@ Las nueve afirmaciones de A2.6 y las ocho de delincuencia de A4.9, con el mismo 
 
 ## D-3 · «La llegada de inmigrantes ha disparado la delincuencia»
 - Sentido: desfavorable.
-- **Veredicto: exagerada (corregido a posteriori, ronda 9; antes: no se puede saber, ronda 6).** Sin diseño propio. Es una afirmación sobre el nivel: la tasa total de condenados sube 0,27 puntos por 1.000 adultos entre 2016 y 2025, la serie homogénea: el mayor peso de los extranjeros en la población adulta añade 0,49, la bajada de su tasa resta 0,2 y la tasa de los españoles apenas cambia (0,01); en 2019-2025 la tasa total no varía (C2; corregido, ronda 10: antes comparaba 2013 con 2025, a los dos lados de una ruptura de serie). Ninguna serie dice qué habría pasado sin inmigración. Ronda 9: «disparado» choca con la serie reciente (ficha D-3).
+- **Veredicto: exagerada (corregido a posteriori, ronda 9; antes: no se puede saber, ronda 6).** Sin diseño propio. Es una afirmación sobre el nivel: la tasa total de condenados sube 0,27 puntos por 1.000 adultos entre 2016 y 2025, la serie homogénea: el mayor peso de los extranjeros en la población adulta añade 0,49, la bajada de su tasa aporta −0,22 y la tasa de los españoles apenas cambia (0,01); en 2019-2025 la tasa total no varía (C2; corregido, ronda 10: antes comparaba 2013 con 2025, a los dos lados de una ruptura de serie). Ninguna serie dice qué habría pasado sin inmigración. Ronda 9: «disparado» choca con la serie reciente (ficha D-3).
 
 ## D-4 · «Los inmigrantes delinquen menos que los nativos»
 - Sentido: favorable.

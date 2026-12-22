@@ -25,7 +25,7 @@ a:hover{text-decoration-color:currentColor}
 .caps{border-top:1px solid #EDF0F4}
 .caps .marco{display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}.caps .marco::-webkit-scrollbar{display:none}
 .caps a{font-size:13px;color:var(--tinta2);text-decoration:none;padding:9px 0 8px;border-bottom:2px solid transparent}
-.caps a span{color:var(--gris);font-variant-numeric:tabular-nums}
+.caps a span{color:var(--tinta3);font-variant-numeric:tabular-nums}
 .caps a:hover{color:var(--tinta)}.caps a[aria-current]{color:var(--marino);border-bottom-color:var(--azul);font-weight:600}
 .migas{font-size:13px;color:var(--tinta3);padding-top:28px}.migas a{color:var(--tinta3);text-decoration:none}.migas a:hover{color:var(--azul)}
 .migas span[aria-hidden]{margin:0 8px;color:var(--regla)}
@@ -309,7 +309,7 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
 .prevnext a.sig-preg .sig-v small{display:block;font:400 13.5px/1.45 var(--sans);color:#9FB3CC;max-width:260px;margin:10px 0 0 auto;text-align:right;letter-spacing:0}
 .prevnext a.sig-preg .paso-ir{grid-area:ir;font:600 15px/1.4 var(--sans);color:var(--claro);margin-top:6px}
 .prevnext a.sig-preg:hover .sig-q{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
-.js .paso{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}.js .paso.visto{opacity:1;transform:none}
+.anim .paso{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}.anim .paso.visto{opacity:1;transform:none}
 @media (max-width:1080px){
  .paso-a{grid-template-columns:56px minmax(0,1fr);grid-template-areas:"n q" "n big" "n t" "n r" "n ir";column-gap:28px}
  .paso-n{width:56px;height:56px;font-size:16px}.hilo::before{left:27px}
@@ -319,7 +319,7 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
 @media (max-width:640px){
  .port-preg{grid-template-columns:1fr;margin-top:32px}.port-preg a{font-size:16.5px;padding:8px 0}
  .paso-a{grid-template-columns:1fr;grid-template-areas:"n" "q" "big" "t" "r" "ir";padding:44px 0}
- .hilo::before{display:none}.paso-n{width:auto;height:auto;border-radius:0;background:none;color:var(--claro);font:600 44px/1 var(--serif);justify-content:flex-start;margin-bottom:6px}
+ .hilo::before{display:none}.paso-n{width:auto;height:auto;border-radius:0;background:none;color:var(--azul);font:600 44px/1 var(--serif);justify-content:flex-start;margin-bottom:6px}
  .paso .big,.big-cab{padding-left:16px}.big-v{font-size:64px}
  .prevnext a.sig-preg{grid-template-columns:1fr;grid-template-areas:"k" "q" "v" "ir"}.prevnext a.sig-preg .sig-v{text-align:left}.prevnext a.sig-preg .sig-v small{text-align:left;margin-left:0}
  .boton{width:100%;justify-content:center}
@@ -337,9 +337,12 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
 .salv summary{cursor:pointer;font:600 14px/1.5 var(--sans);color:var(--tinta2);min-height:44px;display:flex;align-items:center;gap:10px;list-style:none}.salv summary::-webkit-details-marker{display:none}.salv summary::before{content:"+";font:400 22px/1 var(--sans);color:var(--azul);width:16px}.salv[open] summary::before{content:"2"}
 .salv .tesis-cap{border-top:0;padding-top:0;margin:10px 0}
 @media (max-width:900px){.porque ol{grid-template-columns:1fr}}
+@media (max-width:760px){html:not(.js) .cabecera{position:static}html:not(.js) .lienzo{overflow-x:auto}html:not(.js) .lienzo svg{min-width:640px}}
 @media (max-width:340px){.ex-filtros{grid-template-columns:1fr}}
 @media (max-width:420px){.marco{padding:0 16px}.kpi-v{font-size:40px}h1{font-size:28px}.tesis{font-size:28px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.cabecera,.caps,.indice,.pie,.progreso,.filtros,.prevnext,.saltar,.migas,.g-ctrl,.tip,.menu-b,.sim-f{display:none!important}
  body{font-size:11pt}.cap-g,.sec-g{display:block}.lienzo{overflow:visible}.lienzo svg{min-width:0!important}a{color:inherit;text-decoration:none}
- .exhibit,.hallazgo,tr{break-inside:avoid}.nota-margen{float:none;width:auto;margin:0 0 12px}.portada{padding:0 0 24px}}
+ .exhibit,.hallazgo,tr{break-inside:avoid}.nota-margen{float:none;width:auto;margin:0 0 12px}.portada{padding:0 0 24px}
+ .anim .paso{opacity:1!important;transform:none!important}.paso{break-inside:avoid}.port-cta,.port-preg{display:none}
+ .portada-h,.portada-h .tesis,.portada-h .port-ent,.portada-h .port-serie{background:none!important;color:#0B1A2E!important}}

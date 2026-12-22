@@ -132,8 +132,8 @@ PREGUNTAS = [
                "total: "
                "{{R6_M5_TASA_TOTAL_2013}} en 2013, {{R6_M5_TASA_TOTAL_2019}} en 2019 y {{R6_M5_TASA_TOTAL_2025}} en 2025.",
         cotas="Con las tasas de cada nacionalidad fijas, el aumento del peso de los extranjeros en la población adulta añade por composición "
-              "{{R10_M5_COMP_2016_2025:d2}} puntos por 1.000 entre 2016 y 2025, la serie homogénea; la bajada de la tasa de los extranjeros resta "
-              "{{R10_M5_EXT_2016_2025:abs}} y la total sube {{R10_M5_DTOTAL_2016_2025:d2}} (corregido, ronda 10: antes comparaba 2013 con 2025, "
+              "{{R10_M5_COMP_2016_2025:d2}} puntos por 1.000 entre 2016 y 2025, la serie homogénea; la bajada de la tasa de los extranjeros aporta "
+              "{{R10_M5_EXT_2016_2025:d2}} y la total sube {{R10_M5_DTOTAL_2016_2025:d2}} (corregido, ronda 10: antes comparaba 2013 con 2025, "
               "a los "
               "dos lados de una ruptura de serie). Entre 2019 y 2025 la composición añadiría {{R8_DEL_COMPOSICION_2019_2025:d2}} puntos y, sin "
               "embargo, la tasa total no varía ({{R8_DEL_DTOTAL_2019_2025:d2}}), porque bajan la de los extranjeros "
@@ -304,8 +304,8 @@ AFIRMACIONES = {
     "A2-5": ("productividad", "La especialización por tareas documentada en España y en otros países llevó a los nativos hacia tareas menos "
              "manuales y mejor pagadas."),
     "D-3": ("delincuencia", "En la serie homogénea, 2016-2025, la tasa total de condenados sube {{R10_M5_DTOTAL_2016_2025:d2}} puntos por 1.000 "
-            "adultos: el mayor peso de los extranjeros en la población adulta añade {{R10_M5_COMP_2016_2025:d2}} y la bajada de su tasa resta "
-            "{{R10_M5_EXT_2016_2025:abs}}; entre 2019 y 2025 la tasa total no sube y la de los extranjeros baja."),
+            "adultos: el mayor peso de los extranjeros en la población adulta añade {{R10_M5_COMP_2016_2025:d2}} y la bajada de su tasa aporta "
+            "{{R10_M5_EXT_2016_2025:d2}}; entre 2019 y 2025 la tasa total no sube y la de los extranjeros baja."),
     "D-7": ("delincuencia", "La evidencia con diseño (Italia, revista, E2) halla que la legalización reduce los delitos de los afectados; en España "
             "no hay datos públicos por situación administrativa."),
 }
