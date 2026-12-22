@@ -33,7 +33,7 @@ Documento de trabajo M1 · octubre de 2026; ampliado y revisado a posteriori has
 | Resto del mundo, en bruto | −1.209 a 1.867 | 990 a 4.557 | −3.361 a −765 |
 | Resto del mundo, a igual edad y sexo | −1.976 a −1.023 | 455 a 1.668 | −4.513 a −3.466 |
 
-«A igual edad y sexo» usa aquí la estructura por edad de los nativos. Con la del propio grupo, el resto del mundo es negativo también cuando un residente más no añade coste, y el resto de la UE pasa a negativo con el reparto principal (R6-M1 y R6-M2, bloque 4).
+«A igual edad y sexo» usa aquí la estructura por edad de los nativos. Con la del propio grupo, el resto del mundo es negativo también cuando un residente más no añade coste, y el resto de la UE pasa a negativo con el reparto principal (R6-M1 y R6-M2, bloque 4). Igualar además educación y región apenas cambia el resultado: con el reparto principal, −1.621 € en el resto del mundo y 306 € en el resto de la UE, que no se distingue de cero (R12).
 
 **Efecto sobre los nacidos en España.** Su ocupación creció en 2,17 millones entre 2014 y 2025. La relación estimada entre inmigración y su tasa de empleo es de 0,06 puntos por punto, pero el diseño no permite acotarla: las 5 variantes con intervalo acotado admiten entre −2,67 y 1,14. Hay un indicio desfavorable, débil, en los nativos con estudios bajos, y otros favorables aún más débiles.
 
@@ -1131,6 +1131,37 @@ El resto del mundo es negativo en las 64 combinaciones con los dos estimandos: s
 
 *Corregido a posteriori (ronda 7, 19-12-2026): antes decía «es el único resultado que no cambia de signo entre las dos convenciones habituales» (A-M4 = B-M6).* Detalle en output/r6/signo_por_convencion_bienes.csv y bootstrap_congestion.csv.
 
+### R12 A igual edad, sexo, educación y región (C4)
+
+*Añadido a posteriori (ronda 12, 22-12-2026; D30). Especificación fijada antes de estimar (docs/rondas/ronda_12_especificacion.md); ya se conocía el resultado por regresión a coste medio, que se deduce de A4.7 y A4.8.*
+
+**Igualar también la educación y la región apenas mueve la diferencia del resto del mundo con el reparto principal: pasa de −1.708 € a −1.621 €** (cambio de 87 €, IC 95 % [−209, 328]). Las dos correcciones se compensan. La educación acorta la distancia, porque el grupo tiene menos estudios superiores que los nativos; la región la alarga, porque vive más en comunidades con ingresos altos.
+
+| Diferencia con los nativos a coste medio, € por persona (2024), IC 95 % | Resto del mundo | Resto de la UE |
+|---|---|---|
+| Edad y sexo | −1.708 [−2.125, −1.300] | 295 [−408, 973] |
+| Edad, sexo y educación | −1.169 [−1.601, −795] | 488 [−283, 1.136] |
+| Edad, sexo y región | −2.163 [−2.604, −1.769] | 41 [−724, 707] |
+| **Edad, sexo, educación y región** | −1.621 [−2.079, −1.196] | 306 [−557, 936] |
+
+La diferencia que queda en el resto del mundo está en los ingresos: aporta 5.212 € menos y recibe 3.591 € menos de gasto por persona. En el resto de la UE las dos partidas casi se igualan (2.759 € y 3.065 € menos).
+
+**El signo sigue dependiendo de la convención de bienes públicos, y en parte del método.** Cada celda da la cifra principal, su IC 95 % por muestreo y las combinaciones positivas de 32:
+
+| Método y grupo | Coste medio (principal) | Coste marginal cero | Congestión |
+|---|---|---|---|
+| Estructura de los nativos (principal), resto del mundo | −1.621 [−2.079, −1.196]; 0 | 1.069 [622, 1.497]; 32 | −4.253 [−4.694, −3.848]; 0 |
+| Regresión con ficticias, resto del mundo | −3.342 [−3.739, −2.936]; 0 | −652 [−1.074, −249]; 0 | −5.974 [−6.401, −5.543]; 0 |
+| Estructura del propio grupo, resto del mundo | −3.167 [−3.632, −2.758]; 0 | −477 [−921, −71]; 5 | −5.799 [−6.234, −5.363]; 0 |
+| Estructura de los nativos (principal), resto de la UE | 306 [−557, 936]; 31 | 2.996 [2.159, 3.631]; 32 | −2.326 [−3.217, −1.676]; 0 |
+| Regresión con ficticias, resto de la UE | −1.081 [−2.088, −141]; 0 | 1.609 [587, 2.541]; 32 | −3.713 [−4.716, −2.783]; 0 |
+| Estructura del propio grupo, resto de la UE | −1.090 [−2.043, −108]; 0 | 1.600 [627, 2.580]; 32 | −3.722 [−4.685, −2.750]; 0 |
+
+- **Resto del mundo.** Negativa con los tres métodos a coste medio y con congestión. A coste marginal cero depende del método: positiva con la estructura de los nativos y negativa en el principal con las otras dos.
+- **Resto de la UE.** Positiva con los tres métodos a coste marginal cero y negativa con congestión. A coste medio depende del método: con la estructura de los nativos no se distingue de cero y con las otras dos es negativa.
+
+**Qué no dice.** La ECV no trae los años de residencia, así que este nivel queda corto respecto al del plan: quien acaba de llegar cuenta igual que quien lleva veinte años. A igual educación tampoco es a igual trabajo: la diferencia que queda mezcla empleo, salarios, reconocimiento de títulos, derechos de pensión y el propio reparto imputado. Es contabilidad de un año, no un efecto. Variantes (educación de los padres para los menores, cuatro niveles educativos, regiones NUTS1 y pesos recortados) en output/r12/nivel_completo_sensibilidad.csv: a coste medio, ninguna cambia el signo.
+
 ### R6-M3 Ciclo vital: valor fiscal futuro, no «aporta más» (C2)
 
 El valor actual de por vida mide el **valor fiscal futuro para España** desde la edad de llegada. Un nativo de 50 años tiene un valor de −115 miles de euros porque cobrará desde los 65 una pensión (−215 miles en valor actual) ganada en parte con cotizaciones anteriores a los 50 que la cuenta no incluye, mientras que quien llega a los 50 apenas genera esos derechos. La diferencia de los 50 años compara, por tanto, flujos futuros, no aportaciones a lo largo de la vida. Además, la diferencia con los nativos solo no depende del reparto del déficit cuando este se reparte por igual por persona; con el reparto proporcional a los impuestos sí depende (A3.5).
@@ -1399,7 +1430,7 @@ Con el abogado del diablo, en los dos sentidos: si F3 («aportan más de lo que 
 | Empleo | Brecha de tasa de empleo 16-64 con los nacidos en España, pp | −1,2 | −5,3 | −2,0 | C1/C4 | menor empleo a igual edad y sexo, concentrado en las mujeres (A3) | hecho (bruto); exploratorio (ajustado) |
 | Salarios | Brecha salarial por hora con los españoles, % (EES 2022) | −18,1 | −15,5 | −6,2 | C1/C4 | menor salario; la mayor parte se corresponde con composición | hecho (bruto); exploratorio (ajustado) |
 | Impacto en nativos (empleo) | Efecto en la tasa de empleo de los nativos de 16-64 años (P1-H1), puntos por punto (shift-share), con intervalo de Anderson-Rubin | no aplica (diseño causal) | no aplica (diseño causal) | 0,06 | C4 | sin signo determinado ni cota (las 5 variantes con conjunto acotado admiten entre −2,67 y 1,14; corregido, ronda 10); señales no concluyentes en los dos sentidos: desfavorable en el empleo con estudios bajos (P1-E3a, −0,61) y favorables en el paro (P1-H2, −0,55) y en el empleo con estudios superiores (P1-E3c, 0,60); las pruebas de pretendencia y de ciclo de la construcción, aplicadas ahora a las tres, no son limpias (R6-M7 y R6-M8) (corregido a posteriori, ronda 6) | ASOCIACIÓN (ningún efecto IDENTIFICADO ni SUGESTIVO; AKM0 no acotado) |
-| Cuentas públicas (estático) | Diferencia de la contribución neta por persona con los nativos, €, 2024 (resto del mundo) | 1.213 | −1.708 | la contabilidad fiscal no ajusta por educación | C2/C4 | referencia positiva en bruto y negativa a igual edad y sexo; a igual edad y sexo, el signo depende de una convención sin base empírica: con bienes públicos a coste medio (principal) el intervalo queda por debajo de cero en 32 combinaciones; con coste marginal cero, por encima en 32 (sección 4) (corregido a posteriori, ronda 6) | cotas de supuestos (C2); signo condicionado a la convención de bienes públicos (parada D) |
+| Cuentas públicas (estático) | Diferencia de la contribución neta por persona con los nativos, €, 2024 (resto del mundo) | 1.213 | −1.708 | −1.621 | C2/C4 | referencia positiva en bruto y negativa a igual edad y sexo; a igual edad y sexo, el signo depende de una convención sin base empírica: con bienes públicos a coste medio (principal) el intervalo queda por debajo de cero en 32 combinaciones; con coste marginal cero, por encima en 32 (sección 4) (corregido a posteriori, ronda 6) | cotas de supuestos (C2); signo condicionado a la convención de bienes públicos (parada D) |
 | Ciclo vital | Diferencia de valor actual con un nativo de la misma edad, llegada a los 30, miles de € (tasas de salida por edad, A4) | −94 | escenarios por edad de llegada | escenarios por edad de llegada | C2 | intervalo que contiene el cero a los 30 sin convergencia; depende de la edad de llegada (corregido a posteriori, ronda 6) | cotas de supuestos (C2) |
 | Dinastías | Diferencia del valor dinástico (inmigrante, hijos y nietos) con la dinastía de un nativo de la misma edad, llegada a los 30, con déficit, perfil de la segunda generación con progenitor extranjero, miles de € | −75 | escenarios | escenarios | C4 | por debajo de la dinastía nativa (56 miles de €) en todos los perfiles y supuestos en el resto del mundo; en el resto de la UE, con descuento del 2 % y déficit, el intervalo contiene el cero en dos perfiles (hasta 5 miles de €); el nivel sin comparación lo mueve el signo mecánico del recién nacido (corregido a posteriori, ronda 6; ronda 7: antes «en todos los perfiles» para los dos grupos) | escenarios (C4) |
 | Servicios públicos: consumo | Diferencia de gasto público recibido por persona con los nacidos en España, € (resto del mundo) | −5.177 | −1.993 | −1.932 | C2/C4 | menor gasto por persona, sobre todo por prestaciones monetarias (pensiones) | contabilidad (C2) y exploratorio (C4) |
@@ -1499,7 +1530,7 @@ Una ficha por pregunta NO ESTIMABLE o con veredicto «no se puede saber» hasta 
 
 - *Hechos.* Saldo por persona en 2024, intervalo de supuestos: nacidos en España [−1.990, −673] €; resto de la UE [726, 5.915] €; resto del mundo [−2.118, 2.792] €.
 - *Cotas y orden de magnitud.* El conjunto de nacidos fuera tiene saldo positivo en 32 de 32 combinaciones a coste marginal cero, en 16 de 32 a coste medio y en 0 de 32 con congestión (intervalo de las dos primeras [−1.546, 3.307] €); el resto de la UE, por encima de los nativos en las 64 en bruto.
-- *Signo de lo estimado.* Con bienes públicos a coste medio (principal), la diferencia del resto del mundo con los nativos a igual edad y sexo es negativa en 32 de 32 combinaciones; con coste marginal cero, positiva en las 32; con congestión, negativa. El signo lo fija la convención, no los datos.
+- *Signo de lo estimado.* Con bienes públicos a coste medio (principal), la diferencia del resto del mundo con los nativos a igual edad y sexo es negativa en 32 de 32 combinaciones; con coste marginal cero, positiva en las 32; con congestión, negativa. A igual educación y región además, a coste medio, −1.621 € [−2.079, −1.196] (ronda 12). El signo lo fija la convención, no los datos.
 - *Evidencia de otros estudios.* Europa (revista, E3: Fiorio y otros 2023, misma fuente EU-SILC): saldo de los migrantes en España por encima del de los nativos con solo partidas individualizables y sin diferencia significativa a igual composición (anexo H).
 - *Lo que no se puede afirmar.* El signo para el conjunto de nacidos fuera, que depende de dos convenciones sin estimación empírica para España.
 - *Dato que lo resolvería.* Una estimación empírica del coste marginal de los bienes públicos y del uso de servicios por origen (registros administrativos), e IRPF observado por origen (paneles del IEF). Custodio: IEF (AEAT); administraciones gestoras de servicios. Acceso: Paneles del IEF: restringido (solicitud).
@@ -1551,7 +1582,7 @@ Una ficha por pregunta NO ESTIMABLE o con veredicto «no se puede saber» hasta 
 - La ECV pondera unos 0,5 millones de nacidos fuera menos que la ECP de 2025 (recién llegados, situación irregular, hogares colectivos); la clasificación «resto de la UE» de la ECV sigue la del INE en cada ola.
 - La regla mecánica de pensiones supone que el empleo, la cobertura y la pensión relativa de cada cohorte no cambian, es decir, que los nuevos residentes tienen el empleo medio; con la brecha de empleo a igual edad, la diferencia de 4,4 puntos estaría sobrestimada (con empleo y salario relativos, 3,4; anexo J).
 - «Positiva en las 64 combinaciones» se refiere a los supuestos; el error de muestreo solo se calcula para el principal y sin recalibrar.
-- La regla de tres niveles no está completa en todas las comparaciones: la contabilidad fiscal tiene el bruto y el de edad y sexo pero no el completo. El nivel completo de la EPA mide la brecha de los nacidos fuera con 10 a 19 años de residencia.
+- La regla de tres niveles no está completa en todas las comparaciones: la contabilidad fiscal llega a edad, sexo, educación y región, pero sin años de residencia, que la ECV no trae (R12; corregido a posteriori, ronda 12: antes no tenía el nivel completo). El nivel completo de la EPA mide la brecha de los nacidos fuera con 10 a 19 años de residencia.
 - El criterio para emitir veredictos sobre la cantidad literal de cada afirmación (matizada por los niveles ajustados) se fijó en la revisión, después de ver los datos.
 
 ### Qué cambiaría con datos no públicos (sección 8)
@@ -1757,6 +1788,7 @@ Fecha de la primera versión de cada sección y revisiones posteriores; cada not
 | Parte V. Ronda 6 (a posteriori, 08-12-2026): correcciones que cambian mensajes publicados | 11 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
 | R6-M1 Dos estimandos «a igual edad y sexo» (C4) | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
 | R6-M2 El signo a igual edad y sexo depende de la convención de bienes públicos (C2 y C4… | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
+| R12 A igual edad, sexo, educación y región (C4) | 4 | ronda 12, 22-12-2026 (D30) | sección nueva |
 | R6-M3 Ciclo vital: valor fiscal futuro, no «aporta más» (C2) | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
 | R6-M4 Escenarios de infradeclaración y remesas: recuento con la metodología de la ECV (… | 4 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |
 | R6-M5 Delincuencia registrada con el mismo estándar (C1, C2 y C4) | 7 | ronda 6, correcciones de mensaje, 08-12-2026 (D23) | forma de la ronda 7 donde se indica |

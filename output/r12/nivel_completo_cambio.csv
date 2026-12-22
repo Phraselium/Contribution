@@ -1,0 +1,37 @@
+regla,grupo,metodo,convencion,p025,p975,cambio
+educacion,Resto UE,directa,congestion,-635.98,569.29,-43.43
+educacion,Resto UE,directa,marginal,-635.98,569.29,-43.43
+educacion,Resto UE,directa,medio,-635.98,569.29,-43.43
+educacion,Resto UE,estr_grupo,congestion,-153.33,923.12,407.25
+educacion,Resto UE,estr_grupo,marginal,-153.33,923.12,407.25
+educacion,Resto UE,estr_grupo,medio,-153.33,923.12,407.25
+educacion,Resto UE,mco,congestion,-398.26,494.91,69.84
+educacion,Resto UE,mco,marginal,-398.26,494.91,69.84
+educacion,Resto UE,mco,medio,-398.26,494.91,69.84
+educacion,Resto del mundo,directa,congestion,-147.53,395.66,160.46
+educacion,Resto del mundo,directa,marginal,-147.53,395.66,160.46
+educacion,Resto del mundo,directa,medio,-147.53,395.66,160.46
+educacion,Resto del mundo,estr_grupo,congestion,746.82,1342.91,1066.22
+educacion,Resto del mundo,estr_grupo,marginal,746.82,1342.91,1066.22
+educacion,Resto del mundo,estr_grupo,medio,746.82,1342.91,1066.22
+educacion,Resto del mundo,mco,congestion,353.34,835.60,623.24
+educacion,Resto del mundo,mco,marginal,353.34,835.60,623.24
+educacion,Resto del mundo,mco,medio,353.34,835.60,623.24
+publicadas,Resto UE,directa,congestion,-641.15,606.00,10.85
+publicadas,Resto UE,directa,marginal,-641.15,606.00,10.85
+publicadas,Resto UE,directa,medio,-641.15,606.00,10.85
+publicadas,Resto UE,estr_grupo,congestion,-136.03,920.61,426.34
+publicadas,Resto UE,estr_grupo,marginal,-136.03,920.61,426.34
+publicadas,Resto UE,estr_grupo,medio,-136.03,920.61,426.34
+publicadas,Resto UE,mco,congestion,-433.99,487.93,49.26
+publicadas,Resto UE,mco,marginal,-433.99,487.93,49.26
+publicadas,Resto UE,mco,medio,-433.99,487.93,49.26
+publicadas,Resto del mundo,directa,congestion,-208.89,328.02,86.78
+publicadas,Resto del mundo,directa,marginal,-208.89,328.02,86.78
+publicadas,Resto del mundo,directa,medio,-208.89,328.02,86.78
+publicadas,Resto del mundo,estr_grupo,congestion,748.14,1342.76,1064.27
+publicadas,Resto del mundo,estr_grupo,marginal,748.14,1342.76,1064.27
+publicadas,Resto del mundo,estr_grupo,medio,748.14,1342.76,1064.27
+publicadas,Resto del mundo,mco,congestion,348.52,841.16,615.15
+publicadas,Resto del mundo,mco,marginal,348.52,841.16,615.15
+publicadas,Resto del mundo,mco,medio,348.52,841.16,615.15

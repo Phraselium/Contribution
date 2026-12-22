@@ -1,0 +1,25 @@
+convencion,grupo,variante,neta,n_efectivo
+medio,Resto UE,educacion_padres,185.60,374.72
+medio,Resto del mundo,educacion_padres,-1627.14,1469.01
+medio,Resto UE,educacion_4,274.40,392.84
+medio,Resto del mundo,educacion_4,-1563.54,1495.52
+medio,Resto UE,nuts1,311.46,393.53
+medio,Resto del mundo,nuts1,-1572.25,1564.19
+medio,Resto UE,recorte_p99,478.62,399.09
+medio,Resto del mundo,recorte_p99,-1388.46,1712.29
+marginal,Resto UE,educacion_padres,2875.92,374.72
+marginal,Resto del mundo,educacion_padres,1063.18,1469.01
+marginal,Resto UE,educacion_4,2964.72,392.84
+marginal,Resto del mundo,educacion_4,1126.78,1495.52
+marginal,Resto UE,nuts1,3001.79,393.53
+marginal,Resto del mundo,nuts1,1118.08,1564.19
+marginal,Resto UE,recorte_p99,3168.94,399.09
+marginal,Resto del mundo,recorte_p99,1301.86,1712.29
+congestion,Resto UE,educacion_padres,-2446.08,374.72
+congestion,Resto del mundo,educacion_padres,-4258.82,1469.01
+congestion,Resto UE,educacion_4,-2357.29,392.84
+congestion,Resto del mundo,educacion_4,-4195.22,1495.52
+congestion,Resto UE,nuts1,-2320.22,393.53
+congestion,Resto del mundo,nuts1,-4203.93,1564.19
+congestion,Resto UE,recorte_p99,-2153.07,399.09
+congestion,Resto del mundo,recorte_p99,-4020.15,1712.29

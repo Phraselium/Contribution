@@ -181,7 +181,9 @@ PREGUNTAS = [
               "[{{F4_NETA_PC_FUERA_2024:inf}}, {{F4_NETA_PC_FUERA_2024:sup}}] €); el resto de la UE, por encima de los nativos en las 64 en bruto.",
         signo="Con bienes públicos a coste medio (principal), la diferencia del resto del mundo con los nativos a igual edad y sexo es negativa en "
               "{{R6_M2_MEDIO_DIF_NAT_EST_Resto_del_mundo_IC_NEG}} de 32 combinaciones; con coste marginal cero, positiva en las 32; con congestión, "
-              "negativa. El signo lo fija la convención, no los datos.",
+              "negativa. A igual educación y región además, a coste medio, {{R12_DIRECTA_Resto_del_mundo_MEDIO}} € "
+              "[{{R12_DIRECTA_Resto_del_mundo_MEDIO:inf}}, {{R12_DIRECTA_Resto_del_mundo_MEDIO:sup}}] (ronda 12). El signo lo fija la convención, no "
+              "los datos.",
         literatura="Europa (revista, E3: Fiorio y otros 2023, misma fuente EU-SILC): saldo de los migrantes en España por encima del de los nativos con "
                    "solo partidas individualizables y sin diferencia significativa a igual composición (anexo H).",
         no_afirmable="El signo para el conjunto de nacidos fuera, que depende de dos convenciones sin estimación empírica para España.",

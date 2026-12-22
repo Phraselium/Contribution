@@ -55,7 +55,7 @@ FILAS: list[tuple[str, ...]] = [
      "Si hubiera un efecto, las señales apuntan en sentidos opuestos según el nivel de estudios; ninguna está identificada (corregido a posteriori, ronda 6).",
      "Corto plazo: no estimable; largo plazo: ajuste del capital no observado."),
     ("Cuentas públicas (estático)", "Diferencia de la contribución neta por persona con los nativos, €, 2024 (resto del mundo)",
-     "F4_NETA_DIF_NAT_Resto_del_mundo_2024", "F4_NETA_EST_DIF_NAT_Resto_del_mundo_2024", NA, "C2/C4",
+     "F4_NETA_DIF_NAT_Resto_del_mundo_2024", "F4_NETA_EST_DIF_NAT_Resto_del_mundo_2024", "R12_DIRECTA_Resto_del_mundo_MEDIO", "C2/C4",
      "referencia positiva en bruto y negativa a igual edad y sexo; a igual edad y sexo, el signo depende de una convención sin base "
      "empírica: con bienes públicos a coste medio (principal) el intervalo queda por debajo de cero en "
      "{{R6_M2_MEDIO_DIF_NAT_EST_Resto_del_mundo_IC_NEG}} combinaciones; con coste marginal cero, por encima en "
@@ -134,7 +134,7 @@ COLS = ["dimension", "indicador", "id_bruto", "id_edad_sexo", "id_completo", "ca
         "externalidades", "distribucion", "corto_largo_plazo"]
 NIVEL_FALTA = {"Población": "no aplica (descriptiva)", "Impacto en nativos (empleo)": "no aplica (diseño causal)",
                "Familias y fecundidad": "el ICF no se ajusta; ajuste por edad y residencia en A4.7",
-               "Cuentas públicas (estático)": "la contabilidad fiscal no ajusta por educación", "Ciclo vital": "escenarios por edad de llegada",
+               "Ciclo vital": "escenarios por edad de llegada",
                "Dinastías": "escenarios", "Vivienda": "no estimado en A4", "Pensiones y demografía": "NO ESTIMABLE"}
 
 

@@ -171,7 +171,7 @@ def contribuciones(d: pd.DataFrame, ctas: dict, perf: pd.DataFrame, rat: pd.Data
     # ingresos
     rb = d.PY010G + d.PY050G.clip(lower=0) + d.PY100G + d.PY110G + d.PY130G + d.PY090G + d.PY120G
     rb_h = rb.groupby(d.hid).transform("sum")
-    cuota = np.where(rb_h > 0, rb / rb_h.where(rb_h > 0, 1), (d.edad >= 16) / d.groupby("hid").edad.transform(lambda e: max((e >= 16).sum(), 1)))
+    cuota = np.where(rb_h > 0, rb / rb_h.where(rb_h > 0, 1), (d.edad >= 16) / (d.edad >= 16).groupby(d.hid).transform("sum").clip(lower=1))
     # infradeclaración diferencial (a posteriori, src/m1/f4_infradeclaracion.py): las rentas de los nacidos fuera se elevan por
     # 1 / (1 − infra) antes de calibrar o repartir; como los totales siguen siendo los de las cuentas, es una reasignación entre grupos
     # modo «informal» (a posteriori): la renta no declarada no está en la recaudación de las cuentas, así que no se reasignan IRPF,
