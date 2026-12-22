@@ -944,6 +944,18 @@ La rejilla no es simétrica, ni en número (4 escenarios a favor y 3 en contra) 
 
 La asignación pesa sobre todo en las comparaciones brutas: con los hijos contados como nativos, la diferencia del conjunto de nacidos fuera y la del resto del mundo con los nativos son positivas en todos los escenarios; con los hijos asignados a sus padres, contienen el cero en la mayoría. A igual edad y sexo apenas cambia.
 
+**Solo la educación, a cargo de los progenitores** (a posteriori, ronda 11, 22-12-2026; D29; output/r11/educacion_resumen.csv). Entre las dos asignaciones hay una intermedia: el gasto en educación de cada menor de 18 años se reparte a partes iguales entre los progenitores que viven con él, y el menor sigue en su grupo con el resto de sus ingresos y gastos. La regla es la misma para los hijos de nacidos en España y de nacidos fuera. En bruto y a coste medio, la diferencia del resto del mundo con los nativos pasa de 1.213 € a −114 €, que no se distingue de cero, y la del conjunto de nacidos fuera, de 1.897 € a 590 €, positiva en las 16 combinaciones. A igual edad y sexo ningún signo del escenario principal cambia.
+
+| Diferencia con los nativos, € por persona (2024): principal, IC 95 % por muestreo y combinaciones positivas | Coste medio | Coste marginal cero | Congestión |
+|---|---|---|---|
+| Conjunto de nacidos fuera, en bruto (C2) | 590 [213, 997]; 16 de 16 | 3.280 [2.894, 3.703]; 16 de 16 | −2.042 [−2.417, −1.618]; 0 de 16 |
+| Resto de la UE, en bruto (C2) | 3.578 [2.575, 4.475]; 16 de 16 | 6.268 [5.272, 7.176]; 16 de 16 | 946 [−53, 1.856]; 16 de 16 |
+| Resto del mundo, en bruto (C2) | −114 [−554, 333]; 10 de 16 | 2.576 [2.143, 3.041]; 16 de 16 | −2.746 [−3.191, −2.311]; 0 de 16 |
+| Resto de la UE, a igual edad y sexo (C4) | 541 [−148, 1.462]; 16 de 16 | 3.231 [2.544, 4.148]; 16 de 16 | −2.091 [−2.761, −1.161]; 0 de 16 |
+| Resto del mundo, a igual edad y sexo (C4) | −1.932 [−2.358, −1.520]; 0 de 16 | 758 [360, 1.177]; 16 de 16 | −4.564 [−5.006, −4.160]; 0 de 16 |
+
+La simetría importa. Si solo se carga a los adultos nacidos fuera la educación de sus hijos, y no a los adultos nativos la de los suyos, la diferencia a igual edad y sexo empeora de forma artificial: esa versión se guarda como contraste, no como resultado («solo_seggen» en output/r11/educacion_combinaciones.csv). Para que la diferencia del conjunto de nacidos fuera sea negativa a coste medio hay que asignar a los padres todos los ingresos y gastos de los hijos, no solo la educación.
+
 Lectura, en los dos sentidos. Solo tres comparaciones tienen signo en todos los escenarios: la contribución neta y la diferencia con los nativos de los nacidos en el resto de la UE (positivas) y la contribución de los nacidos en España (negativa, porque es un nivel que incluye el déficit). Ninguna diferencia estática con los nativos tiene signo negativo determinado en ningún escenario (en el ciclo vital, sí la llegada de fuera de la UE a los 20 años sin convergencia). La diferencia del conjunto de nacidos fuera con los nativos contiene el cero en la mayoría de los escenarios, y su signo depende sobre todo de la asignación de los hijos. La infradeclaración de prestaciones y las remesas mueven las cifras en contra de los nacidos fuera; la infradeclaración de renta, gravada o informal, a favor. La diferencia del resto del mundo con los nativos a igual edad y sexo contiene el cero en todos los escenarios.
 
 *Corregido a posteriori (ronda 6; nota de la ronda 7, 19-12-2026):* con bienes públicos a coste medio (principal), la diferencia del resto del mundo a igual edad y sexo tiene un intervalo de muestreo por debajo de cero en las 32 combinaciones de esa convención; «ninguna diferencia estática con los nativos tiene signo negativo determinado» solo vale con coste marginal cero (R6-M2, parada D; A4.11, punto 4).
@@ -1260,7 +1272,18 @@ Eurostat, como segunda fuente, da 84,1 % para los nativos y 38,7 % para los naci
 
 **Hacinamiento** (Eurostat, 18 o más años, 2025): 19,6 % de los nacidos fuera frente a 5,6 % de los nativos.
 
-**Demanda de hogares** (C2). A tasa de jefatura constante, el aumento de población de 2015-2022 implica 477 mil hogares de nacidos fuera y −225 mil de nacidos en España. No incluye la formación de hogares por envejecimiento. *A posteriori (ronda 10, 22-12-2026; D28): la tasa de jefatura es una sola para todas las edades, así que la cifra de los nacidos en España cuenta como hogares perdidos una bajada que es sobre todo de menores de 30 años, que apenas encabezan hogares. Se retira de la portada y del debate hasta recalcularla por edad.*
+**Demanda de hogares** (C2). A tasa de jefatura constante, el aumento de población de 2015-2022 implica 477 mil hogares de nacidos fuera y −225 mil de nacidos en España. No incluye la formación de hogares por envejecimiento.
+
+*A posteriori (ronda 11, 22-12-2026; D29).* Con una tasa de jefatura para cada tramo de edad, el aumento de población implica 678 mil hogares de nacidos fuera [670, 687] y −118 mil de nacidos en España [−125, −112] (intervalos de muestreo). El envejecimiento ya cuenta: entre los nacidos en España, la población de 25 a 44 años resta 975 mil hogares y la de 45 y más suma 826 mil.
+
+| Hogares implicados, 2015-2022 (miles) | Nacidos fuera | Nacidos en España |
+|---|---|---|
+| Una tasa por grupo y región, padrón (lo publicado) | 477 | −225 |
+| Una tasa por grupo, ECP | 579 | −214 |
+| **Una tasa por grupo y tramo de edad, ECP** | **678** | **−118** |
+| Extremos al cambiar la edad adulta (16, 18 o 25 años) o la edición de la ECV | 660 a 702 | −133 a −80 |
+
+La tasa es la de 2021-2025 en los dos años: la cuenta no mide si ha cambiado la propensión a formar un hogar. *Corregido: la nota de la ronda 10 decía que la bajada de los nacidos en España era «sobre todo de menores de 30 años». La mayor bajada es la de 30 a 44 años (output/r11/hogares_por_edad.csv).*
 
 ## Bloque 7. Convivencia y seguridad
 
@@ -1439,7 +1462,7 @@ Una ficha por pregunta NO ESTIMABLE o con veredicto «no se puede saber» hasta 
 **Relación de la inmigración con los precios de la vivienda** (NO ESTIMABLE en M1 (P4 se trata en el estudio de vivienda); afirmaciones: A6)
 
 - *Hechos.* Propiedad del 32,9 % entre los nacidos fuera de la UE frente al 81,9 % de los nacidos en España; diferencia de −45,3 pp con el ajuste completo (ECV 2021-2025).
-- *Cotas y orden de magnitud.* A tasa de jefatura constante, el aumento de población de 2015-2022 implica 477 mil hogares de nacidos fuera (C2; una sola tasa para todas las edades, sin la formación de hogares por envejecimiento). La cifra equivalente de los nacidos en España no se destaca hasta recalcularla por edad (ronda 10).
+- *Cotas y orden de magnitud.* Con una tasa de jefatura por tramo de edad, la variación de población de 2015-2022 implica 678 mil hogares de nacidos fuera y −118 mil de nacidos en España (C2; ronda 11).
 - *Signo de lo estimado.* La contabilidad de hogares apunta a más demanda; su traslado a precios no está estimado en M1.
 - *Evidencia de otros estudios.* Metaanálisis internacional (revista, E1: Larkin y otros 2019): la inmigración eleva los precios, más a escala de provincia que de ciudad. España (revista, E2): González y Ortega (2013) atribuyen a la inmigración una parte de la subida de 2000-2010. El estudio de vivienda del repositorio de referencia (no publicado ni revisado) no halla un efecto que resista la inferencia con pocos grupos.
 - *Lo que no se puede afirmar.* Qué parte de la subida reciente de precios corresponde a la inmigración.

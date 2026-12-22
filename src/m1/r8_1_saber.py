@@ -85,9 +85,8 @@ PREGUNTAS = [
                "{{F3_VIV_propietario_España_2021_2025}} % de los nacidos en España; diferencia de "
                "{{F3_VIV_propietario_BRECHA_COMPLETO_Resto_del_mundo}} pp "
                "con el ajuste completo (ECV 2021-2025).",
-        cotas="A tasa de jefatura constante, el aumento de población de 2015-2022 implica {{F3_VIV_DEMANDA_FUERA_2015_2022}} mil hogares de nacidos "
-              "fuera (C2; una sola tasa para todas las edades, sin la formación de hogares por envejecimiento). La cifra equivalente de los "
-              "nacidos en España no se destaca hasta recalcularla por edad (ronda 10).",
+        cotas="Con una tasa de jefatura por tramo de edad, la variación de población de 2015-2022 implica {{R11_HOG_EDAD_FUERA}} mil hogares de "
+              "nacidos fuera y {{R11_HOG_EDAD_ESPANA}} mil de nacidos en España (C2; ronda 11).",
         signo="La contabilidad de hogares apunta a más demanda; su traslado a precios no está estimado en M1.",
         literatura="Metaanálisis internacional (revista, E1: Larkin y otros 2019): la inmigración eleva los precios, más a escala de provincia que de "
                    "ciudad. España (revista, E2): González y Ortega (2013) atribuyen a la inmigración una parte de la subida de 2000-2010. El "
@@ -272,7 +271,7 @@ AFIRMACIONES = {
            "sexo lo fija la convención de bienes "
            "públicos: negativo con coste medio, positivo con coste marginal cero."),
     "A6": ("vivienda", "El componente demográfico de la demanda de hogares de 2015-2022 procede sobre todo de la población nacida fuera "
-           "({{F3_VIV_DEMANDA_FUERA_2015_2022}} mil hogares, a tasa de jefatura constante, C2), y la "
+           "({{R11_HOG_EDAD_FUERA}} mil hogares, con una tasa de jefatura por edad, C2), y la "
            "literatura internacional halla que la inmigración eleva los precios; su peso en la subida reciente en España no está estimado."),
     "F1": ("pensiones", "Los nacidos fuera aportan el {{F6_TRABAJO_CUOTA_FUERA}} % de los impuestos sobre el trabajo y las cotizaciones, y en las "
            "{{R8_PEN_COMPARACIONES_N:d0}} comparaciones de escenarios publicadas más migración va con menos gasto en pensiones sobre el PIB en 2050 "

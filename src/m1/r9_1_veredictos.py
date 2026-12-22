@@ -65,8 +65,8 @@ R9_VEREDICTOS: dict[str, tuple[str, str]] = {
            "muestreo por encima de cero en {{A4_B3_NETA_Resto_UE_IC_POSITIVAS}} (contabilidad C2 imputada). Para el resto "
            "del mundo a igual edad y sexo, el signo depende de la convención de bienes públicos (R6-M2)."),
     "A6": ("exagerada",
-           "Con tasa de jefatura constante (C2, sin los hogares nuevos por envejecimiento), el aumento de la población nacida fuera implica "
-           "{{F3_VIV_DEMANDA_FUERA_2015_2022}} mil hogares en 2015-2022. Según la "
+           "Con una tasa de jefatura por edad (C2, ronda 11), el aumento de la población nacida fuera implica "
+           "{{R11_HOG_EDAD_FUERA}} mil hogares en 2015-2022 y la variación de la nacida en España, {{R11_HOG_EDAD_ESPANA}} mil. Según la "
            "literatura identificada en España, de otro periodo, la inmigración explica en torno a una cuarta parte de la subida de precios de "
            "2000-2010 "
            "(González y Ortega, 2013) y +3,3 % de precio por punto de tasa de inmigración en 2001-2012 (Sanchis-Guarner, versión IEB de 2022); "
