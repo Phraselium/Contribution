@@ -22,9 +22,9 @@ Documento de trabajo M1 · octubre de 2026; ampliado y revisado a posteriori has
 
 - **Población.** El 20,3 % de los residentes nació fuera (1 de enero de 2026), frente al 2,9 % en 1998.
 - **Empleo.** A igual edad, la brecha es de −9,6 pp en las mujeres; en los hombres no se distingue de cero. Suman el 55,6 % del aumento de la ocupación de 2014-2025.
-- **Salarios.** Los extranjeros cobran por hora un 18,1 % menos; a igual edad, sexo, estudios y región, un 6,2 %.
+- **Salarios.** Los extranjeros cobran por hora un 18,1 % menos; a igual edad, sexo, estudios y región, un 6,2 % (2022, última encuesta con ese detalle).
 - **Vivienda.** Es propietario el 32,9 % de los nacidos fuera de la UE y el 81,9 % de los nacidos en España.
-- **Sanidad.** A igual edad y sexo, 0,99 veces las consultas de un nativo; 1,19 entre los 35 y los 54 años.
+- **Sanidad.** A igual edad y sexo, 0,83 veces las consultas de un nativo y 1,00 veces las visitas a urgencias (2025-2026).
 - **Seguridad.** A igual edad y sexo, 1,80 veces la tasa de condenados de los españoles, entre 1,20 y 2,25 según la medida. Son condenas, no delitos, ni un efecto de la inmigración.
 
 **Cuentas públicas: el mismo grupo suma o resta según el reparto**
@@ -222,7 +222,7 @@ Qué cambia: las cifras de población de la ECP pasan al 1-1-2026 (nacidos fuera
 
 La población nacida fuera pasó del 2,9 % en 1998 al 15,9 % en 2022. Por grupos, en 2022: América Latina 7,0 %, UE-13 y otros de Europa 2,4 %, UE-14 2,3 %, Magreb 2,3 %, Asia 1,1 % y resto de África 0,6 %.
 
-Por provincias va del 3,9 % al 24,7 % (mapa 1).
+Por provincias va del 6,1 % al 30,8 % a 1 de enero de 2026 (ECP, mapa 1); con el padrón de 2022 iba del 3,9 % al 24,7 %. En 2022 las dos fuentes difieren como mucho en 0,5 pp. El dato nacional más reciente, provisional, es del 20,9 % a 1 de octubre de 2026.
 
 Entre 2021 y 2024 el saldo migratorio exterior de los nacidos fuera fue de 2,3 millones, y el de los nacidos en España de −0,1 millones.
 
@@ -334,6 +334,8 @@ Tasas de empleo de 16 a 64 años en 2025 (gráfico 1):
 **Por percentiles**, la brecha es de −4,5 % en el 10, −19,4 % en la mediana y −26,5 % en el 90. La reponderación DFL atribuye a la composición el 64,0 %, el 62,0 % y el 66,0 % de la brecha en esos percentiles (gráfico 2; C4). Las cuotas de composición no llevan intervalo de confianza, y la de Oaxaca-Blinder usa como referencia la regresión agrupada; con otra referencia cambian.
 
 **Segunda fuente.** Con la ECV, la mediana de los rendimientos del trabajo de los asalariados a jornada completa es un 29,5 % menor para los nacidos fuera de la UE.
+
+*A posteriori (ronda 14, 22-12-2026; D33).* **Dato más reciente, sin ajustar.** La Encuesta Anual de Estructura Salarial da en 2024 una ganancia media de 23.451 € al año para los extranjeros y de 30.181 € para los españoles (C1): un 22,3 % menos, frente al 22,0 % de 2022 (23,0 % entre las mujeres y 23,3 % entre los hombres en 2024). Es ganancia al año y no por hora, así que incluye la diferencia de jornada y de meses trabajados. La brecha por hora con ajuste sigue siendo la de 2022: la encuesta que la permite es cuatrienal y la siguiente se refiere a 2026.
 
 **Convergencia salarial con los años de residencia: NO ESTIMABLE con datos públicos, con dos referencias.** La EPA sí permite comparar a los nacidos fuera con 10 a 19 años de residencia: su brecha de empleo con el ajuste completo es de −2,0 pp, frente a −5,3 pp a igual edad y sexo; y la literatura española (Izquierdo, Lacuesta y Vegas, 2009, revista) documenta un cierre parcial de la brecha salarial en los primeros años tras la llegada. Por eso el ciclo vital se publica con convergencia nula, parcial y una prueba de estrés con divergencia. La senda salarial individual no se observa: ni la EES ni la ECV tienen años de residencia; haría falta la MCVL (acceso restringido).
 
@@ -1268,6 +1270,19 @@ Uso relativo de los nacidos fuera, 15 años y más (nacidos en España = 1):
 - **Segunda generación.** Son los nacidos en España con al menos un progenitor nacido fuera; hay 240 en la muestra, que incluye a hijos de emigrantes españoles. A igual edad y sexo, sus intervalos contienen el 1 en los cuatro servicios.
 - **Lectura.** A igual edad y sexo, ni la EESE ni la ENSE muestran un uso por persona claramente mayor. La EESE da razones algo más altas que la ENSE, dentro de intervalos que se solapan. La variante «observado» de la Parte I usa la ENSE 2017 y no se ha recalculado.
 
+*A posteriori (ronda 14, 22-12-2026; D33): Encuesta de Salud de España 2025.* Recogida de abril de 2025 a marzo de 2026; 3.066 nacidos fuera en la muestra. Las preguntas y el cálculo son los mismos. Cambia el modo de recogida: primero por internet y después en persona.
+
+| Servicio, 15 años y más (nacidos en España = 1) | ESdE 2025 bruto | ESdE 2025 igual edad y sexo | ESdE 2025 completo | ESdE 2023 igual edad y sexo |
+|---|---|---|---|---|
+| Consultas | 0,75 | 0,83 [0,76, 0,91] | 0,84 | 0,92 [0,84, 1,02] |
+| Días de hospital | 0,64 | 1,03 [0,79, 1,34] | 0,98 | 1,55 [0,97, 2,44] |
+| Urgencias | 1,05 | 1,00 [0,87, 1,13] | 1,00 | 0,90 [0,78, 1,04] |
+| Fármacos recetados | 0,76 | 0,88 [0,84, 0,91] | 0,89 | 0,90 [0,85, 0,95] |
+
+- **Lo que cambia.** El mayor uso entre los 35 y los 54 años que daba la EESE 2020 no aparece: consultas 0,77 [0,67, 0,88] y urgencias 1,07 [0,86, 1,32]. En el conjunto, las consultas quedan por debajo de las de los nativos.
+- **Lo que no se puede decir.** Que el uso haya bajado desde 2020: aquella edición coincidió con la pandemia y no tenía cuestionario por internet. En 2023 la razón de consultas no se distinguía de 1.
+- **Consecuencia para las cuentas públicas.** El escenario principal supone el mismo uso sanitario a igual edad y sexo. Con la ESdE 2025 ese supuesto, si acaso, carga de más a los nacidos fuera. No se ha recalculado.
+
 ### A4.6 Servicios públicos: consumo y aporte (C2 y C4)
 
 **Consumo.** Gasto público recibido por persona, diferencia con los nacidos en España (euros, 2024):
@@ -1314,6 +1329,17 @@ Eurostat, como segunda fuente, da 84,1 % para los nativos y 38,7 % para los naci
 | Extremos al cambiar la edad adulta (16, 18 o 25 años) o la edición de la ECV | 660 a 702 | −133 a −80 |
 
 La tasa es la de 2021-2025 en los dos años: la cuenta no mide si ha cambiado la propensión a formar un hogar. *Corregido: la nota de la ronda 10 decía que la bajada de los nacidos en España era «sobre todo de menores de 30 años». La mayor bajada es la de 30 a 44 años (output/r11/hogares_por_edad.csv).*
+
+*A posteriori (ronda 14, 22-12-2026; D33).* La misma cuenta, con la misma tabla y la misma tasa, hasta el 1 de enero de 2026:
+
+| Hogares implicados con tasa por edad, ECP (miles) | Nacidos fuera | Nacidos en España |
+|---|---|---|
+| 2015-2022 (ronda 11) | 678 | −118 |
+| 2022-2026 | 1.027 | −16 |
+| **2015-2026** | **1.705** [1.683, 1.726] | **−135** [−145, −126] |
+| Extremos al cambiar la edad adulta o la edición de la ECV, 2015-2026 | 1.672 a 1.751 | −225 a −74 |
+
+Entre los nacidos en España, la población de 25 a 44 años resta 1.483 mil hogares y la de 45 y más suma 1.229 mil. De 2022 a 2026 la suma de los dos efectos es pequeña y su signo cambia con la edad a la que se considera adulta a una persona (output/r14/hogares_sensibilidad.csv).
 
 ## Bloque 7. Convivencia y seguridad
 
@@ -1492,7 +1518,7 @@ Una ficha por pregunta NO ESTIMABLE o con veredicto «no se puede saber» hasta 
 **Relación de la inmigración con los precios de la vivienda** (NO ESTIMABLE en M1 (P4 se trata en el estudio de vivienda); afirmaciones: A6)
 
 - *Hechos.* Propiedad del 32,9 % entre los nacidos fuera de la UE frente al 81,9 % de los nacidos en España; diferencia de −45,3 pp con el ajuste completo (ECV 2021-2025).
-- *Cotas y orden de magnitud.* Con una tasa de jefatura por tramo de edad, la variación de población de 2015-2022 implica 678 mil hogares de nacidos fuera y −118 mil de nacidos en España (C2; ronda 11).
+- *Cotas y orden de magnitud.* Con una tasa de jefatura por tramo de edad, la variación de población de 2015 a 2026 implica 1.705 mil hogares de nacidos fuera y −135 mil de nacidos en España; hasta 2022 eran 678 y −118 mil (C2; rondas 11 y 14).
 - *Signo de lo estimado.* La contabilidad de hogares apunta a más demanda; su traslado a precios no está estimado en M1.
 - *Evidencia de otros estudios.* Metaanálisis internacional (revista, E1: Larkin y otros 2019): la inmigración eleva los precios, más a escala de provincia que de ciudad. España (revista, E2): González y Ortega (2013) atribuyen a la inmigración una parte de la subida de 2000-2010. El estudio de vivienda del repositorio de referencia (no publicado ni revisado) no halla un efecto que resista la inferencia con pocos grupos.
 - *Lo que no se puede afirmar.* Qué parte de la subida reciente de precios corresponde a la inmigración.
@@ -1500,7 +1526,7 @@ Una ficha por pregunta NO ESTIMABLE o con veredicto «no se puede saber» hasta 
 
 **Congestión de los servicios sanitarios y educativos** (NO ESTIMABLE (sin uso ni espera por centro); afirmaciones: A4)
 
-- *Hechos.* Uso por persona, nacidos fuera frente a nacidos en España, 15 años y más (EESE 2020): consultas 0,88 [0,78, 0,98] en bruto y 0,99 a igual edad y sexo; medicamentos 0,77 y 0,96; urgencias 1,14 y 1,12. Con la ENSE 2017, a igual edad y sexo el uso es menor en consultas (0,91 [0,84, 0,99]) y en medicamentos (0,91).
+- *Hechos.* Con la encuesta más reciente (ESdE 2025), a igual edad y sexo: consultas 0,83 [0,76, 0,91], medicamentos 0,88 y urgencias 1,00 [0,87, 1,13]. Uso por persona, nacidos fuera frente a nacidos en España, 15 años y más (EESE 2020): consultas 0,88 [0,78, 0,98] en bruto y 0,99 a igual edad y sexo; medicamentos 0,77 y 0,96; urgencias 1,14 y 1,12. Con la ENSE 2017, a igual edad y sexo el uso es menor en consultas (0,91 [0,84, 0,99]) y en medicamentos (0,91).
 - *Cotas y orden de magnitud.* Como el intervalo de la razón bruta queda por debajo de 1 en consultas y medicamentos (EESE 2020), la proporción de esas consultas y recetas que corresponde a los nacidos fuera es menor que su proporción en la población de 15 y más años. En urgencias, el uso por persona puede ser hasta un 30 % mayor (extremo superior del intervalo bruto). Educación: la asociación con la ratio de alumnos por profesor es −0,17 [−0,75, 0,41] (C4).
 - *Signo de lo estimado.* A igual edad y sexo, ningún servicio con intervalo por encima de 1 en las dos encuestas; dos por debajo con la ENSE.
 - *Evidencia de otros estudios.* Inglaterra (revista, E2: Giuntella, Nicodemo y Vargas-Silva 2018): la inmigración se asocia a menos espera en consultas externas y a ningún efecto significativo en urgencias ni en cirugía programada.
