@@ -312,3 +312,6 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 - **Ronda 11 (D29), aprobada y publicada el 22-12-2026.** Hogares por edad y educación de los hijos a cargo de los progenitores: docs/rondas/ronda_11_extensiones.md; fase `make m1_r11`, cifras R11_*. Siete tablas revisadas de Eurostat, medidas y no adoptadas.
 - **Pendiente del autor.** Extensiones: periodos A y C por separado, tercer nivel fiscal, renta por persona.
 - **Tokens de subagentes:** 1,59 millones (5 subagentes).
+
+## Portada, licencia y comprobaciones (22-12-2026)
+- **Hecho (D30, PR 2).** README como portada, LICENSE.md (CC BY 4.0 para textos y tablas), CITATION.cff y .github/workflows/comprobaciones.yml, que pasa las puertas en cada pull request y en cada subida.

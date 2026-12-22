@@ -1114,7 +1114,7 @@ def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str, migas: list[
  <div class="marco pie-g">
   <div><p class="pie-n">Estudio M1</p><p>{esc(TITULO_ESTUDIO)}: {esc(SUBTITULO_ESTUDIO)}.</p><p>Documento de trabajo. Versión de {FECHA}, sin DOI.</p></div>
   <div><p class="pie-r">Cita sugerida</p><p>{CITA}</p></div>
-  <div><p class="pie-r">Autoría y licencia</p><p>{esc(AUTOR)}.</p><p>El repositorio no declara licencia; los datos de terceros conservan la suya (<a href="{GITHUB_BLOB}data/fuentes.csv">registro de fuentes</a>).</p>
+  <div><p class="pie-r">Autoría y licencia</p><p>{esc(AUTOR)}.</p><p>Textos y tablas: <a href="{GITHUB_BLOB}LICENSE.md">CC BY 4.0</a>. Código y figuras: derechos reservados. Los datos de terceros conservan su licencia (<a href="{GITHUB_BLOB}data/fuentes.csv">registro de fuentes</a>).</p>
   <p><a href="{REPO}/tree/{RAMA}">Repositorio</a> · <a href="datos.html">Reproducibilidad</a> · <a href="historial.html">Historial</a></p></div>
  </div>
 </footer>

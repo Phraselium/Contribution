@@ -60,7 +60,9 @@ Las fases del estudio se ejecutan con `make m1_f0` a `make m1_f7`, y las ampliac
 
 > Romero, B. (2026). *Contribución e impacto económico de la población según su origen: España por provincia y Europa por país y región, solo con información pública*. Documento de trabajo. https://github.com/Phraselium/Contribution
 
-El repositorio no declara todavía una licencia propia. Los datos de terceros conservan la de su fuente.
+## Licencia
+
+Los textos y las tablas publicados se pueden reutilizar citando la fuente ([CC BY 4.0](LICENSE.md)). El código, las figuras y los documentos de trabajo se pueden consultar, con todos los derechos reservados. Los datos de terceros conservan la licencia de su fuente.
 
 ## Uso de IA y autoría del historial
 
