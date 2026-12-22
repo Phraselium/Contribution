@@ -18,7 +18,6 @@ a:hover{text-decoration-color:currentColor}
 .cab{display:flex;align-items:center;justify-content:space-between;gap:32px;height:58px}
 .marca{display:flex;align-items:baseline;gap:14px;text-decoration:none;color:var(--tinta);min-width:0}
 .marca-n{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--marino);white-space:nowrap;letter-spacing:-.01em}
-.marca-t{font-size:13px;color:var(--tinta2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-left:1px solid var(--regla);padding-left:14px}
 .nav{display:flex;gap:28px}
 .nav a{font-size:14px;color:var(--tinta);text-decoration:none;padding:18px 0 17px;border-bottom:2px solid transparent;white-space:nowrap}
 .nav a:hover{color:var(--azul)}.nav a[aria-current]{border-bottom-color:var(--marino);font-weight:600}
@@ -142,7 +141,7 @@ hr{border:0;border-top:1px solid var(--regla);margin:32px 0}
 .pie a{color:#fff;text-decoration-color:rgba(255,255,255,.4)}.pie-g{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:56px}
 .pie p{margin:0 0 10px}.pie-n{font-family:var(--serif);font-size:21px;color:#fff;margin-bottom:12px!important}
 .pie-r{font-size:13px;font-weight:600;color:#fff}
-@media (max-width:1180px){.marca-t{display:none}.cap-g{gap:48px}}
+@media (max-width:1180px){.cap-g{gap:48px}}
 @media (max-width:980px){
  .marco{padding:0 24px}.cabecera{position:static}
  .cab{height:auto;flex-direction:column;align-items:flex-start;gap:0;padding-top:12px}
@@ -250,7 +249,7 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
  html{scroll-padding-top:72px}
  .cabecera{position:sticky;top:0}
  .cab{flex-direction:row;flex-wrap:wrap;align-items:center;min-height:56px;padding-top:0;gap:0 12px}
- .marca-n{font-size:18px}
+ .marca{flex:1 1 0}.marca-n{font-size:16px;white-space:normal;line-height:1.2}
  .js .menu-b{display:inline-flex}
  .js .cabecera .nav,.js .cabecera .caps{display:none}
  .js .cabecera.abierto{max-height:100vh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain}
@@ -271,6 +270,7 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
 /* ── hilo conductor de preguntas (a posteriori, 19-12-2026): portada y cabeceras de capítulo ── */
 .portada-h{background:var(--marino);color:#fff;border-bottom:0;padding:clamp(48px,8vw,112px) 0 clamp(40px,6vw,80px)}
 .portada-h .port-serie{color:#9FB3CC}.portada-h .tesis{color:#fff;font-size:clamp(34px,5.4vw,72px);line-height:1.06;max-width:1100px;letter-spacing:-.02em}
+.port-resp{font-family:var(--serif);font-weight:600;font-size:clamp(23px,2.7vw,36px);line-height:1.25;color:#9CC3FF;max-width:900px;margin:0 0 26px}
 .portada-h .port-ent{color:#C9D6E6;font-size:clamp(17px,1.6vw,21px);max-width:760px}
 .port-cta{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 0}
 .boton{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;background:var(--azul);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--azul)}
@@ -338,4 +338,4 @@ radial-gradient(farthest-side at 0 50%,rgba(5,28,44,.2),rgba(5,28,44,0)) left/14
  body{font-size:11pt}.cap-g,.sec-g{display:block}.lienzo{overflow:visible}.lienzo svg{min-width:0!important}a{color:inherit;text-decoration:none}
  .exhibit,.hallazgo,tr{break-inside:avoid}.nota-margen{float:none;width:auto;margin:0 0 12px}.portada{padding:0 0 24px}
  .anim .paso{opacity:1!important;transform:none!important}.paso{break-inside:avoid}.port-cta{display:none}
- .portada-h,.portada-h .tesis,.portada-h .port-ent,.portada-h .port-serie{background:none!important;color:#0B1A2E!important}}
+ .portada-h,.portada-h .tesis,.portada-h .port-resp,.portada-h .port-ent,.portada-h .port-serie{background:none!important;color:#0B1A2E!important}}
