@@ -1,0 +1,883 @@
+[{"COD":"CENSO1571789", "Nombre":"Melilla. Total. Total. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":16420, "T3_Variable":"Países", "Nombre":"Total", "Codigo":"000"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":86715.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":87067.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":85985.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":85493.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":84932.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":86450.0}
+]
+}
+,{"COD":"CENSO1571785", "Nombre":"Melilla. Total. España. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":274511, "T3_Variable":"Países", "Nombre":"España", "Codigo":"108"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":65564.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":65680.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":65893.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":66176.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":66129.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":66701.0}
+]
+}
+,{"COD":"CENSO1571783", "Nombre":"Melilla. Total. Francia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":9983, "T3_Variable":"Países", "Nombre":"Francia", "Codigo":"110"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":160.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":164.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":165.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":168.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":171.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":174.0}
+]
+}
+,{"COD":"CENSO1571776", "Nombre":"Melilla. Total. Reino Unido. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":9990, "T3_Variable":"Países", "Nombre":"Reino Unido", "Codigo":"125"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":50.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":53.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":63.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":59.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":58.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":56.0}
+]
+}
+,{"COD":"CENSO1571774", "Nombre":"Melilla. Total. Rumanía. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23259, "T3_Variable":"Países", "Nombre":"Rumanía", "Codigo":"128"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":36.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":34.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":32.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":32.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":34.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":34.0}
+]
+}
+,{"COD":"CENSO1571771", "Nombre":"Melilla. Total. Ucrania. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23276, "T3_Variable":"Países", "Nombre":"Ucrania", "Codigo":"135"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":19.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":20.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":17.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":17.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":5.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":4.0}
+]
+}
+,{"COD":"CENSO4490000", "Nombre":"Melilla. Total. Otros países de Europa. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":405100, "T3_Variable":"Países", "Nombre":"Otros países de Europa", "Codigo":"199"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":658.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":648.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":628.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":614.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":583.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":615.0}
+]
+}
+,{"COD":"CENSO1571760", "Nombre":"Melilla. Total. Marruecos. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23312, "T3_Variable":"Países", "Nombre":"Marruecos", "Codigo":"228"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":18733.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":18462.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":18039.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":17481.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":17050.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":17998.0}
+]
+}
+,{"COD":"CENSO4489999", "Nombre":"Melilla. Total. Otros países de África. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":370088, "T3_Variable":"Países", "Nombre":"Otros países de África", "Codigo":"299"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":237.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":137.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":114.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":131.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":131.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":113.0}
+]
+}
+,{"COD":"CENSO1571752", "Nombre":"Melilla. Total. Cuba. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23346, "T3_Variable":"Países", "Nombre":"Cuba", "Codigo":"315"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":89.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":85.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":72.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":62.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":48.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":48.0}
+]
+}
+,{"COD":"CENSO1571749", "Nombre":"Melilla. Total. República Dominicana. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23357, "T3_Variable":"Países", "Nombre":"República Dominicana", "Codigo":"326"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":30.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":25.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":25.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":28.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":30.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":29.0}
+]
+}
+,{"COD":"CENSO1571748", "Nombre":"Melilla. Total. Argentina. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":10003, "T3_Variable":"Países", "Nombre":"Argentina", "Codigo":"340"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":112.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":114.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":109.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":100.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":86.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":81.0}
+]
+}
+,{"COD":"CENSO1571747", "Nombre":"Melilla. Total. Bolivia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23362, "T3_Variable":"Países", "Nombre":"Bolivia", "Codigo":"341"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":18.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":19.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":18.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":18.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":18.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":14.0}
+]
+}
+,{"COD":"CENSO1571745", "Nombre":"Melilla. Total. Colombia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23364, "T3_Variable":"Países", "Nombre":"Colombia", "Codigo":"343"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":317.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":668.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":246.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":137.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":136.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":124.0}
+]
+}
+,{"COD":"CENSO1571743", "Nombre":"Melilla. Total. Ecuador. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23366, "T3_Variable":"Países", "Nombre":"Ecuador", "Codigo":"345"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":52.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":55.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":62.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":66.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":67.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":62.0}
+]
+}
+,{"COD":"CENSO1571741", "Nombre":"Melilla. Total. Perú. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23369, "T3_Variable":"Países", "Nombre":"Perú", "Codigo":"348"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":51.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":110.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":50.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":34.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":27.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":29.0}
+]
+}
+,{"COD":"CENSO1571739", "Nombre":"Melilla. Total. Venezuela. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":9962, "T3_Variable":"Países", "Nombre":"Venezuela", "Codigo":"351"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":227.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":416.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":105.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":57.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":53.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":53.0}
+]
+}
+,{"COD":"CENSO4489998", "Nombre":"Melilla. Total. Otros países de América. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":405101, "T3_Variable":"Países", "Nombre":"Otros países de América", "Codigo":"399"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":208.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":227.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":191.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":167.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":169.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":176.0}
+]
+}
+,{"COD":"CENSO1571736", "Nombre":"Melilla. Total. China. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23378, "T3_Variable":"Países", "Nombre":"China", "Codigo":"407"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":56.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":58.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":61.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":62.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":60.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":69.0}
+]
+}
+,{"COD":"CENSO4489997", "Nombre":"Melilla. Total. Otros países de Asia. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":405102, "T3_Variable":"Países", "Nombre":"Otros países de Asia", "Codigo":"499"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":94.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":89.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":92.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":82.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":75.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":67.0}
+]
+}
+,{"COD":"CENSO32982207", "Nombre":"Melilla. Total. Todas las edades. Oceanía. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":16438, "T3_Variable":"Países", "Nombre":"Oceanía", "Codigo":"599"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":4.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":3.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":3.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":2.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":2.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":3.0}
+]
+}
+,{"COD":"CENSO1571671", "Nombre":"Melilla. Hombres. Total. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":16420, "T3_Variable":"Países", "Nombre":"Total", "Codigo":"000"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":43402.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":43770.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":43252.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":43162.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":42978.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":43823.0}
+]
+}
+,{"COD":"CENSO1571667", "Nombre":"Melilla. Hombres. España. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":274511, "T3_Variable":"Países", "Nombre":"España", "Codigo":"108"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":33673.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":33827.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":33970.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":34112.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":34076.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":34318.0}
+]
+}
+,{"COD":"CENSO1571665", "Nombre":"Melilla. Hombres. Francia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":9983, "T3_Variable":"Países", "Nombre":"Francia", "Codigo":"110"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":92.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":97.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":97.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":95.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":97.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":95.0}
+]
+}
+,{"COD":"CENSO1571658", "Nombre":"Melilla. Hombres. Reino Unido. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":9990, "T3_Variable":"Países", "Nombre":"Reino Unido", "Codigo":"125"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":18.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":16.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":20.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":17.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":19.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":17.0}
+]
+}
+,{"COD":"CENSO1571656", "Nombre":"Melilla. Hombres. Rumanía. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23259, "T3_Variable":"Países", "Nombre":"Rumanía", "Codigo":"128"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":7.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":7.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":4.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":6.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":8.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":8.0}
+]
+}
+,{"COD":"CENSO1571653", "Nombre":"Melilla. Hombres. Ucrania. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23276, "T3_Variable":"Países", "Nombre":"Ucrania", "Codigo":"135"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":3.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":4.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":3.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":3.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":2.0}
+]
+}
+,{"COD":"CENSO4489996", "Nombre":"Melilla. Hombres. Otros países de Europa. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":405100, "T3_Variable":"Países", "Nombre":"Otros países de Europa", "Codigo":"199"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":317.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":315.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":303.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":307.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":309.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":333.0}
+]
+}
+,{"COD":"CENSO1571642", "Nombre":"Melilla. Hombres. Marruecos. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23312, "T3_Variable":"Países", "Nombre":"Marruecos", "Codigo":"228"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":8438.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":8332.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":8249.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":8137.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":7992.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":8614.0}
+]
+}
+,{"COD":"CENSO4489995", "Nombre":"Melilla. Hombres. Otros países de África. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":370088, "T3_Variable":"Países", "Nombre":"Otros países de África", "Codigo":"299"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":193.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":95.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":68.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":86.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":89.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":68.0}
+]
+}
+,{"COD":"CENSO1571634", "Nombre":"Melilla. Hombres. Cuba. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23346, "T3_Variable":"Países", "Nombre":"Cuba", "Codigo":"315"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":41.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":40.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":36.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":30.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":21.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":18.0}
+]
+}
+,{"COD":"CENSO1571631", "Nombre":"Melilla. Hombres. República Dominicana. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23357, "T3_Variable":"Países", "Nombre":"República Dominicana", "Codigo":"326"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":12.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":10.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":10.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":10.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":10.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":11.0}
+]
+}
+,{"COD":"CENSO1571630", "Nombre":"Melilla. Hombres. Argentina. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":10003, "T3_Variable":"Países", "Nombre":"Argentina", "Codigo":"340"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":57.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":61.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":58.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":51.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":49.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":46.0}
+]
+}
+,{"COD":"CENSO1571629", "Nombre":"Melilla. Hombres. Bolivia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23362, "T3_Variable":"Países", "Nombre":"Bolivia", "Codigo":"341"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":11.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":11.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":11.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":12.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":11.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":9.0}
+]
+}
+,{"COD":"CENSO1571627", "Nombre":"Melilla. Hombres. Colombia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23364, "T3_Variable":"Países", "Nombre":"Colombia", "Codigo":"343"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":193.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":434.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":141.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":74.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":72.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":61.0}
+]
+}
+,{"COD":"CENSO1571625", "Nombre":"Melilla. Hombres. Ecuador. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23366, "T3_Variable":"Países", "Nombre":"Ecuador", "Codigo":"345"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":31.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":34.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":37.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":39.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":41.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":36.0}
+]
+}
+,{"COD":"CENSO1571623", "Nombre":"Melilla. Hombres. Perú. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23369, "T3_Variable":"Países", "Nombre":"Perú", "Codigo":"348"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":31.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":71.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":28.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":17.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":13.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":15.0}
+]
+}
+,{"COD":"CENSO1571621", "Nombre":"Melilla. Hombres. Venezuela. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":9962, "T3_Variable":"Países", "Nombre":"Venezuela", "Codigo":"351"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":129.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":245.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":58.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":25.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":28.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":28.0}
+]
+}
+,{"COD":"CENSO4489994", "Nombre":"Melilla. Hombres. Otros países de América. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":405101, "T3_Variable":"Países", "Nombre":"Otros países de América", "Codigo":"399"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":86.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":104.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":91.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":77.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":81.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":85.0}
+]
+}
+,{"COD":"CENSO1571618", "Nombre":"Melilla. Hombres. China. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23378, "T3_Variable":"Países", "Nombre":"China", "Codigo":"407"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":16.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":19.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":18.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":19.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":18.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":23.0}
+]
+}
+,{"COD":"CENSO4489993", "Nombre":"Melilla. Hombres. Otros países de Asia. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":405102, "T3_Variable":"Países", "Nombre":"Otros países de Asia", "Codigo":"499"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":51.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":46.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":48.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":44.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":42.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":34.0}
+]
+}
+,{"COD":"CENSO32982217", "Nombre":"Melilla. Hombres. Todas las edades. Oceanía. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":16438, "T3_Variable":"Países", "Nombre":"Oceanía", "Codigo":"599"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":3.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":2.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":2.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":2.0}
+]
+}
+,{"COD":"CENSO1571730", "Nombre":"Melilla. Mujeres. Total. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":16420, "T3_Variable":"Países", "Nombre":"Total", "Codigo":"000"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":43313.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":43297.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":42733.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":42331.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":41954.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":42627.0}
+]
+}
+,{"COD":"CENSO1571726", "Nombre":"Melilla. Mujeres. España. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":274511, "T3_Variable":"Países", "Nombre":"España", "Codigo":"108"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":31891.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":31853.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":31923.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":32064.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":32053.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":32383.0}
+]
+}
+,{"COD":"CENSO1571724", "Nombre":"Melilla. Mujeres. Francia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":9983, "T3_Variable":"Países", "Nombre":"Francia", "Codigo":"110"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":68.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":67.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":68.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":73.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":74.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":79.0}
+]
+}
+,{"COD":"CENSO1571717", "Nombre":"Melilla. Mujeres. Reino Unido. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":9990, "T3_Variable":"Países", "Nombre":"Reino Unido", "Codigo":"125"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":32.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":37.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":43.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":42.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":39.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":39.0}
+]
+}
+,{"COD":"CENSO1571715", "Nombre":"Melilla. Mujeres. Rumanía. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23259, "T3_Variable":"Países", "Nombre":"Rumanía", "Codigo":"128"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":29.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":27.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":28.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":26.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":26.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":26.0}
+]
+}
+,{"COD":"CENSO1571712", "Nombre":"Melilla. Mujeres. Ucrania. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23276, "T3_Variable":"Países", "Nombre":"Ucrania", "Codigo":"135"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":16.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":16.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":14.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":14.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":4.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":2.0}
+]
+}
+,{"COD":"CENSO4489992", "Nombre":"Melilla. Mujeres. Otros países de Europa. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":405100, "T3_Variable":"Países", "Nombre":"Otros países de Europa", "Codigo":"199"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":341.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":333.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":325.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":307.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":274.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":282.0}
+]
+}
+,{"COD":"CENSO1571701", "Nombre":"Melilla. Mujeres. Marruecos. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23312, "T3_Variable":"Países", "Nombre":"Marruecos", "Codigo":"228"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":10295.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":10130.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":9790.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":9344.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":9058.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":9384.0}
+]
+}
+,{"COD":"CENSO4489991", "Nombre":"Melilla. Mujeres. Otros países de África. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":370088, "T3_Variable":"Países", "Nombre":"Otros países de África", "Codigo":"299"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":44.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":42.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":46.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":45.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":42.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":45.0}
+]
+}
+,{"COD":"CENSO1571693", "Nombre":"Melilla. Mujeres. Cuba. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23346, "T3_Variable":"Países", "Nombre":"Cuba", "Codigo":"315"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":48.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":45.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":36.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":32.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":27.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":30.0}
+]
+}
+,{"COD":"CENSO1571690", "Nombre":"Melilla. Mujeres. República Dominicana. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23357, "T3_Variable":"Países", "Nombre":"República Dominicana", "Codigo":"326"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":18.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":15.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":15.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":18.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":20.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":18.0}
+]
+}
+,{"COD":"CENSO1571689", "Nombre":"Melilla. Mujeres. Argentina. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":10003, "T3_Variable":"Países", "Nombre":"Argentina", "Codigo":"340"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":55.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":53.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":51.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":49.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":37.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":35.0}
+]
+}
+,{"COD":"CENSO1571688", "Nombre":"Melilla. Mujeres. Bolivia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23362, "T3_Variable":"Países", "Nombre":"Bolivia", "Codigo":"341"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":7.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":8.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":7.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":6.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":7.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":5.0}
+]
+}
+,{"COD":"CENSO1571686", "Nombre":"Melilla. Mujeres. Colombia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23364, "T3_Variable":"Países", "Nombre":"Colombia", "Codigo":"343"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":124.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":234.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":105.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":63.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":64.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":63.0}
+]
+}
+,{"COD":"CENSO1571684", "Nombre":"Melilla. Mujeres. Ecuador. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23366, "T3_Variable":"Países", "Nombre":"Ecuador", "Codigo":"345"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":21.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":21.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":25.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":27.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":26.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":26.0}
+]
+}
+,{"COD":"CENSO1571682", "Nombre":"Melilla. Mujeres. Perú. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23369, "T3_Variable":"Países", "Nombre":"Perú", "Codigo":"348"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":20.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":39.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":22.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":17.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":14.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":14.0}
+]
+}
+,{"COD":"CENSO1571680", "Nombre":"Melilla. Mujeres. Venezuela. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":9962, "T3_Variable":"Países", "Nombre":"Venezuela", "Codigo":"351"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":98.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":171.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":47.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":32.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":25.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":25.0}
+]
+}
+,{"COD":"CENSO4489990", "Nombre":"Melilla. Mujeres. Otros países de América. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":405101, "T3_Variable":"Países", "Nombre":"Otros países de América", "Codigo":"399"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":122.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":123.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":100.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":90.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":88.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":91.0}
+]
+}
+,{"COD":"CENSO1571677", "Nombre":"Melilla. Mujeres. China. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23378, "T3_Variable":"Países", "Nombre":"China", "Codigo":"407"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":40.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":39.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":43.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":43.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":42.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":46.0}
+]
+}
+,{"COD":"CENSO4489989", "Nombre":"Melilla. Mujeres. Otros países de Asia. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":405102, "T3_Variable":"Países", "Nombre":"Otros países de Asia", "Codigo":"499"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":43.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":43.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":44.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":38.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":33.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":33.0}
+]
+}
+,{"COD":"CENSO32982227", "Nombre":"Melilla. Mujeres. Todas las edades. Oceanía. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":52, "T3_Variable":"Provincias", "Nombre":"Melilla", "Codigo":"52"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":16438, "T3_Variable":"Países", "Nombre":"Oceanía", "Codigo":"599"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":1.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":1.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1.0}
+]
+}
+]

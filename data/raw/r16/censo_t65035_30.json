@@ -1,0 +1,883 @@
+[{"COD":"CENSO1571612", "Nombre":"Murcia. Total. Total. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":16420, "T3_Variable":"Países", "Nombre":"Total", "Codigo":"000"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":1605838.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":1586989.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1568492.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1551692.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1529658.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1518279.0}
+]
+}
+,{"COD":"CENSO1571608", "Nombre":"Murcia. Total. España. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":274511, "T3_Variable":"Países", "Nombre":"España", "Codigo":"108"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":1263077.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":1262707.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1262827.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1262153.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1262412.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1260895.0}
+]
+}
+,{"COD":"CENSO1571606", "Nombre":"Murcia. Total. Francia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":9983, "T3_Variable":"Países", "Nombre":"Francia", "Codigo":"110"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":10134.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":10024.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":9978.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":9983.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":9978.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":10011.0}
+]
+}
+,{"COD":"CENSO1571599", "Nombre":"Murcia. Total. Reino Unido. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":9990, "T3_Variable":"Países", "Nombre":"Reino Unido", "Codigo":"125"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":16844.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":16534.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":16529.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":17315.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":17677.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":16976.0}
+]
+}
+,{"COD":"CENSO1571597", "Nombre":"Murcia. Total. Rumanía. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23259, "T3_Variable":"Países", "Nombre":"Rumanía", "Codigo":"128"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":8609.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":8657.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":8914.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":9181.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":9194.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":9619.0}
+]
+}
+,{"COD":"CENSO1571594", "Nombre":"Murcia. Total. Ucrania. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23276, "T3_Variable":"Países", "Nombre":"Ucrania", "Codigo":"135"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":9652.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":9480.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":9615.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":9374.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":6819.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":6930.0}
+]
+}
+,{"COD":"CENSO4489988", "Nombre":"Murcia. Total. Otros países de Europa. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":405100, "T3_Variable":"Países", "Nombre":"Otros países de Europa", "Codigo":"199"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":24601.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":23379.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":22448.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":21729.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":20964.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":20998.0}
+]
+}
+,{"COD":"CENSO1571583", "Nombre":"Murcia. Total. Marruecos. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23312, "T3_Variable":"Países", "Nombre":"Marruecos", "Codigo":"228"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":105694.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":102930.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":97444.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":91563.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":84692.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":79301.0}
+]
+}
+,{"COD":"CENSO4489987", "Nombre":"Murcia. Total. Otros países de África. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":370088, "T3_Variable":"Países", "Nombre":"Otros países de África", "Codigo":"299"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":20081.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":17525.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":15590.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":15460.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":14272.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":13446.0}
+]
+}
+,{"COD":"CENSO1571575", "Nombre":"Murcia. Total. Cuba. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23346, "T3_Variable":"Países", "Nombre":"Cuba", "Codigo":"315"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":4595.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":3947.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":3341.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":2897.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":2521.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":2351.0}
+]
+}
+,{"COD":"CENSO1571572", "Nombre":"Murcia. Total. República Dominicana. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23357, "T3_Variable":"Países", "Nombre":"República Dominicana", "Codigo":"326"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":1876.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":1816.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1761.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1692.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1600.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1617.0}
+]
+}
+,{"COD":"CENSO1571571", "Nombre":"Murcia. Total. Argentina. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":10003, "T3_Variable":"Países", "Nombre":"Argentina", "Codigo":"340"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":5907.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":5557.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":5120.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":4667.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":4255.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":3985.0}
+]
+}
+,{"COD":"CENSO1571570", "Nombre":"Murcia. Total. Bolivia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23362, "T3_Variable":"Países", "Nombre":"Bolivia", "Codigo":"341"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":12848.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":12612.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":12413.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":12082.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":11647.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":11388.0}
+]
+}
+,{"COD":"CENSO1571568", "Nombre":"Murcia. Total. Colombia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23364, "T3_Variable":"Países", "Nombre":"Colombia", "Codigo":"343"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":26777.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":23722.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":20569.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":17162.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":13064.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":12284.0}
+]
+}
+,{"COD":"CENSO1571566", "Nombre":"Murcia. Total. Ecuador. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23366, "T3_Variable":"Países", "Nombre":"Ecuador", "Codigo":"345"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":43553.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":42446.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":40990.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":39794.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":38645.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":38202.0}
+]
+}
+,{"COD":"CENSO1571564", "Nombre":"Murcia. Total. Perú. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23369, "T3_Variable":"Países", "Nombre":"Perú", "Codigo":"348"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":4439.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":3627.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":2967.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":2435.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1886.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1682.0}
+]
+}
+,{"COD":"CENSO1571562", "Nombre":"Murcia. Total. Venezuela. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":9962, "T3_Variable":"Países", "Nombre":"Venezuela", "Codigo":"351"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":10658.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":8629.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":7105.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":5921.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":4602.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":4037.0}
+]
+}
+,{"COD":"CENSO4489986", "Nombre":"Murcia. Total. Otros países de América. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":405101, "T3_Variable":"Países", "Nombre":"Otros países de América", "Codigo":"399"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":26701.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":24299.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":22464.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":20318.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":17756.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":17068.0}
+]
+}
+,{"COD":"CENSO1571559", "Nombre":"Murcia. Total. China. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":23378, "T3_Variable":"Países", "Nombre":"China", "Codigo":"407"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":3498.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":3497.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":3400.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":3283.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":3311.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":3275.0}
+]
+}
+,{"COD":"CENSO4489985", "Nombre":"Murcia. Total. Otros países de Asia. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":405102, "T3_Variable":"Países", "Nombre":"Otros países de Asia", "Codigo":"499"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":6147.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":5453.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":4890.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":4570.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":4257.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":4107.0}
+]
+}
+,{"COD":"CENSO32981577", "Nombre":"Murcia. Total. Todas las edades. Oceanía. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":451, "T3_Variable":"Sexo", "Nombre":"Total", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":16438, "T3_Variable":"Países", "Nombre":"Oceanía", "Codigo":"599"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":147.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":148.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":127.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":113.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":106.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":107.0}
+]
+}
+,{"COD":"CENSO1571494", "Nombre":"Murcia. Hombres. Total. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":16420, "T3_Variable":"Países", "Nombre":"Total", "Codigo":"000"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":804055.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":794905.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":786038.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":777819.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":767117.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":760831.0}
+]
+}
+,{"COD":"CENSO1571490", "Nombre":"Murcia. Hombres. España. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":274511, "T3_Variable":"Países", "Nombre":"España", "Codigo":"108"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":625157.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":625066.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":625505.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":625212.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":625244.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":624474.0}
+]
+}
+,{"COD":"CENSO1571488", "Nombre":"Murcia. Hombres. Francia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":9983, "T3_Variable":"Países", "Nombre":"Francia", "Codigo":"110"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":4906.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":4821.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":4825.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":4842.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":4834.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":4864.0}
+]
+}
+,{"COD":"CENSO1571481", "Nombre":"Murcia. Hombres. Reino Unido. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":9990, "T3_Variable":"Países", "Nombre":"Reino Unido", "Codigo":"125"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":8392.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":8226.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":8266.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":8718.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":8978.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":8637.0}
+]
+}
+,{"COD":"CENSO1571479", "Nombre":"Murcia. Hombres. Rumanía. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23259, "T3_Variable":"Países", "Nombre":"Rumanía", "Codigo":"128"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":3805.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":3887.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":4050.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":4202.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":4233.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":4514.0}
+]
+}
+,{"COD":"CENSO1571476", "Nombre":"Murcia. Hombres. Ucrania. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23276, "T3_Variable":"Países", "Nombre":"Ucrania", "Codigo":"135"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":3909.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":3770.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":3749.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":3566.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":2742.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":2825.0}
+]
+}
+,{"COD":"CENSO4489984", "Nombre":"Murcia. Hombres. Otros países de Europa. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":405100, "T3_Variable":"Países", "Nombre":"Otros países de Europa", "Codigo":"199"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":12083.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":11448.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":10950.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":10561.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":10224.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":10235.0}
+]
+}
+,{"COD":"CENSO1571465", "Nombre":"Murcia. Hombres. Marruecos. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23312, "T3_Variable":"Países", "Nombre":"Marruecos", "Codigo":"228"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":62627.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":61755.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":58942.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":55513.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":51552.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":48182.0}
+]
+}
+,{"COD":"CENSO4489983", "Nombre":"Murcia. Hombres. Otros países de África. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":370088, "T3_Variable":"Países", "Nombre":"Otros países de África", "Codigo":"299"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":15840.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":13713.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":12085.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":12157.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":11234.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":10537.0}
+]
+}
+,{"COD":"CENSO1571457", "Nombre":"Murcia. Hombres. Cuba. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23346, "T3_Variable":"Países", "Nombre":"Cuba", "Codigo":"315"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":2085.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":1780.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1509.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1296.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1134.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1067.0}
+]
+}
+,{"COD":"CENSO1571454", "Nombre":"Murcia. Hombres. República Dominicana. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23357, "T3_Variable":"Países", "Nombre":"República Dominicana", "Codigo":"326"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":704.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":682.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":658.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":634.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":601.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":599.0}
+]
+}
+,{"COD":"CENSO1571453", "Nombre":"Murcia. Hombres. Argentina. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":10003, "T3_Variable":"Países", "Nombre":"Argentina", "Codigo":"340"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":2974.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":2814.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":2620.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":2394.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":2173.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":2067.0}
+]
+}
+,{"COD":"CENSO1571452", "Nombre":"Murcia. Hombres. Bolivia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23362, "T3_Variable":"Países", "Nombre":"Bolivia", "Codigo":"341"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":5568.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":5497.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":5384.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":5203.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":4996.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":4883.0}
+]
+}
+,{"COD":"CENSO1571450", "Nombre":"Murcia. Hombres. Colombia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23364, "T3_Variable":"Países", "Nombre":"Colombia", "Codigo":"343"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":11366.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":9990.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":8677.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":7156.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":5374.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":5009.0}
+]
+}
+,{"COD":"CENSO1571448", "Nombre":"Murcia. Hombres. Ecuador. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23366, "T3_Variable":"Países", "Nombre":"Ecuador", "Codigo":"345"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":21920.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":21437.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":20858.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":20320.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":19843.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":19596.0}
+]
+}
+,{"COD":"CENSO1571446", "Nombre":"Murcia. Hombres. Perú. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23369, "T3_Variable":"Países", "Nombre":"Perú", "Codigo":"348"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":2002.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":1647.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1340.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1089.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":854.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":762.0}
+]
+}
+,{"COD":"CENSO1571444", "Nombre":"Murcia. Hombres. Venezuela. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":9962, "T3_Variable":"Países", "Nombre":"Venezuela", "Codigo":"351"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":4797.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":3843.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":3176.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":2635.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":2013.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1765.0}
+]
+}
+,{"COD":"CENSO4489982", "Nombre":"Murcia. Hombres. Otros países de América. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":405101, "T3_Variable":"Países", "Nombre":"Otros países de América", "Codigo":"399"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":10207.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":9255.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":8586.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":7724.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":6631.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":6421.0}
+]
+}
+,{"COD":"CENSO1571441", "Nombre":"Murcia. Hombres. China. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":23378, "T3_Variable":"Países", "Nombre":"China", "Codigo":"407"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":1725.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":1737.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1698.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1626.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1652.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1601.0}
+]
+}
+,{"COD":"CENSO4489981", "Nombre":"Murcia. Hombres. Otros países de Asia. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":405102, "T3_Variable":"Países", "Nombre":"Otros países de Asia", "Codigo":"499"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":3913.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":3454.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":3084.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":2904.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":2739.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":2731.0}
+]
+}
+,{"COD":"CENSO32981587", "Nombre":"Murcia. Hombres. Todas las edades. Oceanía. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":452, "T3_Variable":"Sexo", "Nombre":"Hombres", "Codigo":"1"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":16438, "T3_Variable":"Países", "Nombre":"Oceanía", "Codigo":"599"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":75.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":83.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":76.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":67.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":66.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":62.0}
+]
+}
+,{"COD":"CENSO1571553", "Nombre":"Murcia. Mujeres. Total. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":16420, "T3_Variable":"Países", "Nombre":"Total", "Codigo":"000"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":801783.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":792084.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":782454.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":773873.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":762541.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":757448.0}
+]
+}
+,{"COD":"CENSO1571549", "Nombre":"Murcia. Mujeres. España. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":274511, "T3_Variable":"Países", "Nombre":"España", "Codigo":"108"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":637920.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":637641.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":637322.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":636941.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":637168.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":636421.0}
+]
+}
+,{"COD":"CENSO1571547", "Nombre":"Murcia. Mujeres. Francia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":9983, "T3_Variable":"Países", "Nombre":"Francia", "Codigo":"110"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":5228.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":5203.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":5153.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":5141.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":5144.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":5147.0}
+]
+}
+,{"COD":"CENSO1571540", "Nombre":"Murcia. Mujeres. Reino Unido. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":9990, "T3_Variable":"Países", "Nombre":"Reino Unido", "Codigo":"125"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":8452.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":8308.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":8263.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":8597.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":8699.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":8339.0}
+]
+}
+,{"COD":"CENSO1571538", "Nombre":"Murcia. Mujeres. Rumanía. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23259, "T3_Variable":"Países", "Nombre":"Rumanía", "Codigo":"128"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":4804.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":4770.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":4864.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":4979.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":4961.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":5105.0}
+]
+}
+,{"COD":"CENSO1571535", "Nombre":"Murcia. Mujeres. Ucrania. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23276, "T3_Variable":"Países", "Nombre":"Ucrania", "Codigo":"135"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":5743.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":5710.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":5866.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":5808.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":4077.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":4105.0}
+]
+}
+,{"COD":"CENSO4489980", "Nombre":"Murcia. Mujeres. Otros países de Europa. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":405100, "T3_Variable":"Países", "Nombre":"Otros países de Europa", "Codigo":"199"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":12518.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":11931.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":11498.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":11168.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":10740.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":10763.0}
+]
+}
+,{"COD":"CENSO1571524", "Nombre":"Murcia. Mujeres. Marruecos. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23312, "T3_Variable":"Países", "Nombre":"Marruecos", "Codigo":"228"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":43067.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":41175.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":38502.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":36050.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":33140.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":31119.0}
+]
+}
+,{"COD":"CENSO4489979", "Nombre":"Murcia. Mujeres. Otros países de África. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":370088, "T3_Variable":"Países", "Nombre":"Otros países de África", "Codigo":"299"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":4241.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":3812.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":3505.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":3303.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":3038.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":2909.0}
+]
+}
+,{"COD":"CENSO1571516", "Nombre":"Murcia. Mujeres. Cuba. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23346, "T3_Variable":"Países", "Nombre":"Cuba", "Codigo":"315"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":2510.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":2167.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1832.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1601.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1387.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1284.0}
+]
+}
+,{"COD":"CENSO1571513", "Nombre":"Murcia. Mujeres. República Dominicana. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23357, "T3_Variable":"Países", "Nombre":"República Dominicana", "Codigo":"326"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":1172.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":1134.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1103.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1058.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":999.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1018.0}
+]
+}
+,{"COD":"CENSO1571512", "Nombre":"Murcia. Mujeres. Argentina. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":10003, "T3_Variable":"Países", "Nombre":"Argentina", "Codigo":"340"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":2933.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":2743.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":2500.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":2273.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":2082.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1918.0}
+]
+}
+,{"COD":"CENSO1571511", "Nombre":"Murcia. Mujeres. Bolivia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23362, "T3_Variable":"Países", "Nombre":"Bolivia", "Codigo":"341"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":7280.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":7115.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":7029.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":6879.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":6651.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":6505.0}
+]
+}
+,{"COD":"CENSO1571509", "Nombre":"Murcia. Mujeres. Colombia. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23364, "T3_Variable":"Países", "Nombre":"Colombia", "Codigo":"343"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":15411.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":13732.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":11892.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":10006.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":7690.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":7275.0}
+]
+}
+,{"COD":"CENSO1571507", "Nombre":"Murcia. Mujeres. Ecuador. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23366, "T3_Variable":"Países", "Nombre":"Ecuador", "Codigo":"345"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":21633.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":21009.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":20132.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":19474.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":18802.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":18606.0}
+]
+}
+,{"COD":"CENSO1571505", "Nombre":"Murcia. Mujeres. Perú. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23369, "T3_Variable":"Países", "Nombre":"Perú", "Codigo":"348"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":2437.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":1980.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1627.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1346.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1032.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":920.0}
+]
+}
+,{"COD":"CENSO1571503", "Nombre":"Murcia. Mujeres. Venezuela. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":9962, "T3_Variable":"Países", "Nombre":"Venezuela", "Codigo":"351"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":5861.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":4786.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":3929.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":3286.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":2589.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":2272.0}
+]
+}
+,{"COD":"CENSO4489978", "Nombre":"Murcia. Mujeres. Otros países de América. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":405101, "T3_Variable":"Países", "Nombre":"Otros países de América", "Codigo":"399"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":16494.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":15044.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":13878.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":12594.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":11125.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":10647.0}
+]
+}
+,{"COD":"CENSO1571500", "Nombre":"Murcia. Mujeres. China. Todas las edades. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":23378, "T3_Variable":"Países", "Nombre":"China", "Codigo":"407"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":1773.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":1760.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1702.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1657.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1659.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1674.0}
+]
+}
+,{"COD":"CENSO4489977", "Nombre":"Murcia. Mujeres. Otros países de Asia. Dato base. Todas las edades. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":405102, "T3_Variable":"Países", "Nombre":"Otros países de Asia", "Codigo":"499"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":2234.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":1999.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":1806.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":1666.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":1518.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":1376.0}
+]
+}
+,{"COD":"CENSO32981597", "Nombre":"Murcia. Mujeres. Todas las edades. Oceanía. Dato base. ", "T3_Unidad":"Personas", "T3_Escala":" ", "MetaData":[{"Id":31, "T3_Variable":"Provincias", "Nombre":"Murcia", "Codigo":"30"}
+,{"Id":453, "T3_Variable":"Sexo", "Nombre":"Mujeres", "Codigo":"6"}
+,{"Id":15668, "T3_Variable":"Totales de edad", "Nombre":"Todas las edades", "Codigo":""}
+,{"Id":16438, "T3_Variable":"Países", "Nombre":"Oceanía", "Codigo":"599"}
+,{"Id":72, "T3_Variable":"Tipo de dato", "Nombre":"Dato base", "Codigo":""}
+]
+, "Data":[{"Fecha":"2026-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2026, "Valor":72.0}
+,{"Fecha":"2025-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2025, "Valor":65.0}
+,{"Fecha":"2024-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2024, "Valor":51.0}
+,{"Fecha":"2023-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2023, "Valor":46.0}
+,{"Fecha":"2022-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2022, "Valor":40.0}
+,{"Fecha":"2021-01-01T00:00:00.000+01:00", "T3_TipoDato":"Definitivo", "T3_Periodo":"A", "Anyo":2021, "Valor":45.0}
+]
+}
+]

@@ -12,7 +12,7 @@ import sitio
 
 RAIZ = Path(__file__).resolve().parents[1]
 WEB = RAIZ / "publicacion" / "web"
-PRINCIPALES = ["index", "poblacion", "trabajo", "cuentas-publicas", "servicios", "vivienda", "seguridad", "afirmaciones", "metodologia", "fuentes"]
+PRINCIPALES = ["index", "poblacion", "trabajo", "cuentas-publicas", "servicios", "vivienda", "seguridad", "explorar", "afirmaciones", "metodologia", "fuentes"]
 
 
 def _c():
@@ -24,7 +24,7 @@ def _html(n: str) -> str:
 
 
 def test_direcciones_conservadas_e_historial_fuera():
-    antes = {"resumen", "sintesis", "debate", "marco", "glosario", "limitaciones", "datos", "explorar"}
+    antes = {"resumen", "sintesis", "debate", "marco", "glosario", "limitaciones", "datos"}
     assert antes == set(sitio.REDIRIGE)
     for n in antes:
         assert f"url={sitio.REDIRIGE[n]}" in _html(n)

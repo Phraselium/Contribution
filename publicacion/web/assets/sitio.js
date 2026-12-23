@@ -344,6 +344,66 @@ window.addEventListener('resize',avisoTablas);
   calcula();
 })();
 
+/* ── explorador por origen, sexo y comunidad (explorar.html) ── */
+(function(){
+  var nodo=D.getElementById('ex-datos'),res=D.getElementById('ex-res'),so=D.getElementById('ex-o'),ss=D.getElementById('ex-s'),sc=D.getElementById('ex-c');
+  if(!nodo||!res||!so||!ss||!sc)return;
+  var d;try{d=JSON.parse(nodo.textContent);}catch(e){return;}
+  var UN={empleo:' %',paro:' %',vivienda:' %',salario:' \u20ac',sanidad:'',condenas:''},DEC={empleo:0,paro:0,vivienda:0,salario:0,sanidad:1,condenas:1};
+  var SX={a:'Personas',h:'Hombres',m:'Mujeres'};
+  function n(v,t){return fmt(v,DEC[t])+UN[t].replace(' %','\u202f%').replace(' \u20ac','\u00a0\u20ac');}
+  function grupo(o,s){var g=d.origen[o][1];return SX[s]+' '+(s==='h'?g.replace('nacidas','nacidos'):g);}
+  function lugar(c){return c==='00'?'España':d.ccaa[c];}
+  function pct(v){return fmt(v,v<1?2:1)+'\u202f%';}
+  function boton(o,s,c,t){return '<button type="button" class="b-sec" data-o="'+esc(o)+'" data-s="'+s+'" data-c="'+c+'">'+esc(t)+'</button>';}
+  function segun(x,s){   // concordancia con el sexo elegido
+    if(s==='a')return x;var m=s==='m';
+    return x.replace('de las personas',m?'de las mujeres':'de los hombres').replace('Nacidos en España',m?'Nacidas en España':'Hombres nacidos en España').replace('un asalariado',m?'una asalariada':'un asalariado')
+      .replace('por persona',m?'por mujer':'por hombre').replace('personas condenadas',m?'mujeres condenadas':'hombres condenados').replace('1.000 adultos',m?'1.000 mujeres adultas':'1.000 hombres adultos')
+      .replace('Nacionalidad española',m?'Mujeres de nacionalidad española':'Hombres de nacionalidad española');
+  }
+  function tarjeta(t,v,s){
+    var k=t[0],h='<section class="ex-t"><h3>'+esc(t[1])+'</h3><p class="big-v">'+n(v[0],k)+'</p><p class="big-l">'+esc(segun(t[2],s))+'</p>';
+    h+='<p class="ex-r">'+esc(segun(t[3],s))+': <strong>'+n(v[2],k)+'</strong></p>';
+    if(v[3]!==null)h+='<p class="ex-d">'+(v[3]?'La diferencia es clara.':'No se aprecia una diferencia clara.')+'</p>';
+    if(v[1]!==null)h+='<p class="ex-m">Margen de error: \u00b1'+fmt(v[1],1)+(UN[k]===' %'?' puntos':'')+'</p>';
+    if(v[4])h+='<p class="ex-m">Dato orientativo: el INE avisa de que la muestra es pequeña.</p>';
+    return h+'</section>';
+  }
+  function pinta(){
+    var o=so.value,s=ss.value,c=sc.value,k=o+'|'+s+'|'+c,p=d.d.poblacion[k],pais=d.zona[o];
+    var de=s==='h'?'los hombres residentes':s==='m'?'las mujeres residentes':'los residentes';
+    var h='<h2 class="ex-quien">'+esc(grupo(o,s))+' en '+esc(lugar(c))+'</h2><p class="ex-pob">'+
+      (p[0]===null?'Son menos de 50 personas.':'Son <strong>'+fmt(p[0])+'</strong>, el <strong>'+pct(p[1])+'</strong> de '+de+'. En 2021 eran '+(p[2]===null?'menos de 50':fmt(p[2]))+'.')+'</p>';
+    var si='',no=[],muestra=false;
+    d.temas.forEach(function(t){
+      var x=d.d[t[0]][k];
+      if(Array.isArray(x)){si+=tarjeta(t,x,s);return;}
+      if(pais)return;
+      if(x==='muestra'){muestra=true;no.push([t[1],'hay muy pocos casos para dar una cifra fiable']);}
+      else if(x==='no comparable')no.push([t[1],'el lugar de la condena no siempre es el de residencia']);
+      else if(x==='no publicado')no.push([t[1],'el INE no lo publica para este grupo']);
+      else no.push([t[1],t[4]]);
+    });
+    if(si)h+='<div class="ex-g">'+si+'</div>';
+    if(pais)h+='<div class="ex-no"><p><strong>De un país concreto solo se puede dar la población.</strong> Para los demás temas, las fuentes llegan como mucho a la zona de origen.</p>'+boton(pais,s,c,'Ver '+d.origen[pais][0])+'</div>';
+    else if(no.length){
+      h+='<div class="ex-no"><p><strong>Sin dato para esta selección</strong></p><ul>'+no.map(function(x){return '<li>'+esc(x[0])+': '+esc(x[1])+'.</li>';}).join('')+'</ul>';
+      if(muestra&&c!=='00')h+=boton(o,s,'00','Ver toda España');
+      if(muestra&&s!=='a')h+=boton(o,'a',c,'Ver hombres y mujeres');
+      if(o!=='todos')h+=boton('todos',s,c,'Ver todos los orígenes');
+      h+='</div>';
+    }
+    res.innerHTML=h;
+  }
+  function pon(o,s,c){if(d.origen[o])so.value=o;if(SX[s])ss.value=s;if(c==='00'||d.ccaa[c])sc.value=c;}
+  function guarda(){try{history.replaceState(null,'','?origen='+encodeURIComponent(so.value)+'&sexo='+ss.value+'&comunidad='+sc.value);}catch(e){}}
+  [so,ss,sc].forEach(function(x){x.addEventListener('change',function(){pinta();guarda();});});
+  res.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-o]');if(!b)return;pon(b.getAttribute('data-o'),b.getAttribute('data-s'),b.getAttribute('data-c'));pinta();guarda();so.focus();});
+  var q=new URLSearchParams(location.search);pon(q.get('origen'),q.get('sexo'),q.get('comunidad'));
+  pinta();
+})();
+
 avisoTablas();
 /* ── un enlace a una sección plegada la abre antes de desplazarse ── */
 function abrePlegado(){

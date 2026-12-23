@@ -66,7 +66,7 @@ def cargar_cifras() -> pd.DataFrame:
 
 
 # ───────────────────────────── plantilla ejecutiva ─────────────────────────────
-REPETIDOS = ("tarjeta", "implica", "grupo", "seccion", "dato", "falta")
+REPETIDOS = ("cruce", "nota", "tarjeta", "implica", "grupo", "seccion", "dato", "falta")
 
 
 def plantilla(c: pd.DataFrame) -> dict:
@@ -566,10 +566,10 @@ def json_html(obj) -> str:
 
 # ───────────────────────────── páginas ─────────────────────────────
 TEMAS = [("poblacion", "Población"), ("trabajo", "Trabajo"), ("cuentas-publicas", "Cuentas públicas"), ("servicios", "Sanidad"), ("vivienda", "Vivienda"), ("seguridad", "Seguridad")]
-NAV = [("index", "Inicio"), *TEMAS, ("metodologia", "Metodología"), ("fuentes", "Bibliografía")]
+NAV = [("index", "Inicio"), *TEMAS, ("explorar", "Explorador"), ("metodologia", "Metodología"), ("fuentes", "Bibliografía")]
 # Direcciones de versiones anteriores que alguien puede haber enlazado: llevan a la página que responde hoy a lo mismo
 REDIRIGE = {"resumen": "index.html", "sintesis": "index.html", "debate": "afirmaciones.html", "marco": "metodologia.html", "glosario": "metodologia.html",
-            "limitaciones": "metodologia.html#falta", "datos": "metodologia.html#descargas", "explorar": "metodologia.html#descargas"}
+            "limitaciones": "metodologia.html#falta", "datos": "metodologia.html#descargas"}
 CITA = f'Romero, B. (2026). <em>{NOMBRE_SITIO} {SUBTITULO}</em>. Documento de trabajo. <a href="{URL_WEB}">{URL_WEB.split("//")[1].rstrip("/")}</a>.'
 IMAGEN = DOCS / "documento" / "compartir" / "contribucion.png"   # la dibuja src/m1/imagen_compartir.py
 IMAGEN_TEXTOS = IMAGEN.with_name("textos.json")
@@ -582,6 +582,7 @@ TITULO_BUSCA = {
     "poblacion": "Población nacida fuera de España: cuánta es y cómo ha cambiado", "trabajo": "Inmigración, empleo y salarios en España",
     "cuentas-publicas": "Inmigración y cuentas públicas: impuestos, gasto y pensiones", "servicios": "Inmigración y sanidad en España: uso por persona y gasto",
     "vivienda": "Inmigración y vivienda en España: propiedad, alquiler y hogares", "seguridad": "Inmigración y delincuencia en España: condenas y tasas",
+    "explorar": "Explorador: inmigración por país de origen, sexo y comunidad autónoma",
     "afirmaciones": "Frases sobre la inmigración, contrastadas con datos", "metodologia": "Metodología: cómo se mide la inmigración en España",
     "fuentes": "Bibliografía y datos oficiales sobre inmigración en España",
 }
@@ -715,6 +716,7 @@ def pagina_portada(ej: dict, n_frases: str, c) -> str:
 <p class="port-resp"><strong>{esc(corta)}.</strong> {esc(resto[0].upper() + resto[1:])}</p><p class="port-ent">{inline(ej["hilo_ent"])}</p></div></header>
 <section class="marco" aria-label="Resultados"><ol class="tarjetas">{tarjetas}</ol></section>
 <div class="marco">{implica(ej["implica"])}
+<a class="llamada" href="explorar.html"><strong>Busque su caso.</strong> Los datos por país de origen, sexo y comunidad autónoma <span aria-hidden="true">→</span></a>
 <a class="llamada" href="afirmaciones.html"><strong>¿Es verdad lo que se dice?</strong> {n_frases} frases habituales, a favor y en contra, contrastadas con datos <span aria-hidden="true">→</span></a></div>"""
     return pagina("index", "Inicio", ej["hilo_titulo"], cuerpo)
 
@@ -842,6 +844,66 @@ def simulador_html() -> str:
 <script type="application/json" id="sim-datos">{json_html(d)}</script></details>"""
 
 
+# ── explorador (explorar.html): los datos salen de output/r16/explorador.csv, con las reglas de docs/rondas/ronda_16_especificacion.md ──
+EXP_ORIGEN = [("todos", "Todos los nacidos en el extranjero", "nacidas en el extranjero", ""),
+              ("ue", "Resto de la Unión Europea", "nacidas en otro país de la UE", "Zonas"), ("noue", "Fuera de la Unión Europea", "nacidas fuera de la UE", "Zonas"),
+              ("Europa", "Europa (sin España)", "nacidas en otro país de Europa", "Zonas"), ("África", "África", "nacidas en África", "Zonas"),
+              ("América Latina", "América Latina (sin México)", "nacidas en América Latina", "Zonas"), ("Asia", "Asia", "nacidas en Asia", "Zonas"),
+              *[(p, p, f"nacidas en {'el ' if p == 'Reino Unido' else ''}{p}", "Países") for p in
+                ("Argentina", "Bolivia", "China", "Colombia", "Cuba", "Ecuador", "Francia", "Marruecos", "Perú", "Reino Unido", "República Dominicana", "Rumanía", "Ucrania", "Venezuela")]]
+EXP_ZONA = {"China": "Asia", "Marruecos": "África", "Francia": "Europa", "Reino Unido": "Europa", "Rumanía": "Europa", "Ucrania": "Europa"}   # el resto, América Latina
+EXP_CCAA = {"01": "Andalucía", "02": "Aragón", "03": "Asturias", "05": "Canarias", "06": "Cantabria", "08": "Castilla-La Mancha", "07": "Castilla y León", "09": "Cataluña",
+            "18": "Ceuta", "10": "Comunitat Valenciana", "11": "Extremadura", "12": "Galicia", "04": "Illes Balears", "17": "La Rioja", "13": "Madrid", "19": "Melilla",
+            "14": "Murcia", "15": "Navarra", "16": "País Vasco"}
+# clave, título, qué mide la cifra, con quién se compara, hasta dónde llega la fuente
+EXPLORADOR = [
+    ("empleo", "Empleo", "de las personas de 16 a 64 años tiene trabajo", "Nacidos en España de la misma edad", "la encuesta solo separa grandes zonas del mundo"),
+    ("paro", "Paro", "de las personas que trabajan o buscan trabajo está en paro", "Nacidos en España de la misma edad", "la encuesta solo separa grandes zonas del mundo"),
+    ("salario", "Salario", "brutos al año cobra de media un asalariado de nacionalidad extranjera", "Nacionalidad española, sin igualar la edad", "solo se publica para el conjunto de los extranjeros"),
+    ("vivienda", "Vivienda", "de las personas vive en una vivienda en propiedad", "Nacidos en España de la misma edad", "la encuesta solo separa a los nacidos dentro y fuera de la UE"),
+    ("sanidad", "Consultas médicas", "consultas al año por persona, a partir de los 15 años", "Nacidos en España de la misma edad", "la encuesta solo permite estudiar al conjunto de los nacidos en el extranjero"),
+    ("condenas", "Condenas", "personas condenadas al año por cada 1.000 adultos de nacionalidad extranjera", "Nacionalidad española, sin igualar la edad", "por comunidad autónoma solo se publica para el conjunto de los extranjeros"),
+]
+
+
+def datos_explorador() -> dict:
+    """Compacto: d[tema][origen|sexo|comunidad] = [valor, margen, referencia, clara] si hay dato; si no, el motivo."""
+    t = pd.read_csv(OUT / "r16" / "explorador.csv", dtype={"ccaa": str})
+    dec = {"empleo": 1, "paro": 1, "vivienda": 1, "sanidad": 1, "salario": 0, "condenas": 1}
+    red = lambda v, k: None if pd.isna(v) else (int(round(v)) if k == 0 else round(float(v), k))  # noqa: E731
+    d: dict = {}
+    for x in t.itertuples():
+        k = f"{x.origen}|{x.sexo[0]}|{x.ccaa}"
+        if x.tema == "poblacion":
+            v = [red(x.valor, 0), red(x.cuota, 2 if x.cuota < 1 else 1), red(x.antes, 0)]
+        elif x.estado in ("ok", "poca muestra"):
+            clara = None if pd.isna(x.clara) else int(str(x.clara) == "True")
+            v = [red(x.valor, dec[x.tema]), red(x.margen, 1), red(x.ref, dec[x.tema]), clara, int(x.estado != "ok")]
+        else:
+            v = x.estado
+        d.setdefault(x.tema, {})[k] = v
+    return {"d": d, "origen": {k: [n, g] for k, n, g, _ in EXP_ORIGEN}, "zona": {k: EXP_ZONA.get(k, "América Latina") for k, _, _, g in EXP_ORIGEN if g == "Países"},
+            "ccaa": EXP_CCAA, "temas": [list(x) for x in EXPLORADOR]}
+
+
+def pagina_explorador(ej: dict) -> str:
+    op = lambda k, n: f'<option value="{esc(k)}">{esc(n)}</option>'  # noqa: E731
+    origen = "".join(op(k, n) for k, n, _, g in EXP_ORIGEN if not g)
+    for grupo in ("Zonas", "Países"):
+        origen += f'<optgroup label="{grupo}">' + "".join(op(k, n) for k, n, _, g in EXP_ORIGEN if g == grupo) + "</optgroup>"
+    sel = lambda i, n, o: f'<label class="ex-sel" for="ex-{i}"><span>{n}</span><select id="ex-{i}">{o}</select></label>'  # noqa: E731
+    cruces = tabla(["Tema", "Origen", "Comunidad", "Fuente y periodo"], [[inline(x) for x in _partes(f, 4)[:4]] for f in ej["cruce"]], "Qué se puede cruzar en cada tema")
+    notas = "".join(f"<li>{inline(x)}</li>" for x in ej["nota"])
+    return pagina("explorar", "Explorador", ej["respuesta"], f"""{cabecera(ej)}
+<article class="marco cuerpo explorador"><form class="ex-f" onsubmit="return false" aria-label="Elegir grupo">
+{sel("o", "País o zona de origen", origen)}{sel("s", "Sexo", op("a", "Hombres y mujeres") + op("h", "Hombres") + op("m", "Mujeres"))}{sel("c", "Comunidad autónoma", op("00", "Toda España") + "".join(op(k, n) for k, n in EXP_CCAA.items()))}</form>
+<noscript><p>El explorador necesita JavaScript. Los mismos datos están en <a href="{REPO}/blob/{RAMA}/output/r16/explorador.csv">este archivo CSV</a>.</p></noscript>
+<div id="ex-res" aria-live="polite"></div>
+<section class="texto"><h2>Cómo leer estos datos</h2><ul>{notas}</ul></section>
+<section id="cruces"><h2>Qué se puede consultar en cada tema</h2>{cruces}<p class="ex-nota">Todos los temas se pueden ver por sexo. Los datos del explorador, en un <a href="{REPO}/blob/{RAMA}/output/r16/explorador.csv">archivo CSV</a>. Cálculo propio a partir de las fuentes indicadas.</p></section>
+<script type="application/json" id="ex-datos">{json_html(datos_explorador())}</script></article>""")
+
+
 ESTILO = """
 :root{--blanco:#FFFFFF;--banda:#F4F6F9;--regla:#D9DEE5;--tinta:#0B1A2E;--tinta2:#4A5568;--tinta3:#5F6B7C;--marino:#051C2C;--azul:#2251FF;--cian:#00A9F4;
 --claro:#9CC3FF;--clarisimo:#DCE8FF;--gris:#A0AEC0;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,sans-serif;color-scheme:light}
@@ -875,7 +937,7 @@ a{color:var(--azul);text-decoration:underline;text-decoration-thickness:1px;text
 .big-doble .big-v{font-size:clamp(30px,2.9vw,38px);line-height:1.2;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .3em}.big-v>span{white-space:nowrap}.big-v i{font:400 17px var(--sans);letter-spacing:0;color:var(--tinta2)}
 .implicaciones{margin:20px 0 0;padding:28px 32px;background:var(--banda);border-left:4px solid var(--azul)}
 .implicaciones h2{font-size:22px;margin-bottom:10px}.implicaciones p,.implicaciones ul{margin:0;max-width:820px}.implicaciones ul{list-style:none;padding:0}.implicaciones li:last-child{margin:0}
-.llamada{display:block;margin-top:24px;padding:20px 0;border-top:1px solid var(--regla);border-bottom:1px solid var(--regla);font-size:18px;color:var(--marino);text-decoration:none}.llamada:hover{color:var(--azul)}
+.llamada{display:block;margin-top:24px;padding:20px 0;border-top:1px solid var(--regla);border-bottom:1px solid var(--regla);font-size:18px;color:var(--marino);text-decoration:none}.llamada:hover{color:var(--azul)}.llamada+.llamada{margin-top:0;border-top:0}
 /* páginas */
 .cap-cab{padding:44px 0 36px;border-bottom:1px solid var(--regla)}.cap-cab h1{font-size:clamp(28px,3.5vw,44px);max-width:900px}
 .preg{font-weight:600;color:var(--azul);margin:0 0 12px}
@@ -921,6 +983,13 @@ th,td{text-align:left;vertical-align:top;padding:11px 18px 11px 0;border-bottom:
 .sim-c{padding:14px 0 12px;border-bottom:1px solid var(--regla)}.sim-c h3{font:600 14.5px var(--sans);margin:0 0 4px;color:var(--tinta2)}
 .sim-c .sim-v{font:600 30px/1.1 var(--serif);color:var(--marino);margin:0 0 6px;font-variant-numeric:lining-nums}.sim-v small{font:500 13px var(--sans);margin-left:4px}.sim-c p{font-size:14px;color:var(--tinta2);margin:0 0 4px}.sim-n{font-size:14px;margin:14px 0 0}
 html:not(.js) .sim{display:none}
+.ex-f{display:grid;grid-template-columns:1.3fr 1fr 1.1fr;gap:16px;margin-top:32px;padding:20px 22px;background:var(--banda);border-left:4px solid var(--azul)}html:not(.js) .ex-f{display:none}
+.ex-sel span{display:block;font-size:14px;font-weight:600;color:var(--tinta2);margin-bottom:6px}.ex-sel select{width:100%;min-height:46px;padding:8px 10px;border:1px solid #C3CAD5;border-radius:2px;background:#fff;color:var(--tinta);font:16px var(--sans)}
+.ex-quien{font-size:clamp(23px,2.6vw,32px);margin:34px 0 0;max-width:820px}.ex-pob{font-size:19px;line-height:1.5;color:var(--tinta2);margin:10px 0 0;max-width:760px}.ex-pob strong{color:var(--marino)}
+.ex-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:28px}.ex-t{border-top:2px solid var(--marino);padding:14px 0 30px}
+.ex-t h3{font:600 14px var(--sans);color:var(--azul);margin:0 0 10px}.ex-t .big-v{font-size:42px}.ex-t .big-l{margin-bottom:12px}
+.ex-r{font-size:15px;margin:0;padding-top:10px;border-top:1px solid var(--regla)}.ex-r strong{white-space:nowrap}.ex-d{font-size:15px;color:var(--tinta2);margin:2px 0 0}.ex-m{font-size:13px;color:var(--tinta3);margin:6px 0 0}
+.ex-no{margin:24px 0 0;padding:18px 22px;background:var(--banda)}.ex-no p{margin:0 0 6px}.ex-no ul{margin:0 0 12px}.ex-no li{margin:0 0 4px;font-size:15.5px}.ex-no .b-sec{margin:4px 8px 0 0}
 @media (max-width:1080px){
  .cab{flex-wrap:wrap;gap:0 12px}.js .menu-b{display:inline-flex}.js .nav{display:none}.js .abierto .nav{display:flex;flex-direction:column;gap:0;flex-basis:100%;padding-bottom:10px}
  .js .nav a{padding:12px 0;font-size:16px;border-bottom:1px solid #EDF0F4}.js .nav a[aria-current]{border-bottom-color:#EDF0F4;color:var(--azul)}
@@ -931,7 +1000,7 @@ html:not(.js) .sim{display:none}
 @media (max-width:640px){
  body{font-size:16.5px}.marco{padding:0 18px}.tarjetas{grid-template-columns:1fr;padding-top:28px}.tar{padding-bottom:30px}
  .cap-cab{padding:28px 0 26px}.entradilla{font-size:18px}.arg{padding-top:36px}.implicaciones{padding:22px 20px}
- .frases li{grid-template-columns:1fr}.ver{grid-column:1;grid-row:auto;margin:0}.sim-f{padding:14px 14px 4px}
+ .ex-f,.ex-g{grid-template-columns:1fr}.ex-f{padding:18px 16px}.frases li{grid-template-columns:1fr}.ver{grid-column:1;grid-row:auto;margin:0}.sim-f{padding:14px 14px 4px}
  .tabla table,.tabla tbody,.tabla tr,.tabla th,.tabla td{display:block}.tabla thead{display:none}.tabla tr{border-bottom:1px solid var(--regla);padding:12px 0}.tabla th,.tabla td{border:0;padding:1px 0}
  html:not(.js) .lienzo svg{min-width:640px}
 }
@@ -1285,6 +1354,66 @@ window.addEventListener('resize',avisoTablas);
   calcula();
 })();
 
+/* ── explorador por origen, sexo y comunidad (explorar.html) ── */
+(function(){
+  var nodo=D.getElementById('ex-datos'),res=D.getElementById('ex-res'),so=D.getElementById('ex-o'),ss=D.getElementById('ex-s'),sc=D.getElementById('ex-c');
+  if(!nodo||!res||!so||!ss||!sc)return;
+  var d;try{d=JSON.parse(nodo.textContent);}catch(e){return;}
+  var UN={empleo:' %',paro:' %',vivienda:' %',salario:' \u20ac',sanidad:'',condenas:''},DEC={empleo:0,paro:0,vivienda:0,salario:0,sanidad:1,condenas:1};
+  var SX={a:'Personas',h:'Hombres',m:'Mujeres'};
+  function n(v,t){return fmt(v,DEC[t])+UN[t].replace(' %','\u202f%').replace(' \u20ac','\u00a0\u20ac');}
+  function grupo(o,s){var g=d.origen[o][1];return SX[s]+' '+(s==='h'?g.replace('nacidas','nacidos'):g);}
+  function lugar(c){return c==='00'?'España':d.ccaa[c];}
+  function pct(v){return fmt(v,v<1?2:1)+'\u202f%';}
+  function boton(o,s,c,t){return '<button type="button" class="b-sec" data-o="'+esc(o)+'" data-s="'+s+'" data-c="'+c+'">'+esc(t)+'</button>';}
+  function segun(x,s){   // concordancia con el sexo elegido
+    if(s==='a')return x;var m=s==='m';
+    return x.replace('de las personas',m?'de las mujeres':'de los hombres').replace('Nacidos en España',m?'Nacidas en España':'Hombres nacidos en España').replace('un asalariado',m?'una asalariada':'un asalariado')
+      .replace('por persona',m?'por mujer':'por hombre').replace('personas condenadas',m?'mujeres condenadas':'hombres condenados').replace('1.000 adultos',m?'1.000 mujeres adultas':'1.000 hombres adultos')
+      .replace('Nacionalidad española',m?'Mujeres de nacionalidad española':'Hombres de nacionalidad española');
+  }
+  function tarjeta(t,v,s){
+    var k=t[0],h='<section class="ex-t"><h3>'+esc(t[1])+'</h3><p class="big-v">'+n(v[0],k)+'</p><p class="big-l">'+esc(segun(t[2],s))+'</p>';
+    h+='<p class="ex-r">'+esc(segun(t[3],s))+': <strong>'+n(v[2],k)+'</strong></p>';
+    if(v[3]!==null)h+='<p class="ex-d">'+(v[3]?'La diferencia es clara.':'No se aprecia una diferencia clara.')+'</p>';
+    if(v[1]!==null)h+='<p class="ex-m">Margen de error: \u00b1'+fmt(v[1],1)+(UN[k]===' %'?' puntos':'')+'</p>';
+    if(v[4])h+='<p class="ex-m">Dato orientativo: el INE avisa de que la muestra es pequeña.</p>';
+    return h+'</section>';
+  }
+  function pinta(){
+    var o=so.value,s=ss.value,c=sc.value,k=o+'|'+s+'|'+c,p=d.d.poblacion[k],pais=d.zona[o];
+    var de=s==='h'?'los hombres residentes':s==='m'?'las mujeres residentes':'los residentes';
+    var h='<h2 class="ex-quien">'+esc(grupo(o,s))+' en '+esc(lugar(c))+'</h2><p class="ex-pob">'+
+      (p[0]===null?'Son menos de 50 personas.':'Son <strong>'+fmt(p[0])+'</strong>, el <strong>'+pct(p[1])+'</strong> de '+de+'. En 2021 eran '+(p[2]===null?'menos de 50':fmt(p[2]))+'.')+'</p>';
+    var si='',no=[],muestra=false;
+    d.temas.forEach(function(t){
+      var x=d.d[t[0]][k];
+      if(Array.isArray(x)){si+=tarjeta(t,x,s);return;}
+      if(pais)return;
+      if(x==='muestra'){muestra=true;no.push([t[1],'hay muy pocos casos para dar una cifra fiable']);}
+      else if(x==='no comparable')no.push([t[1],'el lugar de la condena no siempre es el de residencia']);
+      else if(x==='no publicado')no.push([t[1],'el INE no lo publica para este grupo']);
+      else no.push([t[1],t[4]]);
+    });
+    if(si)h+='<div class="ex-g">'+si+'</div>';
+    if(pais)h+='<div class="ex-no"><p><strong>De un país concreto solo se puede dar la población.</strong> Para los demás temas, las fuentes llegan como mucho a la zona de origen.</p>'+boton(pais,s,c,'Ver '+d.origen[pais][0])+'</div>';
+    else if(no.length){
+      h+='<div class="ex-no"><p><strong>Sin dato para esta selección</strong></p><ul>'+no.map(function(x){return '<li>'+esc(x[0])+': '+esc(x[1])+'.</li>';}).join('')+'</ul>';
+      if(muestra&&c!=='00')h+=boton(o,s,'00','Ver toda España');
+      if(muestra&&s!=='a')h+=boton(o,'a',c,'Ver hombres y mujeres');
+      if(o!=='todos')h+=boton('todos',s,c,'Ver todos los orígenes');
+      h+='</div>';
+    }
+    res.innerHTML=h;
+  }
+  function pon(o,s,c){if(d.origen[o])so.value=o;if(SX[s])ss.value=s;if(c==='00'||d.ccaa[c])sc.value=c;}
+  function guarda(){try{history.replaceState(null,'','?origen='+encodeURIComponent(so.value)+'&sexo='+ss.value+'&comunidad='+sc.value);}catch(e){}}
+  [so,ss,sc].forEach(function(x){x.addEventListener('change',function(){pinta();guarda();});});
+  res.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-o]');if(!b)return;pon(b.getAttribute('data-o'),b.getAttribute('data-s'),b.getAttribute('data-c'));pinta();guarda();so.focus();});
+  var q=new URLSearchParams(location.search);pon(q.get('origen'),q.get('sexo'),q.get('comunidad'));
+  pinta();
+})();
+
 avisoTablas();
 /* ── un enlace a una sección plegada la abre antes de desplazarse ── */
 function abrePlegado(){
@@ -1316,6 +1445,7 @@ def puertas(ej: dict) -> list[str]:
                 textos.append(str(v))
     textos += [" ".join(g[1:4]) for g in GRAFICOS.values()]
     textos += list(TITULO_BUSCA.values())
+    textos += [x for t in EXPLORADOR for x in t[1:]] + [n for _, n, _, _ in EXP_ORIGEN]
     textos += [SIM_TEXTO, SIM_TITULO] + [n for _, n, vals in SIM_EJES for n in [n] + [e for _, e in vals]]
     for t in textos:
         if check.CAUSAL.search(t) and not check.EXENTO.search(t):
@@ -1371,6 +1501,7 @@ def construir(destino: Path, c: pd.DataFrame | None = None) -> list[str]:
     salida = {"index.html": pagina_portada(ej["portada"], str(len(ej["afirmaciones"]["argumentos"])), ci)}
     for pag, _ in TEMAS:
         salida[f"{pag}.html"] = pagina_tema(pag, ej[pag], ci)
+    salida["explorar.html"] = pagina_explorador(ej["explorar"])
     salida["afirmaciones.html"] = pagina_afirmaciones(ej["afirmaciones"])
     salida["metodologia.html"] = pagina_metodologia(ej["metodologia"])
     salida["fuentes.html"] = pagina_fuentes(ej["bibliografia"])

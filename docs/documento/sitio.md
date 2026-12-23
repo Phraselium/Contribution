@@ -3,7 +3,7 @@ una cifra y termina con lo que implica. Las reservas que cambian la lectura de u
 historial, revisiones, códigos internos ni niveles de evidencia: eso está en documento.md y en docs/. Las cifras son marcadores {{id}} de
 output/cifras_clave.csv. Los textos anteriores siguen en el historial de git de este fichero.
 Formato: «@@ clave» abre una página; «tarjeta:» destino|tema|cifra|unidad|leyenda|titular|apoyo; «- » titular|texto|gráfico; «implica:», «dato:»,
-«falta:», «seccion:» y «grupo:» se repiten. -->
+«falta:», «seccion:», «grupo:», «cruce:» y «nota:» se repiten. -->
 
 @@ portada
 hilo_titulo: Depende de lo que se mida: más de la mitad del empleo creado desde 2014 corresponde a personas nacidas en el extranjero, pero en las cuentas públicas el saldo es positivo o negativo según cómo se reparta el gasto común.
@@ -119,6 +119,20 @@ grupo: Sectores y automatización|A2-2,A2-2c,A2-3,A2-3c,A2-5
 - A2-3|Es técnicamente posible en parte, pero fuera de la industria se usan pocos robots.
 - A2-3c|Hoy se automatiza poco en cuidados y hostelería, pero parte de las tareas sí es automatizable.
 - A2-5|La experiencia de otros países apunta más bien a lo contrario, pero no está medido en España.
+
+@@ explorar
+titular: Los datos por país de origen, sexo y comunidad autónoma
+respuesta: Elija un grupo y compárelo con los nacidos en España. Solo se muestran las cifras que las fuentes oficiales permiten calcular con fiabilidad.
+nota: **La comparación es con personas de la misma edad** y del mismo sexo y comunidad en empleo, paro, vivienda y consultas médicas. Por eso alguna cifra varía ligeramente respecto a otras páginas. En salarios y condenas la edad no se publica por comunidad: los extranjeros son más jóvenes, y eso explica parte de la diferencia.
+nota: **Salarios y condenas se refieren a la nacionalidad**, no al país de nacimiento: quien ha obtenido la nacionalidad española cuenta como español. Las condenas incluyen además a extranjeros que no residen en España, y por eso la tasa sale más alta de lo que sería solo con los residentes.
+nota: **Son diferencias entre grupos, no efectos de la inmigración.** Al comparar muchos grupos a la vez, alguna diferencia puede parecer clara solo por azar.
+nota: **Las cuentas públicas no están en el explorador.** Su cálculo reparte el gasto de todo el país y no se puede separar por comunidad ni por país.
+cruce: Población|14 países y grandes zonas|Todas|[Censo anual](https://www.ine.es/jaxiT3/Tabla.htm?t=65035) y [población residente](https://www.ine.es/jaxiT3/Tabla.htm?t=56943), INE. Enero de 2026
+cruce: Empleo y paro|Grandes zonas|Donde llega la muestra|[Encuesta de Población Activa](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176918&menu=resultados&idp=1254735976595), INE. Octubre de 2025 a septiembre de 2026
+cruce: Salario anual|Nacionalidad extranjera|Todas, salvo Ceuta y Melilla|[Encuesta Anual de Estructura Salarial](https://www.ine.es/jaxiT3/Tabla.htm?t=28202), INE. 2024
+cruce: Vivienda|Dentro o fuera de la UE|Donde llega la muestra|[Encuesta de Condiciones de Vida](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736176807&menu=resultados&idp=1254735976608), INE. Media de 2021 a 2025
+cruce: Consultas médicas|Nacidos en el extranjero|Muy pocas|[Encuesta de Salud de España](https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid=1254736177114&menu=ultiDatos&idp=1254735573175), INE. Abril de 2025 a marzo de 2026
+cruce: Condenas|Nacionalidad extranjera|Todas, salvo Ceuta y Melilla|[Estadística de Condenados](https://www.ine.es/jaxiT3/Tabla.htm?t=25704), INE. 2025
 
 @@ metodologia
 titular: Cómo se ha hecho el estudio

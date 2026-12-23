@@ -6,10 +6,10 @@ SEED := 20261019
 export PYTHONHASHSEED := 0
 
 
-.PHONY: m1_a2 m1_a2_descarga m1_a3 m1_a3_descarga m1_a4 m1_a4_descarga m1_r6 m1_r7 m1_r8 m1_r9 m1_r10 m1_r11 m1_r12 m1_r14 m1_r14_descarga m1_r15 m1_r15_descarga
+.PHONY: m1_a2 m1_a2_descarga m1_a3 m1_a3_descarga m1_a4 m1_a4_descarga m1_r6 m1_r7 m1_r8 m1_r9 m1_r10 m1_r11 m1_r12 m1_r14 m1_r14_descarga m1_r15 m1_r15_descarga m1_r16 m1_r16_descarga
 .PHONY: all m1_f0 m1_f1 m1_f2 m1_f2_descarga m1_f3 m1_f4 m1_f5 m1_f6 m1_f7 check publicacion web cifras estado prereg
 
-all: m1_f0 m1_f1 m1_f2 m1_f3 m1_f4 m1_f5 m1_f6 m1_a2 m1_a3 m1_a4 m1_r6 m1_r11 m1_r12 m1_r14 m1_r15 m1_r7 m1_r8 m1_r9 m1_r10 m1_f7 publicacion web   ## Todo el pipeline en orden, sin red y sin borrar nada (solo por orden del autor); m1_a2, m1_a3 y m1_a4 = ampliaciones A2, A3 y A4, m1_r6 = ronda 6, m1_r7 = ronda 7, m1_r8 = ronda 8 , m1_r9 = ronda 9, m1_r10 = ronda 10, m1_r11 = ronda 11, m1_r12 = ronda 12 m1_r14 = ronda 14 y m1_r15 = ronda 15 (a posteriori)
+all: m1_f0 m1_f1 m1_f2 m1_f3 m1_f4 m1_f5 m1_f6 m1_a2 m1_a3 m1_a4 m1_r6 m1_r11 m1_r12 m1_r14 m1_r15 m1_r16 m1_r7 m1_r8 m1_r9 m1_r10 m1_f7 publicacion web   ## Todo el pipeline en orden, sin red y sin borrar nada (solo por orden del autor); m1_a2, m1_a3 y m1_a4 = ampliaciones A2, A3 y A4, m1_r6 = ronda 6, m1_r7 = ronda 7, m1_r8 = ronda 8 , m1_r9 = ronda 9, m1_r10 = ronda 10, m1_r11 = ronda 11, m1_r12 = ronda 12 m1_r14 = ronda 14, m1_r15 = ronda 15 y m1_r16 = ronda 16 (a posteriori)
 
 m1_f0:                ## Montaje e inventario de lo público (sin red)
 	$(PY) src/m1/fase.py 0
@@ -84,6 +84,12 @@ m1_r14:               ## Ronda 14 (a posteriori, D33): hogares y provincias a 20
 
 m1_r15:               ## Ronda 15 (a posteriori, D36): empleo hasta el tercer trimestre de 2026, fecundidad y saldo migratorio de 2025 (menos de 1 min; sin red)
 	$(PY) src/m1/fase.py r15
+
+m1_r16:               ## Ronda 16 (a posteriori, D37): datos del explorador por origen, sexo y comunidad autónoma (menos de 1 min; sin red)
+	$(PY) src/m1/fase.py r16
+
+m1_r16_descarga:      ## Descarga y registro de las fuentes de la ronda 16 (con red)
+	$(PY) src/m1/r16_descarga.py
 
 m1_r15_descarga:      ## Descarga y registro de las fuentes de la ronda 15 (con red)
 	$(PY) src/m1/r15_descarga.py

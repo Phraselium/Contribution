@@ -333,3 +333,6 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 
 ## Ronda 15 · web al grano y datos al día (23-12-2026)
 - **Hecho (D36), aprobada y publicada el 23-12-2026.** Web rehecha en pirámide (de unas 95.000 palabras a unas 11.000), sin historial ni códigos internos; fuentes revisadas una a una: docs/rondas/ronda_15_especificacion.md (antes de calcular) y ronda_15_web_y_datos.md; fase `make m1_r15`, cifras R15_*, tests/test_r15.py.
+
+## Ronda 16 · explorador por origen, sexo y comunidad (23-12-2026)
+- **Hecho (D37), pendiente de que el autor autorice publicarlo.** Página explorar.html con un único filtro; reglas en docs/rondas/ronda_16_especificacion.md (antes de calcular); fase `make m1_r16` (descarga: `make m1_r16_descarga`), datos en output/r16/explorador.csv, tests/test_r16.py. No cambia ninguna cifra ya publicada.
