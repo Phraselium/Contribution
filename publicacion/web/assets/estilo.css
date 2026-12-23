@@ -45,6 +45,7 @@ a{color:var(--azul);text-decoration:underline;text-decoration-thickness:1px;text
 .cuerpo .implicaciones{margin-top:52px}
 .sigue{margin-top:36px;border-top:1px solid var(--regla);padding-top:20px}.sigue a{font:600 22px/1.3 var(--serif);color:var(--marino);text-decoration:none}.sigue a:hover{color:var(--azul)}.sigue a span:first-child{display:block;font:500 14px var(--sans);color:var(--tinta3);margin-bottom:4px}
 .texto section{padding-top:36px}.texto h2,.cuerpo section>h2{font-size:25px;margin-bottom:10px}.texto p,.texto ul{max-width:760px}
+.ev{font-size:13.5px;line-height:1.55;color:var(--tinta3);margin:12px 0 0;max-width:760px;overflow-wrap:anywhere}.ev strong{color:var(--tinta2);font-weight:600}.frases .ev{grid-column:1;margin:6px 0 0}
 .clave{font-size:15px;color:var(--tinta2);margin:28px 0 0;max-width:760px}
 .frases{list-style:none;margin:0;padding:0}.frases li{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:4px 32px;padding:16px 0;margin:0;border-top:1px solid var(--regla)}
 .cuerpo section:has(.frases){padding-top:36px}.fr{font:600 18px/1.4 var(--serif);margin:0;color:var(--marino)}.rz{grid-column:1;margin:0;color:var(--tinta2);font-size:16px}

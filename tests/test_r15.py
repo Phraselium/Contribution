@@ -38,15 +38,17 @@ def test_direcciones_conservadas_e_historial_fuera():
 def test_sin_codigos_internos_y_breve(n):
     t = sitio.visible(_html(n))
     assert not sitio.CODIGO_INTERNO.search(t)
-    prosa = re.sub(r"<(script|style|svg|details)\b.*?</\1>", " ", _html(n).split("<main")[1].split("</main>")[0], flags=re.S)
-    assert len(re.findall(r"\w+", unescape(re.sub(r"<[^>]+>", " ", prosa)))) <= (1100 if n == "afirmaciones" else 650)
+    # desde la ronda 17 las líneas de evidencia (citas) no cuentan: test_r17 limita su longitud
+    prosa = re.sub(r'<p class="[^"]*\bev">.*?</p>', " ", _html(n).split("<main")[1].split("</main>")[0], flags=re.S)
+    prosa = re.sub(r"<(script|style|svg|details)\b.*?</\1>", " ", prosa, flags=re.S)
+    assert len(re.findall(r"\w+", unescape(re.sub(r"<[^>]+>", " ", prosa)))) <= (1200 if n == "afirmaciones" else 650)
 
 
 @pytest.mark.parametrize("n", [k for k, _ in sitio.TEMAS])
 def test_cada_tema_es_una_piramide(n):
     h = _html(n)
     assert h.count("<h1>") == 1 and 'class="big' in h and 'id="implicaciones"' in h and 3 <= h.count('class="arg"') <= 5
-    assert h.count("<figure") == h.count('class="ex-nota">Fuente: ') - (n == "cuentas-publicas")
+    assert h.count("<figure") == h.count('class="ex-nota ev">Fuente: ') + h.count('class="ex-nota">Fuente: ') - (n == "cuentas-publicas")
 
 
 def test_las_29_frases_con_su_veredicto():

@@ -120,6 +120,27 @@ Procedencia: las fichas de Saiz y Wachter (2011), Sanchis-Guarner (2023), Torres
 - Replicación pública: no público (no se ha localizado paquete de replicación)
 - Estado: VERIFICADA (Crossref)
 
+### Fernández y Calvo (2026). Immigration and Housing Costs: Evidence from Spain's Post-2018 Wave
+- DOI: 10.2139/ssrn.6932623 · Revista: SSRN (documento de trabajo, sin revisión por pares; Universidad de las Hespérides)
+- Leído: resumen (https://api.crossref.org/works/10.2139/ssrn.6932623, 23-12-2026)
+- Autoridad y nivel: C-E1 (documento de trabajo con instrumentos).
+- Diseño e identificación: panel provincia-año con instrumentos shift-share (cuotas de origen de 2011 por entradas nacionales, observadas y predichas con un modelo de gravedad); control de tendencias previas.
+- Datos, país y periodo: España, provincias, 2014-2025; precios de oferta de Idealista (no de compraventa), en términos reales.
+- Resultado principal (con su unidad, tal como lo da el autor): un punto más de tasa de inmigración eleva el crecimiento anual real del precio de compra un 2,6 % (1,8 % con control de tendencias previas) y el del alquiler un 1,7 %. Atribuye a la inmigración en torno al 60 % (50-87) de la subida real de compra y al 41 % (33-60) de la del alquiler en 2018-2025; «no agotó» la subida.
+- Validez para España: alta en ámbito y periodo; (inferencia) la atribución extrapola a todo el país un coeficiente estimado entre provincias y usa precios de oferta.
+- Replicación pública: no localizada
+- Estado: VERIFICADA (Crossref)
+
+### Rabensteiner, Sangwan y Tasciotti (2026). Migration and housing costs: what does international evidence imply for the UK?
+- DOI: no tiene · Revista: informe encargado por el Migration Advisory Committee, Gobierno del Reino Unido (19-6-2026)
+- Leído: resumen (https://www.gov.uk/government/publications/migration-and-housing-costs-what-does-international-evidence-imply-for-the-uk)
+- Autoridad y nivel: A-E2 (revisión de la literatura internacional para un organismo público).
+- Diseño e identificación: revisión de estudios de varios países.
+- Datos, país y periodo: varios países; orientada al Reino Unido.
+- Resultado principal (con su unidad, tal como lo da el autor): entre 0 y 3 % de precio o alquiler por cada punto de población; media y mediana por debajo del 1 %.
+- Validez para España: media; los estudios españoles quedan en la parte alta de ese intervalo.
+- Replicación pública: no aplicable
+
 ---
 
 ## Enlace con Econometr-a (P4): qué resultado propio tiene sobre inmigración y precios
@@ -141,6 +162,8 @@ Lectura solo de su código y sus salidas (no se copian datos): `src/f3_inmigraci
 | Sanchis-Guarner (2023) | IV con descomposición parcial/inducida | España, provincias, 2001-2012 | +3,3 % precio y +1 % alquiler por 1 pp de tasa de inmigración (versión IEB 2022) | alta |
 | Torres-Téllez y Montero-Soler (2023) | panel provincial, enfoque de Saiz | España, 50 provincias, 2001-2019 | hasta +2,5 % en la burbuja; −1,12 % con el retorno; +5,9 % alquiler 2010-2019 | alta en ámbito; unidad acumulada |
 | Larkin et al. (2019) | meta-análisis | 474 estimaciones, 14 países | efecto positivo en conjunto; mayor a escala provincial que de ciudad | media: orienta sobre escala |
+| Fernández y Calvo (2026) | IV shift-share, sin revisión por pares | España, provincias, 2014-2025, precios de oferta | ≈ 60 % de la subida real de compra y 41 % de la del alquiler, 2018-2025 | alta en ámbito y periodo |
+| Rabensteiner et al. (2026) | revisión para el MAC británico | varios países | 0-3 % por punto; media < 1 % | media |
 
 ## Qué esperamos en España y por qué
 
@@ -150,3 +173,5 @@ Lectura solo de su código y sus salidas (no se copian datos): `src/f3_inmigraci
 4. A escala municipal o de barrio, el coeficiente puede ser menor, nulo o negativo por salida de nativos (Saiz y Wachter; Accetturo et al.; Sá); no debe leerse como contradicción con la escala provincial.
 5. Habrá desbordamientos entre unidades vecinas (Mussa et al.), que deben modelarse.
 6. La identificación con cuotas históricas por origen es frágil en España: Econometr-a encontró primeras etapas débiles y ningún efecto robusto; un nulo bien medido es un resultado verosímil y debe publicarse igual que uno positivo.
+- Estado: NO VERIFICADA (sin DOI)
+

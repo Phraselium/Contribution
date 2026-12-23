@@ -517,23 +517,67 @@ def graf_fecundidad(c):
 
 # clave → (función, titular-conclusión, qué mide, fuente)
 GRAFICOS = {
-    "poblacion_serie": (graf_poblacion_serie, "La proporción ha pasado del 3 % a más del 20 % en 28 años", "Porcentaje de residentes nacidos en el extranjero", "INE, padrón (1998-2022) y población residente (2002-2026)."),
-    "mapa_poblacion": (graf_mapa_poblacion, "Se concentran en el Mediterráneo, los archipiélagos, Madrid y el nordeste", "Porcentaje de residentes nacidos en el extranjero, por provincia, enero de 2026. Cuanto más oscuro, mayor es el porcentaje", "INE, población residente."),
-    "fecundidad": (graf_fecundidad, "La diferencia en el número de hijos se ha ido cerrando", "Hijos por mujer según el lugar de nacimiento de la madre, 2009-2025", "INE, nacimientos y población residente."),
-    "empleo_sexo": (graf_empleo_sexo, "Las mujeres nacidas en el extranjero trabajan menos; entre los hombres de la misma edad no hay una diferencia clara", "Diferencia de tasa de empleo con los nacidos en España del mismo sexo", "INE, Encuesta de Población Activa, octubre de 2025 a septiembre de 2026."),
+    "poblacion_serie": (graf_poblacion_serie, "La proporción ha pasado del 3 % a más del 20 % en 28 años", "Porcentaje de residentes nacidos en el extranjero", "padrón (1998-2022) y @ECP (2002-2026)."),
+    "mapa_poblacion": (graf_mapa_poblacion, "Se concentran en el Mediterráneo, los archipiélagos, Madrid y el nordeste", "Porcentaje de residentes nacidos en el extranjero, por provincia, enero de 2026. Cuanto más oscuro, mayor es el porcentaje", "@ECP."),
+    "fecundidad": (graf_fecundidad, "La diferencia en el número de hijos se ha ido cerrando", "Hijos por mujer según el lugar de nacimiento de la madre, 2009-2025", "@NAC y @ECP."),
+    "empleo_sexo": (graf_empleo_sexo, "Las mujeres nacidas en el extranjero trabajan menos; entre los hombres de la misma edad no hay una diferencia clara", "Diferencia de tasa de empleo con los nacidos en España del mismo sexo", "@EPA, octubre de 2025 a septiembre de 2026."),
     "empleo_niveles": (graf_empleo_origen, "La diferencia es mayor entre los nacidos en África y no es clara entre los de América Latina y Europa occidental", "Diferencia de tasa de empleo con los nacidos en España, según el lugar de nacimiento",
-                       "INE, Encuesta de Población Activa, octubre de 2025 a septiembre de 2026."),
+                       "@EPA, octubre de 2025 a septiembre de 2026."),
     "salarios_niveles": (graf_salarios, "La diferencia salarial se reduce a un tercio entre personas de perfil parecido", "Salario por hora de los extranjeros frente a los españoles, 2022",
-                         "INE, Encuesta de Estructura Salarial 2022. Solo asalariados con contrato y por nacionalidad."),
+                         "@EES. Solo asalariados con contrato y por nacionalidad."),
     "convenciones": (graf_convenciones, "El saldo de un mismo grupo cambia de signo según el reparto", "Diferencia de saldo con un nacido en España de igual edad, sexo, estudios y región, 2024",
-                     "INE, Encuesta de Condiciones de Vida 2025, y Eurostat, cuentas de las administraciones 2024. Cálculo propio con supuestos: [cómo se reparte](metodologia.html#gasto-comun)."),
+                     "@ECV, 2025, y @COFOG, 2024. [Cómo se reparte el gasto](metodologia.html#gasto-comun)."),
     "perfil_edad": (graf_perfil_edad, "Las personas aportan en edad de trabajar y reciben durante la infancia y la vejez", "Lo que se aporta menos lo que se recibe, por edad y lugar de nacimiento, con el gasto común repartido por igual, 2024",
-                    "INE, Encuesta de Condiciones de Vida 2025, y Eurostat, cuentas de las administraciones 2024. Cálculo propio."),
-    "dependencia": (graf_dependencia, "Cuanta menos inmigración, más personas mayores por cada una en edad de trabajar", "Personas de 65 y más años por cada 100 de 20 a 64, según la inmigración supuesta", "Eurostat, proyecciones de población 2023. Son escenarios, no previsiones."),
-    "salud": (graf_salud, "Usan menos las consultas y las recetas; en urgencias y hospitalización no hay una diferencia clara", "Diferencia de uso por persona con los nacidos en España de la misma edad y sexo, de 15 años o más", "INE, Encuesta de Salud de España, abril de 2025 a marzo de 2026."),
-    "vivienda": (graf_vivienda, "Son propietarios con menos frecuencia y destinan más parte de su renta a la vivienda", "Porcentaje de personas según el lugar de nacimiento, media de 2021 a 2025", "INE, Encuesta de Condiciones de Vida."),
-    "delincuencia": (graf_delincuencia, "La diferencia entre extranjeros y españoles se mantiene en toda la serie", "Condenados por cada 1.000 adultos, a igual edad y sexo, 2013-2025", "INE, Estadística de Condenados. En 2016 cambió la forma de contar: no se comparan los años anteriores con los siguientes."),
+                    "@ECV, 2025, y @COFOG, 2024."),
+    "dependencia": (graf_dependencia, "Cuanta menos inmigración, más personas mayores por cada una en edad de trabajar", "Personas de 65 y más años por cada 100 de 20 a 64, según la inmigración supuesta", "@PROY, 2023."),
+    "salud": (graf_salud, "Usan menos las consultas y las recetas; en urgencias y hospitalización no hay una diferencia clara", "Diferencia de uso por persona con los nacidos en España de la misma edad y sexo, de 15 años o más", "@ESDE, abril de 2025 a marzo de 2026."),
+    "vivienda": (graf_vivienda, "Son propietarios con menos frecuencia y destinan más parte de su renta a la vivienda", "Porcentaje de personas según el lugar de nacimiento, media de 2021 a 2025", "@ECV."),
+    "delincuencia": (graf_delincuencia, "La diferencia entre extranjeros y españoles se mantiene en toda la serie", "Condenados por cada 1.000 adultos, a igual edad y sexo, 2013-2025", "@COND. En 2016 cambió la forma de contar: no se comparan los años anteriores con los siguientes."),
 }
+
+
+# ───────────────────────────── evidencia ─────────────────────────────
+# Cada argumento y cada frase dice qué prueba lo sostiene (D38): «Tipo: fuente», con claves @X que se convierten en enlaces a la fuente original.
+EVIDENCIA = ("Dato oficial", "Cálculo propio", "Estudios", "Escenario", "Sin prueba")
+_INE = "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid="
+_EST = "https://ec.europa.eu/eurostat/databrowser/view/"
+CITAS = {   # organismos: dirección; estudios: DOI, que debe estar en output/f1/referencias.csv
+    "ECP": ("población residente (INE)", "https://www.ine.es/jaxiT3/Tabla.htm?t=56937"), "MIGR": ("migraciones (INE)", _INE + "1254736177098&menu=ultiDatos&idp=1254735573002"),
+    "NAC": ("nacimientos (INE)", "https://www.ine.es/jaxiT3/Tabla.htm?t=77169"), "EPA": ("Encuesta de Población Activa (INE)", _INE + "1254736176918&menu=resultados&idp=1254735976595"),
+    "EES": ("Encuesta de Estructura Salarial 2022 (INE)", _INE + "1254736177025&menu=resultados&idp=1254735976596"), "EAES": ("encuesta anual de 2024 (INE)", "https://www.ine.es/jaxiT3/Tabla.htm?t=28190"),
+    "ECV": ("Encuesta de Condiciones de Vida (INE)", _INE + "1254736176807&menu=resultados&idp=1254735976608"), "COFOG": ("cuentas de las administraciones (Eurostat)", _EST + "gov_10a_exp/default/table?lang=en"),
+    "PROY": ("proyecciones de población (Eurostat)", _EST + "proj_23np/default/table?lang=en"), "ESDE": ("Encuesta de Salud de España (INE)", _INE + "1254736177114&menu=ultiDatos&idp=1254735573175"),
+    "COND": ("Estadística de Condenados (INE)", "https://www.ine.es/jaxiT3/Tabla.htm?t=25645"), "MENORES": ("Estadística de Condenados: Menores (INE)", "https://www.ine.es/jaxiT3/Tabla.htm?t=25721"),
+    "PRIS": ("población en prisión (Eurostat)", _EST + "crim_pris_ctz/default/table?lang=en"), "TIC": ("uso de robots en las empresas (Eurostat)", _EST + "isoc_eb_p3dn2/default/table?lang=en"),
+    "BDE": ("Banco de España (2026)", "10.53479/43565"), "GO11": ("González y Ortega (2011)", "10.1016/j.labeco.2010.06.001"), "CJO": ("Carrasco, Jimeno y Ortega (2008)", "10.1007/s00148-006-0112-9"),
+    "LONGHI": ("Longhi, Nijkamp y Poot (2005)", "10.1111/j.0950-0804.2005.00255.x"), "OCDE": ("OCDE (2021)", "10.1787/29f23e9d-en"), "ANTON": ("Antón y Muñoz de Bustillo (2010)", "10.1007/s10198-009-0204-z"),
+    "GIUNTELLA": ("Giuntella, Nicodemo y Vargas-Silva (2018)", "10.1016/j.jhealeco.2018.02.001"), "GO13": ("González y Ortega (2013)", "10.1111/jors.12010"), "SANCHIS": ("Sanchis-Guarner (2023)", "10.1016/j.regsciurbeco.2023.103893"),
+    "TORRES": ("Torres-Téllez y Montero-Soler (2023)", "10.37230/CyTET.2023.215.3"), "FC": ("Fernández y Calvo (2026)", "10.2139/ssrn.6932623"),
+    "MAC": ("revisión de 2026", "https://www.gov.uk/government/publications/migration-and-housing-costs-what-does-international-evidence-imply-for-the-uk"),
+    "BARRICARTE": ("Sánchez Barricarte (2026)", "10.5477/cis/reis.195.103-124"), "IRIBAS": ("Iribas de la Puerta (2026)", "10.1108/S0147-91212026000053B004"), "RIAZ": ("Riaz (2026)", "10.1017/S0007123426101525"),
+    "ALONSO": ("Alonso-Borrego, Garoupa y Vázquez (2012)", "10.1093/aler/ahr019"), "OUSEY": ("Ousey y Kubrin (2018)", "10.1146/annurev-criminol-032317-092026"), "BELL": ("Bell, Fasani y Machin (2013)", "10.1162/REST_a_00337"),
+    "BIANCHI": ("Bianchi, Buonanno y Pinotti (2012)", "10.1111/j.1542-4774.2012.01085.x"), "MASTRO": ("Mastrobuoni y Pinotti (2015)", "10.1257/app.20140039"), "PINOTTI": ("Pinotti (2017)", "10.1257/aer.20150355"),
+    "ARNTZ": ("Arntz, Gregory y Zierahn (2016)", "10.1787/5jlz9h56dvq7-en"), "PERI": ("Peri y Sparber (2009)", "10.1257/app.1.3.135"), "FOGED": ("Foged y Peri (2016)", "10.1257/app.20150114"),
+    "ADR": ("Amuedo-Dorantes y De la Rica (2011)", "10.1016/j.labeco.2011.02.002"),
+}
+
+
+def citar(s: str) -> str:
+    """@clave → enlace de Markdown a la fuente original."""
+    def cita(m):
+        nombre, ref = CITAS[m.group(1)]
+        return f"[{nombre}]({ref if ref.startswith('http') else 'https://doi.org/' + ref})"
+    return re.sub(r"@([A-Z][A-Z0-9]*)", cita, s)
+
+
+def evidencia(s: str) -> str:
+    """«Tipo: texto con @claves» o solo «Tipo.» (bajo un gráfico, que ya nombra la fuente) → línea de evidencia."""
+    if not s or re.split(r"[:.]", s)[0] not in EVIDENCIA:
+        raise ValueError(f"evidencia sin tipo válido: «{s[:80]}»")
+
+    t = citar(s)
+    t = re.sub(r"(^|\. )(" + "|".join(EVIDENCIA) + ")([:.])", r"\1**\2\3**", t)
+    return inline(t)
 
 
 # ───────────────────────────── texto → HTML ─────────────────────────────
@@ -669,8 +713,9 @@ def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str) -> str:
 """
 
 
-def figura(clave: str, c) -> str:
+def figura(clave: str, c, ev: str) -> str:
     fn, titulo, sub, fuente = GRAFICOS[clave]
+    fuente = citar(fuente)
     svg = fn(c)
     svg = svg[0] if isinstance(svg, tuple) else svg
     spec = dict(svg.spec, titulo=titulo, fuente=re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", fuente))
@@ -681,7 +726,7 @@ def figura(clave: str, c) -> str:
         fuente += " Límites: © EuroGeographics."
     return (f'<figure class="exhibit{" mapa" if ley else ""}" id="g-{clave}" data-tipo="{spec["tipo"]}"><figcaption><span class="ex-tit">{esc(titulo)}</span><span class="ex-sub">{esc(sub)}</span></figcaption>'
             f'<div class="g-ctrl" role="group" aria-label="Series visibles"></div><div class="lienzo">{svg}</div>{ley}'
-            f'<script type="application/json" class="g-datos">{json_html(spec)}</script><p class="ex-nota">Fuente: {inline(fuente)}</p></figure>')
+            f'<script type="application/json" class="g-datos">{json_html(spec)}</script><p class="ex-nota ev">Fuente: {inline(fuente)} {evidencia(ev)}</p></figure>')
 
 
 def cifra_grande(c, campo: str) -> str:
@@ -724,8 +769,8 @@ def pagina_portada(ej: dict, n_frases: str, c) -> str:
 def pagina_tema(pag: str, ej: dict, c) -> str:
     args = ""
     for k, a in enumerate(ej["argumentos"], 1):
-        tit, texto, graf = _partes(a, 3)[:3]
-        args += f'<section class="arg" id="a{k}"><h2>{inline(tit)}</h2><p>{inline(texto)}</p>{figura(graf, c) if graf else ""}</section>'
+        tit, texto, graf, ev = _partes(a, 4)[:4]
+        args += f'<section class="arg" id="a{k}"><h2>{inline(tit)}</h2><p>{inline(texto)}</p>{figura(graf, c, ev) if graf else f"""<p class="ev">{evidencia(ev)}</p>"""}</section>'
     i = [k for k, _ in TEMAS].index(pag)
     sig = TEMAS[i + 1] if i + 1 < len(TEMAS) else ("afirmaciones", "¿Es verdad lo que se dice?")
     cuerpo = f"""<header class="cap-cab"><div class="marco"><p class="preg">{esc(ej["pregunta"])}</p><div class="cab-g"><div><h1>{inline(ej["titular"])}</h1>
@@ -741,15 +786,15 @@ def cabecera(ej: dict) -> str:
 
 def pagina_afirmaciones(ej: dict) -> str:
     t = afirmaciones_29().set_index("id")
-    razon = dict(_partes(a, 2)[:2] for a in ej["argumentos"])
+    razon = {i: (x, ev) for i, x, ev in (_partes(a, 3)[:3] for a in ej["argumentos"])}
     cuerpo = ""
     for g in ej["grupo"]:
         nombre, ids = _partes(g, 2)[:2]
         filas = "".join(f'<li id="f-{slug(i)}"><p class="fr">«{esc(t.loc[i, "afirmacion"].rstrip("."))}»</p><p class="ver" style="--c:{COLOR_VEREDICTO[t.loc[i, "veredicto"]]}">'
-                        f'{esc(t.loc[i, "veredicto"].capitalize())}</p><p class="rz">{inline(razon[i])}</p></li>' for i in ids.split(","))
+                        f'{esc(t.loc[i, "veredicto"].capitalize())}</p><p class="rz">{inline(razon[i][0])}</p><p class="ev">{evidencia(razon[i][1])}</p></li>' for i in ids.split(","))
         cuerpo += f'<section><h2>{esc(nombre)}</h2><ul class="frases">{filas}</ul></section>'
     return pagina("afirmaciones", "¿Es verdad?", ej["titular"] + ". " + ej["respuesta"], f"""{cabecera(ej)}
-<div class="marco cuerpo"><p class="clave">«Sin respaldo» significa que no hay pruebas suficientes de que la frase sea cierta. «Depende de supuestos», que el resultado cambia según cómo se haga el cálculo. Se evalúan las frases, no a las personas que las dicen.</p>{cuerpo}</div>""")
+<div class="marco cuerpo"><p class="clave">«Sin respaldo» significa que no hay pruebas suficientes de que la frase sea cierta. «Depende de supuestos», que el resultado cambia según cómo se haga el cálculo. Se evalúan las frases, no a las personas que las dicen. Debajo de cada una figura <a href="metodologia.html#evidencia">qué prueba hay</a>.</p>{cuerpo}</div>""")
 
 
 def tabla(cab: list[str], filas: list[list[str]], nombre: str) -> str:
@@ -952,6 +997,7 @@ a{color:var(--azul);text-decoration:underline;text-decoration-thickness:1px;text
 .cuerpo .implicaciones{margin-top:52px}
 .sigue{margin-top:36px;border-top:1px solid var(--regla);padding-top:20px}.sigue a{font:600 22px/1.3 var(--serif);color:var(--marino);text-decoration:none}.sigue a:hover{color:var(--azul)}.sigue a span:first-child{display:block;font:500 14px var(--sans);color:var(--tinta3);margin-bottom:4px}
 .texto section{padding-top:36px}.texto h2,.cuerpo section>h2{font-size:25px;margin-bottom:10px}.texto p,.texto ul{max-width:760px}
+.ev{font-size:13.5px;line-height:1.55;color:var(--tinta3);margin:12px 0 0;max-width:760px;overflow-wrap:anywhere}.ev strong{color:var(--tinta2);font-weight:600}.frases .ev{grid-column:1;margin:6px 0 0}
 .clave{font-size:15px;color:var(--tinta2);margin:28px 0 0;max-width:760px}
 .frases{list-style:none;margin:0;padding:0}.frases li{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:4px 32px;padding:16px 0;margin:0;border-top:1px solid var(--regla)}
 .cuerpo section:has(.frases){padding-top:36px}.fr{font:600 18px/1.4 var(--serif);margin:0;color:var(--marino)}.rz{grid-column:1;margin:0;color:var(--tinta2);font-size:16px}

@@ -27,7 +27,7 @@ def main() -> int:
     # contabilidad fiscal de la que lee sus perfiles, así que `make m1_f4` dejaba el ciclo vital con los perfiles anteriores)
     primero = {"f4_fiscal": 0, "f4_pensiones": 1, "f4_ciclo_vital": 2, "f4_convenciones": 3, "f4_infradeclaracion": 4, "f4_x_escenarios": 5}
     # ampliaciones A2-A4 y rondas (a posteriori): src/m1/a2_*.py… salvo *_comun
-    pref = f"{n}_" if n in ("a2", "a3", "a4", "r6", "r7", "r8", "r9", "r10", "r11", "r12", "r14", "r15", "r16") else f"f{n}_"
+    pref = f"{n}_" if n in ("a2", "a3", "a4", "r6", "r7", "r8", "r9", "r10", "r11", "r12", "r14", "r15", "r16", "r17") else f"f{n}_"
     # ronda 6 (a posteriori, D23): el bootstrap de congestión (r6_2) va antes que r6_1, que lo lee, y la síntesis de A4 (a4_12), que cita
     # cifras R6_*, se ejecuta al final de la fase r6 y no en la a4
     primero.update({"r6_2_bootstrap_congestion": 0})

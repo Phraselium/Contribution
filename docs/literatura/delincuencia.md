@@ -45,7 +45,40 @@ docs/ampliacion_a4.md, 13); estas fichas resumen lo que dice la literatura con d
 - Replicación pública: no comprobada en esta ampliación.
 - Estado: VERIFICADA (Crossref)
 
+### Iribas de la Puerta (2026). Do Irregular Immigrants Increase Crime? Evidence for Spain
+- DOI: 10.1108/S0147-91212026000053B004 · Revista: Migration, Human Capital and the Labor Market (Research in Labor Economics, 53B)
+- Leído: resumen (https://api.crossref.org/works/10.1108/S0147-91212026000053B004, 23-12-2026)
+- Autoridad y nivel: B-E1.
+- Diseño: shift-share dinámico entre provincias, con controles económicos y demográficos.
+- Datos: España, provincias, delitos denunciados, 2010-2019; estimación propia de los inmigrantes irregulares.
+- Resultado: un punto más de inmigrantes irregulares eleva la tasa de hurtos entre un 6 y un 10 %, a corto plazo y en pocas provincias; sin efecto significativo en delitos violentos. Más inmigrantes legales de fuera de la UE se asocian con menos delitos patrimoniales no violentos.
+- Validez para España: alta en ámbito; el número de irregulares es una estimación.
+- Replicación pública: no localizada
+- Estado: VERIFICADA (Crossref)
+
+### Sánchez Barricarte (2026). Análisis de los niveles de delincuencia de la población adulta en España según nacionalidad (2007-2023)
+- DOI: 10.5477/cis/reis.195.103-124 · Revista: Revista Española de Investigaciones Sociológicas, 195, 103-124
+- Leído: texto completo (reis.cis.es, 23-12-2026)
+- Autoridad y nivel: B-E3 (descriptivo).
+- Diseño: tasas de condenados estandarizadas por edad y sexo; modelos de asociación.
+- Datos: España, condenados del INE por nacionalidad, 2007-2023.
+- Resultado: igualar la edad y el sexo reduce un 48 % la brecha entre extranjeros y españoles; mucha variación por origen; no halla asociación con la inmigración irregular.
+- Validez para España: alta; coherente con el cálculo propio (de 2,53 a 1,80 veces en 2025).
+- Replicación pública: no localizada
+- Estado: VERIFICADA (Crossref)
+
+### Riaz (2026). Null by Design: Statistical Dilution in Immigration-Crime Research
+- DOI: 10.1017/S0007123426101525 · Revista: British Journal of Political Science
+- Leído: resumen (https://api.crossref.org/works/10.1017/s0007123426101525, 23-12-2026)
+- Autoridad y nivel: B (metodológico).
+- Diseño: cálculo de potencia y Monte Carlo de las regresiones de delincuencia agregada sobre la cuota local de inmigrantes.
+- Datos: calibrado con datos reales de inmigración y delincuencia.
+- Resultado: ese diseño solo detecta diferencias muy grandes entre inmigrantes y nativos; un resultado nulo no prueba que no haya diferencia.
+- Validez para España: alta como advertencia de método, en las dos direcciones.
+- Replicación pública: no comprobada
+
 ## 2. Estatus legal y delincuencia
+- Estado: VERIFICADA (Crossref)
 
 ### Mastrobuoni y Pinotti (2015). Legal Status and the Criminal Activity of Immigrants
 - DOI: 10.1257/app.20140039 · Revista: American Economic Journal: Applied Economics
