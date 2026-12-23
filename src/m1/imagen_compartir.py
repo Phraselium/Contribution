@@ -22,7 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sitio as s  # noqa: E402
 
-COLORES = ["#1C4F7A", "#2251FF", "#00A9F4", "#7FD6FA", "#E3F7FF"]
+COLORES = ["#1C3F63", "#2251FF", "#5B86FF", "#9CC3FF", "#DCE8FF"]
 
 
 def mapa(c) -> tuple[str, list[dict]]:
@@ -44,7 +44,7 @@ body{{width:1200px;height:630px;overflow:hidden;background:{s.MARINO};color:#fff
 .tx{{position:absolute;left:60px;top:54px;bottom:54px;width:600px;display:flex;flex-direction:column}}
 .m{{white-space:nowrap;font-size:21px;font-weight:600;color:{s.CLARO}}}
 h1{{font:600 58px/1.1 'Source Serif 4',serif;letter-spacing:-.015em;margin-top:22px;white-space:nowrap}}
-.n{{margin-top:auto}}.n b{{display:block;font:600 112px/.9 'Source Serif 4',serif;color:{s.CIAN};letter-spacing:-.025em;font-variant-numeric:lining-nums}}
+.n{{margin-top:auto}}.n b{{display:block;font:600 112px/.9 'Source Serif 4',serif;color:{s.CLARO};letter-spacing:-.025em;font-variant-numeric:lining-nums}}
 .n span{{display:block;font-size:25px;line-height:1.3;font-weight:600;margin-top:22px;width:540px}}
 .g{{position:absolute;right:24px;top:50px;width:556px}}.g svg{{width:100%;display:block}}
 .l{{position:absolute;right:44px;bottom:50px;width:516px;font-size:19px;color:#C9D6E2}}
