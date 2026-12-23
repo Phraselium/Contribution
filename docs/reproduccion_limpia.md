@@ -4,7 +4,7 @@ Fecha: 20-10-2026. Objetivo: reconstruir todas las cifras desde un clon nuevo de
 nuevo, sin red durante el cálculo y sin tocar nada a mano.
 
 ## Procedimiento
-1. `git clone --branch claude/m1-contribucion-origen https://github.com/Phraselium/Contribution.git M1_limpio` (directorio nuevo).
+1. `git clone --branch claude/m1-contribucion-origen https://github.com/Phraselium/inmigracion-espana-evidencia.git M1_limpio` (directorio nuevo).
 2. Entorno nuevo: `python3 -m venv venv_m1 && venv_m1/bin/pip install -r requirements.txt` (versiones fijadas).
 3. Datos crudos: los versionados vienen con el clon; los 133 ignorados por tamaño (data/raw/**/grandes, microdatos y Eurostat > 10 MB)
    se enlazan desde la copia de trabajo y se comprueban contra data/CHECKSUMS.sha256 (todos coinciden). No se copia nada de

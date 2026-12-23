@@ -11,7 +11,7 @@ corregidas por esta (docs/autoevaluacion.md, «Incidencias de proceso»).
 **Lo que tienes que hacer, desde cero y en tu ordenador:**
 
 ```
-git clone --branch claude/m1-contribucion-origen https://github.com/Phraselium/Contribution.git M1 && cd M1
+git clone --branch claude/m1-contribucion-origen https://github.com/Phraselium/inmigracion-espana-evidencia.git M1 && cd M1
 git tag -l prereg-m1          # debe salir vacío
 git tag -a prereg-m1 c247555d37e8d0dee45b87c3b959f35a47b762fb -m "Plan de análisis interno M1 (fase 5), fijado en c247555d37e8d0dee45b87c3b959f35a47b762fb"
 git push origin refs/tags/prereg-m1
@@ -78,10 +78,10 @@ git rev-list -n1 prereg-m1   # debe dar c247555d37e8d0dee45b87c3b959f35a47b762fb
 git fetch origin claude/m1-contribucion-origen --tags
 git tag -a prereg-m1 c247555d37e8d0dee45b87c3b959f35a47b762fb -m "Plan de análisis interno M1 (fase 5), fijado en c247555d37e8d0dee45b87c3b959f35a47b762fb"
 git push origin refs/tags/prereg-m1
-gh release create prereg-m1 --repo Phraselium/Contribution --verify-tag \
+gh release create prereg-m1 --repo Phraselium/inmigracion-espana-evidencia --verify-tag \
   --title "M1 · plan de análisis interno (fase 5)" \
   --notes "Plan de análisis interno de la fase 5 (docs/preregistro.md y docs/preregistro_adenda.md) fijado en el commit c247555d37e8d0dee45b87c3b959f35a47b762fb. La fecha de esta Release la pone el servidor de GitHub y solo certifica que la etiqueta existía en ese momento."
-gh api repos/Phraselium/Contribution/releases/tags/prereg-m1 --jq '.created_at, .published_at'
+gh api repos/Phraselium/inmigracion-espana-evidencia/releases/tags/prereg-m1 --jq '.created_at, .published_at'
 ```
 
 (Sin gh: en GitHub, Releases → «Draft a new release» → «Choose a tag: prereg-m1» → «Publish release».)

@@ -6,7 +6,9 @@ En las cuentas públicas, depende: el saldo fiscal de los nacidos fuera frente a
 
 España por provincia y Europa por país y región, solo con información pública. Documento de trabajo de Borja Romero, economista (firma individual, independiente).
 
-**[Web del estudio](https://phraselium.github.io/Contribution/)** · [Documento completo](publicacion/documento_m1/documento.md) · [Afirmaciones del debate, una a una](publicacion/documento_m1/afirmaciones.md) · [Tablas en Excel](publicacion/documento_m1/tablas_m1.xlsx) · [Todas las cifras en CSV](publicacion/documento_m1/cifras_clave.csv)
+**[Web del estudio](https://phraselium.github.io/inmigracion-espana-evidencia/)** · [Documento completo](publicacion/documento_m1/documento.md) · [Afirmaciones del debate, una a una](publicacion/documento_m1/afirmaciones.md) · [Tablas en Excel](publicacion/documento_m1/tablas_m1.xlsx) · [Todas las cifras en CSV](publicacion/documento_m1/cifras_clave.csv)
+
+**Otro estudio del autor:** [Vivienda en España: base de evidencia](https://github.com/Phraselium/vivienda-espana-evidencia).
 
 ## Qué dice
 
@@ -62,7 +64,7 @@ Las fases del estudio se ejecutan con `make m1_f0` a `make m1_f7`, y las ampliac
 
 ## Cómo citar
 
-> Romero, B. (2026). *Inmigración en España: ¿suma o resta? Empleo, cuentas públicas y vivienda, con datos oficiales*. Documento de trabajo. https://github.com/Phraselium/Contribution
+> Romero, B. (2026). *Inmigración en España: ¿suma o resta? Empleo, cuentas públicas y vivienda, con datos oficiales*. Documento de trabajo. https://github.com/Phraselium/inmigracion-espana-evidencia
 
 ## Licencia
 
