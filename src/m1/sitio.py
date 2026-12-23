@@ -1616,7 +1616,7 @@ window.addEventListener('resize',avisoTablas);
   caja.addEventListener('touchstart',function(e){var t=e.touches[0];x0=e.target.closest('.lienzo,.tabla')?null:t.clientX;y0=t.clientY;},{passive:true});
   caja.addEventListener('touchend',function(e){if(x0===null)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))mueve(dx<0?1:-1);},{passive:true});
   fichas.forEach(function(f){f.setAttribute('aria-haspopup','dialog');f.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;if(abre(f.getAttribute('data-det')))e.preventDefault();});});
-  function deUrl(){var h=decodeURIComponent(location.hash.slice(1));if(h)abre(h);}
+  function deUrl(){var h=decodeURIComponent(location.hash.slice(1));if(h&&abre(h))[0,120,400].forEach(function(t){setTimeout(function(){if(t<200||caja.scrollTop<40)caja.scrollTop=0;},t);});}
   window.addEventListener('hashchange',deUrl);deUrl();
   /* filtros de las frases */
   var tbs=[].slice.call(D.querySelectorAll('.filtros .tb')),sel={tema:'',sentido:''},toca=D.querySelector('.toca'),base=toca?toca.textContent:'';
