@@ -338,4 +338,4 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 - **Hecho (D37), aprobado por el autor y publicado el 23-12-2026.** Página explorar.html con un único filtro; reglas en docs/rondas/ronda_16_especificacion.md (antes de calcular); fase `make m1_r16` (descarga: `make m1_r16_descarga`), datos en output/r16/explorador.csv, tests/test_r16.py. No cambia ninguna cifra ya publicada.
 
 ## Ronda 17 · revisión crítica y evidencia a la vista (23-12-2026)
-- **Hecho (D38); pendiente de la aprobación del autor para publicar.** Tipo de prueba y fuente bajo cada argumento y cada frase; cinco fichas nuevas de 2026; tres mensajes cambian: docs/rondas/ronda_17_revision.md, fase `make m1_r17`, cifras R17_*, tests/test_r17.py.
+- **Hecho (D38), aprobado por el autor y publicado el 23-12-2026.** Tipo de prueba y fuente bajo cada argumento y cada frase; cinco fichas nuevas de 2026; tres mensajes cambian: docs/rondas/ronda_17_revision.md, fase `make m1_r17`, cifras R17_*, tests/test_r17.py.
