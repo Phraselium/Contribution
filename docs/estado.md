@@ -4,7 +4,7 @@ Leer docs/plan.md y este fichero al empezar o tras compactar.
 
 ## Situación (19-10-2026)
 - Fases 0, 1, 2, 3, 4, 6 y 7: hechas en local (rama claude/m1-contribucion-origen). `make check` limpio.
-- **Remoto:** https://github.com/Phraselium/Contribution (origin; la rama claude/m1-contribucion-origen está subida). La etiqueta prereg-m1 no se pudo subir (HTTP 403 del proxy): la puerta acepta la etiqueta local porque su commit c247555 está en origin/claude/m1-contribucion-origen; la orden para subirla está en docs/tareas_autor.md.
+- **Remoto:** https://github.com/Phraselium/inmigracion-espana-evidencia (origin; la rama claude/m1-contribucion-origen está subida). La etiqueta prereg-m1 no se pudo subir (HTTP 403 del proxy): la puerta acepta la etiqueta local porque su commit c247555 está en origin/claude/m1-contribucion-origen; la orden para subirla está en docs/tareas_autor.md.
 - **Fase 5: ejecutada** con `make m1_f5` (P1/P2 shift-share provincial, P1-E4 Borjas, P3 educación y sanidad, P5 NUTS2 UE-27). Primera etapa débil al nivel del shock (F = 6,6) y conjuntos AKM0 no acotados: todo ASOCIACIÓN o NO ESTIMABLE; la exploratoria P1-E3a (empleo de nativos con educación baja) rechaza el cero (BH p ≈ 0,008) con conjunto no acotado. Desviaciones de implementación en docs/desviaciones.md. Replicador-ciego y abogado-del-diablo no proceden (nada IDENTIFICADO ni SUGESTIVO).
 - Paradas D atendidas: guarda que no se aplica a esta sesión (D5, el autor decidió seguir); signo fiscal dependiente de supuestos (D11, el autor decidió publicar solo intervalos).
 
@@ -327,3 +327,6 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 
 ## Nombre, enlaces compartidos y buscadores (22-12-2026)
 - **Hecho (D34), aprobado por el autor y publicado el 22-12-2026.** Nombre nuevo, imagen para compartir, títulos, datos estructurados y descripciones de la web. Si cambia el titular de la portada, `make sitio` se detiene hasta regenerar la imagen con `python src/m1/imagen_compartir.py`.
+
+## Nombre del repositorio (23-12-2026)
+- **Hecho (D35).** Repositorio inmigracion-espana-evidencia (antes Contribution); direcciones de la web, el README y las citas actualizadas.

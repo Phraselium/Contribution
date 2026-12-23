@@ -36,9 +36,9 @@ from comun import DOCS, OUT, RAIZ, RAW, sha256  # noqa: E402
 PUB = RAIZ / "publicacion"
 DOCPUB = PUB / "documento_m1"
 WEB = PUB / "web"
-REPO = "https://github.com/Phraselium/Contribution"
+REPO = "https://github.com/Phraselium/inmigracion-espana-evidencia"
 RAMA = "claude/m1-contribucion-origen"
-URL_WEB = "https://phraselium.github.io/Contribution/"
+URL_WEB = "https://phraselium.github.io/inmigracion-espana-evidencia/"
 FECHA = "22-12-2026"
 NOMBRE_SITIO = "Inmigración en España: ¿suma o resta?"   # único sitio donde se escribe el nombre de la web (D34)
 SUBTITULO = "Empleo, cuentas públicas y vivienda, con datos oficiales"

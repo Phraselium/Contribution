@@ -6,8 +6,8 @@ authors:
   - family-names: Romero
     given-names: Borja
 date-released: 2026-12-22
-url: "https://phraselium.github.io/Contribution/"
-repository-code: "https://github.com/Phraselium/Contribution"
+url: "https://phraselium.github.io/inmigracion-espana-evidencia/"
+repository-code: "https://github.com/Phraselium/inmigracion-espana-evidencia"
 preferred-citation:
   type: report
   title: "Inmigración en España: ¿suma o resta? Empleo, cuentas públicas y vivienda, con datos oficiales"
@@ -16,4 +16,4 @@ preferred-citation:
       given-names: Borja
   year: 2026
   notes: "Documento de trabajo"
-  url: "https://github.com/Phraselium/Contribution"
+  url: "https://github.com/Phraselium/inmigracion-espana-evidencia"

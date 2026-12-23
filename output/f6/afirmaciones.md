@@ -45,7 +45,7 @@ Se evalúan afirmaciones, no personas ni grupos. Las favorables y las desfavorab
 ## A6 · «La inmigración es la causa de la subida del precio de la vivienda.»
 - Sentido: desfavorable.
 - Contabilidad: Entre 2015 y 2022 el aumento de la población nacida fuera implica unos 477 mil hogares a tasa de jefatura constante, frente a −225 mil de los nacidos en España (cuya población se redujo); la formación de hogares por envejecimiento no está incluida. Los nacidos fuera viven sobre todo de alquiler.
-- Evidencia causal: P4 no se duplica en M1. El estudio de vivienda del repositorio de referencia Econometr-a (trabajo no publicado ni revisado, sin ficha verificada) no encuentra efectos que sobrevivan a la inferencia con pocos grupos; González y Ortega (2013) atribuyen a la inmigración una parte de la subida de 2000-2010.
+- Evidencia causal: P4 no se duplica en M1. El estudio de vivienda del repositorio vivienda-espana-evidencia (trabajo no publicado ni revisado, sin ficha verificada) no encuentra efectos que sobrevivan a la inferencia con pocos grupos; González y Ortega (2013) atribuyen a la inmigración una parte de la subida de 2000-2010.
 - Depende de supuestos: Tasa de jefatura constante por grupo y región.
 - **Veredicto: no se puede saber** (confianza media). Es cierto que a la población nacida fuera corresponde la mayor parte del aumento demográfico de la demanda de hogares; que sea «la causa» de los precios es una afirmación contrafactual no identificada con datos públicos recientes (mismo estándar que F2).
 

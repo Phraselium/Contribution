@@ -146,7 +146,7 @@ FICHAS = [
      "contabilidad": "Entre 2015 y 2022 el aumento de la población nacida fuera implica unos {{F3_VIV_DEMANDA_FUERA_2015_2022}} mil hogares a tasa de jefatura "
                      "constante, frente a {{F3_VIV_DEMANDA_ESPANA_2015_2022}} mil de los nacidos en España (cuya población se redujo); la formación de hogares por "
                      "envejecimiento no está incluida. Los nacidos fuera viven sobre todo de alquiler.",
-     "causal": "P4 no se duplica en M1. El estudio de vivienda del repositorio de referencia Econometr-a (trabajo no publicado ni revisado, sin ficha "
+     "causal": "P4 no se duplica en M1. El estudio de vivienda del repositorio vivienda-espana-evidencia (trabajo no publicado ni revisado, sin ficha "
                "verificada) no encuentra efectos que sobrevivan a la inferencia con pocos grupos; González y "
                "Ortega (2013) atribuyen a la inmigración una parte de la subida de 2000-2010.",
      "supuestos": "Tasa de jefatura constante por grupo y región.", "veredicto": "no se puede saber", "confianza": "media",

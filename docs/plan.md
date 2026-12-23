@@ -15,7 +15,7 @@ A. REGLAS
   Quedan excluidos: la Muestra Continua de Vidas Laborales, los microdatos de investigación de la EU-LFS y la EU-SILC, las solicitudes por transparencia y cualquier dato de acceso restringido.
   Cada fuente se documenta con su URL, su licencia, la fecha de descarga y su checksum. Si un dato necesario no es público, la pregunta queda NO ESTIMABLE o se imputa con supuestos explícitos, y se dice. No se generan tareas para pedir datos al autor.
 - Idioma: español. Todo reproducible sin red con los datos versionados o con checksum; SEED=20261019 en todo lo aleatorio.
-- Infraestructura de referencia: el repositorio público https://github.com/Phraselium/Econometr-a (rama claude/housing-price-spain-econometric-95dhj3). Clónalo en un directorio aparte, SOLO para lectura, y adapta de él lo que sirva: capas, clasificación de V18, hooks y guardas, subagentes de .claude/agents/, verificador de referencias, cifras_clave, Registry y check. No copies sus datos.
+- Infraestructura de referencia: el repositorio https://github.com/Phraselium/Econometr-a (rama claude/housing-price-spain-econometric-95dhj3; desde el 23-12-2026 es privado y la parte pública está en https://github.com/Phraselium/vivienda-espana-evidencia). Clónalo en un directorio aparte, SOLO para lectura, y adapta de él lo que sirva: capas, clasificación de V18, hooks y guardas, subagentes de .claude/agents/, verificador de referencias, cifras_clave, Registry y check. No copies sus datos.
 - Neutralidad y rigor en las dos direcciones:
   - se evalúan afirmaciones y políticas, nunca personas, partidos ni grupos como tales;
   - lo favorable y lo desfavorable a cualquier grupo se mide con el mismo estándar y se publica igual;
