@@ -40,8 +40,8 @@ FUENTES_GF = ("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;7
               "family=Source+Serif+4:opsz,wght@8..60,600&display=swap")
 
 # Tokens del sistema de diseño común (diseno_web_comun.md)
-AZUL, CIAN, MARINO, CLARO, CLARISIMO = "#2251FF", "#00A9F4", "#051C2C", "#9CC3FF", "#DCE8FF"
-GRIS, TINTA, TINTA2, REGLA, ROJO = "#A0AEC0", "#0B1A2E", "#4A5568", "#D9DEE5", "#D7263D"
+AZUL, CIAN, MARINO, CLARO, CLARISIMO = "#2251FF", "#4F86B5", "#051C2C", "#9CC3FF", "#DCE8FF"
+GRIS, TINTA, TINTA2, REGLA = "#A0AEC0", "#0B1A2E", "#4A5568", "#D9DEE5"
 REJILLA = "#E9ECF1"  # rejilla de los gráficos, más tenue que los filetes
 
 # ───────────────────────────── utilidades ─────────────────────────────
@@ -66,7 +66,7 @@ def cargar_cifras() -> pd.DataFrame:
 
 
 # ───────────────────────────── plantilla ejecutiva ─────────────────────────────
-REPETIDOS = ("cruce", "nota", "tarjeta", "implica", "grupo", "seccion", "dato", "falta")
+REPETIDOS = ("picto", "cruce", "nota", "tarjeta", "implica", "grupo", "seccion", "dato", "falta")
 
 
 def plantilla(c: pd.DataFrame) -> dict:
@@ -189,17 +189,17 @@ def g_rangos(filas, series, lo, hi, unidad, titulo, desc, etiqueta_rango=True, a
         if len(partes) > 1:
             out.append(txt(izq - 12, y + 30, partes[1], 13, TINTA2, "end"))
         for s, col in series:
-            if s in vals and vals[s][0] is not None:
+            if s in vals and any(x is not None for x in vals[s][:3]):
                 v, a, b, nota = vals[s][:4]
                 cy = y + alto_serie / 2
-                tip = f"{etiqueta.replace('|', ', ')} · {s}: {fmt(v)}" + (f" [{fmt(a)}, {fmt(b)}]" if a is not None else "") + (f" · {nota}" if nota else "")
+                tip = f"{etiqueta.replace('|', ', ')} · {s}: " + (f"{fmt(v)}" if v is not None else "") + (f" [{fmt(a)}, {fmt(b)}]" if a is not None else "") + (f" · {nota}" if nota else "")
                 if a is not None and b is not None:
                     x0, x1 = sorted((x(a), x(b)))
                     out.append(f'<rect x="{x0:.1f}" y="{cy - 5:.1f}" width="{max(x1 - x0, 3):.1f}" height="10" rx="4" fill="{col}" '
                                f'opacity="{1 if not marca_punto else 0.55}"><title>{esc(tip)}</title></rect>')
                     if etiqueta_rango:
                         out.append(txt(der + 8, cy + 4, f"[{fmt(a)}, {fmt(b)}]", 12.5, TINTA2))
-                if marca_punto:
+                if marca_punto and v is not None:
                     out.append(f'<circle cx="{x(v):.1f}" cy="{cy:.1f}" r="5" fill="{col}" stroke="#fff" stroke-width="2">'
                                f"<title>{esc(tip)}</title></circle>")
                     if corta:
@@ -211,7 +211,7 @@ def g_rangos(filas, series, lo, hi, unidad, titulo, desc, etiqueta_rango=True, a
     spec = {"tipo": "rangos", "lo": lo, "hi": hi, "dec": dec, "unidad": unidad, "punto": marca_punto, "etq": etiqueta_rango, "margen": margen_der, "ref": ref, "valores": bool(corta), "unidadCorta": corta,
             "series": [{"n": s, "c": col} for s, col in series],
             "filas": [{"e": e.split("|")[0], "s": (e.split("|")[1] if "|" in e else ""),
-                       "v": {k: list(t) + [None] * (5 - len(t)) for k, t in vals.items() if t[0] is not None}} for e, vals in filas]}
+                       "v": {k: list(t) + [None] * (5 - len(t)) for k, t in vals.items() if any(x is not None for x in t[:3])}} for e, vals in filas]}
     return con_spec("".join(out), spec)
 
 
@@ -335,18 +335,16 @@ def graf_dependencia(c):
                     0, 100, fmt_y=lambda v: num(v, 0)), []
 
 
-# Veredictos: se leen de los datos. Colores no valorativos (azules, cian y grises; nunca rojo/verde); las etiquetas que no estén en la
-# lista reciben un color de la paleta por defecto, en orden alfabético, para que un veredicto nuevo no rompa la web.
-# Orden de la escala de la ronda 9 (D27), de más a menos apoyo; «no se puede saber» al final.
-COLOR_VEREDICTO = {"se sostiene": AZUL, "se sostiene con matices": CLARO, "se sostiene en parte": "#5B86FF", "exagerada": "#6A5CC9",
-                   "depende de supuestos": "#8FB8D8", "sin respaldo": "#6B7686", "engañosa": CIAN, "incorrecta": MARINO, "no se puede saber": GRIS}
+# Las 29 frases se ordenan en cinco columnas según su veredicto, que se lee de los datos. Solo azules, marino y gris: el color no valora.
+# «Sin pruebas» va aparte de «incorrecta»: que falten pruebas no demuestra que la frase sea falsa.
+COLUMNAS = [("cierta", "Ciertas en parte", AZUL, ("se sostiene", "se sostiene con matices", "se sostiene en parte")), ("depende", "Dependen del cálculo", CIAN, ("depende de supuestos",)),
+            ("exagerada", "Exageradas", "#35506B", ("exagerada",)), ("falsa", "Falsas o engañosas", MARINO, ("incorrecta", "engañosa")), ("sin", "Sin pruebas", "#7A8794", ("sin respaldo", "no se puede saber"))]
 
 
 def afirmaciones_29() -> pd.DataFrame:
     """Las 29 afirmaciones con el veredicto vigente: escala de la ronda 9 con las correcciones de la ronda 10."""
     import r10_2_veredictos
     return r10_2_veredictos.tabla()
-PALETA_EXTRA = ["#7C6FD8", "#2F6F8F", "#B7A6E8", "#5B86FF", "#6B7686", "#C9D3E3", "#3D4F8A", "#8FB8D8"]
 
 
 def graf_perfil_edad(c):
@@ -493,6 +491,17 @@ def graf_empleo_origen(c):
                     "Diferencia de tasa de empleo por lugar de nacimiento", "Punto: diferencia; barra: margen de error.", corta="puntos")
 
 
+def graf_estimaciones(c):
+    """Parte de la subida que los estudios asocian a la inmigración. El nuestro solo tiene rango: el valor central no se difunde (ronda 17)."""
+    s = "Parte de la subida asociada a la inmigración"
+    fila = lambda k, punto=True: {s: (c.valor[k] if punto else None, *(None if pd.isna(x) else x for x in (c.ic_inf[k], c.ic_sup[k])), "")}  # noqa: E731
+    svg = g_rangos([("Compra, 2018-2025", fila("R17_VIV_FC_COMPRA")), ("Alquiler, 2018-2025", fila("R17_VIV_FC_ALQUILER")), ("Compra, desde 2022", fila("R17_VIV_HERMANO", False))],
+                   [(s, AZUL)], -25, 100, "% de la subida real; por debajo de cero, la habría frenado", "Parte de la subida del precio de la vivienda asociada a la inmigración",
+                   "Punto: resultado; barra: rango según el método o el estudio.", corta="%", dec=0)
+    svg.spec["margenTxt"] = "Rango"
+    return svg
+
+
 def graf_salarios(c):
     s = "Diferencia con los españoles"
     filas = [("Sin ajustar", {s: "F3_SAL_BRECHA_bruto_2022"}), ("A igual edad y sexo", {s: "F3_SAL_BRECHA_edad_2022"}),
@@ -532,6 +541,8 @@ GRAFICOS = {
     "dependencia": (graf_dependencia, "Cuanta menos inmigración, más personas mayores por cada una en edad de trabajar", "Personas de 65 y más años por cada 100 de 20 a 64, según la inmigración supuesta", "@PROY, 2023."),
     "salud": (graf_salud, "Usan menos las consultas y las recetas; en urgencias y hospitalización no hay una diferencia clara", "Diferencia de uso por persona con los nacidos en España de la misma edad y sexo, de 15 años o más", "@ESDE, abril de 2025 a marzo de 2026."),
     "vivienda": (graf_vivienda, "Son propietarios con menos frecuencia y destinan más parte de su renta a la vivienda", "Porcentaje de personas según el lugar de nacimiento, media de 2021 a 2025", "@ECV."),
+    "estimaciones": (graf_estimaciones, "Dos estudios recientes dan resultados muy distintos", "Parte de la subida real de precios que cada estudio asocia a la inmigración. Barra: rango según el método o los estudios de partida",
+                     "@FC, precios de oferta y sin revisar por otros expertos (2018-2025), y [estudio de vivienda](https://phraselium.github.io/vivienda-espana-evidencia/inmigracion.html) (desde 2022)."),
     "delincuencia": (graf_delincuencia, "La diferencia entre extranjeros y españoles se mantiene en toda la serie", "Condenados por cada 1.000 adultos, a igual edad y sexo, 2013-2025", "@COND. En 2016 cambió la forma de contar: no se comparan los años anteriores con los siguientes."),
 }
 
@@ -543,6 +554,7 @@ _INE = "https://www.ine.es/dyngs/INEbase/es/operacion.htm?c=Estadistica_C&cid="
 _EST = "https://ec.europa.eu/eurostat/databrowser/view/"
 CITAS = {   # organismos: dirección; estudios: DOI, que debe estar en output/f1/referencias.csv
     "ECP": ("población residente (INE)", "https://www.ine.es/jaxiT3/Tabla.htm?t=56937"), "MIGR": ("migraciones (INE)", _INE + "1254736177098&menu=ultiDatos&idp=1254735573002"),
+    "POBUE": ("población por país de nacimiento (Eurostat)", _EST + "migr_pop3ctb/default/table?lang=en"),
     "NAC": ("nacimientos (INE)", "https://www.ine.es/jaxiT3/Tabla.htm?t=77169"), "EPA": ("Encuesta de Población Activa (INE)", _INE + "1254736176918&menu=resultados&idp=1254735976595"),
     "EES": ("Encuesta de Estructura Salarial 2022 (INE)", _INE + "1254736177025&menu=resultados&idp=1254735976596"), "EAES": ("encuesta anual de 2024 (INE)", "https://www.ine.es/jaxiT3/Tabla.htm?t=28190"),
     "ECV": ("Encuesta de Condiciones de Vida (INE)", _INE + "1254736176807&menu=resultados&idp=1254735976608"), "COFOG": ("cuentas de las administraciones (Eurostat)", _EST + "gov_10a_exp/default/table?lang=en"),
@@ -610,7 +622,7 @@ def json_html(obj) -> str:
 
 # ───────────────────────────── páginas ─────────────────────────────
 TEMAS = [("poblacion", "Población"), ("trabajo", "Trabajo"), ("cuentas-publicas", "Cuentas públicas"), ("servicios", "Sanidad"), ("vivienda", "Vivienda"), ("seguridad", "Seguridad")]
-NAV = [("index", "Inicio"), *TEMAS, ("explorar", "Explorador"), ("metodologia", "Metodología"), ("fuentes", "Bibliografía")]
+NAV = [("index", "Inicio"), *TEMAS, ("afirmaciones", "Frases"), ("explorar", "Explorador"), ("metodologia", "Metodología"), ("fuentes", "Bibliografía")]
 # Direcciones de versiones anteriores que alguien puede haber enlazado: llevan a la página que responde hoy a lo mismo
 REDIRIGE = {"resumen": "index.html", "sintesis": "index.html", "debate": "afirmaciones.html", "marco": "metodologia.html", "glosario": "metodologia.html",
             "limitaciones": "metodologia.html#falta", "datos": "metodologia.html#descargas"}
@@ -685,7 +697,7 @@ def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str) -> str:
 <title>{esc(titulo)}</title>
 <meta name="description" content="{esc(descripcion)}">
 {'<meta name="robots" content="noindex">' if nombre == "404" else metas(nombre, titulo, descripcion)}
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23051C2C'/%3E%3Cpath d='M7 24V13h5v11zm7 0V8h5v16zm7 0v-7h5v7z' fill='%2300A9F4'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23051C2C'/%3E%3Cpath d='M7 24V13h5v11zm7 0V8h5v16zm7 0v-7h5v7z' fill='%239CC3FF'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FUENTES_GF}">
 <link rel="stylesheet" href="assets/estilo.css">
@@ -703,7 +715,7 @@ def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str) -> str:
 </main>
 <footer class="pie"><div class="marco pie-g">
  <div><p class="pie-n">{NOMBRE_SITIO}</p><p>{esc(AUTOR)}. {FECHA}.</p></div>
- <div><p class="pie-r">Más</p><p><a href="afirmaciones.html">¿Es verdad? Frases contrastadas</a><br><a href="metodologia.html">Metodología</a><br><a href="fuentes.html">Bibliografía</a><br><a href="{REPO}">Datos y código</a></p></div>
+ <div><p class="pie-r">Más</p><p><a href="afirmaciones.html">¿Es verdad? Frases contrastadas</a><br><a href="explorar.html">Explorador</a><br><a href="metodologia.html">Metodología</a><br><a href="fuentes.html">Bibliografía</a><br><a href="{REPO}">Datos y código</a></p></div>
  <div><p class="pie-r">Cómo citar</p><p>{CITA}</p><p>Textos y tablas: <a href="{REPO}/blob/{RAMA}/LICENSE.md">CC BY 4.0</a>.</p></div>
 </div></footer>
 <div class="tip" id="tip" role="tooltip" hidden></div>
@@ -722,11 +734,74 @@ def figura(clave: str, c, ev: str) -> str:
     ley = ""
     if spec["tipo"] == "mapa":
         botones = "".join(f'<button type="button" class="ley-b" data-k="{x["k"]}" aria-pressed="false"><i style="background:{x["c"]}"></i>{esc(x["e"].replace("< ", "Menos del ").replace("> ", "Más del "))} %</button>' for x in spec["clases"])
-        ley = f'<div class="ley-mapa" role="group" aria-label="Leyenda; pulse una clase para resaltar sus provincias">{botones}</div>'
+        ley = f'<div class="ley-mapa" role="group" aria-label="Leyenda; pulsa una clase para resaltar sus provincias">{botones}</div>'
         fuente += " Límites: © EuroGeographics."
     return (f'<figure class="exhibit{" mapa" if ley else ""}" id="g-{clave}" data-tipo="{spec["tipo"]}"><figcaption><span class="ex-tit">{esc(titulo)}</span><span class="ex-sub">{esc(sub)}</span></figcaption>'
             f'<div class="g-ctrl" role="group" aria-label="Series visibles"></div><div class="lienzo">{svg}</div>{ley}'
             f'<script type="application/json" class="g-datos">{json_html(spec)}</script><p class="ex-nota ev">Fuente: {inline(fuente)} {evidencia(ev)}</p></figure>')
+
+
+# Iconos de línea (24 × 24) de las fichas y pictogramas rellenos de las cabeceras
+ICONOS = {
+    "persona": "M12 11.5a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5c0-4 3.4-6 7.5-6s7.5 2 7.5 6", "personas": "M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20c0-3.6 2.9-5.5 6.5-5.5s6.5 1.9 6.5 5.5M16 4.4a3.5 3.5 0 0 1 0 6.4M18 14.9c2.2.7 3.5 2.4 3.5 5.1",
+    "maletin": "M3 8h18v12H3zM9 8V4.5h6V8M3 13h18M12 12v2.5", "euro": "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0zM15.5 8.5a4.5 4.5 0 1 0 0 7M7 11h6M7 13.5h5",
+    "salud": "M9 3h6v6h6v6h-6v6H9v-6H3V9h6z", "casa": "M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6", "balanza": "M12 3v18M7 21h10M5 6.5h14M5 6.5L2 14h6zM19 6.5L16 14h6zM2 14a3 3 0 0 0 6 0M16 14a3 3 0 0 0 6 0",
+    "avion": "M21 3L3 10.5l6.5 3L12.5 20zM21 3L9.5 13.5", "tarta": "M4 21h16v-8H4zM4 16.5c2 1.6 3.3 1.6 5.3 0 2 1.6 3.4 1.6 5.4 0 2 1.6 3.3 1.6 5.3 0M12 13V8.5M12 6V4",
+    "familia": "M7 9.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM17 9.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM12 16a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM2.5 20v-3.5C2.5 14 4.4 12.5 7 12.5M21.5 20v-3.5c0-2.5-1.9-4-4.5-4M8.5 21c0-2 1.5-3 3.5-3s3.5 1 3.5 3",
+    "mundo": "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0zM3 12h18M12 3c5 5.5 5 12.5 0 18M12 3c-5 5.5-5 12.5 0 18", "billete": "M2.5 6h19v12h-19zM14.5 12a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0zM5.5 9v0M18.5 15v0",
+    "lupa": "M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0zM15.3 15.3L21 21", "reparto": "M12 3a9 9 0 1 0 9 9h-9zM15.5 2.8a9 9 0 0 1 5.7 5.7h-5.7z", "equilibrio": "M12 14l4 6H8zM2.5 14h19M4 14v-4h5v4M15 14V7h5v7",
+    "barras": "M3 21h18M5.5 21v-7h3v7M10.5 21V9h3v12M15.5 21V4h3v17", "hospital": "M4 21V4h16v17M2 21h20M12 7v6M9 10h6M10 21v-4h4v4", "pastilla": "M10.5 20.2a4.6 4.6 0 0 1-6.7-6.7l9.7-9.7a4.7 4.7 0 0 1 6.7 6.7zM8.7 8.7l6.6 6.6",
+    "llave": "M12 8a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0zM10.8 11.2L20 20.5M16.5 17l2.5-2.5M13.5 14l2-2", "flecha": "M3 17l6-6 4 4 8-9M15.5 6H21v5.5", "escudo": "M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5",
+    "reloj": "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0zM12 7v5.5l3.5 2", "escoba": "M20 3l-8.5 8.5M9 9l6 6-2.5 6L3 11.5zM7 16l3-2.5", "robot": "M5 9h14v10H5zM12 9V5M12 5a1 1 0 1 0 0-2 1 1 0 0 0 0 2zM9 13v1.5M15 13v1.5M2.5 12.5v3M21.5 12.5v3",
+    "documento": "M6 3h8.5L19 7.5V21H6zM14 3v5h5M9 12.5h7M9 16.5h7",
+    "si": "M5 12.5l4.5 4.5L19 7.5", "duda": "M4 9h16M4 15h16M9 5L5 19M19 5l-4 14", "mas": "M12 4v16M6 10l6-6 6 6", "no": "M6 6l12 12M18 6L6 18", "vacio": "M9 9a3 3 0 1 1 4.2 2.8c-.8.4-1.2 1-1.2 2M12 17.5v0",
+}
+PICTOS = {
+    "persona": '<circle cx="12" cy="6" r="4"/><path d="M4.5 22v-4c0-3.6 3-6 7.5-6s7.5 2.4 7.5 6v4z"/>', "maletin": '<path d="M8 7V3.5h8V7h6v5.5h-8.5v-1h-3v1H2V7zm2 0h4V5.5h-4zM2 14.5h8.5v1h3v-1H22V21H2z"/>',
+    "casa": '<path d="M12 2.5L1.5 12H4.5v9.5h5.5v-6h4v6h5.5V12h3z"/>', "euro": '<path fill-rule="evenodd" d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zm4 6.1l-1.3 1.5a3.6 3.6 0 0 0-5.2 1.2h4v1.5H8.9v1h4.6v1.5h-4a3.6 3.6 0 0 0 5.2 1.1l1.3 1.5a5.6 5.6 0 0 1-8.7-2.6H5.8v-1.5h1.1v-1H5.8v-1.5h1.5A5.6 5.6 0 0 1 16 7.6z"/>',
+    "cita": '<path fill-rule="evenodd" d="M6 2h2.5v2.5h7V2H18v2.5h4V22H2V4.5h4zM10.5 10v2.5H8v3h2.5V18h3v-2.5H16v-3h-2.5V10z"/>',
+}
+
+
+def icono(k: str) -> str:
+    return f'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="{ICONOS[k]}"/></svg>'
+
+
+def _n_iconos(expr: str, c) -> float:
+    """«ID», «ID/10», «ID*10», «10-ID/10» o un número: cuántos iconos se colorean. Sale siempre de cifras_clave, nunca se teclea."""
+    m = re.fullmatch(r"(?:(\d+)-)?([^/*]+)(?:([/*])(\d+))?", expr)
+    v = abs(float(m[2]) if m[2].replace(".", "").isdigit() else float(c.valor[m[2]]))
+    v = v / float(m[4]) if m[3] == "/" else v * float(m[4]) if m[3] == "*" else v
+    return float(m[1]) - v if m[1] else v
+
+
+def picto(ej: dict, c) -> str:
+    """Filas de iconos con su cifra: el último se colorea solo en la parte que le toca."""
+    filas = ""
+    for x in ej["picto"]:
+        ico, expr, total, clase, cifra, ley = _partes(x, 6)[:6]
+        n, total = _n_iconos(expr, c), int(total)
+        dib = ""
+        for k in range(max(total, math.ceil(n - 1e-9))):
+            parte = min(max(n - k, 0), 1)
+            svg = f'<svg viewBox="0 0 24 24">{PICTOS[ico]}</svg>'
+            fondo = f'<i class="pi-0">{svg}</i>' if total and parte < 1 else ""
+            tinta = f'<i class="pi-1"{f""" style="clip-path:inset(0 {100 * (1 - parte):.0f}% 0 0)" """.rstrip() if parte < 1 else ""}>{svg}</i>' if parte > 0 else ""
+            dib += f'<span class="pi">{fondo}{tinta}</span>'
+        filas += f'<div class="big pf {clase}"><p class="big-v">{esc(cifra)}</p><p class="big-l">{inline(ley)}</p><div class="pis" aria-hidden="true">{dib}</div></div>'
+    return f'<div class="picto">{filas}<p class="ex-nota">{inline(citar(ej["picto_nota"]))}</p></div>'
+
+
+def ficha(destino: str, ico: str, titulo: str, cifra: str, glosa: str, extra: str = "") -> str:
+    """Ficha que abre su detalle; sin JavaScript, el enlace baja hasta él."""
+    larga = " fi-t" if len(re.sub(r"<[^>]+>", "", cifra)) > 11 else ""
+    return (f'<li{extra}><a class="ficha" href="#{destino}" data-det="{destino}">{icono(ico)}<span class="fi-n">{inline(titulo)}</span><span class="fi-c{larga}">{esc(cifra)}</span>'
+            f'<span class="fi-g">{inline(glosa)}</span></a></li>')
+
+
+def marcador(t: pd.DataFrame) -> str:
+    n = t.veredicto.value_counts()
+    return "<ul class=\"marcador\">" + "".join(f'<li style="--c:{col}"><strong>{sum(int(n.get(v, 0)) for v in vs)}</strong> {esc(nom)}</li>' for _, nom, col, vs in COLUMNAS) + "</ul>"
 
 
 def cifra_grande(c, campo: str) -> str:
@@ -746,38 +821,45 @@ def cifra_grande(c, campo: str) -> str:
 
 
 def implica(lista: list[str]) -> str:
-    dentro = f"<p>{inline(lista[0])}</p>" if len(lista) == 1 else "<ul>" + "".join(f"<li>{inline(x)}</li>" for x in lista) + "</ul>"
-    return f'<aside class="implicaciones" id="implicaciones"><h2>Qué implica</h2>{dentro}</aside>'
+    return '<aside class="implicaciones" id="implicaciones"><h2>Con qué quedarse</h2><ul>' + "".join(f"<li>{inline(x)}</li>" for x in lista) + "</ul></aside>"
 
 
-def pagina_portada(ej: dict, n_frases: str, c) -> str:
+def pagina_portada(ej: dict, c) -> str:
     tarjetas = ""
     for t in ej["tarjeta"]:
-        destino, tema, ref, unidad, leyenda, titular, apoyo = _partes(t, 7)[:7]
-        tarjetas += (f'<li><a class="tar" href="{destino}.html"><p class="tar-t">{esc(tema)}</p><h2>{inline(titular)}</h2>{cifra_grande(c, f"{ref}|{unidad}|{leyenda}")}'
-                     f'<p class="tar-a">{inline(apoyo)}</p></a></li>')
+        destino, ico, titular, ref, unidad, leyenda = _partes(t, 6)[:6]
+        tarjetas += (f'<li><a class="tar" href="{destino}.html"><p class="tar-t">{icono(ico)}{esc(dict(TEMAS)[destino])}</p>{cifra_grande(c, f"{ref}|{unidad}|")}'
+                     f'<h2>{inline(titular)}</h2><p class="tar-a">{inline(leyenda)}</p></a></li>')
     corta, _, resto = ej["hilo_titulo"].partition(": ")
-    cuerpo = f"""<header class="portada"><div class="marco"><h1>{esc(NOMBRE_SITIO)}</h1>
+    antes, _, gancho = NOMBRE_SITIO.partition(": ")
+    t = afirmaciones_29()
+    cuerpo = f"""<header class="portada"><div class="marco"><h1><span>{esc(antes)}:</span> {esc(gancho)}</h1>
 <p class="port-resp"><strong>{esc(corta)}.</strong> {esc(resto[0].upper() + resto[1:])}</p><p class="port-ent">{inline(ej["hilo_ent"])}</p></div></header>
 <section class="marco" aria-label="Resultados"><ol class="tarjetas">{tarjetas}</ol></section>
 <div class="marco">{implica(ej["implica"])}
-<a class="llamada" href="explorar.html"><strong>Busque su caso.</strong> Los datos por país de origen, sexo y comunidad autónoma <span aria-hidden="true">→</span></a>
-<a class="llamada" href="afirmaciones.html"><strong>¿Es verdad lo que se dice?</strong> {n_frases} frases habituales, a favor y en contra, contrastadas con datos <span aria-hidden="true">→</span></a></div>"""
+<section class="puerta"><h2>¿Es verdad lo que se dice?</h2><p>{len(t)} frases habituales, a favor y en contra, comprobadas con datos.</p>{marcador(t)}<a class="boton" href="afirmaciones.html">Ver las frases</a></section>
+<section class="puerta"><h2>Busca tu caso</h2><p>Datos por país de origen, sexo y comunidad autónoma.</p><a class="boton" href="explorar.html">Abrir el explorador</a></section></div>"""
     return pagina("index", "Inicio", ej["hilo_titulo"], cuerpo)
 
 
 def pagina_tema(pag: str, ej: dict, c) -> str:
-    args = ""
+    principal, fichas, detalles = "", "", ""
     for k, a in enumerate(ej["argumentos"], 1):
-        tit, texto, graf, ev = _partes(a, 4)[:4]
-        args += f'<section class="arg" id="a{k}"><h2>{inline(tit)}</h2><p>{inline(texto)}</p>{figura(graf, c, ev) if graf else f"""<p class="ev">{evidencia(ev)}</p>"""}</section>'
+        tit, texto, graf, ev, ico, corto, cifra, glosa = _partes(a, 8)[:8]
+        prueba = figura(graf, c, ev) if graf else f'<p class="ev">{evidencia(ev)}</p>'
+        if ico == "*":
+            principal = f'<section class="arg" id="a{k}"><h2>{inline(tit)}</h2><p>{inline(texto)}</p>{prueba}</section>'
+            continue
+        fichas += ficha(f"a{k}", ico, corto, cifra, glosa)
+        detalles += f'<section class="det" id="a{k}" aria-label="{esc(corto)}"><div class="arg"><h2>{inline(tit)}</h2><p>{inline(texto)}</p>{prueba}</div></section>'
     i = [k for k, _ in TEMAS].index(pag)
     sig = TEMAS[i + 1] if i + 1 < len(TEMAS) else ("afirmaciones", "¿Es verdad lo que se dice?")
-    cuerpo = f"""<header class="cap-cab"><div class="marco"><p class="preg">{esc(ej["pregunta"])}</p><div class="cab-g"><div><h1>{inline(ej["titular"])}</h1>
-<p class="entradilla">{inline(ej["respuesta"])}</p></div>{cifra_grande(c, ej["cifra"])}</div></div></header>
-<article class="marco cuerpo">{args}{simulador_html() if pag == "cuentas-publicas" else ""}{implica(ej["implica"])}
+    cuerpo = f"""<header class="cap-cab"><div class="marco"><h1>{esc(ej["pregunta"])}</h1><p class="entradilla">{inline(ej["titular"])}</p></div></header>
+<article class="marco cuerpo">{picto(ej, c)}{principal}
+<section class="mas"><h2>Más respuestas</h2><p class="toca">Toca una ficha para ver el detalle y las fuentes.</p><ul class="fichas">{fichas}</ul></section>
+<div class="detalles">{detalles}</div>{simulador_html() if pag == "cuentas-publicas" else ""}{implica(ej["implica"])}
 <nav class="sigue" aria-label="Seguir"><a href="{sig[0]}.html"><span>Siguiente</span>{esc(sig[1])} <span aria-hidden="true">→</span></a></nav></article>"""
-    return pagina(pag, ej["pregunta"], ej["titular"] + ". " + ej["respuesta"], cuerpo)
+    return pagina(pag, ej["pregunta"], f'{ej["pregunta"]} {ej["titular"]}', cuerpo)
 
 
 def cabecera(ej: dict) -> str:
@@ -786,15 +868,31 @@ def cabecera(ej: dict) -> str:
 
 def pagina_afirmaciones(ej: dict) -> str:
     t = afirmaciones_29().set_index("id")
-    razon = {i: (x, ev) for i, x, ev in (_partes(a, 3)[:3] for a in ej["argumentos"])}
-    cuerpo = ""
-    for g in ej["grupo"]:
-        nombre, ids = _partes(g, 2)[:2]
-        filas = "".join(f'<li id="f-{slug(i)}"><p class="fr">«{esc(t.loc[i, "afirmacion"].rstrip("."))}»</p><p class="ver" style="--c:{COLOR_VEREDICTO[t.loc[i, "veredicto"]]}">'
-                        f'{esc(t.loc[i, "veredicto"].capitalize())}</p><p class="rz">{inline(razon[i][0])}</p><p class="ev">{evidencia(razon[i][1])}</p></li>' for i in ids.split(","))
-        cuerpo += f'<section><h2>{esc(nombre)}</h2><ul class="frases">{filas}</ul></section>'
-    return pagina("afirmaciones", "¿Es verdad?", ej["titular"] + ". " + ej["respuesta"], f"""{cabecera(ej)}
-<div class="marco cuerpo"><p class="clave">«Sin respaldo» significa que no hay pruebas suficientes de que la frase sea cierta. «Depende de supuestos», que el resultado cambia según cómo se haga el cálculo. Se evalúan las frases, no a las personas que las dicen. Debajo de cada una figura <a href="metodologia.html#evidencia">qué prueba hay</a>.</p>{cuerpo}</div>""")
+    datos = {x[0]: x[1:] for x in (_partes(a, 6)[:6] for a in ej["argumentos"])}
+    temas = [(slug(n), n, ids.split(",")) for n, ids in (_partes(g, 2)[:2] for g in ej["grupo"])]
+    orden = [(i, k) for k, _, ids in temas for i in ids]
+    marcas = {"cierta": "si", "depende": "reparto", "exagerada": "mas", "falsa": "no", "sin": "vacio"}
+    columnas = detalles = ""
+    for clave, nombre, col, vs in COLUMNAS:
+        fichas = ""
+        for i, tema in orden:
+            x = t.loc[i]
+            if x.veredicto not in vs:
+                continue
+            razon, ev, ico, cifra, glosa = datos[i]
+            frase = esc(x.afirmacion.rstrip("."))
+            fichas += ficha(f"f-{slug(i)}", ico, f"«{x.afirmacion.rstrip('.')}»", cifra, glosa, f' data-tema="{tema}" data-sentido="{slug(x.sentido)}"')
+            detalles += (f'<section class="det" id="f-{slug(i)}" aria-label="{frase}" style="--c:{col}"><p class="ver">{icono(marcas[clave])}{esc(x.veredicto.capitalize())}</p><h2 class="fr">«{frase}»</h2>'
+                         f'<p class="det-c"><strong>{esc(cifra)}</strong> {inline(glosa)}</p><p class="rz">{inline(razon)}</p><p class="ev">{evidencia(ev)}</p></section>')
+        columnas += f'<section class="col" style="--c:{col}"><h2>{icono(marcas[clave])}{esc(nombre)}</h2><ul class="fichas">{fichas}</ul></section>'
+    boton = lambda g, k, n, on=False: f'<button type="button" class="tb" data-f="{g}" data-k="{k}" aria-pressed="{"true" if on else "false"}">{esc(n)}</button>'  # noqa: E731
+    filtros = (f'<div class="filtros" aria-label="Filtrar las frases"><div role="group" aria-label="Tema">{boton("tema", "", "Todos los temas", True)}{"".join(boton("tema", k, n) for k, n, _ in temas)}</div>'
+               f'<div role="group" aria-label="Sentido de la frase">{boton("sentido", "", "A favor y en contra", True)}{boton("sentido", "favorable", "Favorables a la inmigración")}{boton("sentido", "desfavorable", "Desfavorables")}</div></div>')
+    return pagina("afirmaciones", "¿Es verdad?", ej["titular"] + " " + ej["respuesta"], f"""{cabecera(ej)}
+<div class="marco cuerpo frases">{marcador(t)}<p class="equilibrio">{inline(ej["equilibrio"])}</p>
+{filtros}<p class="toca" aria-live="polite">Toca una frase para ver por qué y con qué fuentes.</p><div class="tablero">{columnas}</div>
+<p class="clave">«Sin pruebas» no quiere decir que la frase sea falsa, sino que no hemos encontrado pruebas de que sea cierta. Se evalúan las frases, no a quien las dice. <a href="metodologia.html#evidencia">Cómo se valora la prueba</a>.</p>
+<div class="detalles">{detalles}</div></div>""")
 
 
 def tabla(cab: list[str], filas: list[list[str]], nombre: str) -> str:
@@ -851,8 +949,8 @@ SIM_EJES = [
 ]
 SIM_MEDIDAS = [("dif_nat_est", "Frente a un nacido en España de igual edad y sexo"), ("dif_nat", "Frente a un nacido en España, sin ajustar"), ("neta_pc", "Saldo por persona, con el déficit público repartido")]
 SIM_GRUPOS = [("España", "Nacidos en España"), ("Resto UE", "Resto de la UE"), ("Resto del mundo", "Fuera de la UE"), ("nacidos fuera", "Todos los nacidos en el extranjero")]
-SIM_TITULO = "Calcule el saldo con otros supuestos"
-SIM_TEXTO = "Elija una respuesta en cada pregunta para ver cómo cambia el saldo por persona. Ninguna combinación es la correcta: la herramienta muestra de qué depende el resultado."
+SIM_TITULO = "Calcula el saldo con otros supuestos"
+SIM_TEXTO = "Elige una respuesta en cada pregunta para ver cómo cambia el saldo por persona. Ninguna combinación es la correcta: la herramienta muestra de qué depende el resultado."
 
 
 def datos_simulador() -> dict:
@@ -880,7 +978,7 @@ def simulador_html() -> str:
     return f"""<details class="sim" id="simulador"><summary>{esc(SIM_TITULO)}</summary>
 <p>{esc(SIM_TEXTO)}</p>
 <form class="sim-f" onsubmit="return false" aria-label="Supuestos">
-<fieldset class="chips"><legend>¿Qué quiere ver?</legend>{medidas}</fieldset>
+<fieldset class="chips"><legend>¿Qué quieres ver?</legend>{medidas}</fieldset>
 {ejes}
 <p><button type="button" class="b-sec" id="sim-principal">Volver a los supuestos iniciales</button> <button type="button" class="b-sec" id="sim-todas">Ver todas las combinaciones</button></p>
 </form>
@@ -950,7 +1048,7 @@ def pagina_explorador(ej: dict) -> str:
 
 
 ESTILO = """
-:root{--blanco:#FFFFFF;--banda:#F4F6F9;--regla:#D9DEE5;--tinta:#0B1A2E;--tinta2:#4A5568;--tinta3:#5F6B7C;--marino:#051C2C;--azul:#2251FF;--cian:#00A9F4;
+:root{--blanco:#FFFFFF;--banda:#F4F6F9;--regla:#D9DEE5;--linea:#D5DBE2;--tinta:#0B1A2E;--tinta2:#4A5568;--tinta3:#5F6B7C;--marino:#051C2C;--azul:#2251FF;--cian:#4F86B5;
 --claro:#9CC3FF;--clarisimo:#DCE8FF;--gris:#A0AEC0;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,sans-serif;color-scheme:light}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
 body{margin:0;background:var(--blanco);color:var(--tinta);font:17px/1.6 var(--sans);text-rendering:optimizeLegibility;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
@@ -963,59 +1061,78 @@ a{color:var(--azul);text-decoration:underline;text-decoration-thickness:1px;text
 .cabecera{background:#fff;border-bottom:1px solid var(--regla);position:sticky;top:0;z-index:10}
 .cab{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:60px}
 .marca{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--marino);text-decoration:none;white-space:nowrap}
-.nav{display:flex;gap:22px}.nav a{font-size:14.5px;color:var(--tinta);text-decoration:none;padding:19px 0 17px;border-bottom:2px solid transparent;white-space:nowrap}
+.nav{display:flex;gap:17px}.nav a{font-size:14px;color:var(--tinta);text-decoration:none;padding:19px 0 17px;border-bottom:2px solid transparent;white-space:nowrap}
 .nav a:hover{color:var(--azul)}.nav a[aria-current]{border-bottom-color:var(--azul);font-weight:600}
 .menu-b{display:none;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:1px solid var(--regla);background:#fff;border-radius:2px;font:600 15px var(--sans);color:var(--marino);cursor:pointer}
 .menu-i,.menu-i::before,.menu-i::after{display:block;width:18px;height:2px;background:var(--marino);position:relative}
 .menu-i::before,.menu-i::after{content:"";position:absolute;left:0}.menu-i::before{top:-6px}.menu-i::after{top:6px}
 /* portada */
-.portada{background:var(--marino);padding:clamp(40px,6vw,76px) 0 clamp(36px,5vw,64px)}
-.portada h1{color:#9CC3FF;font-size:clamp(20px,2.1vw,27px);margin-bottom:18px}
-.port-resp{font-family:var(--serif);font-weight:600;font-size:clamp(25px,3.5vw,44px);line-height:1.2;letter-spacing:-.015em;color:#fff;max-width:1020px;margin:0 0 20px}.port-resp strong{color:var(--cian);font-weight:600}
-.port-ent{color:#C9D6E6;font-size:17px;margin:0;max-width:760px}
-.tarjetas{list-style:none;margin:0;padding:44px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
-.tarjetas li{margin:0;border-top:2px solid var(--marino)}.tar{display:flex;flex-direction:column;height:100%;padding:16px 0 40px;color:inherit;text-decoration:none}
-.tar-t{font-size:14px;font-weight:600;color:var(--azul);margin:0 0 6px}.tar h2{font-size:23px}.tar:hover h2{color:var(--azul)}
-.tar .big{margin:18px 0 12px}.tar-a{font-size:16px;color:var(--tinta);margin:0}
+.portada{padding:clamp(40px,5.5vw,72px) 0 clamp(20px,3vw,36px)}
+.portada h1{font-size:clamp(46px,7.4vw,104px);line-height:1;letter-spacing:-.03em}.portada h1 span{display:block;font-size:clamp(20px,2.1vw,28px);line-height:1.3;letter-spacing:-.01em;color:var(--azul);margin-bottom:12px}
+.port-resp{font-size:clamp(19px,1.75vw,23px);line-height:1.5;color:var(--tinta);max-width:860px;margin:26px 0 12px}.port-resp strong{color:var(--marino)}
+.port-ent{color:var(--tinta2);margin:0;max-width:760px}
+.ic{width:32px;height:32px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tarjetas{list-style:none;margin:0;padding:20px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tarjetas li{margin:0}.tar{display:block;height:100%;padding:20px 22px 24px;border:1px solid var(--linea);border-radius:3px;color:inherit;text-decoration:none;transition:border-color .15s}.tar:hover{border-color:var(--marino)}
+.tar-t{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;color:var(--azul);margin:0 0 18px}.tar h2{font:600 18px/1.35 var(--sans);letter-spacing:0;margin:14px 0 6px}
+.tar-a{font-size:15px;line-height:1.5;color:var(--tinta2);margin:0}
 .big-v{font-family:var(--serif);font-weight:600;font-size:clamp(46px,4.6vw,60px);line-height:1;color:var(--marino);margin:0;letter-spacing:-.025em;font-variant-numeric:lining-nums}
-.big-u{font-size:.42em;letter-spacing:0;margin-left:.18em;color:var(--azul)}.big-l{font-size:15px;line-height:1.45;color:var(--tinta2);margin:8px 0 0}
-.big-doble .big-v{font-size:clamp(30px,2.9vw,38px);line-height:1.2;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .3em}.big-v>span{white-space:nowrap}.big-v i{font:400 17px var(--sans);letter-spacing:0;color:var(--tinta2)}
-.implicaciones{margin:20px 0 0;padding:28px 32px;background:var(--banda);border-left:4px solid var(--azul)}
-.implicaciones h2{font-size:22px;margin-bottom:10px}.implicaciones p,.implicaciones ul{margin:0;max-width:820px}.implicaciones ul{list-style:none;padding:0}.implicaciones li:last-child{margin:0}
-.llamada{display:block;margin-top:24px;padding:20px 0;border-top:1px solid var(--regla);border-bottom:1px solid var(--regla);font-size:18px;color:var(--marino);text-decoration:none}.llamada:hover{color:var(--azul)}.llamada+.llamada{margin-top:0;border-top:0}
+.big-u{font-size:.42em;letter-spacing:0;margin-left:.18em;color:var(--azul)}.big-l{font-size:15px;line-height:1.45;color:var(--tinta2);margin:8px 0 0}.big-l:empty{display:none}
+.big-doble .big-v{font-size:clamp(28px,2.6vw,34px);line-height:1.76;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .3em}.big-v>span{white-space:nowrap}.big-v i{font:400 17px var(--sans);letter-spacing:0;color:var(--tinta2)}
+.implicaciones{margin:56px 0 0}.implicaciones h2{font-size:28px;margin-bottom:18px}
+.implicaciones ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px}.implicaciones li{border-top:3px solid var(--marino);padding-top:14px;margin:0;font-size:18px;line-height:1.45;font-weight:500;color:var(--marino)}
+.puerta{margin-top:56px;padding-top:28px;border-top:1px solid var(--linea)}.puerta h2{font-size:clamp(26px,3vw,38px)}.puerta>p{color:var(--tinta2);margin:8px 0 18px}
+.boton{display:inline-block;background:var(--marino);color:#fff;font-weight:600;font-size:16px;padding:13px 22px;border-radius:2px;text-decoration:none}.boton:hover{background:var(--azul)}
+.marcador{list-style:none;margin:0 0 22px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.marcador li{margin:0;border-top:5px solid var(--c);padding-top:10px;font-size:15px;line-height:1.35;color:var(--tinta2)}
+.marcador strong{display:block;font:600 40px/1.05 var(--serif);color:var(--marino);font-variant-numeric:lining-nums}
+/* fichas y detalle */
+.fichas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.fichas li{margin:0;transition:opacity .15s}
+.ficha{display:flex;flex-direction:column;height:100%;padding:16px 16px 18px;border:1px solid var(--linea);border-radius:3px;background:#fff;color:var(--tinta2);text-decoration:none;transition:border-color .15s}.ficha:hover{border-color:var(--marino)}
+.ficha .ic{color:var(--c,var(--azul));margin-bottom:10px}.fi-n{font-weight:600;font-size:16.5px;line-height:1.35;color:var(--marino)}
+.fi-c{font:600 27px/1.15 var(--serif);color:var(--marino);margin-top:12px;letter-spacing:-.015em;font-variant-numeric:lining-nums}.fi-t{font-size:21px;line-height:1.25}.fi-g{font-size:14px;line-height:1.45;margin-top:5px}
+.mas{padding-top:56px}.cuerpo .mas>h2{font-size:28px;margin:0}.toca{font-size:15px;color:var(--tinta2);margin:6px 0 16px}html:not(.js) .toca,html:not(.js) .filtros{display:none}
+.js .detalles{display:none}.det{padding:28px 0;border-top:1px solid var(--linea)}.det .arg{padding:0}
+.picto{display:grid;gap:26px 48px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));padding:36px 0 0}.picto .ex-nota{grid-column:1/-1;margin:0;max-width:820px}
+.pf{--p:var(--azul);border-top:5px solid var(--p);padding-top:14px}.pf.marino{--p:var(--marino)}.pf.medio{--p:var(--cian)}.pf.gris{--p:#A0AEC0}
+.pis{display:flex;flex-wrap:wrap;gap:6px 4px;margin-top:16px}.pi{position:relative;width:27px;height:27px;flex:none}.pi i{position:absolute;inset:0;color:var(--p)}.pi .pi-0{color:#DDE3EA}.pi svg{display:block;width:100%;height:100%;fill:currentColor}
+.filtros{display:grid;gap:10px;margin:28px 0 0}.filtros>div{display:flex;flex-wrap:wrap;gap:8px}
+.tb{min-height:42px;padding:8px 14px;border:1px solid var(--linea);border-radius:2px;background:#fff;color:var(--marino);font:500 14.5px/1.3 var(--sans);cursor:pointer}.tb:hover{border-color:var(--marino)}.tb[aria-pressed=true]{background:var(--marino);border-color:var(--marino);color:#fff}
+.equilibrio{max-width:820px;color:var(--tinta);margin:0}.frases .marcador{margin-top:34px}
+.tablero{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-items:start}.col>h2{display:flex;align-items:center;gap:8px;min-height:54px;font:600 16px/1.25 var(--sans)!important;letter-spacing:0;color:var(--marino);border-bottom:2px solid var(--marino);padding-bottom:10px;margin:0 0 14px!important}
+.col>h2 .ic{width:24px;height:24px;stroke-width:2;color:var(--c)}.col .fichas{grid-template-columns:1fr;gap:12px}.col .ficha{padding:14px 14px 16px}.col .fi-n{font-size:15.5px}.fichas li.fuera{opacity:.28}
+.ver{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--marino);margin:0 0 10px}.ver .ic{width:24px;height:24px;stroke-width:2;color:var(--c)}.fr{font-size:clamp(23px,2.6vw,30px);max-width:640px}
+.det-c{margin:18px 0 14px;padding:12px 0 12px 16px;border-left:4px solid var(--c);color:var(--tinta2);font-size:15.5px}.det-c strong{display:block;font:600 32px/1.15 var(--serif);color:var(--marino);font-variant-numeric:lining-nums}.rz{font-size:17.5px;max-width:680px}
+dialog.hoja{width:min(820px,calc(100vw - 32px));max-width:none;max-height:92vh;padding:0;border:0;border-radius:3px;color:var(--tinta);overflow:hidden}dialog.hoja[open]{display:flex;flex-direction:column}
+dialog.hoja::backdrop{background:rgba(5,28,44,.55)}.h-prog{display:flex;gap:4px;padding:14px 20px 0}.h-prog i{flex:1;height:3px;background:#DDE3EA}.h-prog i.on{background:var(--marino)}
+.h-c{flex:1;overflow:auto;padding:22px 28px 26px;overscroll-behavior:contain}.h-c .det{border:0;padding:0}.h-c .arg h2{font-size:clamp(23px,2.6vw,30px)}
+.h-pie{display:flex;justify-content:space-between;gap:10px;padding:12px 20px;border-top:1px solid var(--linea);background:#fff}.h-pie .tb{min-width:44px;font-weight:600}.h-pie .tb:disabled{opacity:.35;cursor:default}
 /* páginas */
-.cap-cab{padding:44px 0 36px;border-bottom:1px solid var(--regla)}.cap-cab h1{font-size:clamp(28px,3.5vw,44px);max-width:900px}
-.preg{font-weight:600;color:var(--azul);margin:0 0 12px}
-.cab-g{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:56px;align-items:start}.cab-g .big{border-left:3px solid var(--azul);padding-left:22px}
+.cap-cab{padding:48px 0 0}.cap-cab h1{font-size:clamp(34px,4.6vw,62px);line-height:1.06;letter-spacing:-.025em;max-width:1000px}
 .entradilla{font-size:20px;line-height:1.5;color:var(--tinta2);max-width:780px;margin:18px 0 0}
-.cuerpo{max-width:964px;margin-left:max(0px,calc(50vw - 600px));padding-bottom:24px}
-.arg{padding-top:44px}.arg h2{font-size:clamp(22px,2.3vw,28px);max-width:760px;margin-bottom:12px}.arg>p{max-width:720px}
+.cuerpo{padding-bottom:24px}.cuerpo .exhibit,.cuerpo .tabla,.sim,.explorador>*{max-width:900px}
+.arg{padding-top:56px}.arg h2{font-size:clamp(22px,2.3vw,28px);max-width:760px;margin-bottom:12px}.arg>p{max-width:720px}
 .exhibit{margin:26px 0 0;padding:0}.exhibit figcaption{border-top:1px solid var(--marino);padding-top:12px;margin-bottom:14px}
 .ex-tit{display:block;font-weight:600;line-height:1.4}.ex-sub{display:block;font-size:14.5px;color:var(--tinta2);margin-top:2px}
 .lienzo{overflow-x:auto;padding:4px 0}.lienzo svg{width:100%;height:auto;display:block}.mapa .lienzo svg{max-width:600px}
 .ex-nota{font-size:13px;line-height:1.5;color:var(--tinta3);margin:8px 0 0}
-.cuerpo .implicaciones{margin-top:52px}
 .sigue{margin-top:36px;border-top:1px solid var(--regla);padding-top:20px}.sigue a{font:600 22px/1.3 var(--serif);color:var(--marino);text-decoration:none}.sigue a:hover{color:var(--azul)}.sigue a span:first-child{display:block;font:500 14px var(--sans);color:var(--tinta3);margin-bottom:4px}
 .texto section{padding-top:36px}.texto h2,.cuerpo section>h2{font-size:25px;margin-bottom:10px}.texto p,.texto ul{max-width:760px}
-.ev{font-size:13.5px;line-height:1.55;color:var(--tinta3);margin:12px 0 0;max-width:760px;overflow-wrap:anywhere}.ev strong{color:var(--tinta2);font-weight:600}.frases .ev{grid-column:1;margin:6px 0 0}
+.ev{font-size:13.5px;line-height:1.55;color:var(--tinta3);margin:12px 0 0;max-width:760px;overflow-wrap:anywhere}.ev strong{color:var(--tinta2);font-weight:600}
 .clave{font-size:15px;color:var(--tinta2);margin:28px 0 0;max-width:760px}
-.frases{list-style:none;margin:0;padding:0}.frases li{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:4px 32px;padding:16px 0;margin:0;border-top:1px solid var(--regla)}
-.cuerpo section:has(.frases){padding-top:36px}.fr{font:600 18px/1.4 var(--serif);margin:0;color:var(--marino)}.rz{grid-column:1;margin:0;color:var(--tinta2);font-size:16px}
-.ver{font-size:14.5px;font-weight:600;margin:3px 0 0;grid-column:2;grid-row:1/3}.ver::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:var(--c)}
 .bib{list-style:none;padding:0;font-size:15px}.bib li{margin-bottom:.65em}.bib a{overflow-wrap:anywhere}
 .tabla{overflow-x:auto;margin:14px 0 20px}table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.45}
 th,td{text-align:left;vertical-align:top;padding:11px 18px 11px 0;border-bottom:1px solid var(--regla)}thead th{font-size:14px;color:var(--tinta2);border-bottom-color:var(--tinta)}tbody th{font-weight:600}
 .desliza{display:none;font-size:13px;color:var(--tinta3);text-align:right;margin:0}.desliza.si{display:block}.nw{white-space:nowrap}
-.pie{background:var(--marino);color:#B8C4D3;font-size:14px;line-height:1.7;padding:44px 0;margin-top:72px}.pie a{color:#fff;text-decoration-color:rgba(255,255,255,.4)}
-.pie-g{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:48px}.pie p{margin:0 0 10px}.pie-n{font:600 19px/1.3 var(--serif);color:#fff}.pie-r{font-weight:600;color:#fff}
+.pie{background:var(--banda);color:var(--tinta2);font-size:14px;line-height:1.7;padding:44px 0;margin-top:72px}.pie a{color:var(--marino)}
+.pie-g{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:48px}.pie p{margin:0 0 10px}.pie-n{font:600 19px/1.3 var(--serif);color:var(--marino)}.pie-r{font-weight:600;color:var(--marino)}
 /* gráficos interactivos */
 .tip{position:fixed;z-index:50;left:0;top:0;max-width:min(320px,calc(100vw - 16px));background:var(--marino);color:#fff;font:13px/1.5 var(--sans);padding:10px 12px;border-radius:3px;pointer-events:none}
 .tip[hidden]{display:none}.tip b{font-weight:600;display:block;margin-bottom:2px}.tip .t-m{display:block;color:#B8C4D3;font-size:12px;margin-top:4px}.tip .t-v{font-size:15px;font-weight:600}
 .g-ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}.g-ctrl:empty{display:none}
-.chip,.g-ctrl button,.ley-b,.b-sec{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 14px;border:1px solid #C3CAD5;border-radius:20px;background:#fff;font:14px/1.3 var(--sans);color:var(--tinta);cursor:pointer;text-align:left;position:relative}
+.chip,.g-ctrl button,.ley-b,.b-sec{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 14px;border:1px solid #C3CAD5;border-radius:2px;background:#fff;font:14px/1.3 var(--sans);color:var(--tinta);cursor:pointer;text-align:left;position:relative}
 .b-sec,.ley-b{border-radius:2px}.chip:hover,.g-ctrl button:hover,.ley-b:hover,.b-sec:hover{border-color:var(--marino)}
 .chip i,.g-ctrl i,.ley-b i{display:inline-block;flex:none;width:12px;height:12px;border-radius:2px}
-.chip[aria-pressed=true],.chip.on,.chip:has(input:checked),.ley-b[aria-pressed=true]{border-color:var(--marino);background:var(--clarisimo);color:var(--marino);font-weight:600}
+.chip[aria-pressed=true],.chip.on,.chip:has(input:checked),.ley-b[aria-pressed=true]{border-color:var(--marino);background:var(--marino);color:#fff;font-weight:600}
 .g-ctrl button[aria-pressed=false]{color:var(--tinta3);text-decoration:line-through}
 .chip input{position:absolute;opacity:0;width:1px;height:1px;margin:0}.chip:focus-within{outline:2px solid var(--azul);outline-offset:2px}
 .chips{border:0;padding:0;margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px;min-width:0}.chips legend{font-size:14px;font-weight:600;color:var(--tinta2);padding:0;margin-bottom:8px;float:left;width:100%}
@@ -1036,22 +1153,27 @@ html:not(.js) .sim{display:none}
 .ex-t h3{font:600 14px var(--sans);color:var(--azul);margin:0 0 10px}.ex-t .big-v{font-size:42px}.ex-t .big-l{margin-bottom:12px}
 .ex-r{font-size:15px;margin:0;padding-top:10px;border-top:1px solid var(--regla)}.ex-r strong{white-space:nowrap}.ex-d{font-size:15px;color:var(--tinta2);margin:2px 0 0}.ex-m{font-size:13px;color:var(--tinta3);margin:6px 0 0}
 .ex-no{margin:24px 0 0;padding:18px 22px;background:var(--banda)}.ex-no p{margin:0 0 6px}.ex-no ul{margin:0 0 12px}.ex-no li{margin:0 0 4px;font-size:15.5px}.ex-no .b-sec{margin:4px 8px 0 0}
-@media (max-width:1080px){
+@media (max-width:1180px){
  .cab{flex-wrap:wrap;gap:0 12px}.js .menu-b{display:inline-flex}.js .nav{display:none}.js .abierto .nav{display:flex;flex-direction:column;gap:0;flex-basis:100%;padding-bottom:10px}
  .js .nav a{padding:12px 0;font-size:16px;border-bottom:1px solid #EDF0F4}.js .nav a[aria-current]{border-bottom-color:#EDF0F4;color:var(--azul)}
  html:not(.js) .cabecera{position:static}html:not(.js) .nav{flex-wrap:wrap}
  .js .cabecera.abierto{max-height:100dvh;overflow-y:auto}
 }
-@media (max-width:900px){.tarjetas{grid-template-columns:1fr 1fr}.cab-g{grid-template-columns:1fr;gap:26px}.pie-g{grid-template-columns:1fr;gap:20px}}
+@media (max-width:900px){.tarjetas{grid-template-columns:1fr 1fr}.fichas{grid-template-columns:1fr 1fr}.tablero{grid-template-columns:1fr;gap:36px}.col>h2{min-height:0}.col .fichas{grid-template-columns:repeat(3,minmax(0,1fr))}.pie-g{grid-template-columns:1fr;gap:20px}}
 @media (max-width:640px){
- body{font-size:16.5px}.marco{padding:0 18px}.tarjetas{grid-template-columns:1fr;padding-top:28px}.tar{padding-bottom:30px}
- .cap-cab{padding:28px 0 26px}.entradilla{font-size:18px}.arg{padding-top:36px}.implicaciones{padding:22px 20px}
- .ex-f,.ex-g{grid-template-columns:1fr}.ex-f{padding:18px 16px}.frases li{grid-template-columns:1fr}.ver{grid-column:1;grid-row:auto;margin:0}.sim-f{padding:14px 14px 4px}
+ body{font-size:16.5px}.marco{padding:0 18px}.tarjetas{grid-template-columns:1fr;gap:12px}.implicaciones ul{grid-template-columns:1fr}.marcador{grid-template-columns:repeat(6,1fr);gap:14px 12px}.marcador li{grid-column:span 2;font-size:14px}.marcador li:nth-child(n+4){grid-column:span 3}
+ .fichas,.col .fichas{grid-template-columns:1fr 1fr;gap:10px}.ficha,.col .ficha{padding:13px 12px 14px}.fi-n,.col .fi-n{font-size:15px;hyphens:auto}.fi-c{font-size:23px}.fi-t{font-size:18px}.fi-g{font-size:13px}
+ .filtros>div{flex-wrap:nowrap;overflow-x:auto;margin:0 -18px;padding:0 18px 4px;scrollbar-width:none}.tb{white-space:nowrap}
+ dialog.hoja{width:100vw;margin:auto 0 0;height:94dvh;max-height:94dvh;border-radius:10px 10px 0 0;animation:sube .22s ease-out}.h-c{padding:20px 18px 24px}
+ .fichas li.fuera,.col:not(:has(li:not(.fuera))){display:none}
+ @keyframes sube{from{transform:translateY(40px);opacity:.4}}
+ .cap-cab{padding:30px 0 0}.entradilla{font-size:18px}.arg{padding-top:36px}
+ .ex-f,.ex-g{grid-template-columns:1fr}.ex-f{padding:18px 16px}.sim-f{padding:14px 14px 4px}
  .tabla table,.tabla tbody,.tabla tr,.tabla th,.tabla td{display:block}.tabla thead{display:none}.tabla tr{border-bottom:1px solid var(--regla);padding:12px 0}.tabla th,.tabla td{border:0;padding:1px 0}
  html:not(.js) .lienzo svg{min-width:640px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-@media print{.cabecera,.pie,.saltar,.g-ctrl,.tip,.sim,.sigue,.llamada{display:none!important}.portada{background:none}.portada h1,.port-resp,.port-ent{color:#0B1A2E}.exhibit,li{break-inside:avoid}}
+@media print{.cabecera,.pie,.saltar,.g-ctrl,.tip,.sim,.sigue,.filtros,.toca,.puerta .boton{display:none!important}.js .detalles{display:block}.exhibit,li{break-inside:avoid}}
 """
 
 SITIO_JS = r"""/* M1 · sitio.js: menú móvil, tablas desplazables, tooltips, gráficos adaptables al ancho y simulador de supuestos fiscales.
@@ -1060,7 +1182,7 @@ SITIO_JS = r"""/* M1 · sitio.js: menú móvil, tablas desplazables, tooltips, g
 (function(){
 'use strict';
 var D=document, NS='http://www.w3.org/2000/svg';
-var C={tinta:'#0B1A2E',tinta2:'#4A5568',tinta3:'#6B7686',rejilla:'#E9ECF1',regla:'#D9DEE5',marino:'#051C2C',azul:'#2251FF',cian:'#00A9F4',gris:'#A0AEC0'};
+var C={tinta:'#0B1A2E',tinta2:'#4A5568',tinta3:'#6B7686',rejilla:'#E9ECF1',regla:'#D9DEE5',marino:'#051C2C',azul:'#2251FF',cian:'#4F86B5',gris:'#A0AEC0'};
 
 /* ── utilidades ── */
 function fmt(v,dec){
@@ -1132,7 +1254,7 @@ window.addEventListener('scroll',function(){if(activo){fijo=null;oculta();}},{pa
   b.addEventListener('click',function(){pon(b.getAttribute('aria-expanded')!=='true');});
   cab.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.nav a'))pon(false);});
   D.addEventListener('keydown',function(e){if(e.key==='Escape'&&cab.classList.contains('abierto')){pon(false);b.focus();}});
-  window.addEventListener('resize',function(){if(window.innerWidth>1080)pon(false);});
+  window.addEventListener('resize',function(){if(window.innerWidth>1180)pon(false);});
 })();
 
 /* ── tablas anchas: aviso de desplazamiento ── */
@@ -1175,8 +1297,8 @@ R.rangos=function(cont,spec,W){
     ser.forEach(function(s){
       var t=f.v[s.n];if(!t)return;
       var v=t[0],a=t[1],b=t[2],nota=t[3],id=t[4],cy=y+altoS/2,u=spec.unidadCorta||'';
-      var o={t:titulo+(spec.series.length>1?' · '+s.n:''),v:fmt(v,dec+(spec.decTip||0))+(u?' '+u:''),
-             l:[(!spec.barra&&!nulo(a)&&!nulo(b))?'Margen de error: ['+fmt(a,dec+(spec.decTip||0))+', '+fmt(b,dec+(spec.decTip||0))+']':'',nota?String(nota).replace(/^· /,''):'']};
+      var o={t:titulo+(spec.series.length>1?' · '+s.n:''),v:(nulo(v)?'De '+fmt(a,dec)+' a '+fmt(b,dec):fmt(v,dec+(spec.decTip||0)))+(u?' '+u:''),
+             l:[(!spec.barra&&!nulo(v)&&!nulo(a)&&!nulo(b))?(spec.margenTxt||'Margen de error')+': ['+fmt(a,dec+(spec.decTip||0))+', '+fmt(b,dec+(spec.decTip||0))+']':'',nota?String(nota).replace(/^· /,''):'']};
       if(!nulo(a)&&!nulo(b)){
         var x0=Math.min(X(a),X(b)),x1=Math.max(X(a),X(b));
         var r=el('rect',{x:x0.toFixed(1),y:(cy-5).toFixed(1),width:Math.max(x1-x0,3).toFixed(1),height:10,rx:4,fill:s.c,opacity:spec.punto===false?1:0.72},g);
@@ -1229,7 +1351,7 @@ R.lineas=function(cont,spec,W){
     return obj();
   };
   zona.setAttribute('tabindex','0');zona.setAttribute('role','img');
-  zona.setAttribute('aria-label',(spec.titulo||'Serie')+'. Use las flechas izquierda y derecha para recorrer los años; Inicio y Fin para el primero y el último.');
+  zona.setAttribute('aria-label',(spec.titulo||'Serie')+'. Usa las flechas izquierda y derecha para recorrer los años; Inicio y Fin para el primero y el último.');
   zona.addEventListener('keydown',function(e){
     var k=e.key,n=idx;if(k==='ArrowLeft')n=Math.max(0,idx-1);else if(k==='ArrowRight')n=Math.min(xs.length-1,idx+1);else if(k==='Home')n=0;else if(k==='End')n=xs.length-1;else return;
     e.preventDefault();idx=n;var o=obj(),r=svg.getBoundingClientRect(),k2=(r.width||W)/W;muestra(o,r.left+X(xs[idx])*k2,r.top+top*k2);
@@ -1460,6 +1582,53 @@ window.addEventListener('resize',avisoTablas);
   pinta();
 })();
 
+/* ── fichas: el detalle se abre en un diálogo; sin JavaScript queda al final de la página ── */
+(function(){
+  var fichas=[].slice.call(D.querySelectorAll('.ficha[data-det]'));if(!fichas.length||!window.HTMLDialogElement)return;
+  var dlg=D.createElement('dialog');dlg.className='hoja';
+  dlg.innerHTML='<div class="h-prog" aria-hidden="true"></div><div class="h-c" tabindex="-1"></div><div class="h-pie"><button type="button" class="tb" data-ir="-1" aria-label="Anterior">\u2190 Anterior</button>'+
+    '<button type="button" class="tb" data-ir="0">Cerrar</button><button type="button" class="tb" data-ir="1" aria-label="Siguiente">Siguiente \u2192</button></div>';
+  D.body.appendChild(dlg);
+  var caja=dlg.querySelector('.h-c'),prog=dlg.querySelector('.h-prog'),bs=dlg.querySelectorAll('.h-pie .tb'),actual=null,hueco=null,x0=null,y0=null;
+  function lista(){return fichas.filter(function(f){return !f.parentNode.classList.contains('fuera');}).map(function(f){return f.getAttribute('data-det');});}
+  function url(h){try{history.replaceState(null,'',h?'#'+h:location.pathname+location.search);}catch(e){}}
+  function devuelve(){if(actual&&hueco){hueco.parentNode.replaceChild(actual,hueco);}actual=hueco=null;}
+  function abre(id){
+    var n=D.getElementById(id);if(!n||!n.classList.contains('det'))return false;
+    if(actual===n)return true;
+    devuelve();hueco=D.createComment(id);n.parentNode.replaceChild(hueco,n);caja.appendChild(n);actual=n;
+    var l=lista(),k=l.indexOf(id);if(k<0){l=[id];k=0;}
+    prog.innerHTML=l.map(function(x,i){return '<i'+(i<=k?' class="on"':'')+'></i>';}).join('');
+    bs[0].disabled=k===0;bs[2].disabled=k===l.length-1;dlg.setAttribute('aria-label',n.getAttribute('aria-label')||'Detalle');
+    if(!dlg.open){dlg.showModal();if(tip)dlg.appendChild(tip);D.documentElement.style.overflow='hidden';}
+    caja.scrollTop=0;caja.focus({preventScroll:true});avisoTablas();url(id);return true;
+  }
+  function mueve(p){if(!actual)return;var l=lista(),k=l.indexOf(actual.id)+p;if(k>=0&&k<l.length){oculta();abre(l[k]);}}
+  dlg.addEventListener('close',function(){
+    var id=actual&&actual.id;oculta();devuelve();if(tip)D.body.appendChild(tip);D.documentElement.style.overflow='';url('');
+    var f=fichas.filter(function(x){return x.getAttribute('data-det')===id;})[0];if(f)f.focus({preventScroll:true});
+  });
+  dlg.addEventListener('click',function(e){
+    if(e.target===dlg){dlg.close();return;}
+    var b=e.target.closest('[data-ir]');if(!b)return;var p=+b.getAttribute('data-ir');if(p)mueve(p);else dlg.close();
+  });
+  dlg.addEventListener('keydown',function(e){if(e.target.closest('.zona'))return;if(e.key==='ArrowRight')mueve(1);else if(e.key==='ArrowLeft')mueve(-1);});
+  caja.addEventListener('touchstart',function(e){var t=e.touches[0];x0=e.target.closest('.lienzo,.tabla')?null:t.clientX;y0=t.clientY;},{passive:true});
+  caja.addEventListener('touchend',function(e){if(x0===null)return;var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))mueve(dx<0?1:-1);},{passive:true});
+  fichas.forEach(function(f){f.setAttribute('aria-haspopup','dialog');f.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;if(abre(f.getAttribute('data-det')))e.preventDefault();});});
+  function deUrl(){var h=decodeURIComponent(location.hash.slice(1));if(h)abre(h);}
+  window.addEventListener('hashchange',deUrl);deUrl();
+  /* filtros de las frases */
+  var tbs=[].slice.call(D.querySelectorAll('.filtros .tb')),sel={tema:'',sentido:''},toca=D.querySelector('.toca'),base=toca?toca.textContent:'';
+  function filtra(){
+    var n=0;fichas.forEach(function(f){var li=f.parentNode,ok=(!sel.tema||li.getAttribute('data-tema')===sel.tema)&&(!sel.sentido||li.getAttribute('data-sentido')===sel.sentido);
+      li.classList.toggle('fuera',!ok);if(ok)n++;});
+    if(toca)toca.textContent=n===fichas.length?base:(n===1?'1 frase. ':n+' frases. ')+base;
+  }
+  tbs.forEach(function(b){b.addEventListener('click',function(){sel[b.getAttribute('data-f')]=b.getAttribute('data-k');
+    tbs.forEach(function(x){if(x.getAttribute('data-f')===b.getAttribute('data-f'))x.setAttribute('aria-pressed',x===b?'true':'false');});filtra();});});
+})();
+
 avisoTablas();
 /* ── un enlace a una sección plegada la abre antes de desplazarse ── */
 function abrePlegado(){
@@ -1544,7 +1713,7 @@ def construir(destino: Path, c: pd.DataFrame | None = None) -> list[str]:
     shutil.copy2(IMAGEN, destino / IMAGEN_WEB)
     (destino / ".nojekyll").write_text("", encoding="utf-8")
     (destino / VERIFICACION_GOOGLE).write_text(f"google-site-verification: {VERIFICACION_GOOGLE}", encoding="utf-8")  # Search Console: no quitar
-    salida = {"index.html": pagina_portada(ej["portada"], str(len(ej["afirmaciones"]["argumentos"])), ci)}
+    salida = {"index.html": pagina_portada(ej["portada"], ci)}
     for pag, _ in TEMAS:
         salida[f"{pag}.html"] = pagina_tema(pag, ej[pag], ci)
     salida["explorar.html"] = pagina_explorador(ej["explorar"])

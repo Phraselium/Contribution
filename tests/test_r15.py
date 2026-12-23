@@ -40,8 +40,10 @@ def test_sin_codigos_internos_y_breve(n):
     assert not sitio.CODIGO_INTERNO.search(t)
     # desde la ronda 17 las líneas de evidencia (citas) no cuentan: test_r17 limita su longitud
     prosa = re.sub(r'<p class="[^"]*\bev">.*?</p>', " ", _html(n).split("<main")[1].split("</main>")[0], flags=re.S)
+    # desde la ronda 18 tampoco el detalle que se abre a un toque: lo que se limita es lo que se ve al llegar
+    prosa = re.sub(r'<div class="detalles">.*?(?=<details|<aside|</div></div>|$)', " ", prosa, flags=re.S)
     prosa = re.sub(r"<(script|style|svg|details)\b.*?</\1>", " ", prosa, flags=re.S)
-    assert len(re.findall(r"\w+", unescape(re.sub(r"<[^>]+>", " ", prosa)))) <= (1200 if n == "afirmaciones" else 650)
+    assert len(re.findall(r"\w+", unescape(re.sub(r"<[^>]+>", " ", prosa)))) <= (850 if n == "afirmaciones" else 650)
 
 
 @pytest.mark.parametrize("n", [k for k, _ in sitio.TEMAS])
@@ -55,7 +57,8 @@ def test_las_29_frases_con_su_veredicto():
     h, t = _html("afirmaciones"), pd.read_csv(RAIZ / "output" / "r10" / "afirmaciones_29.csv")
     assert h.count('class="fr"') == len(t) == 29
     for x in t.itertuples():
-        trozo = h.split(f'id="f-{sitio.slug(x.id)}"')[1].split("</li>")[0]
+        assert h.count(f'data-det="f-{sitio.slug(x.id)}"') == 1
+        trozo = h.split(f'id="f-{sitio.slug(x.id)}"')[1].split("</section>")[0]
         assert x.veredicto.capitalize() in trozo and sitio.esc(x.afirmacion.rstrip(".")) in trozo
 
 
