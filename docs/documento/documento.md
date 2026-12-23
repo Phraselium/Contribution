@@ -518,6 +518,16 @@ Mismos datos y año que la Parte I (EPA 2025, tasa de empleo de 16-64 años). Br
 
 **Impacto (identificación).**
 
+### R15 Empleo y población con los datos más recientes (C1 y C4)
+
+*A posteriori (ronda 15, 23-12-2026; D36).* Mismas celdas y estimador que en 3.2 y A3.2, con los cuatro últimos trimestres publicados de la EPA (4T 2025 a 3T 2026) en lugar de la media de 2025. Las cifras de 2025 de las demás secciones no cambian.
+
+- **Aumento de la ocupación desde 2014.** {{R15_EMP_AUMENTO:d2}} millones, de los que el {{R15_EMP_CONTRIB_FUERA}} % son nacidos fuera; los nacidos en España suman {{R15_EMP_AUMENTO_ESPANA:d2}} millones.
+- **Mujeres.** Brecha de {{R15_EMP_BRECHA_M_edad_y_sexo}} pp a igual edad y de {{R15_EMP_BRECHA_M_completo}} pp en el nivel completo; los dos intervalos quedan por debajo de cero.
+- **Hombres.** Con todas las características, la brecha es de {{R15_EMP_BRECHA_H_completo}} pp [{{R15_EMP_BRECHA_H_completo:inf}}; {{R15_EMP_BRECHA_H_completo:sup}}] y ya no se distingue de cero; en 2025 era de {{A3_B2_EMP_BRECHA_FUERA_H_completo_2025}} pp. A igual edad sigue sin distinguirse de cero ({{R15_EMP_BRECHA_H_edad_y_sexo}} pp).
+- **Paro.** {{R15_EMP_PARO_FUERA}} % entre los nacidos fuera y {{R15_EMP_PARO_España}} % entre los nacidos en España.
+- **Hijos por mujer (2025).** {{R15_ICF_EXTRANJERO_2025:d2}} las madres nacidas fuera y {{R15_ICF_ESPANA_2025:d2}} las nacidas en España. **Saldo con el extranjero de los nacidos fuera (2025):** {{R15_SALDO_FUERA_2025}} mil personas.
+
 ### Sección 5. Impacto sobre la población local
 
 **Diseño fijado en el plan de análisis interno** (docs/preregistro.md y su adenda, fijados en el commit c247555, que está en el historial remoto antes de cualquier estimación; lo fijó y lo custodia el mismo equipo, sin sello de tiempo externo; anexo F):

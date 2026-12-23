@@ -107,7 +107,7 @@ def main() -> int:
     shutil.copy2(OUT / "cifras_clave.csv", DOC / "cifras_clave.csv")
     if web or (PUB / "web").exists():   # ronda 7 (web): sitio completo para GitHub Pages (src/m1/sitio.py), mismo texto y mismas cifras
         import sitio
-        errores = sitio.construir(PUB / "web", texto, afirmaciones_md(), cmod.consolidar())
+        errores = sitio.construir(PUB / "web", cmod.consolidar())
         if errores:
             print("publicar: la web no se genera:", errores[:10])
             return 1

@@ -26,19 +26,13 @@ def test_excel_con_todas_las_cifras():
 
 def test_portada_visible_sin_animacion():
     import sitio
-    assert ".js .paso{opacity:0" not in sitio.ESTILO
-    i, j = sitio.SITIO_JS.index("prefers-reduced-motion: reduce"), sitio.SITIO_JS.index("classList.add('anim')")
-    assert i < j
-
-
-def test_patron_de_ruta_enlaza_a_su_carpeta():
-    import sitio
-    assert 'output/a2">' in sitio.enlace_ruta("output/a2/concentracion_*.csv")
+    assert "opacity:0}" not in sitio.ESTILO.split(".chip input")[0] and "anim" not in sitio.SITIO_JS.split("'use strict'")[1]
 
 
 def test_ruptura_de_2016_declarada():
-    for f in ("documento.md", "sitio.md"):
-        assert "ruptura de serie" in (RAIZ / "docs" / "documento" / f).read_text(encoding="utf-8")
+    import sitio
+    assert "ruptura de serie" in (RAIZ / "docs" / "documento" / "documento.md").read_text(encoding="utf-8")
+    assert "En 2016 cambió la forma de contar" in sitio.GRAFICOS["delincuencia"][3]
 
 
 # ── D28: mensajes y veredictos ─────────────────────────────────────────────────────────────────────────────────────────────

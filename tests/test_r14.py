@@ -1,7 +1,6 @@
 """Ronda 14 (D33): población, sanidad y salario con la edición más reciente."""
 from __future__ import annotations
 
-import re
 import sys
 from pathlib import Path
 
@@ -30,9 +29,7 @@ def test_mapa_52_provincias_y_titular():
     t, c = pd.read_csv(R / "provincias_2026.csv", dtype={"prov": str}), _c().valor
     assert len(t) == 52 and round(t.ecp_2026.max(), 1) == c.R14_POB_FUERA_PROV_MAX_2026 and round(t.ecp_2026.min(), 1) == c.R14_POB_FUERA_PROV_MIN_2026
     assert t.dif_fuente_2022.abs().max() < 1     # las dos fuentes enlazan en 2022
-    tit = (RAIZ / "src" / "m1" / "sitio.py").read_text(encoding="utf-8")
-    es = [f"{c[i]:.1f}".replace(".", ",") for i in ("R14_POB_FUERA_PROV_MIN_2026", "R14_POB_FUERA_PROV_MAX_2026")]
-    assert f"oscila entre el {es[0]} % y el {es[1]} %" in tit
+    assert "{{R14_POB_FUERA_PROV_MIN_2026}} % al {{R14_POB_FUERA_PROV_MAX_2026}} %" in (RAIZ / "docs" / "documento" / "sitio.md").read_text(encoding="utf-8")
 
 
 def test_lecturas_de_sanidad():
@@ -57,5 +54,4 @@ def test_salario_anual_sale_de_la_tabla():
 
 def test_la_web_avisa_de_lo_que_no_compara():
     t = (RAIZ / "docs" / "documento" / "sitio.md").read_text(encoding="utf-8")
-    assert "No mide un cambio desde 2020" in t and "No equivale a la brecha por hora" in t
-    assert not re.search(r"en 2015-2022 y los nacidos en España restan", t)
+    assert "no la demanda total" in t and "que también depende de las horas trabajadas" in t and "Es un cálculo a partir de la población de cada edad, no un recuento" in t
