@@ -76,7 +76,7 @@ window.addEventListener('scroll',function(){if(activo){fijo=null;oculta();}},{pa
   b.addEventListener('click',function(){pon(b.getAttribute('aria-expanded')!=='true');});
   cab.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.nav a'))pon(false);});
   D.addEventListener('keydown',function(e){if(e.key==='Escape'&&cab.classList.contains('abierto')){pon(false);b.focus();}});
-  window.addEventListener('resize',function(){if(window.innerWidth>1180)pon(false);});
+  window.addEventListener('resize',function(){if(window.innerWidth>1250)pon(false);});
 })();
 
 /* ── tablas anchas: aviso de desplazamiento ── */

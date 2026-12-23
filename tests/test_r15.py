@@ -31,7 +31,7 @@ def test_direcciones_conservadas_e_historial_fuera():
     assert not (WEB / "historial.html").exists() and all("historial" not in _html(n).lower() for n in PRINCIPALES if n not in ("fuentes", "metodologia"))
     assert (WEB / sitio.VERIFICACION_GOOGLE).exists()   # Search Console
     mapa = (WEB / "sitemap.xml").read_text(encoding="utf-8")
-    assert all(f"{n}.html" not in mapa for n in antes) and mapa.count("<loc>") == len(PRINCIPALES)
+    assert all(f"{n}.html" not in mapa for n in antes) and mapa.count("<loc>") == len(PRINCIPALES) + 1   # y el resumen en inglés (D40)
 
 
 @pytest.mark.parametrize("n", [x for x in PRINCIPALES if x != "fuentes"])

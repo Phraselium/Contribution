@@ -11,7 +11,7 @@ a{color:var(--azul);text-decoration:underline;text-decoration-thickness:1px;text
 .cabecera{background:#fff;border-bottom:1px solid var(--regla);position:sticky;top:0;z-index:10}
 .cab{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:60px}
 .marca{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--marino);text-decoration:none;white-space:nowrap}
-.nav{display:flex;gap:17px}.nav a{font-size:14px;color:var(--tinta);text-decoration:none;padding:19px 0 17px;border-bottom:2px solid transparent;white-space:nowrap}
+.nav{display:flex;gap:15px}.nav a{font-size:14px;color:var(--tinta);text-decoration:none;padding:19px 0 17px;border-bottom:2px solid transparent;white-space:nowrap}
 .nav a:hover{color:var(--azul)}.nav a[aria-current]{border-bottom-color:var(--azul);font-weight:600}
 .menu-b{display:none;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:1px solid var(--regla);background:#fff;border-radius:2px;font:600 15px var(--sans);color:var(--marino);cursor:pointer}
 .menu-i,.menu-i::before,.menu-i::after{display:block;width:18px;height:2px;background:var(--marino);position:relative}
@@ -103,7 +103,7 @@ html:not(.js) .sim{display:none}
 .ex-t h3{font:600 14px var(--sans);color:var(--azul);margin:0 0 10px}.ex-t .big-v{font-size:42px}.ex-t .big-l{margin-bottom:12px}
 .ex-r{font-size:15px;margin:0;padding-top:10px;border-top:1px solid var(--regla)}.ex-r strong{white-space:nowrap}.ex-d{font-size:15px;color:var(--tinta2);margin:2px 0 0}.ex-m{font-size:13px;color:var(--tinta3);margin:6px 0 0}
 .ex-no{margin:24px 0 0;padding:18px 22px;background:var(--banda)}.ex-no p{margin:0 0 6px}.ex-no ul{margin:0 0 12px}.ex-no li{margin:0 0 4px;font-size:15.5px}.ex-no .b-sec{margin:4px 8px 0 0}
-@media (max-width:1180px){
+@media (max-width:1250px){
  .cab{flex-wrap:wrap;gap:0 12px}.js .menu-b{display:inline-flex}.js .nav{display:none}.js .abierto .nav{display:flex;flex-direction:column;gap:0;flex-basis:100%;padding-bottom:10px}
  .js .nav a{padding:12px 0;font-size:16px;border-bottom:1px solid #EDF0F4}.js .nav a[aria-current]{border-bottom-color:#EDF0F4;color:var(--azul)}
  html:not(.js) .cabecera{position:static}html:not(.js) .nav{flex-wrap:wrap}
@@ -124,3 +124,12 @@ html:not(.js) .sim{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{.cabecera,.pie,.saltar,.g-ctrl,.tip,.sim,.sigue,.filtros,.toca,.puerta .boton{display:none!important}.js .detalles{display:block}.exhibit,li{break-inside:avoid}}
+/* resumen en inglés: una página, también impresa */
+.en-es{font-size:14.5px;font-weight:600;min-height:44px;display:inline-flex;align-items:center}.en .cab{flex-wrap:nowrap}.en .portada h1{font-size:clamp(40px,6.2vw,86px)}
+.en .tar{transition:none}.en .tar:hover{border-color:var(--linea)}.en .tar .ev{margin-top:10px}.en-met h2{font-size:28px!important;margin-bottom:12px}.en-met>p{color:var(--tinta)!important;max-width:760px}
+@media print{@page resumen{size:A4;margin:8mm 12mm}.en{page:resumen;font-size:8.5pt;line-height:1.4}.en *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.en .marco{padding:0 1px;max-width:none}.en .portada{padding:0 0 4px}.en .portada h1{font-size:24pt}.en .portada h1 span{font-size:10.5pt;margin:0 0 2px}.en .port-resp{font-size:10.5pt;line-height:1.4;margin:7px 0 4px;max-width:none}.en .port-ent{font-size:8.5pt}
+.en .tarjetas{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding-top:8px}.en .tar{padding:9px 10px}.en .tar-t{font-size:8.5pt;margin:0 0 6px;gap:6px}.en .ic{width:17px;height:17px}.en .big-v{font-size:22pt}.en .big-doble .big-v{font-size:14pt;line-height:22pt}.en .big-v i{font-size:8.5pt}
+.en .tar h2{font-size:9.2pt;line-height:1.3;margin:6px 0 3px}.en .tar-a{font-size:7.9pt;line-height:1.38}.en .tar .ev{font-size:6.8pt;line-height:1.35;margin-top:4px}
+.en .implicaciones,.en .puerta{margin-top:13px}.en .puerta{padding-top:9px}.en .implicaciones h2,.en .puerta h2{font-size:12.5pt!important;margin:0 0 5px}.en .implicaciones ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.en .implicaciones li{font-size:8.8pt;line-height:1.38;padding-top:5px;border-top-width:2px}
+.en .puerta>p{margin:0 0 6px;max-width:none;font-size:8.2pt}.en .marcador{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:0}.en .marcador li{grid-column:auto;font-size:8pt;padding-top:4px;border-top-width:3px}.en .marcador strong{font-size:16pt}}

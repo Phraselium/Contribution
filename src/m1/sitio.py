@@ -660,6 +660,12 @@ def textos_imagen(respuesta: str) -> dict[str, str]:
     return {"tema": SUBTITULO, "titular": NOMBRE_SITIO, "respuesta": corta.split()[0], "porque": resto[0].upper() + resto[1:].rstrip("."), "mapa": "Población nacida fuera de España, 2026 (%)"}
 
 
+def ingles():
+    """El resumen en inglés (ingles.py) toma de aquí la paleta, los iconos y las fuentes: se importa al usarlo."""
+    import ingles as en
+    return en
+
+
 def metas(nombre: str, titulo: str, descripcion: str) -> str:
     """Tarjeta que muestran las redes y la mensajería al compartir la página, y datos estructurados (schema.org) para los buscadores."""
     url = URL_WEB + ("" if nombre == "index" else f"{nombre}.html")
@@ -677,7 +683,7 @@ def metas(nombre: str, titulo: str, descripcion: str) -> str:
     else:
         g = [pag, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": URL_WEB},
                                                                   {"@type": "ListItem", "position": 2, "name": titulo, "item": url}]}]
-    return f"""<link rel="canonical" href="{url}">
+    return f"""<link rel="canonical" href="{url}">{ingles().ALTERNOS if nombre == "index" else ""}
 <meta property="og:type" content="{"website" if nombre == "index" else "article"}"><meta property="og:locale" content="es_ES"><meta property="og:site_name" content="{esc(NOMBRE_SITIO)}">
 <meta property="og:title" content="{esc(titulo)}"><meta property="og:description" content="{esc(descripcion)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{URL_WEB}{IMAGEN_WEB}"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="{IMAGEN_MEDIDAS[0]}"><meta property="og:image:height" content="{IMAGEN_MEDIDAS[1]}">
@@ -687,7 +693,7 @@ def metas(nombre: str, titulo: str, descripcion: str) -> str:
 
 def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str) -> str:
     titulo, descripcion = TITULO_BUSCA.get(nombre, titulo), recorta_desc(descripcion)
-    nav = "".join(f'<a href="{k}.html"{_cur(k == nombre)}>{esc(v)}</a>' for k, v in NAV)
+    nav = "".join(f'<a href="{k}.html"{_cur(k == nombre)}>{esc(v)}</a>' for k, v in NAV) + '<a href="english.html" lang="en" hreflang="en">English</a>'
     return f"""<!doctype html>
 <html lang="es">
 <head>
@@ -715,7 +721,7 @@ def pagina(nombre: str, titulo: str, descripcion: str, cuerpo: str) -> str:
 </main>
 <footer class="pie"><div class="marco pie-g">
  <div><p class="pie-n">{NOMBRE_SITIO}</p><p>{esc(AUTOR)}. {FECHA}.</p></div>
- <div><p class="pie-r">Más</p><p><a href="afirmaciones.html">¿Es verdad? Frases contrastadas</a><br><a href="explorar.html">Explorador</a><br><a href="metodologia.html">Metodología</a><br><a href="fuentes.html">Bibliografía</a><br><a href="{REPO}">Datos y código</a></p></div>
+ <div><p class="pie-r">Más</p><p><a href="afirmaciones.html">¿Es verdad? Frases contrastadas</a><br><a href="explorar.html">Explorador</a><br><a href="metodologia.html">Metodología</a><br><a href="fuentes.html">Bibliografía</a><br><a href="{REPO}">Datos y código</a><br><a href="english.html" lang="en" hreflang="en">One-page summary in English</a></p></div>
  <div><p class="pie-r">Cómo citar</p><p>{CITA}</p><p>Textos y tablas: <a href="{REPO}/blob/{RAMA}/LICENSE.md">CC BY 4.0</a>.</p></div>
 </div></footer>
 <div class="tip" id="tip" role="tooltip" hidden></div>
@@ -1061,7 +1067,7 @@ a{color:var(--azul);text-decoration:underline;text-decoration-thickness:1px;text
 .cabecera{background:#fff;border-bottom:1px solid var(--regla);position:sticky;top:0;z-index:10}
 .cab{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:60px}
 .marca{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--marino);text-decoration:none;white-space:nowrap}
-.nav{display:flex;gap:17px}.nav a{font-size:14px;color:var(--tinta);text-decoration:none;padding:19px 0 17px;border-bottom:2px solid transparent;white-space:nowrap}
+.nav{display:flex;gap:15px}.nav a{font-size:14px;color:var(--tinta);text-decoration:none;padding:19px 0 17px;border-bottom:2px solid transparent;white-space:nowrap}
 .nav a:hover{color:var(--azul)}.nav a[aria-current]{border-bottom-color:var(--azul);font-weight:600}
 .menu-b{display:none;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:1px solid var(--regla);background:#fff;border-radius:2px;font:600 15px var(--sans);color:var(--marino);cursor:pointer}
 .menu-i,.menu-i::before,.menu-i::after{display:block;width:18px;height:2px;background:var(--marino);position:relative}
@@ -1153,7 +1159,7 @@ html:not(.js) .sim{display:none}
 .ex-t h3{font:600 14px var(--sans);color:var(--azul);margin:0 0 10px}.ex-t .big-v{font-size:42px}.ex-t .big-l{margin-bottom:12px}
 .ex-r{font-size:15px;margin:0;padding-top:10px;border-top:1px solid var(--regla)}.ex-r strong{white-space:nowrap}.ex-d{font-size:15px;color:var(--tinta2);margin:2px 0 0}.ex-m{font-size:13px;color:var(--tinta3);margin:6px 0 0}
 .ex-no{margin:24px 0 0;padding:18px 22px;background:var(--banda)}.ex-no p{margin:0 0 6px}.ex-no ul{margin:0 0 12px}.ex-no li{margin:0 0 4px;font-size:15.5px}.ex-no .b-sec{margin:4px 8px 0 0}
-@media (max-width:1180px){
+@media (max-width:1250px){
  .cab{flex-wrap:wrap;gap:0 12px}.js .menu-b{display:inline-flex}.js .nav{display:none}.js .abierto .nav{display:flex;flex-direction:column;gap:0;flex-basis:100%;padding-bottom:10px}
  .js .nav a{padding:12px 0;font-size:16px;border-bottom:1px solid #EDF0F4}.js .nav a[aria-current]{border-bottom-color:#EDF0F4;color:var(--azul)}
  html:not(.js) .cabecera{position:static}html:not(.js) .nav{flex-wrap:wrap}
@@ -1254,7 +1260,7 @@ window.addEventListener('scroll',function(){if(activo){fijo=null;oculta();}},{pa
   b.addEventListener('click',function(){pon(b.getAttribute('aria-expanded')!=='true');});
   cab.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.nav a'))pon(false);});
   D.addEventListener('keydown',function(e){if(e.key==='Escape'&&cab.classList.contains('abierto')){pon(false);b.focus();}});
-  window.addEventListener('resize',function(){if(window.innerWidth>1180)pon(false);});
+  window.addEventListener('resize',function(){if(window.innerWidth>1250)pon(false);});
 })();
 
 /* ── tablas anchas: aviso de desplazamiento ── */
@@ -1703,14 +1709,18 @@ def construir(destino: Path, c: pd.DataFrame | None = None) -> list[str]:
     errores = puertas(ej)
     if json.loads(IMAGEN_TEXTOS.read_text(encoding="utf-8")) != textos_imagen(ej["portada"]["hilo_titulo"]):
         errores.append("la imagen para compartir dice otra cosa que la portada: python src/m1/imagen_compartir.py")
+    en = ingles()
+    if json.loads(en.IMAGEN_TEXTOS.read_text(encoding="utf-8")) != en.textos_imagen():
+        errores.append("la imagen en inglés dice otra cosa que la página: python src/m1/imagen_compartir.py en")
     if errores:
         return errores
     if destino.exists():
         shutil.rmtree(destino)
     (destino / "assets").mkdir(parents=True)
-    (destino / "assets" / "estilo.css").write_text(ESTILO.strip() + "\n", encoding="utf-8")
+    (destino / "assets" / "estilo.css").write_text(ESTILO.strip() + "\n" + en.CSS.strip() + "\n", encoding="utf-8")
     (destino / "assets" / "sitio.js").write_text(SITIO_JS, encoding="utf-8")
     shutil.copy2(IMAGEN, destino / IMAGEN_WEB)
+    shutil.copy2(en.IMAGEN, destino / en.IMAGEN_WEB)
     (destino / ".nojekyll").write_text("", encoding="utf-8")
     (destino / VERIFICACION_GOOGLE).write_text(f"google-site-verification: {VERIFICACION_GOOGLE}", encoding="utf-8")  # Search Console: no quitar
     salida = {"index.html": pagina_portada(ej["portada"], ci)}
@@ -1720,6 +1730,7 @@ def construir(destino: Path, c: pd.DataFrame | None = None) -> list[str]:
     salida["afirmaciones.html"] = pagina_afirmaciones(ej["afirmaciones"])
     salida["metodologia.html"] = pagina_metodologia(ej["metodologia"])
     salida["fuentes.html"] = pagina_fuentes(ej["bibliografia"])
+    salida[f"{en.ARCHIVO}.html"] = en.pagina(ci)
     salida["404.html"] = pagina("404", "Página no encontrada", "La página no existe.",
                                 '<div class="marco cap-cab"><h1>Página no encontrada</h1><p>La dirección no existe o ha cambiado. '
                                 f'<a href="{URL_WEB}">Volver al inicio</a>.</p></div>').replace(

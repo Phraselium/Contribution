@@ -20,6 +20,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import ingles as en  # noqa: E402
 import sitio as s  # noqa: E402
 
 COLORES = ["#1C3F63", "#2251FF", "#5B86FF", "#9CC3FF", "#DCE8FF"]
@@ -35,10 +36,10 @@ def mapa(c) -> tuple[str, list[dict]]:
     return m, clases
 
 
-def pagina(c, t: dict) -> str:
+def pagina(c, t: dict, idioma: str = "es") -> str:
     svg, clases = mapa(c)
-    ley = "".join(f'<li><i style="background:{COLORES[k["k"]]}"></i>{s.esc(k["e"])}</li>' for k in clases)
-    return f"""<!DOCTYPE html><html lang="es"><meta charset="utf-8"><link rel="stylesheet" href="{s.FUENTES_GF}"><style>
+    ley = "".join(f'<li><i style="background:{COLORES[k["k"]]}"></i>{s.esc(k["e"] if idioma == "es" else k["e"].replace(" a ", " to "))}</li>' for k in clases)
+    return f"""<!DOCTYPE html><html lang="{idioma}"><meta charset="utf-8"><link rel="stylesheet" href="{s.FUENTES_GF}"><style>
 *{{box-sizing:border-box;margin:0;padding:0}}
 body{{width:1200px;height:630px;overflow:hidden;background:{s.MARINO};color:#fff;font-family:Inter,sans-serif;position:relative}}
 .tx{{position:absolute;left:60px;top:54px;bottom:54px;width:600px;display:flex;flex-direction:column}}
@@ -62,21 +63,27 @@ def chrome() -> str:
     return r
 
 
-def main() -> None:
-    cifras = s.cargar_cifras()
-    c = cifras.set_index("id")
-    t = s.textos_imagen(s.plantilla(cifras)["portada"]["hilo_titulo"])
-    s.IMAGEN.parent.mkdir(parents=True, exist_ok=True)
+def dibuja(destino: Path, textos: Path, c, t: dict, idioma: str) -> None:
+    destino.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as d:
         f = Path(d) / "i.html"
-        f.write_text(pagina(c, t), encoding="utf-8")
+        f.write_text(pagina(c, t, idioma), encoding="utf-8")
         subprocess.run([chrome(), "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--virtual-time-budget=8000", "--window-size=1200,630",
-                        f"--screenshot={s.IMAGEN}", f.as_uri()], check=True, capture_output=True)
-    medidas = tuple(int.from_bytes(s.IMAGEN.read_bytes()[i:i + 4], "big") for i in (16, 20))
+                        f"--screenshot={destino}", f.as_uri()], check=True, capture_output=True)
+    medidas = tuple(int.from_bytes(destino.read_bytes()[i:i + 4], "big") for i in (16, 20))
     if medidas != s.IMAGEN_MEDIDAS:
         raise SystemExit(f"la imagen mide {medidas}")
-    s.IMAGEN_TEXTOS.write_text(json.dumps(t, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{s.IMAGEN.relative_to(s.RAIZ)}: {s.IMAGEN.stat().st_size // 1024} KB")
+    textos.write_text(json.dumps(t, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{destino.relative_to(s.RAIZ)}: {destino.stat().st_size // 1024} KB")
+
+
+def main() -> None:
+    """Sin argumentos, las dos; con «en», solo la inglesa (la española no cambia de bytes)."""
+    cifras = s.cargar_cifras()
+    c = cifras.set_index("id")
+    if "en" not in sys.argv[1:]:
+        dibuja(s.IMAGEN, s.IMAGEN_TEXTOS, c, s.textos_imagen(s.plantilla(cifras)["portada"]["hilo_titulo"]), "es")
+    dibuja(en.IMAGEN, en.IMAGEN_TEXTOS, c, en.textos_imagen(), "en")
 
 
 if __name__ == "__main__":
