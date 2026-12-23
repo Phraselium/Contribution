@@ -34,4 +34,4 @@ def test_cifras_y_veredictos_intactos():
 def test_portada_da_el_signo_en_los_dos_sentidos():
     t = (RAIZ / "docs" / "documento" / "sitio.md").read_text(encoding="utf-8").split("@@ poblacion")[0]
     fiscal = next(x for x in t.splitlines() if x.startswith("tarjeta: cuentas-publicas"))
-    assert "_MEDIO&" in fiscal and "_MARGINAL|" in fiscal and "otras dos formas de comparar también restan" in fiscal
+    assert "_MEDIO&" in fiscal and "_MARGINAL|" in fiscal and "con otras dos formas de comparar también sale negativo" in fiscal

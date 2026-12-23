@@ -471,22 +471,22 @@ def _filas(c, filas, series, f=lambda v: v):
 
 
 def graf_convenciones(c):
-    series = [("Repartido por igual", AZUL), ("Un residente más no lo encarece", CIAN), ("Cada residente nacido fuera cuesta el doble en algunos servicios", GRIS)]
+    series = [("Repartido por igual", AZUL), ("Un residente más no lo encarece", CIAN), ("Cada nacido en el extranjero cuesta el doble en algunos servicios", GRIS)]
     filas = [(et, {s: f"R12_DIRECTA_{g}_{k}" for (s, _), k in zip(series, ("MEDIO", "MARGINAL", "CONGESTION"))})
              for et, g in (("Fuera de la UE", "Resto_del_mundo"), ("Resto de la UE", "Resto_UE"))]
-    return g_rangos(_filas(c, filas, series), series, -6000, 6000, "€ por persona y año; menos de cero, aportan menos que un nacido en España",
+    return g_rangos(_filas(c, filas, series), series, -6000, 6000, "€ por persona y año; por debajo de cero, el saldo es peor que el de un nacido en España",
                     "Diferencia de saldo por persona según el reparto del gasto común", "Punto: diferencia; barra: margen de error.", corta="€")
 
 
 def graf_empleo_sexo(c):
-    series = [("Sin igualar nada", GRIS), ("A igual edad", AZUL), ("Y mismos estudios, región y años en España", CIAN)]
+    series = [("Sin ajustar", GRIS), ("A igual edad", AZUL), ("A igual edad, estudios, región y años en España", CIAN)]
     filas = [(et, {s: f"R15_EMP_BRECHA_{k}_{n}" for (s, _), n in zip(series, ("bruto", "edad_y_sexo", "completo"))}) for et, k in (("Mujeres", "M"), ("Hombres", "H"))]
     return g_rangos(_filas(c, filas, series), series, -14, 6, "puntos de diferencia en la tasa de empleo (16 a 64 años)",
                     "Diferencia de tasa de empleo por sexo", "Punto: diferencia; barra: margen de error.", corta="puntos")
 
 
 def graf_empleo_origen(c):
-    series = [("Sin igualar nada", GRIS), ("A igual edad y sexo", AZUL)]
+    series = [("Sin ajustar", GRIS), ("A igual edad y sexo", AZUL)]
     grupos = [("Europa occidental", "UE-14"), ("América Latina", "América Latina"), ("Resto de Europa", "UE-13 y otros de Europa"), ("Asia", "Asia"), ("África", "África")]
     filas = [(et, {s: f"R15_EMP_BRECHA_{g}_{n}" for (s, _), n in zip(series, ("bruto", "edad_y_sexo"))}) for et, g in grupos]
     return g_rangos(_filas(c, filas, series), series, -28, 12, "puntos de diferencia en la tasa de empleo (16 a 64 años)",
@@ -495,8 +495,8 @@ def graf_empleo_origen(c):
 
 def graf_salarios(c):
     s = "Diferencia con los españoles"
-    filas = [("Sin igualar nada", {s: "F3_SAL_BRECHA_bruto_2022"}), ("A igual edad y sexo", {s: "F3_SAL_BRECHA_edad_2022"}),
-             ("Y mismos estudios y región", {s: "F3_SAL_BRECHA_completo_2022"})]
+    filas = [("Sin ajustar", {s: "F3_SAL_BRECHA_bruto_2022"}), ("A igual edad y sexo", {s: "F3_SAL_BRECHA_edad_2022"}),
+             ("También estudios y región", {s: "F3_SAL_BRECHA_completo_2022"})]
     return g_rangos(_filas(c, filas, [(s, AZUL)]), [(s, AZUL)], -22, 2, "% del salario por hora, extranjeros frente a españoles",
                     "Diferencia de salario por hora", "Punto: diferencia; barra: margen de error.", corta="%")
 
@@ -505,34 +505,34 @@ def graf_salud(c):
     s = "Diferencia con los nacidos en España de igual edad y sexo"
     filas = [(et, {s: f"R14_ESDE2025_RAZON_{k}_15MAS_EDADSEXO"}) for et, k in
              (("Consultas médicas", "CONSULTAS"), ("Medicamentos con receta", "FAR"), ("Urgencias", "URG"), ("Días de hospital", "HOSP"))]
-    return g_rangos(_filas(c, filas, [(s, AZUL)], lambda v: round(100 * (v - 1), 1)), [(s, AZUL)], -30, 40, "% de diferencia; si la barra cruza el cero, no es clara",
+    return g_rangos(_filas(c, filas, [(s, AZUL)], lambda v: round(100 * (v - 1), 1)), [(s, AZUL)], -30, 40, "% de diferencia; si la barra incluye el cero, la diferencia no es clara",
                     "Uso de la sanidad por persona", "Punto: diferencia; barra: margen de error.", corta="%", dec=0)
 
 
 def graf_fecundidad(c):
     f = pd.read_csv(OUT / "r15" / "fecundidad.csv").pivot_table(index="anio", columns="madre", values="icf")
-    return g_lineas([("Madres nacidas fuera", list(zip(f.index, f["Extranjero"])), AZUL, 2.5), ("Nacidas en España", list(zip(f.index, f["España"])), GRIS, 2)],
+    return g_lineas([("Nacidas en el extranjero", list(zip(f.index, f["Extranjero"])), AZUL, 2.5), ("Nacidas en España", list(zip(f.index, f["España"])), GRIS, 2)],
                     "Hijos por mujer", "Por lugar de nacimiento de la madre", "Hijos por mujer", 0, 2, fmt_y=lambda v: num(v, 2))
 
 
 # clave → (función, titular-conclusión, qué mide, fuente)
 GRAFICOS = {
-    "poblacion_serie": (graf_poblacion_serie, "Del 3 % a más del 20 % en 28 años", "Porcentaje de residentes nacidos fuera de España", "INE, padrón (1998-2022) y población residente (2002-2026)."),
-    "mapa_poblacion": (graf_mapa_poblacion, "Se concentran en el Mediterráneo, los archipiélagos, Madrid y el nordeste", "Porcentaje de residentes nacidos fuera, por provincia, enero de 2026", "INE, población residente."),
+    "poblacion_serie": (graf_poblacion_serie, "La proporción ha pasado del 3 % a más del 20 % en 28 años", "Porcentaje de residentes nacidos en el extranjero", "INE, padrón (1998-2022) y población residente (2002-2026)."),
+    "mapa_poblacion": (graf_mapa_poblacion, "Se concentran en el Mediterráneo, los archipiélagos, Madrid y el nordeste", "Porcentaje de residentes nacidos en el extranjero, por provincia, enero de 2026. Cuanto más oscuro, mayor es el porcentaje", "INE, población residente."),
     "fecundidad": (graf_fecundidad, "La diferencia en el número de hijos se ha ido cerrando", "Hijos por mujer según el lugar de nacimiento de la madre, 2009-2025", "INE, nacimientos y población residente."),
-    "empleo_sexo": (graf_empleo_sexo, "La distancia está en las mujeres", "Nacidos fuera frente a nacidos en España del mismo sexo", "INE, Encuesta de Población Activa, octubre de 2025 a septiembre de 2026."),
-    "empleo_niveles": (graf_empleo_origen, "África tiene la mayor distancia; América Latina y Europa occidental, ninguna clara", "Nacidos fuera, por lugar de nacimiento, frente a nacidos en España",
+    "empleo_sexo": (graf_empleo_sexo, "Las mujeres nacidas en el extranjero trabajan menos; entre los hombres de la misma edad no hay una diferencia clara", "Diferencia de tasa de empleo con los nacidos en España del mismo sexo", "INE, Encuesta de Población Activa, octubre de 2025 a septiembre de 2026."),
+    "empleo_niveles": (graf_empleo_origen, "La diferencia es mayor entre los nacidos en África y no es clara entre los de América Latina y Europa occidental", "Diferencia de tasa de empleo con los nacidos en España, según el lugar de nacimiento",
                        "INE, Encuesta de Población Activa, octubre de 2025 a septiembre de 2026."),
-    "salarios_niveles": (graf_salarios, "La diferencia salarial se reduce a un tercio entre perfiles parecidos", "Salario por hora de los extranjeros frente a los españoles, 2022",
+    "salarios_niveles": (graf_salarios, "La diferencia salarial se reduce a un tercio entre personas de perfil parecido", "Salario por hora de los extranjeros frente a los españoles, 2022",
                          "INE, Encuesta de Estructura Salarial 2022. Solo asalariados con contrato y por nacionalidad."),
-    "convenciones": (graf_convenciones, "El mismo grupo suma o resta según el reparto", "Saldo frente a un nacido en España de igual edad, sexo, estudios y región, 2024",
+    "convenciones": (graf_convenciones, "El saldo de un mismo grupo cambia de signo según el reparto", "Diferencia de saldo con un nacido en España de igual edad, sexo, estudios y región, 2024",
                      "INE, Encuesta de Condiciones de Vida 2025, y Eurostat, cuentas de las administraciones 2024. Cálculo propio con supuestos: [cómo se reparte](metodologia.html#gasto-comun)."),
-    "perfil_edad": (graf_perfil_edad, "Se aporta en edad de trabajar y se recibe de niño y de mayor", "Lo que se aporta menos lo que se recibe, por edad y lugar de nacimiento, con el gasto común repartido por igual, 2024",
+    "perfil_edad": (graf_perfil_edad, "Las personas aportan en edad de trabajar y reciben durante la infancia y la vejez", "Lo que se aporta menos lo que se recibe, por edad y lugar de nacimiento, con el gasto común repartido por igual, 2024",
                     "INE, Encuesta de Condiciones de Vida 2025, y Eurostat, cuentas de las administraciones 2024. Cálculo propio."),
-    "dependencia": (graf_dependencia, "Con menos inmigración, más mayores por cada persona en edad de trabajar", "Personas de 65 y más años por cada 100 de 20 a 64, según la inmigración supuesta", "Eurostat, proyecciones de población 2023. Son escenarios, no previsiones."),
-    "salud": (graf_salud, "Menos consultas y menos recetas; en lo demás, sin diferencia clara", "Uso por persona de 15 y más años frente a un nacido en España de igual edad y sexo", "INE, Encuesta de Salud de España, abril de 2025 a marzo de 2026."),
-    "vivienda": (graf_vivienda, "Menos propiedad y más peso del gasto en vivienda", "Porcentaje de personas según el lugar de nacimiento, media de 2021 a 2025", "INE, Encuesta de Condiciones de Vida."),
-    "delincuencia": (graf_delincuencia, "La diferencia se mantiene en toda la serie", "Condenados por cada 1.000 adultos, a igual edad y sexo, 2013-2025", "INE, Estadística de Condenados. En 2016 cambió la forma de contar: no se comparan los años anteriores con los siguientes."),
+    "dependencia": (graf_dependencia, "Cuanta menos inmigración, más personas mayores por cada una en edad de trabajar", "Personas de 65 y más años por cada 100 de 20 a 64, según la inmigración supuesta", "Eurostat, proyecciones de población 2023. Son escenarios, no previsiones."),
+    "salud": (graf_salud, "Usan menos las consultas y las recetas; en urgencias y hospitalización no hay una diferencia clara", "Diferencia de uso por persona con los nacidos en España de la misma edad y sexo, de 15 años o más", "INE, Encuesta de Salud de España, abril de 2025 a marzo de 2026."),
+    "vivienda": (graf_vivienda, "Son propietarios con menos frecuencia y destinan más parte de su renta a la vivienda", "Porcentaje de personas según el lugar de nacimiento, media de 2021 a 2025", "INE, Encuesta de Condiciones de Vida."),
+    "delincuencia": (graf_delincuencia, "La diferencia entre extranjeros y españoles se mantiene en toda la serie", "Condenados por cada 1.000 adultos, a igual edad y sexo, 2013-2025", "INE, Estadística de Condenados. En 2016 cambió la forma de contar: no se comparan los años anteriores con los siguientes."),
 }
 
 
@@ -675,7 +675,7 @@ def figura(clave: str, c) -> str:
     spec = dict(svg.spec, titulo=titulo, fuente=re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", fuente))
     ley = ""
     if spec["tipo"] == "mapa":
-        botones = "".join(f'<button type="button" class="ley-b" data-k="{x["k"]}" aria-pressed="false"><i style="background:{x["c"]}"></i>{esc(x["e"])}</button>' for x in spec["clases"])
+        botones = "".join(f'<button type="button" class="ley-b" data-k="{x["k"]}" aria-pressed="false"><i style="background:{x["c"]}"></i>{esc(x["e"].replace("< ", "Menos del ").replace("> ", "Más del "))} %</button>' for x in spec["clases"])
         ley = f'<div class="ley-mapa" role="group" aria-label="Leyenda; pulse una clase para resaltar sus provincias">{botones}</div>'
         fuente += " Límites: © EuroGeographics."
     return (f'<figure class="exhibit{" mapa" if ley else ""}" id="g-{clave}" data-tipo="{spec["tipo"]}"><figcaption><span class="ex-tit">{esc(titulo)}</span><span class="ex-sub">{esc(sub)}</span></figcaption>'
@@ -715,7 +715,7 @@ def pagina_portada(ej: dict, n_frases: str, c) -> str:
 <p class="port-resp"><strong>{esc(corta)}.</strong> {esc(resto[0].upper() + resto[1:])}</p><p class="port-ent">{inline(ej["hilo_ent"])}</p></div></header>
 <section class="marco" aria-label="Resultados"><ol class="tarjetas">{tarjetas}</ol></section>
 <div class="marco">{implica(ej["implica"])}
-<a class="llamada" href="afirmaciones.html"><strong>¿Es verdad lo que se dice?</strong> {n_frases} frases a favor y en contra, contrastadas con datos <span aria-hidden="true">→</span></a></div>"""
+<a class="llamada" href="afirmaciones.html"><strong>¿Es verdad lo que se dice?</strong> {n_frases} frases habituales, a favor y en contra, contrastadas con datos <span aria-hidden="true">→</span></a></div>"""
     return pagina("index", "Inicio", ej["hilo_titulo"], cuerpo)
 
 
@@ -747,7 +747,7 @@ def pagina_afirmaciones(ej: dict) -> str:
                         f'{esc(t.loc[i, "veredicto"].capitalize())}</p><p class="rz">{inline(razon[i])}</p></li>' for i in ids.split(","))
         cuerpo += f'<section><h2>{esc(nombre)}</h2><ul class="frases">{filas}</ul></section>'
     return pagina("afirmaciones", "¿Es verdad?", ej["titular"] + ". " + ej["respuesta"], f"""{cabecera(ej)}
-<div class="marco cuerpo"><p class="clave">«Sin respaldo»: no hay prueba de que sea así. «Depende de supuestos»: el resultado cambia según el cálculo que se elija. Se juzgan las frases, nunca a quien las dice.</p>{cuerpo}</div>""")
+<div class="marco cuerpo"><p class="clave">«Sin respaldo» significa que no hay pruebas suficientes de que la frase sea cierta. «Depende de supuestos», que el resultado cambia según cómo se haga el cálculo. Se evalúan las frases, no a las personas que las dicen.</p>{cuerpo}</div>""")
 
 
 def tabla(cab: list[str], filas: list[list[str]], nombre: str) -> str:
@@ -759,8 +759,8 @@ def pagina_metodologia(ej: dict) -> str:
     sec = "".join(f'<section id="{a}"><h2>{esc(t)}</h2><p>{inline(x)}</p></section>' for a, t, x in (_partes(s, 3)[:3] for s in ej["seccion"]))
     falta = tabla(["Pregunta sin respuesta", "Dato que la resolvería"], [[inline(x) for x in _partes(f, 2)[:2]] for f in ej["falta"]], "Preguntas sin respuesta")
     desc = "".join(f'<li><a href="{h}">{esc(t)}</a>: {esc(d)}</li>' for t, h, d in (
-        ("Cifras", "descargas/cifras_clave.csv", "todas las del estudio, con fuente, periodo y margen de error (CSV)."), ("Tablas", "descargas/tablas_m1.xlsx", "Excel con los cálculos."),
-        ("Documento técnico", "descargas/documento.md", "métodos, supuestos y pruebas al completo."), ("Datos y código", REPO, "repositorio para repetir el estudio.")))
+        ("Cifras", "descargas/cifras_clave.csv", "archivo CSV con todas las cifras del estudio, su fuente, su periodo y su margen de error."), ("Tablas", "descargas/tablas_m1.xlsx", "archivo de Excel con los cálculos."),
+        ("Documento técnico", "descargas/documento.md", "explicación completa de los métodos, los supuestos y las pruebas."), ("Datos y código", REPO, "repositorio con todo lo necesario para repetir el estudio.")))
     return pagina("metodologia", "Metodología", ej["respuesta"], f"""{cabecera(ej)}
 <article class="marco cuerpo texto">{sec}<section id="falta"><h2>Qué no se puede responder todavía</h2>{falta}</section>
 <section id="descargas"><h2>Descargas</h2><ul>{desc}</ul><p>Los datos usados y su periodo están en la <a href="fuentes.html">bibliografía</a>.</p></section></article>""")
@@ -771,7 +771,7 @@ GRUPOS_BIB = [("trabajo", "trabajo", "Empleo y salarios"), ("cuentas-publicas", 
 
 
 def pagina_fuentes(ej: dict) -> str:
-    datos = tabla(["Para qué", "Fuente", "Periodo"], [[esc(t), f'<a href="{esc(u)}">{esc(f)}</a>', esc(p)] for t, f, p, u in (_partes(d, 4)[:4] for d in ej["dato"])], "Datos oficiales")
+    datos = tabla(["Tema", "Fuente", "Periodo"], [[esc(t), f'<a href="{esc(u)}">{esc(f)}</a>', esc(p)] for t, f, p, u in (_partes(d, 4)[:4] for d in ej["dato"])], "Datos oficiales")
     r = pd.read_csv(OUT / "f1" / "referencias.csv")
     vistas, cuerpo = set(), ""
     for ancla, clave, nombre in GRUPOS_BIB:
@@ -786,7 +786,7 @@ def pagina_fuentes(ej: dict) -> str:
         cuerpo += f'<section id="{ancla}"><h2>{esc(nombre)}</h2><ul class="bib">{"".join(items)}</ul></section>'
     return pagina("fuentes", "Bibliografía", ej["respuesta"], f"""{cabecera(ej)}
 <article class="marco cuerpo texto"><section id="datos-oficiales"><h2>Datos oficiales</h2>{datos}</section>{cuerpo}
-<p class="clave">* Sin DOI, o con datos del DOI que no coinciden del todo con la referencia.</p></article>""")
+<p class="clave">* Referencia sin DOI o con un DOI cuyos datos no coinciden del todo con la cita.</p></article>""")
 
 
 def pagina_redirige(destino: str) -> str:
@@ -795,17 +795,17 @@ def pagina_redirige(destino: str) -> str:
 
 
 SIM_EJES = [
-    ("bienes", "¿Cómo se reparte el gasto común?", [("medio", "Por igual"), ("marginal", "Un residente más no lo encarece"), ("congestion", "Cada nacido fuera cuesta el doble en algunos servicios")]),
+    ("bienes", "¿Cómo se reparte el gasto común?", [("medio", "Por igual"), ("marginal", "Un residente más no lo encarece"), ("congestion", "Cada nacido en el extranjero cuesta el doble en algunos servicios")]),
     ("educ_hijos", "¿Con quién se cuentan los hijos nacidos en España?", [("hijo", "Como nacidos en España"), ("padres", "Con sus padres")]),
-    ("sanidad", "¿Cuánto se usa la sanidad?", [("edad_sexo", "Lo mismo a igual edad y sexo"), ("observado", "Lo que declara cada grupo")]),
+    ("sanidad", "¿Cuánto se usa la sanidad?", [("edad_sexo", "El mismo que un nacido en España de igual edad y sexo"), ("observado", "Lo que declara cada grupo")]),
     ("indirectos", "¿Cómo se reparte el IVA y similares?", [("epf", "Según lo que gasta cada hogar"), ("uniforme", "Mismo porcentaje para todos")]),
     ("capital", "¿Quién paga el impuesto de sociedades?", [("rentas", "Quien tiene rentas del capital"), ("persona", "Todos por igual")]),
     ("calibrar", "¿Se ajusta la encuesta a las cuentas públicas?", [("True", "Sí"), ("False", "No")]),
 ]
-SIM_MEDIDAS = [("dif_nat_est", "Frente a un nacido en España de igual edad y sexo"), ("dif_nat", "Frente a un nacido en España, sin igualar nada"), ("neta_pc", "Saldo por persona, con el déficit público repartido")]
-SIM_GRUPOS = [("España", "Nacidos en España"), ("Resto UE", "Resto de la UE"), ("Resto del mundo", "Fuera de la UE"), ("nacidos fuera", "Todos los nacidos fuera")]
-SIM_TITULO = "Pruebe sus propios supuestos"
-SIM_TEXTO = "Elija una respuesta en cada pregunta y vea cómo cambia el saldo por persona. Ninguna combinación es «la correcta»: sirve para ver de qué depende el resultado."
+SIM_MEDIDAS = [("dif_nat_est", "Frente a un nacido en España de igual edad y sexo"), ("dif_nat", "Frente a un nacido en España, sin ajustar"), ("neta_pc", "Saldo por persona, con el déficit público repartido")]
+SIM_GRUPOS = [("España", "Nacidos en España"), ("Resto UE", "Resto de la UE"), ("Resto del mundo", "Fuera de la UE"), ("nacidos fuera", "Todos los nacidos en el extranjero")]
+SIM_TITULO = "Calcule el saldo con otros supuestos"
+SIM_TEXTO = "Elija una respuesta en cada pregunta para ver cómo cambia el saldo por persona. Ninguna combinación es la correcta: la herramienta muestra de qué depende el resultado."
 
 
 def datos_simulador() -> dict:
@@ -835,7 +835,7 @@ def simulador_html() -> str:
 <form class="sim-f" onsubmit="return false" aria-label="Supuestos">
 <fieldset class="chips"><legend>¿Qué quiere ver?</legend>{medidas}</fieldset>
 {ejes}
-<p><button type="button" class="b-sec" id="sim-principal">Volver al inicio</button> <button type="button" class="b-sec" id="sim-todas">Ver todas las combinaciones</button></p>
+<p><button type="button" class="b-sec" id="sim-principal">Volver a los supuestos iniciales</button> <button type="button" class="b-sec" id="sim-todas">Ver todas las combinaciones</button></p>
 </form>
 <div id="sim-res" aria-live="polite"></div><div class="lienzo" id="sim-graf"></div>
 <p class="ex-nota">Fuente: INE, Encuesta de Condiciones de Vida 2025, y Eurostat, cuentas de las administraciones 2024. Cálculo propio: <a href="metodologia.html#gasto-comun">cómo se reparte</a>. Puntos: combinaciones; barras: margen de error.</p>
