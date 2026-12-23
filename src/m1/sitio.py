@@ -1068,6 +1068,7 @@ IMAGEN = DOCS / "documento" / "compartir" / "contribucion.png"   # la dibuja src
 IMAGEN_TEXTOS = IMAGEN.with_name("textos.json")
 IMAGEN_MEDIDAS = (1200, 630)
 IMAGEN_WEB = "assets/compartir.png"
+VERIFICACION_GOOGLE = "google66bc65105a7b2347.html"   # archivo que prueba ante Google la propiedad de la web
 # <title> de la portada y de los capítulos: el tema con las palabras con que se busca; el hallazgo va en la descripción
 TITULO_BUSCA = {
     "index": f"{NOMBRE_SITIO} Empleo, cuentas públicas y vivienda",
@@ -2829,6 +2830,7 @@ def construir(destino: Path, texto: str, afirm_md: str, c: pd.DataFrame | None =
     (destino / "assets" / "explorar.js").write_text(EXPLORAR_JS, encoding="utf-8")
     shutil.copy2(IMAGEN, destino / IMAGEN_WEB)
     (destino / ".nojekyll").write_text("", encoding="utf-8")
+    (destino / VERIFICACION_GOOGLE).write_text(f"google-site-verification: {VERIFICACION_GOOGLE}", encoding="utf-8")  # Search Console: no quitar
     ctxf = lambda p: Contexto(anclas, pat, p)  # noqa: E731
     Figuras.registro = {}
     salida = {"index.html": pagina_portada(ej["portada"], ci, ctxf("index"))}
