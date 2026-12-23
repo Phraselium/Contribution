@@ -1,0 +1,28 @@
+grupo,nivel_ajuste,brecha,ee,media_referencia,media_grupo,n_muestral,sexo
+FUERA,bruto,-0.00855,0.01052,0.68826,0.67971,46337,ambos
+FUERA,edad y sexo,-0.04993,0.00935,0.68826,0.67971,46337,ambos
+FUERA,completo,-0.02714,0.01164,0.68826,0.67971,46337,ambos
+América Latina,bruto,0.04119,0.00650,0.68826,0.72944,24049,ambos
+Asia,bruto,-0.02842,0.02111,0.68826,0.65983,1914,ambos
+Resto,bruto,0.00478,0.04139,0.68826,0.69304,309,ambos
+UE-13 y otros de Europa,bruto,-0.00262,0.01994,0.68826,0.68564,7756,ambos
+UE-14,bruto,0.05841,0.01586,0.68826,0.74667,3937,ambos
+África,bruto,-0.17816,0.01130,0.68826,0.51010,8372,ambos
+América Latina,edad y sexo,0.00470,0.00696,0.68826,0.72944,24049,ambos
+Asia,edad y sexo,-0.06987,0.01947,0.68826,0.65983,1914,ambos
+Resto,edad y sexo,-0.04253,0.04053,0.68826,0.69304,309,ambos
+UE-13 y otros de Europa,edad y sexo,-0.04966,0.01635,0.68826,0.68564,7756,ambos
+UE-14,edad y sexo,0.01429,0.00914,0.68826,0.74667,3937,ambos
+África,edad y sexo,-0.22559,0.01107,0.68826,0.51010,8372,ambos
+América Latina,completo,0.04936,0.00793,0.68826,0.72944,24049,ambos
+Asia,completo,-0.03349,0.01945,0.68826,0.65983,1914,ambos
+Resto,completo,-0.08327,0.03767,0.68826,0.69304,309,ambos
+UE-13 y otros de Europa,completo,-0.04361,0.01535,0.68826,0.68564,7756,ambos
+UE-14,completo,-0.00208,0.01189,0.68826,0.74667,3937,ambos
+África,completo,-0.15296,0.01097,0.68826,0.51010,8372,ambos
+FUERA,bruto,0.03185,0.00719,0.72199,0.75384,20896,hombre
+FUERA,edad y sexo,-0.00223,0.00796,0.72199,0.75384,20896,hombre
+FUERA,completo,0.01575,0.00843,0.72199,0.75384,20896,hombre
+FUERA,bruto,-0.04004,0.01561,0.65287,0.61283,25441,mujer
+FUERA,edad y sexo,-0.09524,0.01396,0.65287,0.61283,25441,mujer
+FUERA,completo,-0.06111,0.01732,0.65287,0.61283,25441,mujer

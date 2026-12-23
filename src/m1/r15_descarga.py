@@ -26,7 +26,8 @@ FICHEROS = [
 
 def main() -> int:
     for url, nombre, ed, desc, grande in FICHEROS:
-        p = fuentes.ya_descargado(url) or fuentes.descargar(url, FAM, nombre, LIC_INE, ed, desc, no_versionar=grande)
+        q = fuentes.RAW / FAM / ("grandes" if grande else "") / nombre   # la URL ya estaba registrada con la edición anterior
+        p = q if q.exists() else fuentes.descargar(url, FAM, nombre, LIC_INE, ed, desc, no_versionar=grande)
         print("ok  ", p.relative_to(fuentes.RAIZ).as_posix(), p.stat().st_size, flush=True)
     return 0
 

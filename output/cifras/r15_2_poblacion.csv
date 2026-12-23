@@ -1,0 +1,5 @@
+id,valor,ic_inf,ic_sup,unidad,descripcion,capa,clasificacion,fuente,periodo,ambito,grupo_origen,nivel_ajuste,script
+R15_ICF_ESPANA_2025,1.09,,,hijos por mujer,Indicador coyuntural de fecundidad de las madres nacidas en España,C1,,MNP y ECP (INE),2025,España,nacidas en España,bruto,src/m1/r15_2_poblacion.py
+R15_ICF_EXTRANJERO_2025,1.21,,,hijos por mujer,Indicador coyuntural de fecundidad de las madres nacidas en el extranjero,C1,,MNP y ECP (INE),2025,España,nacidas en el extranjero,bruto,src/m1/r15_2_poblacion.py
+R15_SALDO_FUERA_2024,658.0,,,miles,"Saldo migratorio con el extranjero de los nacidos fuera, 2024",C1,,Estadística de Migraciones (INE),2024,España,nacidos fuera,bruto,src/m1/r15_2_poblacion.py
+R15_SALDO_FUERA_2025,649.0,,,miles,"Saldo migratorio con el extranjero de los nacidos fuera, 2025",C1,,Estadística de Migraciones (INE),2025,España,nacidos fuera,bruto,src/m1/r15_2_poblacion.py

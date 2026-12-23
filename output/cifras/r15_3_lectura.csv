@@ -1,0 +1,3 @@
+id,valor,ic_inf,ic_sup,unidad,descripcion,capa,clasificacion,fuente,periodo,ambito,grupo_origen,nivel_ajuste,script
+R15_SAN_CONSULTAS_MENOS,17.0,9.0,24.0,% menos,"Consultas médicas por persona de 15 y más años, nacidos fuera frente a nacidos en España de igual edad y sexo (es 1 − R14_ESDE2025_RAZON_CONSULTAS_15MAS_EDADSEXO)",C4,,"ESdE 2025 (INE, microdatos de adultos)",2025-2026,España,nacidos fuera,edad y sexo,src/m1/r15_3_lectura.py
+R15_SAN_MEDICAMENTOS_MENOS,12.0,9.0,16.0,% menos,"Medicamentos recetados por persona de 15 y más años, nacidos fuera frente a nacidos en España de igual edad y sexo (es 1 − R14_ESDE2025_RAZON_FAR_15MAS_EDADSEXO)",C4,,"ESdE 2025 (INE, microdatos de adultos)",2025-2026,España,nacidos fuera,edad y sexo,src/m1/r15_3_lectura.py
