@@ -341,4 +341,4 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 - **Hecho (D38), aprobado por el autor y publicado el 23-12-2026.** Tipo de prueba y fuente bajo cada argumento y cada frase; cinco fichas nuevas de 2026; tres mensajes cambian: docs/rondas/ronda_17_revision.md, fase `make m1_r17`, cifras R17_*, tests/test_r17.py.
 
 ## Ronda 18 · estilo visual (23-12-2026)
-- Web con fichas, pictogramas y detalle a un toque; frases en tablero con filtros (D39, docs/rondas/ronda_18_estilo.md, tests/test_r18.py). Sin cambios de cifras, veredictos ni mensajes. En la rama claude/m1-ronda-18, sin publicar: espera el visto bueno del autor.
+- Web con fichas, pictogramas y detalle a un toque; frases en tablero con filtros (D39, docs/rondas/ronda_18_estilo.md, tests/test_r18.py). Sin cambios de cifras, veredictos ni mensajes. Publicada el 23-12-2026 con el visto bueno del autor («Publicar»).
