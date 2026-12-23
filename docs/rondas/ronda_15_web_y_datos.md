@@ -43,9 +43,11 @@ El análisis pre-registrado del efecto sobre el empleo de los nacidos en España
 
 | | Antes | Ahora |
 |---|---|---|
-| Palabras | 95.031 | unas 10.000, de ellas unas 2.600 de bibliografía |
-| Portada | 1.308 | 360 |
+| Palabras | 95.031 | unas 11.000, de ellas unas 2.600 de bibliografía |
+| Palabras en la portada | 1.308 | 431 |
 | Páginas en el menú | 13 en dos barras | 9 en una |
 | Historial, revisiones, códigos | Sí | No |
 
 Desaparecen de la web, y siguen en el repositorio: historial, resumen largo, síntesis de 14 dimensiones, glosario, fichas largas de las 29 frases, gráficos de detalle y explorador de cifras (se descargan en un CSV). Las direcciones antiguas llevan a la página equivalente; solo la del historial deja de existir. Ningún veredicto cambia.
+
+Toda la redacción se ha repasado para que sea natural y cada rótulo se entienda solo. El mapa conserva una escala de un solo color, más oscuro cuanto mayor es el porcentaje: rojo y verde darían a entender que tener más o menos inmigración es malo o bueno.

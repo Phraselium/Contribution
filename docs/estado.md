@@ -332,4 +332,4 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 - **Hecho (D35).** Repositorio inmigracion-espana-evidencia (antes Contribution); direcciones de la web, el README y las citas actualizadas.
 
 ## Ronda 15 · web al grano y datos al día (23-12-2026)
-- **Hecho (D36), pendiente de la aprobación del autor para publicar.** Web rehecha en pirámide (de unas 95.000 palabras a unas 10.000), sin historial ni códigos internos; fuentes revisadas una a una: docs/rondas/ronda_15_especificacion.md (antes de calcular) y ronda_15_web_y_datos.md; fase `make m1_r15`, cifras R15_*, tests/test_r15.py.
+- **Hecho (D36), pendiente de la aprobación del autor para publicar.** Web rehecha en pirámide (de unas 95.000 palabras a unas 11.000), sin historial ni códigos internos; fuentes revisadas una a una: docs/rondas/ronda_15_especificacion.md (antes de calcular) y ronda_15_web_y_datos.md; fase `make m1_r15`, cifras R15_*, tests/test_r15.py.
