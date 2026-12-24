@@ -344,4 +344,4 @@ Encargo de Borja: «que no se vea hecho por IA sino por agencia top mundial, no 
 - Web con fichas, pictogramas y detalle a un toque; frases en tablero con filtros (D39, docs/rondas/ronda_18_estilo.md, tests/test_r18.py). Sin cambios de cifras, veredictos ni mensajes. Publicada el 23-12-2026 con el visto bueno del autor («Publicar»).
 
 ## Resumen en inglés (23-12-2026)
-- **Hecho (D40), pendiente del visto bueno del autor.** publicacion/web/english.html (src/m1/ingles.py, tests/test_ingles.py). Si cambia una cifra de la portada, la página inglesa la toma sola; si cambia un mensaje, hay que cambiarlo también en ingles.py.
+- **Publicado el 24-12-2026 (D40) con el visto bueno del autor («Publicar los dos»).** publicacion/web/english.html (src/m1/ingles.py, tests/test_ingles.py). Si cambia una cifra de la portada, la página inglesa la toma sola; si cambia un mensaje, hay que cambiarlo también en ingles.py.
